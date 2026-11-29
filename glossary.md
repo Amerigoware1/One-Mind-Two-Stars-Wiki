@@ -315,12 +315,6 @@ title: Glossary
     <p>A colony communication system using physical cables rather than wireless. Installed by Roan post‑disclosure to maintain contact during flares or jamming.</p>
   </div>
 
-  <div class="card-bg glossary-item" data-name="Lead Barrier Panels" data-category="tech" data-search="mobile x-ray shields signal interruption electromagnetic">
-    <h2>Lead Barrier Panels</h2>
-    <p><strong>Pronunciation:</strong> /lɛd ˈbæriər ˈpænəlz/<button class="speak-button">🔊</button></p>
-    <p>Mobile X‑ray shields on wheeled frames, originally for medical imaging, used by Kret to create electromagnetic signal interruption between Celectra’s bodies.</p>
-  </div>
-
   <div class="card-bg glossary-item" data-name="Memory Veins" data-category="tech" data-search="bismuth historical record resonance galinstanian consciousness">
     <h2><a href="{{ '/bismuth-network.html' | relative_url }}">Memory Veins</a></h2>
     <p><strong>Pronunciation:</strong> /ˈmɛməri veɪnz/<button class="speak-button">🔊</button></p>
@@ -372,7 +366,7 @@ title: Glossary
   <!-- NEW: Glide Pod -->
   <div class="card-bg glossary-item" data-name="Glide Pod" data-category="tech" data-search="maglev buggy vehicle all-terrain mlv-01 dust-skimmer glider-kart">
     <h2><a href="{{ '/glide-pod.html' | relative_url }}">MLV‑01 "Glide Pod" Maglev Buggy</a></h2>
-    <p><strong>Pronunciation:</strong> /ˈstraɪdər/<button class="speak-button">🔊</button></p>
+    <p><strong>Pronunciation:</strong> /ˈɡlaɪd ˌpɒd/<button class="speak-button">🔊</button></p>
     <p>A high‑mobility recreational all‑terrain vehicle using hubless maglev drive and kinetic harvesting. Known as Glide Pod, Dust‑Skimmer, or Glider‑Kart. Seats 1–2 in twin recumbent positions, top speed 85 km/h.</p>
   </div>
 

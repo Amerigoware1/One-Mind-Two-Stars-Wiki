@@ -2153,6 +2153,21 @@
     "height": 1686
   },
   {
+    "file": "aulii-memory-vein.webp",
+    "title": "Aulii studying Memory Vein",
+    "description": "Aulii studying a Memory Vein in the caves.",
+    "tags": [
+      "aulii",
+      "vongphachanh",
+      "new eden",
+      "book 6",
+      "memory vein",
+      "cave"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
     "file": "mei-age31.webp",
     "title": "Mei at Age 31",
     "description": "Mei at age 31.",
@@ -2209,6 +2224,19 @@
     "height": 1536
   },
   {
+    "file": "aulii-wayfarer.webp",
+    "title": "Aulii outside the Wayfarer",
+    "description": "Aulii outside the Wayfarer.",
+    "tags": [
+      "aulii",
+      "wayfarer",
+      "ares",
+      "new eden"
+    ],
+    "width": 848,
+    "height": 1264
+  },
+  {
     "file": "sora-nia-book7.webp",
     "title": "Sora and Nia onboard the Wayfarer",
     "description": "Sora and Nia in the dining area of the Wayfarer.",
@@ -2223,16 +2251,17 @@
     "height": 1536
   },
   {
-    "file": "wayfarer.webp",
+    "file": "wayfarer-exterior.webp",
     "title": "The Wayfarer",
-    "description": "The Wayfarer, a spacecraft used by the crew.",
+    "description": "The Wayfarer, a rover used by the crew.",
     "tags": [
       "wayfarer",
-      "spacecraft",
-      "space"
+      "rover",
+      "ares",
+      "new eden"
     ],
-    "width": 3840,
-    "height": 2400
+    "width": 5472,
+    "height": 3072
   },
   {
     "file": "samir-nia.webp",
