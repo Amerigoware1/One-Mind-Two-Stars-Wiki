@@ -17,7 +17,7 @@ orientation: "Homosexual"
 orientation_awareness_age: 17
 status: Alive
 death_date: September 14, 2267
-death_place:
+death_place: New Eden
 book1_age: "57.6"
 book2_age: "64.7"
 book3_age: "71.6"
