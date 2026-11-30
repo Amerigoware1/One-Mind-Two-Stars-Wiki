@@ -9,8 +9,6 @@ portrait-book4: "/assets/images/babic-book4.webp"
 portrait-book5: "/assets/images/babic-book5.webp"
 portrait-book6: "/assets/images/babic-book6.webp"
 portrait-book7: "/assets/images/babic-book7.webp"
-portrait-book8: "/assets/images/babic-book8.webp"
-portrait-book9: "/assets/images/babic-book9.webp"
 affiliation: New Eden Colony Orbital & System Coordination Division; Senior Council Member
 status: Alive
 birthday: July 22, 2092
@@ -20,10 +18,8 @@ book2_age: "57.3"
 book3_age: "64.2"
 book4_age: "72.5"
 book5_age: "79.5"
-book6_age: ""
-book7_age: ""
-book8_age: ""
-book9_age: ""
+book6_age: "86.4"
+book7_age: "Deceased"
 gender assignment: "Female"
 gender:  "Female"
 orientation: "heterosexual"
@@ -49,22 +45,102 @@ book2_arc: >
   - Training a new generation of cartographers in interspecies cooperation protocols
 book3_title: ""
 book3_arc: >
+  Babić's mapping work evolves from survey to infrastructure as the colony's 
+  relationship with Galinstanian territory becomes more complex.
+  - Develops the "Living Map" system—a dynamic, constantly updated 
+    three-dimensional model of all human-Galinstanian shared space
+  - Confronts a crisis when human expansion into a new sector is discovered to 
+    overlap with previously unmapped Galinstanian habitat; her error (or 
+    incomplete data) threatens trust
+  - Works to establish formal survey protocols that include Galinstanian 
+    input from the beginning rather than human analysis followed by negotiation
+  - Begins training a new generation of cartographers, recognizing that 
+    her expertise must be institutionalized
+  - Personal challenge: the death of a colleague during a survey mission 
+    forces her to confront the risks of her work
 book4_title: ""
 book4_arc: >
+  Babić's role expands as the colony's spatial relationship with Galinstanians 
+  matures from coexistence to collaboration.
+  - Leads the "Deep Survey" initiative, exploring previously inaccessible 
+    subsurface regions to identify new resources and potential habitats
+  - The Babić Projection is adopted as the standard for all colony planning, 
+    both human and interspecies
+  - Navigates a conflict between human mining interests and Galinstanian 
+    territorial claims, using her maps to demonstrate the value of areas 
+    neither species had previously considered significant
+  - Begins experiencing vision problems from decades of close work with 
+    displays; adapts her methods but hides the extent of her impairment
+  - Key moment: a near-disaster during a survey mission requires her to 
+    make split-second spatial judgments despite her failing eyesight; she 
+    succeeds but knows she can't continue indefinitely
 book5_title: ""
 book5_arc: >
+  Babić transitions from active cartography to strategic planning and 
+  succession preparation.
+  - Formally steps back from field work, appointing a successor to lead 
+    survey teams
+  - Focuses on the "Generational Map"—a long-term projection of how human 
+    and Galinstanian territories might evolve over the next century
+  - Advocates for a permanent cartographic institute that can function 
+    beyond individual expertise
+  - Mentors her successor through the political complexities of 
+    interspecies mapping, including negotiating with Sebastiani-types 
+    who distrust anything they can't personally verify
+  - Begins writing "The Ethics of Mapping," a philosophical work on the 
+    responsibilities of those who define territory
 book6_title: "Book 6 Title (Placeholder)"
 book6_arc: >
-  Placeholder arc description for Book 6. Update with character development details.
-book7_title: "Book 7 Title (Placeholder)"
+  Babić's final years are characterized by legacy-building—and her last great 
+  project: commissioning the Wayfarer.
+  - The Babić Institute is formally established; she donates her archives 
+    and serves as honorary director
+  - Publishes "The Ethics of Mapping," which becomes a foundational text
+  - Her final major initiative: she champions and secures council approval for 
+    the construction of a deep-crust exploration rover capable of traversing 
+    Ares' unmapped wilderness while maintaining absolute acoustic isolation. 
+    She writes the mission charter herself, specifying that the vessel must 
+    serve not conquest but stewardship—its purpose to listen, not to claim
+  - She works closely with Fabrication Annex 3 and the Science and Technology 
+    Center on the design specifications, insisting on the mag-lev suspension 
+    system that will protect both crew and Galinstanian Memory Veins from 
+    vibration corruption. Her years of mapping subsurface territories inform 
+    every structural decision
+  - She proposes the name "Wayfarer"—a traveler who passes through without 
+    leaving harm—and the council approves it unanimously
+  - Key moment: she visits the construction bay near the end of her life, 
+    too frail to climb inside but placing her hand on the hull of Segment 3, 
+    the resonance chamber. She tells her successor: "This is the map I could 
+    never draw. Make sure they use it well."
+  - Private moments: she records a personal log for the future crew—people 
+    she will never meet—offering advice not about survival but about listening
+book7_title: "Deceased"
 book7_arc: >
-  Placeholder arc description for Book 7. Update with character development details.
-book8_title: "Book 8 Title (Placeholder)"
-book8_arc: >
-  Placeholder arc description for Book 8. Update with character development details.
-book9_title: "Book 9 Title (Placeholder)"
-book9_arc: >
-  Placeholder arc description for Book 9. Update with character development details.
+  Babić passes away off-page prior to Book 7's start (death date: April 14, 2274), 
+  three years before the Wayfarer's first deployment (2277). Her legacy 
+  shapes the expedition in ways both practical and spiritual:
+  - The Wayfarer launches with her charter as its governing document; the crew 
+    reads her words aloud at the commencement ceremony
+  - Her design choices—the acoustic baffling, the mag-lev suspension, the 
+    three-segment structure—prove essential during the expedition's most 
+    dangerous passages
+  - The crew discovers her personal log, recorded for them, and play it during 
+    a difficult moment in the field. Her voice, calm and precise, reminds them 
+    that they are not conquerors but witnesses
+  - Her insistence on the "Butterflies" (Papilio-Class personal flight harnesses) 
+    saves lives when the main rover is immobilized and scouting must be done 
+    on individual scale
+  - The Babić Institute, now under new leadership, monitors the expedition's 
+    progress and maintains the "Living Map" that Babić began decades earlier
+  - Her unpublished research on "perceptual mapping"—the attempt to represent 
+    space as Galinstanians experience it—is included in the expedition's 
+    reference library; Aulii Vongphachanh draws on it when first attempting 
+    to interface with Memory Veins from within the rover
+  - Legacy: The Wayfarer becomes the model for all future deep-crust 
+    exploration, and Babić's charter is adopted as the ethical framework for 
+    all human-Galinstanian shared expeditions
+  - A memorial plaque inside Segment 2 (the Heart) bears her name and her 
+    words: "The spaces between us matter as much as the spaces we occupy."
 ---
 <div class="article-content">
 <div class="card-bg" markdown="1">
