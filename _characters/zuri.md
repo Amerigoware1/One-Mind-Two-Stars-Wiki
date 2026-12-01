@@ -2,7 +2,7 @@
 layout: character
 title: Zuri Yazzie
 portrait: "/assets/images/zuri-book5.webp"
-portrait-book2: "/assets/images/zuri-book1.webp"
+portrait-book1: "/assets/images/prenatal.webp"
 portrait-book2: "/assets/images/zuri-book2.webp"
 portrait-book3: "/assets/images/zuri-book3.webp"
 portrait-book4: "/assets/images/zuri-book4.webp"
@@ -14,15 +14,15 @@ portrait-book9: "/assets/images/zuri-book9.webp"
 affiliation: New Eden Youth Cohort (previous); University Mentor; Resonance Stewardship Program (youth-engagement)
 birthday: February 15, 2232
 birthplace: New Eden, Ares
-book2_age: "0.7"
+book1_age: "prenatal"
 book2_age: "7.8"
 book3_age: "14.7"
 book4_age: "22.9"
 book5_age: "29.9"
-book6_age: ""
-book7_age: ""
-book8_age: ""
-book9_age: ""
+book6_age: "36.9"
+book7_age: "43.9"
+book8_age: "50.9"
+book9_age: "57.9"
 gender assignment: "Male"
 gender:  "Male"
 orientation: "Heterosexual"
@@ -30,7 +30,7 @@ orientation_awareness_age: 13
 status: Alive
 death_date:
 death_place:
-book1_title: "infacy (age-0.7)"
+book1_title: "prenatal"
 book1_arc: >
   As an infant, Zuri is off page.
   
