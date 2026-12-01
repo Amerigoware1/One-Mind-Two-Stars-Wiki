@@ -1292,6 +1292,20 @@
     "height": 1536
   },
   {
+    "file": "nyanhial-ethan.webp",
+    "title": "Nyanhial and Ethan",
+    "description": "Nyanhial and Ethan as young adults in love",
+    "tags": [
+      "nyanhial",
+      "dok",
+      "ethan",
+      "johnson",
+      "book 4"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
     "file": "ethan-nyanhial-with-baby.webp",
     "title": "Ethan and Nyanhial with Baby",
     "description": "Ethan and Nyanhial with their baby",
@@ -1299,7 +1313,7 @@
       "ethan",
       "johnson",
       "nyanhial",
-      "doc",
+      "dok",
       "baby",
       "book 4"
     ],
@@ -1354,7 +1368,26 @@
     ],
     "width": 3552,
     "height": 4736
-  },  
+  },
+{
+    "file": "kowan-sofia-hiro.webp",
+    "title": "Hiro, Sofia, and Kowan together",
+    "description": "A throuple, Hiro, Sofia, and Kowan, saying goodbye before work in New Eden",
+    "tags": [
+      "hiro",
+      "vongphachanh",
+      "kowan",
+      "elian",
+      "sofia",
+      "patel",
+      "new eden",
+      "nexus",
+      "throuple",
+      "book 4"
+    ],
+    "width": 3360,
+    "height": 5024
+  },    
   {
     "file": "swimming-hole.webp",
     "title": "The Swimming Hole",
