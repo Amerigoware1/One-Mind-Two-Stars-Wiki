@@ -175,15 +175,6 @@ To help combat this, Celectra exhibits a lifelong preference for being barefoot,
 Additionally, she exclusively wears clothing made of "cyro-silk", a graphene-infused high-denier lyocell material and her bedsheets are made of the same material.
 
 ## Personality & Skills
-### Celectra’s Internal Dashboard
-Celectra views her consciousness not as a single voice, but as a Board of Directors. While she knows the “left‑brain / right‑brain” split is a scientific myth, she uses these four categories as a mental shorthand to weigh her options—especially when her training in multiplicity studies tells her she is experiencing “data‑clashes.”
-
-| The Voice | What It Handles (the-layman version) | Her Technical Reality |
-|-|-|-|
-| **The Engineer** (left‑analytical) | Math, physics, and “How do I fix this?” | Linear logic and engineering protocols. |
-| **The Weaver** (right‑analytical) | Patterns, “vibes,” and EM‑fields. | Non‑linear data and system modeling. |
-| **The Diplomat** (left‑emotional) | People, social cues, and “Are they okay?” | Linguistic nuance and social‑modeling. |
-| **The Wildcard** (right‑emotional) | Art, gut instincts, and “What if we try this?” | Abstract synthesis and survival heuristics. |
 
 Her natural abilities include:
 * Electromagnetic communion
