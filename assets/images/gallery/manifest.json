@@ -1294,6 +1294,20 @@
   {
     "file": "nyanhial-ethan.webp",
     "title": "Nyanhial and Ethan",
+    "description": "Nyanhial and Ethan ready for the Nexus in New Eden",
+    "tags": [
+      "nyanhial",
+      "dok",
+      "ethan",
+      "johnson",
+      "book 4"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "ethan-nyanhial.webp",
+    "title": "Nyanhial and Ethan",
     "description": "Nyanhial and Ethan as young adults in love",
     "tags": [
       "nyanhial",
@@ -1369,7 +1383,26 @@
     "width": 3552,
     "height": 4736
   },
-{
+  {
+    "file": "throuple-breakfast.webp",
+    "title": "Hiro, Sofia, and Kowan at breakfast",
+    "description": "A throuple, Hiro, Sofia, and Kowan, ready for breakfast in New Eden",
+    "tags": [
+      "hiro",
+      "vongphachanh",
+      "kowan",
+      "elian",
+      "sofia",
+      "patel",
+      "new eden",
+      "nexus",
+      "throuple",
+      "book 4"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
     "file": "kowan-sofia-hiro.webp",
     "title": "Hiro, Sofia, and Kowan together",
     "description": "A throuple, Hiro, Sofia, and Kowan, saying goodbye before work in New Eden",
