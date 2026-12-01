@@ -103,6 +103,7 @@ His weaknesses include:
 - **Xan Carisco** — older peer and friend from childhood
 - **Sofia Patel** — friend from the same cohort
 - **Kael Aoki** — younger musician; Zuri helps connect Kael to youth programs
+- **Shandiin "Shandi" Ajei Yazzie** — Little sister
 
 </div>
 <div class="card-bg" markdown="1">
