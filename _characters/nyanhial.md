@@ -98,12 +98,12 @@ Her weaknesses include:
 
 ### Relationships
 - **Nhial Dok** – older brother and primary collaborator; their complementary skills in field geology and logistics keep survey missions running safely
+- **Ethan Johnson** – husband
+- **Aiden Ayen Johnson** — child
 - **Celectra Carisco** – mutual respect; Nyanhial occasionally consults with Celectra on Stewardship program scheduling and youth cohort logistics
 - **Jenni & Xara Carisco‑Bowers** – cross‑trained in Nhial’s simulation drills; Nyanhial coordinates their equipment and schedule rotations
 - **Duška Santoso Carisco & Kael** – logistics partners for integrating acoustic sensor arrays into colonial supply networks
 - **Kai Vasquez & Leila Al‑Farsi** – former cohort peers; Nyanhial manages their training schedules during early colony expansion phases
-- **Ethan Johnson** – husband
-- **Aiden Ayen Johnson** — child
  </div>
  
 <div class="card-bg" markdown="1">

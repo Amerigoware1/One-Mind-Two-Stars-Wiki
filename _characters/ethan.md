@@ -90,12 +90,12 @@ His weaknesses include:
 
 ### Relationships
 - **Emma Johnson** — twin sister; they named Flicker together and still work as a team, though their roles have diverged
+- **Nyanhial Dok** — wife
+- **Aiden Ayen Johnson** — child
 - **Flicker** — shared Galinstanian; Ethan connects with Flicker through steadiness and reliability
 - **Jenni & Xara Carisco-Bowers** — younger twins; Ethan sees something of himself and Emma in them
 - **Kowan Elian** — collaborator in interface testing; Ethan appreciates Kowan’s methodical approach
 - **Xan Carisco** — older peer and friend from childhood
-- **Nyanhial Dok** — wife
-- **Aiden Ayen Johnson** — child
 </div>
 <div class="card-bg" markdown="1">
 

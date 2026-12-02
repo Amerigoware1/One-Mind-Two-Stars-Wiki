@@ -98,12 +98,15 @@ His weaknesses include:
 <div class="card-bg" markdown="1">
 
 ### Relationships
+- **Shandiin "Shandi" Ajei Yazzie** — Little sister
+- **Emma Johnson** — wife
+- **Lumi Hózhó Johnson** — child
+- **Sol Nizhóní Johnson** — child
 - **Spark** — bonded Galinstanian; Zuri named Spark for fun; now they bring fun to others together
 - **Jenni & Xara Carisco-Bowers** — younger peers; Zuri helps engage youth in the Stewardship Program
 - **Xan Carisco** — older peer and friend from childhood
 - **Sofia Patel** — friend from the same cohort
 - **Kael Aoki** — younger musician; Zuri helps connect Kael to youth programs
-- **Shandiin "Shandi" Ajei Yazzie** — Little sister
 
 </div>
 <div class="card-bg" markdown="1">
