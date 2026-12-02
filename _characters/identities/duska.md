@@ -5,26 +5,32 @@ character: duska
 insignia: cult-rel
 first_book: 2
 last_book: 9
+
 hair:
   - "Default: loose, functional style"
   - "Alternate: practical ties for design work"
   - "Color: TBD — verify against portrait"
+
 colors:
   - "Skin tone: TBD — verify against portrait"
   - "Hair tone: TBD — verify against portrait"
   - "Clothing: earth tones, subtle bismuth-thread embroidery"
+
 outfits:
   - "Everyday: soft fabrics in earth tones"
   - "Formal: community arts coordinator attire"
   - "Cultural: resonance-aware design wear"
+
 props:
   - "Resonance flow sketches"
   - "Acoustic design models"
   - "Bismuth-thread textiles"
+
 scene:
   - "Home: Carisco family dwelling"
   - "Workplace: community arts / University Outreach"
   - "Cultural: Samaya Gallery, Four Rivers Festival spaces"
+
 expressions:
   - "Neutral: calm, listening"
   - "Happy: warm, artistic openness"
@@ -32,4 +38,5 @@ expressions:
   - "Afraid: protective of family"
   - "Determined: grounded creative resolve"
 ---
+
 - {% include identity-grid.html %}

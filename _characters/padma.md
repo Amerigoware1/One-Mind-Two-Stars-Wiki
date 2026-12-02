@@ -77,16 +77,20 @@ book9_title: "Book 9 Title (Placeholder)"
 book9_arc: >
   Placeholder arc description for Book 9. Update with character development details.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
+
 ## Overview
 Dr. Padma Sharma is a brilliant cognitive systems linguist whose precise analytical mind is wrapped in a personality of "warm chaos." A century-spanning traveler who woke from cryosleep entirely unchanged biologically, she spent nearly two decades mastering 23rd-century translation frameworks before becoming one of the foundational members of the Listener Corps. Radical, honest, and fiercely independent, Padma builds deep, non-traditional connections on her own terms, completely subverting the trope of the cold, detached scientist with her open heart, loud laughter, and a philosophy that "sugar fixes most problems."
 </div>
 <div class="card-bg" markdown="1">
+
 ## Physical Description
 Padma carries herself with the absolute ease of someone who has nothing left to prove. She has dark eyes that crinkle with constant amusement, silver-streaked hair usually pinned up haphazardly with whatever stylus or tool is closest at hand, and a fondness for vibrant, comfortable textiles that stand out sharply against sterile lab environments. Whether sitting in council chambers or training with white EEG caps, she radiates a grounding, relaxed energy.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Personality & Skills
 Padma is defined by:
 - **warm, untamed social energy and quick wit**
@@ -104,6 +108,7 @@ Her weaknesses include:
 - blunt refusal to engage with political or social posturing
 </div>
 <div class="card-bg" markdown="1">
+
 ## Relationships
 - **Sofia Patel** — her daughter (with one of the Patel brothers); raised within the warm chaos of the extended Patel household, carrying her father's surname while sharing Padma's independent spirit.
 - **Ananya Patel** — her beloved niece; Padma takes immense pride in Ananya’s growth as a biologist and Listener, matching her directness with mutual warmth, cookies, and encouragement.
@@ -111,11 +116,14 @@ Her weaknesses include:
 - **The Patel Family & Crew** — a core part of the loud, always-cooking, three-generation housing network; she maintains a fluid, beautifully customized web of casual physical partners and deep platonic confidants explicitly governed by mutual freedom.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Story Overview (non-spoiler)
 Dr. Sharma’s narrative role is that of a living bridge—not just between centuries and languages, but between structure and freedom. By decoupling deep social affection from traditional romantic structures, she shows the younger generation how to build community outside of rigid boundaries. From the initial training rooms of the Listener Corps to the wood-paneled halls of the Plenum council chambers, she walks through New Eden with a plate of cookies and an unshakeable sense of self, ensuring that the foundations of human–Galinstanian communication remain as fluid and alive as she is.
 </div>
 -
 <div class="card-bg" markdown="1">
+
 {% include story-arcs.html %}
+
 </div>
 </div>

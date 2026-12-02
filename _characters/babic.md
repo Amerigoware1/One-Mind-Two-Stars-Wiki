@@ -34,6 +34,7 @@ book1_arc: >
   - She asks clarifying questions about the scope of Galinstanian territory
   - She notes the need for accurate mapping before any mining resumption
   - She abstains from the final vote alongside Sebastiani and Thälmann, though her reasoning is procedural rather than ideological
+  
   Her silence during Sebastiani's confrontation with Amerigo is deliberate—she recognizes that some arguments must play out without intervention.
 book2_title: 
 book2_arc: >
@@ -143,15 +144,18 @@ book7_arc: >
 ---
 <div class="article-content">
 <div class="card-bg" markdown="1">
+
 ## Overview
 Rhea Babić is the council member responsible for orbital mechanics, navigation, and system-wide coordination. A former cartographer and aerospace engineer from Croatia, she specializes in translating complex spatial data into actionable maps and protocols. Her work became essential during the Galinstanian surveys, where her ability to visualize three-dimensional subsurface territories helped establish boundaries that respected both human needs and Galinstanian sovereignty.
 Her arc explores the challenge of drawing boundaries between worlds that occupy the same physical space—how do you map coexistence when two species share a moon but experience it differently?
 </div>
 <div class="card-bg" markdown="1">
+
 ## Physical Description
 Babić has the lean build of someone who spent years in low-gravity simulation training. Her dark brown hair is cut short and practical, and she wears it with a slight wave that suggests she doesn't spend much time worrying about appearance. Her eyes are warm brown, often crinkled at the corners from habitual squinting at displays and star charts. She favors comfortable layers—soft sweaters over flight suits—and always carries a stylus tucked behind her ear. There's a small scar on her left cheekbone from a childhood accident she refuses to explain.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Personality & Skills
 **Spatial Intelligence:** Babić thinks in three dimensions. She can mentally rotate complex structures, predict orbital trajectories, and visualize subsurface cavern networks with equal ease. This makes her invaluable for mapping Galinstanian territory.
 **Diplomatic Precision:** Unlike Sebastiani's confrontational skepticism, Babić expresses concerns through careful questions that guide others to conclusions. She's a consensus-builder who respects dissent.
@@ -159,6 +163,7 @@ Babić has the lean build of someone who spent years in low-gravity simulation t
 **Technical Versatility:** She's equally comfortable discussing fusion drive maintenance, cave survey methodology, and diplomatic protocol. This breadth makes her a bridge between specialties.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Relationships
 - **Sebastiani:** They disagree frequently but respect each other deeply. Babić often translates Sebastiani's bluntness into language the council can hear.
 - **Roan:** Collaborated closely on survey protocols; their working relationship is built on mutual competence and shared commitment to accuracy.
@@ -166,17 +171,20 @@ Babić has the lean build of someone who spent years in low-gravity simulation t
 - **Troy:** Shares his appreciation for methodical science; they often consult each other on technical matters outside their portfolios.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Key Moments
 1. **The Mapping Initiative:** She volunteers to lead the dangerous work of subsurface surveying, knowing that accurate maps are the foundation of peaceful coexistence.
 2. **The Babić Projection:** Her innovative mapping system becomes the standard for all future territorial negotiations, earning recognition from both humans and Galinstanians.
 3. **The Corridor Agreement:** She negotiates the first formal passage rights through Galinstanian territory, establishing precedent for all future interactions.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Philosophy
 *"Maps don't create borders. They reveal where borders already exist."*
 Babić believes that understanding precedes agreement. You cannot negotiate territory you cannot visualize, and you cannot respect boundaries you cannot measure. Her work is driven by the conviction that clarity—however difficult—is kinder than ambiguity.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Quotes
 - "We need to see what we're sharing before we can share it well."
 - "A map is a promise. It says: this is real, this is known, this can be trusted."
@@ -184,12 +192,14 @@ Babić believes that understanding precedes agreement. You cannot negotiate terr
 - "Coexistence isn't a line. It's a volume."
 </div>
 <div class="card-bg" markdown="1">
+
 ## Themes
 - **Visualization as Understanding:** How do we comprehend realities that don't match our sensory experience?
 - **Boundaries and Connection:** Can borders enable relationship rather than prevent it?
 - **The Ethics of Mapping:** Who has the right to name and define territory?
 </div>
 <div class="card-bg" markdown="1">
+
 ## Trivia
 - Created the first complete topographical map of Ares during her first year on the colony
 - Speaks four languages fluently and is learning Galinstanian electromagnetic patterns as a "fifth language"
@@ -198,6 +208,8 @@ Babić believes that understanding precedes agreement. You cannot negotiate terr
 - Named after the Greek goddess Rhea by parents who hoped she'd "mother new worlds"
 </div>
 <div class="card-bg" markdown="1">
+
 {% include story-arcs.html %}
+
 </div>
 </div>

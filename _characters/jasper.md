@@ -32,6 +32,7 @@ book6_arc: >
   sound. A child who will inherit both of them.
   [Production note: No individual portrait in Book 6. Jasper is represented in the
   Carisco family group portrait placeholder, portrait-book6-family.webp.]
+
 book7_title: "The Child Who Heard the Shape (age-6.1)"
 book7_arc: >
   Jasper is six when the Stewardship instructors notice that he hums in perfect pitch
@@ -46,6 +47,7 @@ book7_arc: >
   tries to correct the field with both channels and overloads. His cousin Jasmine
   walks over, sits beside him, and simply stays. The field settles. So does he. He
   learns the first lesson of his life: he does not have to hold the whole song alone.
+
 book8_title: "The Right to Be Off-Key (age-13.1)"
 book8_arc: >
   Thirteen, and suddenly the gift is a label. Prodigy. Asset. Next Generation. Jasper
@@ -62,6 +64,7 @@ book8_arc: >
   full of something nobody has seen before: a composite notation. A score that can be
   read as geometry and played as rhythm. His mother's map and his father's tempo,
   written on the same page.
+
 book9_title: "The Weaver of Song (age-20.1)"
 book9_arc: >
   At twenty, Jasper is no longer a prodigy to be managed. He is a Resonance
@@ -76,10 +79,14 @@ book9_arc: >
   collective answers in harmony. The Drummer of Hope's son closes the circle his
   father accidentally opened.
 ---
+
 <div class="article-content">
+
 <div class="card-bg" markdown="1">
+
 ## Overview
 Jasper Aoki-Carisco is the son of Xara Zo Carisco and Kael Aoki, conceived in the aftermath of the Polar Opposites crisis. He is the first documented child with genuine dual-channel resonance perception: he hears structure and sees rhythm as a single, unified sensation. Where Xara maps the song and Kael keeps its tempo, Jasper weaves the two together. His arc is not a traditional prodigy story; it is a story about a child learning that he is allowed to be unfinished, and a family learning that love is not the same thing as optimization.
+
 * career_title: "Resonance Composer (founding discipline)"
 * education:
   Self-paced education under Utara's satellite curriculum. Focus areas:
@@ -90,24 +97,32 @@ Jasper Aoki-Carisco is the son of Xara Zo Carisco and Kael Aoki, conceived in th
   By Book 9, Jasper has established Resonance Composition as a formal Stewardship
   discipline—the first new field created entirely by the second generation.
 </div>
+
 <div class="card-bg" markdown="1">
+
 ## Physical Description
 Jasper is a living midpoint between his parents. He has medium-tan skin (5) with a warm undertone, sitting naturally between Kael's light olive and Xara's medium brown. His hair is very dark brown (8), medium-thick, and falls in soft, defined curls—looser than Xara's ringlets, tighter than Kael's waves. His eyes are dark brown and almond-shaped, with the subtle epicanthic fold he inherits from Kael, carrying Xara's intense, evaluating stillness but moving to a beat she would never admit to hearing. He is almost always barefoot, reading floor vibration through his feet just like his father, and by age nine, his fingertips develop the same heavy callouses as Kael's.
 </div>
+
 <div class="card-bg" markdown="1">
+
 ## Personality & Skills
 Jasper is defined by his **dual perception, quiet wit, and hard-won permission to be imperfect**. Unlike his cousin Jasmine, who naturally anchors chaotic fields, Jasper actively weaves them, requiring intense mental and physical coordination.
+
 His strengths include:
 * **Dual-Channel Perception:** Experiences acoustic rhythm and geometric structure as one sensation; can detect a harmonic fault before either instrument registers it.
 * **Improvisational Bridging:** Translates a Galinstanian flow pattern into a rhythm a human ensemble can actually play, without flattening its meaning.
 * **Composite Notation:** Develops a written language that is simultaneously a map and a score—his parents' two ways of knowing, finally sharing a page.
 * **Dry, Deflecting Humor:** A Carisco defense mechanism, softened by an Aoki warmth. He makes people laugh before they can make him a specimen.
+
 His weaknesses include:
 * **Channel Conflict:** When what he hears and what he sees disagree, he freezes rather than choosing a channel. Incomplete information is his hardest enemy.
 * **Self-Diagnosis:** Tends to describe his own emotions as "out of tune" instead of naming them.
 * **Inherited Perfectionism:** Xara's need for structural certainty, expressed through music. He can sabotage a good performance because it wasn't the *right* one.
 </div>
+
 <div class="card-bg" markdown="1">
+
 ## Relationships
 * **Xara Zo Carisco** — mother. She recognizes her own mind in him and must learn not to build a cage around it. Their quietest moments are the ones where she puts down the holopad and simply listens.
 * **Kael Aoki** — father. His first teacher and, later, his most important protector. Kael teaches him to drum; more importantly, Kael teaches him that a drum is allowed to be a drum and not a planetary rescue device.
@@ -117,12 +132,17 @@ His weaknesses include:
 * **Sora & Nia** — fellow rover-born children; Sora is his closest wilderness cohort, sharing a boisterous, physical pairing that balances Jasper's more internalized sensory processing.
 * **Resonant Echo / Ripple** — the collective that knew his father before he existed. Ripple refers to Xara and Kael's courtship as "the first duet" and to Jasper as its answer.
 </div>
+
 <div class="article-content">
+
 <div class="card-bg" markdown="1">
+
 ## Story Overview (non-spoiler)
 Jasper grows up inside a legend he did not write. His father is the Drummer of Hope; his mother is the Pattern Weaver; his aunt and her partner saved a colony by trusting each other's opposites. Everyone expects him to be the next step in human-Galinstanian integration. What nobody expects is that he might simply want to make music. His journey is the movement from being used as a bridge to choosing to build one, and from believing that his gift is an obligation to discovering that it is a language, and languages belong to the people who speak them.
 </div>
+
 <div class="card-bg" markdown="1">
+
 ## Key Moments
 * **The Naming (Book 6):** Xara chooses a stone from a mineral field guide. Kael loves it because jasper rings when struck. The child's name is already a synthesis.
 * **The First Weave (Book 7):** Jasper attempts to correct an Activity Center resonance fluctuation and overloads. Jasmine sits beside him. The field settles. He learns that being held is not the same as being fixed.
@@ -130,22 +150,32 @@ Jasper grows up inside a legend he did not write. His father is the Drummer of H
 * **The Composite Score (Book 8):** He returns to a crisis on his own terms, carrying a notation that can be read and played. Xara and Kael look at the same page and finally see the same thing.
 * **The Answering (Book 9):** His premiere in the gallery courtyard. Resonant Echo answers. The wall that once swallowed a boy's drumming now sings back.
 </div>
+
 <div class="card-bg" markdown="1">
+
 ## Jasper's Observations
 > "It's not two songs. It's one song with two eyes." — Jasper, age 6, explaining his perception to a confused instructor (Book 7)
+
 > "Auntie Jenni says I don't have to be right. I keep thinking she means I don't have to try." — Jasper, age 6 (Book 7)
+
 > "I don't want to fix the field. I want to write something in it." — Jasper, age 13, to Kael (Book 8)
+
 > "You taught me to keep time, Baba. Nobody taught me I was allowed to stop." — Jasper, age 13 (Book 8)
+
 > "Mama builds the map. Papa sets the tempo. I'm learning to write the part where they meet." — Jasper, age 20, program note for the premiere (Book 9)
 </div>
+
 <div class="card-bg" markdown="1">
+
 ## Themes
 * **Dual Perception:** Structure and rhythm are not opposing ways of knowing; they are the same knowledge arriving by different roads.
 * **Permission Over Optimization:** A gift is not a contract. Talent does not obligate the talented.
 * **Inheritance vs. Authorship:** Becoming the child of legends without becoming their sequel.
 * **The Circle Closed:** The accidental hope-beacon of Book 5 becomes, two generations later, a deliberate and shared song.
 </div>
+
 <div class="card-bg" markdown="1">
+
 ## Trivia
 * His name comes from jasper, the banded opaque chalcedony. Xara chose it for the patterning. Kael chose it because it rings. Neither admitted the other's reason until after the naming.
 * He is barefoot indoors from age three onward, a habit copied directly from his father. He can identify which wing of the Stewardship building is active by the floor alone.
@@ -155,7 +185,10 @@ Jasper grows up inside a legend he did not write. His father is the Drummer of H
 * He keeps a private notebook titled *Bad Music*. It contains deliberately imperfect pieces. It is the healthiest thing about him.
 * Kael's calloused hands are mirrored in Jasper's fingertips by age nine. Xara notices first, says nothing, and is secretly delighted.
 </div>
+
 <div class="card-bg" markdown="1">
+
 {% include story-arcs.html %}
 </div>
+
 </div>

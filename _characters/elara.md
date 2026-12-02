@@ -50,14 +50,19 @@ book9_arc: >
 ---
 <div class="article-content">
 <div class="card-bg" markdown="1">
+
 ## Overview
 Dr. Elara Vance is a New Eden-born Bio-Harmonic Engineer, geneticist, and the life partner of Jenni Jo Carisco-Bowers. Where Jenni experiences resonance as an intuitive, emotional flow, Elara is the grounded, analytical container that gives that flow structure and safety. She is defined by her analytical empathy, steadfast patience, and protective nature. By translating abstract emotional-harmonic data into actionable science, Elara ensures that the intuitive leaps of the Stewardship Program are grounded in biological reality. She is the co-mother of Jasmine Carisco-Vance, conceived via her breakthrough In Vitro Gametogenesis (IVG) protocol.
+
 </div>
 <div class="card-bg" markdown="1">
+
 ## Physical Description
 Elara contrasts beautifully with Jenni’s soft, vivid expressiveness. She stands at 165 cm with a slender but strong, poised build. She has light olive skin with a warm undertone, reflecting her Greek and Mediterranean heritage. Her hair is very dark brown, almost black, thick, and falls in deep, heavy waves; she typically keeps it secured in a neat, practical single braid or a low bun to keep it out of her face while working in the lab. Her most striking and defining feature is her eyes: a luminous, warm amber. Rare in the colony, her amber eyes catch the light like polished topaz, conveying a sharp, observant intelligence that softens into profound warmth when she looks at Jenni or Jasmine. Her posture is always perfectly aligned, reflecting her disciplined mind.
+
 </div>
 <div class="card-bg" markdown="1">
+
 ## Personality & Skills
 Elara is defined by her **analytical empathy, steadfast patience, and protective grounding**. She is a "think first, feel deeply" counterpart to Jenni's "feel first, think second" nature.
 Her strengths include:
@@ -72,6 +77,7 @@ Her weaknesses include:
 *   
 </div>
 <div class="card-bg" markdown="1">
+
 ## Relationships
 *   **Jenni Jo Carisco-Bowers** — romantic partner and wife; the "flow" to her "container." Elara provides the grounded stability Jenni needs, while Jenni brings color, warmth, and spontaneous joy into Elara’s highly structured life.
 *   **Jasmine Carisco-Vance** — her daughter; conceived via IVG, Jasmine inherited Elara's striking amber eyes and her capacity for deep, calm observation.
@@ -82,10 +88,13 @@ Her weaknesses include:
 *   
 </div>
 <div class="card-bg" markdown="1">
+
 ## Story Overview (non-spoiler)
 Elara’s arc centers on the intersection of science, emotion, and family. As a brilliant mind in the Bio-Harmonic Engineering Division, she initially believes that every harmonic truth can be measured and mapped. However, her journey with Jenni teaches her that some truths can only be felt. By learning to trust intuition alongside data, Elara not only saves her colony during the Polar Crisis but also pioneers a new era of biological integration. Her story is about learning that structure and feeling are not opposites, but partners in the architecture of love and survival.
+
 </div>
 <div class="card-bg" markdown="1">
+
 ## Key Moments
 *   **The Harmonic IVG Protocol (Book 6):** Elara develops a breakthrough in in vitro gametogenesis, using ambient resonance to guide cellular differentiation, resulting in the birth of her daughter, Jasmine.
 *   **The Polar Crisis Synthesis (Book 6):** When Jenni's instincts clash with conventional data, Elara bridges the gap, validating Jenni's feelings and engineering a solution that saves the colony's harmonic balance.
@@ -94,13 +103,16 @@ Elara’s arc centers on the intersection of science, emotion, and family. As a 
 *   
 </div>
 <div class="card-bg" markdown="1">
+
 ## Elara's Observations
 "You feel the shift, Jenni. I can see it in your posture. Now let me build the framework so the Council can see it too." — Elara to Jenni during the Polar Crisis (Book 6)
 "Data is just the shadow of the truth. The resonance itself... that's what we're actually measuring." — Elara, teaching a bio-harmonic cadet (Book 8)
 "I don't need to feel the music to know it's beautiful, Xara. I just need to understand the math that keeps it from falling apart." — Elara to Xara (Book 6)
 "She has my eyes, but she has Jenni's heart. That is the perfect balance." — Elara, looking at toddler Jasmine (Book 7)
+
 </div>
 <div class="card-bg" markdown="1">
+
 ## Themes
 *   **Mind and Heart:** Learning that analysis and intuition are complementary, not competitive.
 *   **The Anchor:** Providing emotional and physical grounding for those who carry the weight of the world.
@@ -109,6 +121,7 @@ Elara’s arc centers on the intersection of science, emotion, and family. As a 
 *   
 </div>
 <div class="card-bg" markdown="1">
+
 ## Trivia
 *   Elara has striking amber eyes, a rare trait in the colony. She often jokes that she looks like the colony's AI, Utara, or a cat when she's focusing intently on a holoscreen.
 *   Her hair is naturally very thick and wavy, but she keeps it in a tight, practical braid or bun while working. She only lets it down when she is completely off-duty at home with Jenni and Jasmine.
@@ -118,6 +131,8 @@ Elara’s arc centers on the intersection of science, emotion, and family. As a 
 *   
 </div>
 <div class="card-bg" markdown="1">
+
 {% include story-arcs.html %}
+
 </div>
 </div>

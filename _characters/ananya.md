@@ -93,14 +93,17 @@ book9_arc: >
 ---
 <div class="article-content">
 <div class="card-bg" markdown="1">
+
 ## Overview
 Ananya Patel moved from Utopis to New Eden when she was nine. Direct, energetic, and scientifically disciplined, she treats Celectra's extraordinary life like regular teenage drama—offering grounded humor and unwavering support. Known as "The Snack Queen" for her habit of showing up with treats during stressful moments, Ananya becomes one of the first volunteers for the Listener Corps and later applies her xenobiology training to advance human–Galinstanian communication research. She later marries Chen Wei and raises three children with him: Tara, Jia, and Aditi.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Physical Description
 Ananya has warm brown skin, dark wavy hair she often wears in a practical high ponytail, and expressive eyes that shift from playful to intensely focused depending on the task. She favors comfortable, functional clothing with pockets for snacks and datapads. As she matures, she carries herself with the quiet confidence of someone who knows her strengths and isn't afraid to use them.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Personality & Skills
 Ananya is defined by:
 - **direct, no-nonsense communication**
@@ -119,6 +122,7 @@ Her weaknesses include:
 - occasional bluntness that needs gentle correction
 </div>
 <div class="card-bg" markdown="1">
+
 ## Relationships
 - **Dr. Padma Sharma** — aunt; a grounding, warm presence in her life who encourages her work as a Listener and keeps her supplied with direct advice and fresh cookies.
 - **Sofia Patel** — cousin; fellow member of the extended Patel family network in New Eden.
@@ -133,11 +137,14 @@ Her weaknesses include:
 - **Stan & the Galinstanian collective** — professional respect; she learns to receive communion with clarity and care.
 </div>
 <div class="card-bg" markdown="1">
+
 ## Story Overview (non-spoiler)
 Ananya's arc is about turning friendship into function—using her scientific training and emotional intelligence to help build systems that outlast any one person. She never seeks the spotlight, but her steady presence, sharp mind, and willingness to show up (often-with snacks) make her indispensable to Celectra, the Listener Corps, and the broader project of human–Galinstanian integration. Her later arc includes marriage to Chen Wei and raising their three children while continuing to shape New Eden's communication infrastructure.
 </div>
 -
 <div class="card-bg" markdown="1">
+
 {% include story-arcs.html %}
+
 </div>
 </div>
