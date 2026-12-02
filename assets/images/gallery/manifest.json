@@ -1331,8 +1331,8 @@
       "baby",
       "book 4"
     ],
-    "width": 672,
-    "height": 1000
+    "width": 1028,
+    "height": 1530
   },
   {
     "file": "hiro-kowan.webp",
@@ -2081,6 +2081,26 @@
     "width": 1536,
     "height": 1024,
     "poster": "zuri-emma-with-twins.webp"
+  },
+  {
+    "file": "extended-blended-family.webp",
+    "title": "Extended Blended Family",
+    "description": "A portrait of an extended blended family.",
+    "tags": [
+      "ethan",
+      "emma",
+      "johnson",
+      "zuri",
+      "yazzie",
+      "nyanhial",
+      "dok",
+      "family",
+      "blended",
+      "new eden",
+      "book 4"
+    ],
+    "width": 4992,
+    "height": 3360
   },
   {
     "file": "elara-age8.mp4",
