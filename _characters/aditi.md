@@ -1,7 +1,7 @@
 ---
 layout: character
 title: Aditi Ming Chentel
-portrait: "/assets/images/aditi-book5.webp"
+portrait: "/assets/images/aditi-book8.webp"
 portrait-book5: "/assets/images/aditi-book5.webp"
 portrait-book6: "/assets/images/aditi-book6.webp"
 portrait-book7: "/assets/images/aditi-book7.webp"

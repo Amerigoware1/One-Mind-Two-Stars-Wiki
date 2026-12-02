@@ -1,7 +1,7 @@
 ---
 layout: character
 title: Indigo Nova Keahi-Calder
-portrait: "/assets/images/indigo-book5.webp"
+portrait: "/assets/images/indigo-book7-alt.webp"
 portrait-book5: "/assets/images/indigo-book5.webp"
 portrait-book6: "/assets/images/indigo-book6.webp"
 portrait-book7:

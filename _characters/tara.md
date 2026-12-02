@@ -1,7 +1,7 @@
 ---
 layout: character
 title: Tara Hui Chentel
-portrait: "/assets/images/tara-book5.webp"
+portrait: "/assets/images/tara-book6.webp"
 portrait-book3: "/assets/images/prenatal.webp"
 portrait-book4: "/assets/images/tara-book4.webp"
 portrait-book5: "/assets/images/tara-book5.webp"

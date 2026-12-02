@@ -1,7 +1,7 @@
 ---
 layout: character
 title: Kalea Melody Keahi-Calder
-portrait: "/assets/images/kalea-book5.webp"
+portrait: "/assets/images/kalea-book7-alt.webp"
 portrait-book5: "/assets/images/kalea-book5.webp"
 portrait-book6: "/assets/images/kalea-book6.webp"
 portrait-book7: 
