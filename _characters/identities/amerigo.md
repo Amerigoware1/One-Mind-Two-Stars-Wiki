@@ -5,7 +5,6 @@ character: amerigo
 insignia: sci-tech
 first_book: 1
 last_book: 9
-
 phenotype:
   ancestry: "Italian"
   skin:
@@ -48,22 +47,18 @@ phenotype:
     athletic build, 178 cm, small scar through left eyebrow,
     wearing practical scientist attire, neutral expression,
     soft studio lighting, photorealistic.
-
 outfits:
   - "Everyday: practical scientist clothes"
   - "Formal: New Eden Science Directorate / council attire"
   - "Cultural: lab, Council chambers, family home"
-
 props:
   - "Research notes"
   - "EM-field models"
   - "Interface prototypes"
-
 scene:
   - "Home: Carisco family dwelling"
   - "Workplace: New Eden Science Directorate"
   - "Cultural: Council chambers, Four Rivers field sites"
-
 expressions:
   - "Neutral: intense, calculating"
   - "Happy: dry, understated"
@@ -71,5 +66,4 @@ expressions:
   - "Afraid: protective fatherly fear"
   - "Determined: scientific leadership"
 ---
-
 - {% include identity-grid.html %}

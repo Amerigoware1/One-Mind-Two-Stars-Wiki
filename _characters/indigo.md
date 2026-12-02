@@ -40,85 +40,56 @@ book9_title: "The Architect of the Future (age-34.9)"
 book9_arc: >
     At thirty-five, Indigo is an established specialist in ANI systems evolution and cross-species communication. She is recognized for advancing the technology inherited from Celectra, Jaxon, and the original research teams, particularly in adaptive interpretation, distributed communication, and accessibility. Working primarily from her home research studio, she leads collaborative projects that connect human and Galinstanian researchers without reducing either side's contributions to simplistic translations. She remains an active co-parent, sharing responsibility for the children's upbringing with Saoirse and Kalea. Her work and family life embody the same principle: different minds can cooperate without surrendering their individuality.
 ---
-
 <div class="article-content">
 <div class="card-bg" markdown="1">
-
 <div class="article-content">
 <div class="card-bg" markdown="1">Overview
-
 Indigo Nova Keahi-Calder is the youngest of the triplets. Named for the deep color (Indigo) and the stars (Nova), she represents a distinctive synthesis of Maya's visual artistry and Sam's technical acoustic engineering. Highly analytical and fiercely intelligent, she grows up taking apart the gallery's sound nodes and asking how their underlying systems work. Her curiosity eventually develops into a career advancing artificial neural interfaces and cross-species communication. She inherits a world in which the foundational human–Galinstanian bridge already exists, and dedicates herself to making it more capable, adaptable, and accessible.
-
 </div>
 <div class="card-bg" markdown="1">
-
 ## Physical Description
-
 Indigo has a striking appearance, often accentuating her atrichia (inherited from Sam) with bold, geometric makeup or intricate, tech-enhanced headpieces. She favors sharp, structural clothing in dark colors, punctuated by subtle luminous details. Her practical style reflects her engineering interests, though she enjoys incorporating artistic touches that distinguish her from conventional laboratory researchers.
-
 </div>
 <div class="card-bg" markdown="1">
-
 ## Personality & Skills
-
 Indigo is defined by:
-
 - relentless curiosity
 - analytical brilliance
 - fearless innovation
 - stubborn independence
 - a strong preference for understanding systems from first principles
-
 Her strengths include:
-
 - artificial neural interface engineering and signal processing
 - adaptive communication systems and neural-pattern analysis
 - translating between complex technical and artistic concepts
 - rapid problem-solving and experimental design
 - integrating technology into practical domestic environments
-
 Her weaknesses include:
-
 - impatience with red tape
 - hyper-fixating on problems
 - sometimes forgetting to eat or sleep when immersed in a project
 - occasionally treating an emotional problem as though it must have a technical solution
-
 </div>
 <div class="card-bg" markdown="1">
-
 ## Career & Research
-
 Indigo specializes in the evolution of artificial neural interface technology. The ANI and its associated communication systems were established by earlier generations of researchers, including Celectra, Jaxon, and their collaborators. Indigo's contribution is not the invention of cross-species communication, but the refinement of the systems that make it possible.
-
 Her research focuses on:
-
 - Adaptive interfaces: Developing systems that accommodate individual neural patterns and communication preferences rather than relying on a single standardized interpretation.
 - Distributed communication: Improving exchanges involving multiple humans and Galinstanians while preserving the contributions and identities of individual participants.
 - Context and nuance: Investigating ways to convey intent, emotional context, and subtle distinctions that conventional signal translation might miss.
 - Accessibility: Making ANI interaction more practical for people with different neurological and sensory needs.
 - System interoperability: Improving coordination between implantable interfaces, wearable equipment, and environmental communication infrastructure.
-
 By Book 9, she is an established researcher and systems architect. Much of her work is conducted remotely from a well-equipped home research studio, where she can collaborate with colleagues, analyze data, and supervise development projects. She occasionally travels to research facilities for trials and installations, but her work does not require her to be permanently stationed in a laboratory.
-
 Her approach is guided by a principle she learned from the history of first contact: communication should help different minds understand one another, not force them into identical ways of thinking.
-
 </div>
 <div class="card-bg" markdown="1">
-
 ## Family & Co-Parenting
-
 Indigo raises her children collectively with Saoirse and Kalea in their shared household. The three sisters deliberately organize their professional commitments around their responsibility as co-parents.
-
 Their arrangement includes rotating periods when one sister serves as the primary home anchor, ensuring that at least one parent is consistently available to the children. The other two can pursue more concentrated work during those periods, although all three retain flexibility for family needs.
-
 Indigo's technical expertise makes her particularly suited to maintaining the household's research and communication infrastructure. However, she gradually learns that the most important part of a successful family system cannot be automated: the patience, attention, and affection its members give one another.
-
 </div>
 <div class="card-bg" markdown="1">
-
 ## Relationships
-
 - Maya Keahi — mother; Indigo appreciates Maya's grounding presence, often using her mother's art as a visual anchor when testing new interfaces.
 - Sam Calder — parent; Indigo shares Sam's analytical mind and technical skill, though she applies it in a more formal, scientific direction.
 - Saoirse Echo Keahi-Calder — sister and co-parent; Indigo relies on Saoirse's emotional intuition to understand the human element of her technical projects.
@@ -126,18 +97,12 @@ Indigo's technical expertise makes her particularly suited to maintaining the ho
 - The Trio's Children — Indigo raises the children collectively with Saoirse and Kalea, valuing the different strengths each parent brings to their upbringing.
 - Celectra Carisco — an important predecessor whose pioneering work helped establish the foundations Indigo now advances.
 - Jaxon Bowers — another foundational figure in ANI development; Indigo respects the practical and technical legacy of his generation.
-
 </div>
 <div class="card-bg" markdown="1">
-
 ## Story Overview (non-spoiler)
-
 Indigo's story is about pushing the boundaries of what is possible without forgetting the people who made those possibilities real. Born into a world where the foundational work of human–Galinstanian communication has already been accomplished, she takes the legacy of the original bridge-builders and evolves it. Her work helps make cross-species interaction more nuanced, accessible, and collaborative. Alongside her sisters, she also builds a family in which professional ambition and shared parenthood reinforce rather than exclude one another. She proves that the future of New Eden can be both technologically sophisticated and deeply personal.
-
 </div>
 <div class="card-bg" markdown="1">
-
 {% include story-arcs.html %}
-
 </div>
 </div>

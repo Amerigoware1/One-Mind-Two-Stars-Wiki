@@ -74,73 +74,55 @@ book5_arc: >
  architect of the system that ensures no one will ever bear that burden alone. Her
  legacy is one of resilience, compassion, and the creation of a future where
  communion is shared, understood, and sustainable.
-
 book6_title: "Book 6 Title (Placeholder)"
 book6_arc: >
   Placeholder arc description for Book 6. Update with character development details.
-
 book7_title: "Book 7 Title (Placeholder)"
 book7_arc: >
   Placeholder arc description for Book 7. Update with character development details.
-
 book8_title: "Book 8 Title (Placeholder)"
 book8_arc: >
   Placeholder arc description for Book 8. Update with character development details.
-
 book9_title: "Book 9 Title (Placeholder)"
 book9_arc: >
   Placeholder arc description for Book 9. Update with character development details.
-
 ---
 ## Overview
 Celectra Ambar Carisco is the first known dual-bodied human consciousness and the foundational bridge between humanity and the Galinstanian species of Ares. Born in 2225 after a radiation-induced consciousness fusion event, she grew into a diplomat, scientist, and cultural cornerstone whose natural electromagnetic communion shaped the colony’s survival and identity. Her life spans at least five books of the Two Stars saga, evolving from a traumatized child into a mother, scholar, and architect of interspecies harmony.
-
 ## Physical Description
 Celectra’s two bodies are genetically identical, each standing 1.49 m and weighing ~41 kg in early adulthood. Both have hip-length white hair, milk chocolate irises, and a distinctive EM “signature” detectable by Galinstanians. During Book 3, pregnancy affects only her right body, creating visible asymmetry that becomes a major emotional and logistical challenge.
-
 ## Medical Summary
 Celectra’s physiology is the subject of three major medical dossiers maintained by Dr. Alex Cruiz and the New Eden Medical Corps:
-
 ### Mononous Disomas (dual-body-physiology)
 Celectra possesses a unique dual-bodied condition known as mononous disomas, in which two fully functional bodies share a single consciousness and a unified sensory-emotional network. Both bodies exhibit synchronized autonomic responses, but can act independently with deliberate control. This condition is stable but requires ongoing monitoring for metabolic load, neural fatigue, and resonance overextension.
 * **Waveguide Skulls:** Her skulls are mineralized with trace iron and magnesium, acting as biogenic antennas to focus the "celectricity".
 * **Celectric Tax:** She maintains a BMR 2.5x higher than average; her body prioritizes powering the neural bridge over physical mass.
 [Mononous Disomas – Celectra's Neural Dossier](../mononous-disomas.html)
-
 ### Albinism
 Both bodies present with oculocutaneous albinism, including pale skin and white hair. The melanin in the irises was present before the en utero radiation exposure. Albinism does not interfere with communion but increases vulnerability during field operations.
 [Celectra’s Skin Care Protocol Dossier](../celectra-care-protocol-dossier.html)
-
 ### Growth Delay
 Celectra’s early childhood included retarded growth velocity, linked to the placental damage. Growth normalized in adolescence but remains well below the colony average. Alex monitors her nutritional intake, bone density, and endocrine markers as part of her long-term care plan.
 Initially diagnosed as "failure to thrive," her small stature is now understood as a metabolic trade-off.
 The foundation of her treatment relies on the CMS-1 protocol—a medical legacy inherited directly from her mother's final months.
 [Celectra Growth ](../celectragrowth.html)[& Development Report](../celectragrowth.html)
-
 ## [The Nutritional Protocol (cms-1)](./cms-1-formula.html)
 To maintain a high-fidelity consciousness across two bodies, Celectra must overcome a constant "Celectricity Tax." In her early development, this metabolic drain was mistaken for failure to thrive, leading to the adaptation of the CMS-1 (celectric-metabolic stabilizer) protocol.
-
 Originally, CMS-1 was not designed for Celectra. It was hastily synthesized by New Eden physicians as an emergency, high-density therapeutic formula for her mother, Jenni Carisco, to combat acute gestational demineralization after the solar flare. Only after Jenni's death did retrospective metabolic data reveal a tragic reality: Jenni’s body wasn't just failing from radiation—her fetuses were aggressively stripping her skeletal system of specific mineral isotopes and trace elements to build their unprecedented neural architecture. 
-
 Following the birth, Dr. Alex Cruiz (uncle-doc) re-engineered the formula into a high-density pediatric suspension or "milkshake." It serves as a lifelong requirement, fueling Celectra's 2.5x BMR and satisfying the "Celectricity Tax" without further starving her physical growth.
-
 ### 1. The "Celectricity Shake" Composition
 The CMS-1 formula is designed to be absorbed rapidly, bypassing typical slow digestion to provide immediate "rocket fuel" for the neural bridge.
-
-| Ingredient | Purpose | Biological Function |
-|-|-|-|
-| **MCT Emulsions** | Brain Fuel | Medium-Chain Triglycerides convert directly to ketones, powering high-frequency neural firing. |
-| **Magnesium Glycinate** | Structural Integrity | Maintains the magnesium-laced "waveguide" matrix within the skull bone. |
-| **Sodium/Potassium Salts** | Ion Balance | Replenishes electrolytes lost to the constant rapid-fire ion exchange of the standing wave. |
-| **Complex Lipids** | Thermal Insulation | Provides a baseline fat reserve to prevent core temperature drops in cold environments. |
-
+| Ingredient                 | Purpose              | Biological Function                                                                            |
+| -------------------------- | -------------------- | ---------------------------------------------------------------------------------------------- |
+| **MCT Emulsions**          | Brain Fuel           | Medium-Chain Triglycerides convert directly to ketones, powering high-frequency neural firing. |
+| **Magnesium Glycinate**    | Structural Integrity | Maintains the magnesium-laced "waveguide" matrix within the skull bone.                        |
+| **Sodium/Potassium Salts** | Ion Balance          | Replenishes electrolytes lost to the constant rapid-fire ion exchange of the standing wave.    |
+| **Complex Lipids**         | Thermal Insulation   | Provides a baseline fat reserve to prevent core temperature drops in cold environments.        |
 ### 2. Metabolic States & Requirements
 Celectra’s caloric needs shift dramatically based on the "bandwidth" of her connection.
-
 * **Resting/Idling (~5,000-kcal/day):** Standard dual-body synchronization. Requires consistent snacking to prevent "Neural Brownouts."
 * **Active Communion (~8,500-kcal/day):** Occurs during intense multitasking or high-emotional states.
 * **Deep Communion (~12,500+-kcal/day):** Planetary resonance events. Requires pre-loading with CMS-1 and immediate post-event refueling to avoid physical collapse.
-
 <!--Wiki Power Level Monitor-->
 <div class="metabolic-container">
   <div class="power-label">
@@ -150,9 +132,7 @@ Celectra’s caloric needs shift dramatically based on the "bandwidth" of her co
   <div class="bar-bg">
     <div class="bar-fill fill-idling" style="width: 35%;"></div>
   </div>
-
 </div>
-
 <div class="metabolic-container">
   <div class="power-label">
     <span>Deep Communion / Planetary Resonance</span>
@@ -161,28 +141,22 @@ Celectra’s caloric needs shift dramatically based on the "bandwidth" of her co
   <div class="bar-bg">
     <div class="bar-fill fill-active" style="width: 85%;"></div>
   </div>
-
 </div>
-
 ### 3. Therapeutic Geothermal Restoration
 Beyond oral nutrition, the 40°C Mineral Pool (non-alkaline) serves as a secondary "passive" protocol.
 * **Thermal Neutrality:** At 40°C, the environment matches her internal waste heat (38.5°c), allowing her body to cease active thermoregulation and divert that energy to neural repair.
 * **Transdermal Absorption:** The high magnesium content of the geothermal water helps "recharge" the conductivity of her cranial matrix through the skin, alleviating the "hum-ache" (chronic-neural fatigue).
-
 ### Implementation Note: The "Thermal Zone"
 Because her bodies are biological furnaces, the space between them acts as a stagnant heat pocket. When Celectra is well-fueled by the CMS-1 protocol, her radiant heat output increases.
 To help combat this, Celectra exhibits a lifelong preference for being barefoot, which serves as a critical passive cooling mechanism. Due to her 38.5°C core temperature and Oculocutaneous Albinism skin sensitivity, traditional footwear causes rapid thermal runaway and epidermal distress. This preference extends to her choice of physical disciplines (karate,-yoga, swimming), where direct surface contact allows for maximum metabolic discharge and venting static interference of her neural broadcast.
 Additionally, she exclusively wears clothing made of "cyro-silk", a graphene-infused high-denier lyocell material and her bedsheets are made of the same material.
-
 ## Personality & Skills
-
 Her natural abilities include:
 * Electromagnetic communion
 * Dual-body multitasking
 * Harmonic pattern recognition
 * Cross-species diplomacy
 * Advanced neuro-interface research
-
 ## Relationships
 * **Amerigo Carisco** — father, mentor, later Chief Scientist
 * **Jinan “Jenni” Carisco** — biological mother, died in childbirth
@@ -192,8 +166,6 @@ Her natural abilities include:
 * **Stan, Chime, Harbor, Logic, Ripple, etal** — Galinstanian friends and collaborators
 * **Jenni Jo & Xara Zo** — her daughters (book-3 onward)
 * **Alex Cruiz** — physician who developed the magnesium-supplementation protocol to stabilize her waveguide skulls and high-calorie diet and monitors her skin for melanomas.
-
 ## Story Overview (non-spoiler)
 Across the series, Celectra evolves from a child struggling with trauma and dual embodiment into a scientist and diplomat whose work reshapes the future of Ares. Her arc centers on identity, purpose, legacy, and the ethics of bridging two species. By Book 5, she becomes a steward of the planetary resonance network and a mother guiding the next generation of bridges.
-
 {% include story-arcs.html %}
