@@ -110,6 +110,5 @@ Chen's arc is about finding value beyond physical prowess. His early disappointm
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>

@@ -77,7 +77,6 @@ book9_title: "Book 9 Title (Placeholder)"
 book9_arc: >
   Placeholder arc description for Book 9. Update with character development details.
 ---
-
 <div class="article-content">
 <div class="card-bg" markdown="1">
 
@@ -124,6 +123,5 @@ Dr. Sharma’s narrative role is that of a living bridge—not just between cent
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>

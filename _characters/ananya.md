@@ -145,6 +145,5 @@ Ananya's arc is about turning friendship into function—using her scientific tr
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>

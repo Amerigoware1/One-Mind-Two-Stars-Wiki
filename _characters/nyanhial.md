@@ -61,19 +61,16 @@ book9_arc: >
   Placeholder arc description for Book 9. Update with character development details.
 ---
 <div class="article-content">
- 
 <div class="card-bg" markdown="1">
 
 ### Overview
 Nyanhial Dok, nicknamed Yanny, is a New Eden‑born dancer, former soccer player, and senior logistics coordinator for the Ares Colonial Mining Corps. Known for her spatial awareness, operational precision, and ability to synchronize complex moving parts, she evolved from a competitive youth athlete into the unseen backbone of colonial resource management. Working closely with her brother Nhial, she ensures geological survey data, equipment, and personnel are coordinated efficiently across deep‑colony operations, turning chaotic variables into predictable, sustainable systems.
  </div>
- 
 <div class="card-bg" markdown="1">
 
 ### Physical Description
 Nyanhial is lean and athletic, with a grounded posture that reflects years of dance and pitch play. Her movements are economical and deliberate, favoring quick pivots, sustained endurance, and efficient weight distribution. She typically wears practical field logistics gear – reinforced boots, data‑slate harnesses, and weather‑resistant layers – with her hair often secured tightly to avoid interference in tunnel environments. Her observant, steady gaze habitually scans spaces for bottlenecks, structural flow, or missing inventory.
  </div>
- 
 <div class="card-bg" markdown="1">
 
 ### Personality & Skills
@@ -93,7 +90,6 @@ Her weaknesses include:
 - difficulty delegating during critical crises
 - tendency to internalize supply‑chain or archival failures
  </div>
- 
 <div class="card-bg" markdown="1">
 
 ### Relationships
@@ -105,7 +101,6 @@ Her weaknesses include:
 - **Duška Santoso Carisco & Kael** – logistics partners for integrating acoustic sensor arrays into colonial supply networks
 - **Kai Vasquez & Leila Al‑Farsi** – former cohort peers; Nyanhial manages their training schedules during early colony expansion phases
  </div>
- 
 <div class="card-bg" markdown="1">
 
 ### Story Overview (non‑spoiler)
@@ -114,6 +109,5 @@ Nyanhial’s arc is about synchronization – from a youth athlete who learned t
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>

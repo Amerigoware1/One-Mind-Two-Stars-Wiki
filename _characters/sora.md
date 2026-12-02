@@ -31,7 +31,6 @@ book6_arc: >
   is fully present—equally invested in the child they will raise together, though
   Pedro (Sora's biological father, off-page) has no parental claim by prior agreement.
   Sora is conceived as a seed planted for a journey he will grow up to complete.
-
 book7_title: "The First Trek (age-8.8)"
 book7_arc: >
   At six, Sora insists on carrying his own pack during the expedition's first major
@@ -45,7 +44,6 @@ book7_arc: >
   His arc in Book 7 is about learning that true strength requires more than motion;
   Aulii begins teaching him that stillness is not the absence of action, but the
   loading of the spring.
-
 book8_title: "The Stillness Breakthrough (age-15.8)"
 book8_arc: >
   At thirteen, Sora faces his hardest challenge: not a canyon or a climb, but his own
@@ -58,7 +56,6 @@ book8_arc: >
   near a deep-crust Memory Vein, proving to himself and his grandmother that he can
   master his own internal noise. It is the hardest thing he has ever done, and the
   most important.
-
 book9_title: "The Vanguard (age-22.8)"
 book9_arc: >
   At twenty, Sora leads the vanguard scout team for a critical planetary synthesis
@@ -73,14 +70,11 @@ book9_arc: >
   calloused hands at his sides, his grandmother's stillness finally settled into his
   bones.
 ---
-
 <div class="article-content">
-
 <div class="card-bg" markdown="1">
 
 ## Overview
 Sora Vongphachanh is the firstborn child of Mei Vongphachanh and Samir, and the eldest grandchild of Aulii Vongphachanh. Born in 2270, Sora grows up almost entirely aboard *The Wayfarer* during the Global Planetary Survey. As Jasper Aoki-Carisco's closest wilderness cohort, Sora provides a boisterous, physical, and grounding counterweight to Jasper's internalized sensory processing. Where Jasper hears the music of the planet, Sora feels the ground beneath his feet. He represents the next generation's physical adaptation to the Ares wilderness: agile, fiercely loyal, and entirely at home in the wild.
-
 * career_title: "Wilderness Scout / Field Operations Specialist"
 * education:
   Self-paced education under Utara's satellite curriculum, with heavy emphasis on
@@ -92,30 +86,25 @@ Sora Vongphachanh is the firstborn child of Mei Vongphachanh and Samir, and the 
   By Book 9, Sora is certified as a Lead Wilderness Scout, responsible for vanguard
   reconnaissance and physical access to deep-crust sites.
 </div>
-
 <div class="card-bg" markdown="1">
 
 ## Physical Description
 Sora is a vibrant blend of his family's lineages. He has light-medium warm skin (4) with a sun-kissed undertone from years spent in the rover's observation decks and on surface excursions. His hair is very dark brown (8), thick, and falls in loose, manageable waves that he often keeps tied back in a short, practical tail. His eyes are dark brown and almond-shaped, carrying the subtle epicanthic fold inherited from his Southeast Asian heritage, but they hold a bright, mischievous, and highly observant spark. He has an athletic, wiry build, shaped by climbing canyon walls and navigating uneven terrain. Like his father Samir and grandmother Aulii, Sora is almost always barefoot indoors, preferring to feel the subtle vibrations of the rover's mag-lev floor and the planet's crust.
 </div>
-
 <div class="card-bg" markdown="1">
 
 ## Personality & Skills
 Sora is defined by his **physical intuition, boisterous loyalty, and adaptable resilience**. He is the action-oriented counterpart to the more introspective members of the expedition.
-
 His strengths include:
 * **Environmental Agility:** Unmatched ability to navigate treacherous, unmapped wilderness terrain, scaling cliffs and descending into canyons with instinctive grace.
 * **Pack Loyalty:** Fiercely protective of his "pack" (Jasper, Nia, and Jasmine). He is the first to step in when his friends are overwhelmed or in danger.
 * **Practical Problem-Solving:** While others analyze the resonance, Sora finds the physical workaround. He is a master of the "Butterfly" drone tethering systems.
 * **Infectious Optimism:** His bright, unfiltered energy keeps morale high during long, grueling wilderness transits.
-
 His weaknesses include:
 * Impulsivity; he often acts before fully assessing the harmonic risks of an environment.
 * Struggles with the quiet, prolonged introspection required for deep lithic translation, occasionally frustrating his grandmother Aulii.
 * Tends to mask his own emotional overwhelm with physical activity or humor.
 </div>
-
 <div class="card-bg" markdown="1">
 
 ## Relationships
@@ -127,13 +116,11 @@ His weaknesses include:
 * **Jasmine Carisco-Vance** — friend. Sora respects Jasmine's calm, anchoring presence and often defers to her judgment when the environment becomes harmonically unstable.
 * **Pedro** — biological father (off-page). A engineer aboard Utopis. Sora and Pedro know that Sora carries Pedro's genes, but that is the extent of their relationship.
 </div>
-
 <div class="card-bg" markdown="1">
 
 ## Story Overview (non-spoiler)
 Sora's arc is about learning that true strength is not just about physical endurance or being the fastest climber in the canyon. Growing up in the back of a massive mag-lev rover, he initially views the wilderness as a playground to be conquered. However, as the expedition pushes into deeper, more dangerous harmonic zones, Sora must learn the value of his grandmother's "stillness protocol." His journey is about integrating his boundless physical energy with the quiet, receptive awareness needed to truly survive—and thrive—in the wild heart of Ares.
 </div>
-
 <div class="card-bg" markdown="1">
 
 ## Key Moments
@@ -142,19 +129,14 @@ Sora's arc is about learning that true strength is not just about physical endur
 * **The Stillness Breakthrough (Book 8):** Under Aulii's guidance, Sora successfully sits in absolute stillness for a full hour near a deep-crust Memory Vein, proving to himself and his grandmother that he can master his own internal noise.
 * **The Vanguard (Book 9):** At twenty-two, Sora leads the vanguard scout team for a critical planetary synthesis mission, seamlessly blending his physical agility with a mature, hard-won harmonic awareness.
 </div>
-
 <div class="card-bg" markdown="1">
 
 ## Sora's Observations
 > "Jasper hears the song. I just make sure the ground doesn't swallow us while he listens." — Sora, age 8, explaining his role to a Stewardship instructor (Book 7)
-
 > "Papa flies the ship. Mama grows the food. Grandma reads the stone. Me? I make sure we all get to the stone in one piece." — Sora, age 15 (Book 8)
-
 > "You don't have to understand the whole pattern, Jaz. You just have to hold my hand until the wobble stops." — Sora, grounding Jasper during a channel-conflict freeze (Book 8)
-
 > "Stillness isn't doing nothing. It's loading the spring." — Sora, repeating Aulii's lesson back to her, age 22 (Book 9)
 </div>
-
 <div class="card-bg" markdown="1">
 
 ## Themes
@@ -163,7 +145,6 @@ Sora's arc is about learning that true strength is not just about physical endur
 * **Pack Loyalty:** The idea that family is a chosen, fiercely protected unit that relies on each member's unique strengths.
 * **Action as Love:** Expressing care and protection through physical presence and decisive action rather than words.
 </div>
-
 <div class="card-bg" markdown="1">
 
 ## Trivia
@@ -173,10 +154,8 @@ Sora's arc is about learning that true strength is not just about physical endur
 * Despite his boisterous nature, Sora is the only person who can get his grandmother Aulii to break her "stillness protocol" and laugh out loud, usually by attempting (and failing) to mimic her perfect martial stances.
 * He keeps a collection of smooth, non-resonant river stones in his pockets, which he unconsciously rubs when he is trying to focus or calm his own impulsivity.
 </div>
-
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
 </div>
-
 </div>

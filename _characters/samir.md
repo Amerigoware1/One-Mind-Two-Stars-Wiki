@@ -20,19 +20,15 @@ orientation_awareness_age: 15
 status: Alive
 death_date:
 death_place:
-
 book6_title: "The Navigator (age-27)"
 book6_arc: >
   At twenty-seven, Samir is already a veteran of New Eden's most difficult supply runs. When the Global Planetary Survey Team is formed, he is the natural choice for Chief Pilot of *The Wayfarer*. Off-page, he and Mei finalize their queerplatonic life partnership and the transparent, consensual agreements for their future children, Sora and Nia. Samir spends Book 6 retrofitting the massive mag-lev rover, ensuring its acoustic dampeners and navigation systems are flawless for the deep wilderness.
-
 book7_title: "The Captain of the Wayfarer (age-34)"
 book7_arc: >
   Aboard *The Wayfarer*, Samir is the pragmatic, dynamic drive that keeps the expedition moving. While Mei cultivates the internal ecosystem and Aulii prepares for lithic translation, Samir navigates the treacherous, unmapped terrain of the Gihon and Hiddekel river basins. He is a fiercely devoted adoptive father to Sora and Nia, teaching them the mechanics of the rover and the importance of situational awareness. His calm, steady presence is the perfect counterweight to the high-stress environment of planetary exploration.
-
 book8_title: "The Deep Canyon Pilot (age-41)"
 book8_arc: >
   When the expedition reaches the deep, treacherous canyons near the Euphrates headwaters, Samir's skills are pushed to their absolute limit. He must navigate *The Wayfarer* through narrow, resonance-unstable gorges while coordinating the deployment of the "Butterfly" scout drones. During the aquifer crisis, it is Samir who holds the rover perfectly still, providing the stable platform Mei and Aulii need to save the ancient archive. He proves that true strength lies not in force, but in unwavering, precise control.
-
 book9_title: "Legacy of the Sky (age-48)"
 book9_arc: >
   In his late forties, Samir is a legendary figure in Ares aviation and logistics. He has successfully mapped and navigated routes that were previously thought impassable. As Sora and Nia step into their own roles as wilderness scouts, Samir reflects on the family he helped build—not through traditional romance, but through radical honesty, chosen commitment, and a shared love for the frontier. He remains the steady hand on the controls, ready for whatever horizon lies next.
@@ -107,6 +103,5 @@ Samir’s arc is about the quiet, profound power of holding space for others. As
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>

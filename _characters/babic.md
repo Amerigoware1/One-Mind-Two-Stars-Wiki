@@ -34,7 +34,7 @@ book1_arc: >
   - She asks clarifying questions about the scope of Galinstanian territory
   - She notes the need for accurate mapping before any mining resumption
   - She abstains from the final vote alongside Sebastiani and Thälmann, though her reasoning is procedural rather than ideological
-  
+
   Her silence during Sebastiani's confrontation with Amerigo is deliberate—she recognizes that some arguments must play out without intervention.
 book2_title: 
 book2_arc: >
@@ -210,6 +210,5 @@ Babić believes that understanding precedes agreement. You cannot negotiate terr
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>

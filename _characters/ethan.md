@@ -105,6 +105,5 @@ Ethan’s arc is about the value of foundations. He named Flicker as a child, dr
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>

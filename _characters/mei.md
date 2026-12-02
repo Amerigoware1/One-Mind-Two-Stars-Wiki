@@ -29,32 +29,26 @@ death_place:
 book3_title: "Toddlerhood"
 book3_arc: >
   "At 2.4 years old, Mei is growing up with Aulii in their home in New Eden. Her father, Elias (a structural ecologist of European/African descent) has already passed on.
-
 book4_title: "Growing up"
 book4_arc: >
   At 10.7 years of age, Mei is still growing and learning. She loves gardening and collecting plants. She had potten plants indoors and many more outside around her mother's zen garden. Her home has an empty room originally intended as a spare bedroom where she practices martial arts learned from her mother at the dojo.
-
 book5_title: "Studying"
 book5_arc: >
   At 17.7 years, Mei is is finishing her education with emphasis in botany and horticulture.
   Her experience with boys has led her to lean toward the "open mind, open heart, and open body" philosophy.
-
 book6_title: "The Roots of Tomorrow (age-25)"
 book6_arc: >
   At twenty-five, Mei is already a master of closed-loop ecology. With Ares possessing no native flora, survival in the wilderness requires more than just water; it requires calories, oxygen, and psychological comfort. Mei is appointed the Expedition Botanist and Hydroponics Lead for the newly christened *Wayfarer*. 
   While her mother, Aulii, prepares to read the deep stone, Mei prepares the living payload. She spends Book 6 securing the colony's genetic banks, calibrating the rover's internal hydro-bays, and designing the delicate, non-invasive aquifer taps that will allow them to create artificial surface oases without fracturing the bismuth network. 
   Off-page, Mei's personal life is as intentional as her botanical layouts. An aromantic, heterosexual woman, she rejects Earth's outdated romantic paradigms. Through transparent, consensual encounters with willing single men—Pedro and Diomid—she conceives her children, Sora and Nia. Her queerplatonic partner, Samir, stands by her side as the co-parent and the newly appointed Chief Pilot of *The Wayfarer*, ready to drive their chosen family into the unknown.
-
 book7_title: "The Oasis Maker (age-32)"
 book7_arc: >
   Aboard *The Wayfarer*, Mei is the heartbeat of the rover's internal ecosystem. As the expedition pushes beyond the mapped settlements along the Gihon and Hiddekel rivers, Mei's role becomes critical. She manages the hydroponics that feed the crew and carefully deploys the micro-taps into subterranean aquifers to create the first artificial surface oases. 
   Her arc centers on the delicate balance of cultivation. She must coax life from the barren Ares dirt while ensuring her water taps do not disrupt the deep-crust resonance fields or the Galinstanian clusters below. She becomes a master of "ecological humility," proving that humanity can plant roots on Ares without conquering it. Her domestic life with Samir and the children flourishes in the back of the mag-lev rover, a testament to a family built on fierce, chosen commitment rather than traditional romance.
-
 book8_title: "The Deep Water (age-39)"
 book8_arc: >
   When the expedition reaches the deep canyons near the Euphrates headwaters, Mei faces her greatest professional crisis. A necessary aquifer tap threatens to intersect with a fragile, unmapped bismuth vein guarding an ancient Galinstanian archive. 
   Mei must redesign the oasis filtration and flow-rate on the fly, working in tandem with Xara's structural maps and Aulii's lithic translations. She learns to "listen" to the water table, treating the aquifer not as a resource to be extracted, but as a living vein to be shared. Her success saves the archive and establishes the protocol for all future surface settlements. Meanwhile, she navigates the challenges of raising Sora and Nia in the deep wilderness, relying on her mother's grounding stillness and Samir's pragmatic warmth.
-
 book9_title: "The Garden of Ares (age-46)"
 book9_arc: >
   In her mid-forties, Mei is the foremost expert on artificial oasis ecology on Ares. The network of sustainable, resonance-safe surface gardens she designed along the expedition's route has become the blueprint for the colony's expansion. 
@@ -134,6 +128,5 @@ Mei’s arc is about cultivation without conquest. On a planet with no native fl
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>

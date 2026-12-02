@@ -105,6 +105,5 @@ Kowan’s arc is about the quiet power of expertise and the bonds formed in chil
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
-
 </div>
 </div>
