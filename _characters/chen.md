@@ -144,14 +144,9 @@ book7_title: "Book 7 Title (Placeholder)"
 book7_arc: >
 
   Placeholder arc description for Book 7. Update with character development details.
-book8_title: "Book 8 Title (Placeholder)"
+book8_title: "Deceased"
 book8_arc: >
-
-  Placeholder arc description for Book 8. Update with character development details.
-book9_title: "Deceased"
-book9_arc: >
-
-  Placeholder arc description for Book 9. Update with character development details.
+  Having lived 103 waking years, plus 90 years in cryosleep, Dr. Chen lived long and prospered.
 ---
 <div class="article-content">
 <div class="card-bg" markdown="1">
