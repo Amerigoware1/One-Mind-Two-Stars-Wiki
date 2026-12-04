@@ -2522,8 +2522,8 @@
       "family",
       "book 6"
     ],
-    "width": 1312,
-    "height": 1199
+    "width": 3584,
+    "height": 4704
   },  
   {
     "file": "indigo-lab.webp",
@@ -2630,6 +2630,46 @@
     "height": 1024
   },
   {
+    "file": "art-class-book5.webp",
+    "title": "Art Class Book 5",
+    "description": "The characters in the art class at the gallery in New Eden.",
+    "tags": [
+      "art",
+      "class",
+      "keahi-calder",
+      "indigo",
+      "kalea",
+      "saoirse",
+      "maya",
+      "gallery",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 1664,
+    "height": 2496
+  },
+  {
+    "file": "art-class-book6.webp",
+    "title": "Art Class Book 6",
+    "description": "The characters in the art class at the gallery in New Eden.",
+    "tags": [
+      "art",
+      "class",
+      "keahi-calder",
+      "indigo",
+      "kalea",
+      "saoirse",
+      "maya",
+      "gallery",
+      "new eden",
+      "family",
+      "book 6"
+    ],
+    "width": 1094,
+    "height": 1437
+  },  
+  {
     "file": "saoirse-being-silly.webp",
     "title": "Saoirse being silly",
     "description": "Saoirse being silly in the gallery playroom in New Eden.",
@@ -2640,8 +2680,8 @@
       "family",
       "book 5"
     ],
-    "width": 1536,
-    "height": 1024
+    "width": 3360,
+    "height": 5024
   },
   {
     "file": "reclamatic.png",
