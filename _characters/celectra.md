@@ -102,24 +102,28 @@ Celectra’s two bodies are genetically identical, each standing 1.49 m and weig
 
 ## Medical Summary
 Celectra’s physiology is the subject of three major medical dossiers maintained by Dr. Alex Cruiz and the New Eden Medical Corps:
+
 ### Mononous Disomas (dual-body-physiology)
 Celectra possesses a unique dual-bodied condition known as mononous disomas, in which two fully functional bodies share a single consciousness and a unified sensory-emotional network. Both bodies exhibit synchronized autonomic responses, but can act independently with deliberate control. This condition is stable but requires ongoing monitoring for metabolic load, neural fatigue, and resonance overextension.
 * **Waveguide Skulls:** Her skulls are mineralized with trace iron and magnesium, acting as biogenic antennas to focus the "celectricity".
 * **Celectric Tax:** She maintains a BMR 2.5x higher than average; her body prioritizes powering the neural bridge over physical mass.
 [Mononous Disomas – Celectra's Neural Dossier](../mononous-disomas.html)
+
 ### Albinism
 Both bodies present with oculocutaneous albinism, including pale skin and white hair. The melanin in the irises was present before the en utero radiation exposure. Albinism does not interfere with communion but increases vulnerability during field operations.
 [Celectra’s Skin Care Protocol Dossier](../celectra-care-protocol-dossier.html)
+
 ### Growth Delay
 Celectra’s early childhood included retarded growth velocity, linked to the placental damage. Growth normalized in adolescence but remains well below the colony average. Alex monitors her nutritional intake, bone density, and endocrine markers as part of her long-term care plan.
 Initially diagnosed as "failure to thrive," her small stature is now understood as a metabolic trade-off.
 The foundation of her treatment relies on the CMS-1 protocol—a medical legacy inherited directly from her mother's final months.
 [Celectra Growth ](../celectragrowth.html)[& Development Report](../celectragrowth.html)
-###
-[The Nutritional Protocol (cms-1)](./cms-1-formula.html)
+
+### [The Nutritional Protocol (cms-1)](./cms-1-formula.html)
 To maintain a high-fidelity consciousness across two bodies, Celectra must overcome a constant "Celectricity Tax." In her early development, this metabolic drain was mistaken for failure to thrive, leading to the adaptation of the CMS-1 (celectric-metabolic stabilizer) protocol.
 Originally, CMS-1 was not designed for Celectra. It was hastily synthesized by New Eden physicians as an emergency, high-density therapeutic formula for her mother, Jenni Carisco, to combat acute gestational demineralization after the solar flare. Only after Jenni's death did retrospective metabolic data reveal a tragic reality: Jenni’s body wasn't just failing from radiation—her fetuses were aggressively stripping her skeletal system of specific mineral isotopes and trace elements to build their unprecedented neural architecture. 
 Following the birth, Dr. Alex Cruiz (uncle-doc) re-engineered the formula into a high-density pediatric suspension or "milkshake." It serves as a lifelong requirement, fueling Celectra's 2.5x BMR and satisfying the "Celectricity Tax" without further starving her physical growth.
+
 ### 1. The "Celectricity Shake" Composition
 The CMS-1 formula is designed to be absorbed rapidly, bypassing typical slow digestion to provide immediate "rocket fuel" for the neural bridge.
 | Ingredient | Purpose | Biological Function |
@@ -128,6 +132,7 @@ The CMS-1 formula is designed to be absorbed rapidly, bypassing typical slow dig
 | **Magnesium Glycinate** | Structural Integrity | Maintains the magnesium-laced "waveguide" matrix within the skull bone. |
 | **Sodium/Potassium Salts** | Ion Balance | Replenishes electrolytes lost to the constant rapid-fire ion exchange of the standing wave. |
 | **Complex Lipids** | Thermal Insulation | Provides a baseline fat reserve to prevent core temperature drops in cold environments. |
+
 ### 2. Metabolic States & Requirements
 Celectra’s caloric needs shift dramatically based on the "bandwidth" of her connection.
 * **Resting/Idling (~5,000-kcal/day):** Standard dual-body synchronization. Requires consistent snacking to prevent "Neural Brownouts."
@@ -157,6 +162,7 @@ Celectra’s caloric needs shift dramatically based on the "bandwidth" of her co
 Beyond oral nutrition, the 40°C Mineral Pool (non-alkaline) serves as a secondary "passive" protocol.
 * **Thermal Neutrality:** At 40°C, the environment matches her internal waste heat (38.5°c), allowing her body to cease active thermoregulation and divert that energy to neural repair.
 * **Transdermal Absorption:** The high magnesium content of the geothermal water helps "recharge" the conductivity of her cranial matrix through the skin, alleviating the "hum-ache" (chronic-neural fatigue).
+
 ### Implementation Note: The "Thermal Zone"
 Because her bodies are biological furnaces, the space between them acts as a stagnant heat pocket. When Celectra is well-fueled by the CMS-1 protocol, her radiant heat output increases.
 To help combat this, Celectra exhibits a lifelong preference for being barefoot, which serves as a critical passive cooling mechanism. Due to her 38.5°C core temperature and Oculocutaneous Albinism skin sensitivity, traditional footwear causes rapid thermal runaway and epidermal distress. This preference extends to her choice of physical disciplines (karate,-yoga, swimming), where direct surface contact allows for maximum metabolic discharge and venting static interference of her neural broadcast.
