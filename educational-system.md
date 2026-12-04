@@ -43,7 +43,7 @@ Assessment consists of continuous projects, simulations, and mastery thresholds 
 
 ## Communal and Human-Led Education
 
-Physical education, arts, music, and elective skill-building classes are conducted by human instructors in shared facilities such as the [Activity Center](activity.html) and, by book 5, the [Samaya Gallery](gallery.html). These sessions are open to students and adults, fostering intergenerational learning and social bonds.
+Physical education, arts, music, and elective skill-building classes are conducted by human instructors in shared facilities such as the [Activity Center](activity.html) and, by book 5, the [Samaya Gallery](samaya.html). These sessions are open to students and adults, fostering intergenerational learning and social bonds.
 
 On Utopis, dedicated rooms within the orbital habitat host music, zero-gravity movement classes, and other specialized activities. On Ares, the central Activities Center serves as the primary hub.
 

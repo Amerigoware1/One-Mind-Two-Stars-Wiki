@@ -87,10 +87,19 @@ book9_title: "Book 9 Title (Placeholder)"
 book9_arc: >
   Placeholder arc description for Book 9. Update with character development details.
 ---
+<div class="article-content">
+<div class="card-bg" markdown="1">
+
 ## Overview
 Celectra Ambar Carisco is the first known dual-bodied human consciousness and the foundational bridge between humanity and the Galinstanian species of Ares. Born in 2225 after a radiation-induced consciousness fusion event, she grew into a diplomat, scientist, and cultural cornerstone whose natural electromagnetic communion shaped the colony’s survival and identity. Her life spans at least five books of the Two Stars saga, evolving from a traumatized child into a mother, scholar, and architect of interspecies harmony.
+</div>
+<div class="card-bg" markdown="1">
+
 ## Physical Description
 Celectra’s two bodies are genetically identical, each standing 1.49 m and weighing ~41 kg in early adulthood. Both have hip-length white hair, milk chocolate irises, and a distinctive EM “signature” detectable by Galinstanians. During Book 3, pregnancy affects only her right body, creating visible asymmetry that becomes a major emotional and logistical challenge.
+</div>
+<div class="card-bg" markdown="1">
+
 ## Medical Summary
 Celectra’s physiology is the subject of three major medical dossiers maintained by Dr. Alex Cruiz and the New Eden Medical Corps:
 ### Mononous Disomas (dual-body-physiology)
@@ -106,7 +115,8 @@ Celectra’s early childhood included retarded growth velocity, linked to the pl
 Initially diagnosed as "failure to thrive," her small stature is now understood as a metabolic trade-off.
 The foundation of her treatment relies on the CMS-1 protocol—a medical legacy inherited directly from her mother's final months.
 [Celectra Growth ](../celectragrowth.html)[& Development Report](../celectragrowth.html)
-## [The Nutritional Protocol (cms-1)](./cms-1-formula.html)
+###
+[The Nutritional Protocol (cms-1)](./cms-1-formula.html)
 To maintain a high-fidelity consciousness across two bodies, Celectra must overcome a constant "Celectricity Tax." In her early development, this metabolic drain was mistaken for failure to thrive, leading to the adaptation of the CMS-1 (celectric-metabolic stabilizer) protocol.
 Originally, CMS-1 was not designed for Celectra. It was hastily synthesized by New Eden physicians as an emergency, high-density therapeutic formula for her mother, Jenni Carisco, to combat acute gestational demineralization after the solar flare. Only after Jenni's death did retrospective metabolic data reveal a tragic reality: Jenni’s body wasn't just failing from radiation—her fetuses were aggressively stripping her skeletal system of specific mineral isotopes and trace elements to build their unprecedented neural architecture. 
 Following the birth, Dr. Alex Cruiz (uncle-doc) re-engineered the formula into a high-density pediatric suspension or "milkshake." It serves as a lifelong requirement, fueling Celectra's 2.5x BMR and satisfying the "Celectricity Tax" without further starving her physical growth.
@@ -142,6 +152,7 @@ Celectra’s caloric needs shift dramatically based on the "bandwidth" of her co
     <div class="bar-fill fill-active" style="width: 85%;"></div>
   </div>
 </div>
+
 ### 3. Therapeutic Geothermal Restoration
 Beyond oral nutrition, the 40°C Mineral Pool (non-alkaline) serves as a secondary "passive" protocol.
 * **Thermal Neutrality:** At 40°C, the environment matches her internal waste heat (38.5°c), allowing her body to cease active thermoregulation and divert that energy to neural repair.
@@ -150,6 +161,9 @@ Beyond oral nutrition, the 40°C Mineral Pool (non-alkaline) serves as a seconda
 Because her bodies are biological furnaces, the space between them acts as a stagnant heat pocket. When Celectra is well-fueled by the CMS-1 protocol, her radiant heat output increases.
 To help combat this, Celectra exhibits a lifelong preference for being barefoot, which serves as a critical passive cooling mechanism. Due to her 38.5°C core temperature and Oculocutaneous Albinism skin sensitivity, traditional footwear causes rapid thermal runaway and epidermal distress. This preference extends to her choice of physical disciplines (karate,-yoga, swimming), where direct surface contact allows for maximum metabolic discharge and venting static interference of her neural broadcast.
 Additionally, she exclusively wears clothing made of "cyro-silk", a graphene-infused high-denier lyocell material and her bedsheets are made of the same material.
+</div>
+<div class="card-bg" markdown="1">
+
 ## Personality & Skills
 Her natural abilities include:
 * Electromagnetic communion
@@ -157,6 +171,14 @@ Her natural abilities include:
 * Harmonic pattern recognition
 * Cross-species diplomacy
 * Advanced neuro-interface research
+</div>
+<div class="card-bg" markdown="1">
+
+## Education
+Celectra completed her education at an accelerated pace. Her postgraduate studies focused on applied cognitive science, including neuro-linguistic and multiplicity studies, and culminated in a PhD awarded on her twenty-first birthday following the successful defense of her dissertation, “Neuro-Interface Design for Cross-Species Communication: Modeling Exo-Consciousness Through Electromagnetic Field Synthesis.”
+</div>
+<div class="card-bg" markdown="1">
+
 ## Relationships
 * **Amerigo Carisco** — father, mentor, later Chief Scientist
 * **Jinan “Jenni” Carisco** — biological mother, died in childbirth
@@ -166,6 +188,14 @@ Her natural abilities include:
 * **Stan, Chime, Harbor, Logic, Ripple, etal** — Galinstanian friends and collaborators
 * **Jenni Jo & Xara Zo** — her daughters (book-3 onward)
 * **Alex Cruiz** — physician who developed the magnesium-supplementation protocol to stabilize her waveguide skulls and high-calorie diet and monitors her skin for melanomas.
+</div>
+<div class="card-bg" markdown="1">
+
 ## Story Overview (non-spoiler)
 Across the series, Celectra evolves from a child struggling with trauma and dual embodiment into a scientist and diplomat whose work reshapes the future of Ares. Her arc centers on identity, purpose, legacy, and the ethics of bridging two species. By Book 5, she becomes a steward of the planetary resonance network and a mother guiding the next generation of bridges.
+</div>
+<div class="card-bg" markdown="1">
+
 {% include story-arcs.html %}
+
+</div></div>
