@@ -7,12 +7,12 @@ portrait-book7: "/assets/images/jasmine-book7.webp"
 portrait-book8: "/assets/images/jasmine-book8.webp"
 portrait-book9: "/assets/images/jasmine-book9.webp"
 affiliation: Carisco-Bowers Extended Family; Global Planetary Survey Team (Junior Harmonic Stabilizer)
-birthday: August 15, 2269
+birthday: December 15, 2269
 birthplace: New Eden, Ares
 book6_age: "Unborn"
-book7_age: "6.5"
-book8_age: "13.5"
-book9_age: "20.5"
+book7_age: "7.6"
+book8_age: "14.6"
+book9_age: "21.6"
 gender assignment: "Female"
 gender: "Female"
 orientation: "Not yet determined"
@@ -31,7 +31,7 @@ book6_arc: >
   heart and Elara's grounded mind.
   [Production note: No individual portrait in Book 6. Jasmine is represented in the
   Carisco family group portrait placeholder, portrait-book6-family.webp.]
-book7_title: "The First Anchor (age-6.5)"
+book7_title: "The First Anchor (age-7.6)"
 book7_arc: >
   At six, Jasmine begins to demonstrate what Elara quietly calls "innate harmonic
   settling." When the Activity Center experiences a resonance spike during a minor
@@ -44,7 +44,7 @@ book7_arc: >
   Her arc in Book 7 is about learning the vocabulary for her gift, with both mothers
   guiding her: Jenni teaching her to trust her feelings, Elara teaching her to name
   what she feels without fear.
-book8_title: "The Living Stabilizer (age-13.5)"
+book8_title: "The Living Stabilizer (age-14.6)"
 book8_arc: >
   At thirteen, Jasmine faces her first true test. During a colony-wide harmonic shift
   near the Euphrates headwaters, a frayed bismuth network threatens to cascade into a
@@ -56,7 +56,7 @@ book8_arc: >
   The experience is transformative. She realizes her gift is not a burden to be
   managed, but a choice to be made. She begins developing her own protocols for
   bio-harmonic integration, blending her mothers' approaches into something new.
-book9_title: "The New Protocol (age-20.5)"
+book9_title: "The New Protocol (age-21.6)"
 book9_arc: >
   At twenty, Jasmine is a full Stewardship officer and the colony's foremost harmonic
   stabilizer. She co-publishes her bio-harmonic integration frameworks alongside

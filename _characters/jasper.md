@@ -10,9 +10,9 @@ affiliation: Carisco-Bowers Extended Family; Global Planetary Survey Team (Junio
 birthday: February 14, 2270
 birthplace: New Eden, Ares
 book6_age: "Unborn"
-book7_age: "6.1"
-book8_age: "13.1"
-book9_age: "20.1"
+book7_age: "7.6"
+book8_age: "14.6"
+book9_age: "21.6"
 gender assignment: "Male"
 gender: "Male"
 orientation: "Not yet determined"
@@ -32,7 +32,7 @@ book6_arc: >
   sound. A child who will inherit both of them.
   [Production note: No individual portrait in Book 6. Jasper is represented in the
   Carisco family group portrait placeholder, portrait-book6-family.webp.]
-book7_title: "The Child Who Heard the Shape (age-6.1)"
+book7_title: "The Child Who Heard the Shape (age-7.6)"
 book7_arc: >
   Jasper is six when the Stewardship instructors notice that he hums in perfect pitch
   while drawing flawless fractal spirals in the Activity Center dust. He does not
@@ -46,7 +46,7 @@ book7_arc: >
   tries to correct the field with both channels and overloads. His cousin Jasmine
   walks over, sits beside him, and simply stays. The field settles. So does he. He
   learns the first lesson of his life: he does not have to hold the whole song alone.
-book8_title: "The Right to Be Off-Key (age-13.1)"
+book8_title: "The Right to Be Off-Key (age-14.6)"
 book8_arc: >
   Thirteen, and suddenly the gift is a label. Prodigy. Asset. Next Generation. Jasper
   begins to resent the fact that every note he plays is being measured by someone. He
@@ -62,7 +62,7 @@ book8_arc: >
   full of something nobody has seen before: a composite notation. A score that can be
   read as geometry and played as rhythm. His mother's map and his father's tempo,
   written on the same page.
-book9_title: "The Weaver of Song (age-20.1)"
+book9_title: "The Weaver of Song (age-21.6)"
 book9_arc: >
   At twenty, Jasper is no longer a prodigy to be managed. He is a Resonance
   Composer—a new discipline that did not exist when he was born—working alongside his
