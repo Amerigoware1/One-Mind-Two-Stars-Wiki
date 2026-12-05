@@ -29,8 +29,9 @@ title: "One Mind Two Stars Series Overview"
 * **Book 2: The Northern Shadows (2239) & Book 3: Neutron Legacy (2246)** – Celectra navigates the exhaustion of being New Eden's sole translator, confronts a rogue researcher exploiting Galinstanians, and eventually trains a "Listener Corps" as she transitions toward technological alternatives and motherhood.
 
 ### Arc II: Two Stars, One Destiny (2255–2269)
-* **Book 4: The Four Rivers Resonance (2255)** – Celectra's twin daughters, Jenni Jo and Xara Zo, discover human infrastructure is disrupting the Galinstanian subsurface network and help orchestrate a harmonic restoration.
-* **Book 5: The Resonant Echo (2262) & Book 6: Polar Opposites (2269)** – The twins rescue a sealed Galinstanian collective from a museum wall and lead separate polar expeditions to uncover ancient geological history and long-isolated survivors.
+* **Book 4: The Resonant Echo (2255)** – Celectra's twin daughters, Jenni Jo and Xara Zo, rescue a sealed Galinstanian collective from a museum wall.
+* **Book 5: The Four Rivers Resonance (2262)** – The twins discover human infrastructure is disrupting the Galinstanian subsurface network and help orchestrate a harmonic restoration.
+* **Book 6: Polar Opposites (2269)** – The twins lead separate polar expeditions to uncover ancient geological history and long-isolated survivors
 
 ### Arc III: One Journey, Many Ways (2277–2291)
 * **Books 7–9 (2277–2291)** – Eight years after the polar expeditions, Jenni and Xara board the deep-crust mag-lev exploration rover *The Wayfarer* alongside their families and Galinstanian allies to survey Ares's uncharted Memory Veins [🚜 *The Wayfarer* Wiki]({{ '/wayfarer.html' | relative_url }}).
