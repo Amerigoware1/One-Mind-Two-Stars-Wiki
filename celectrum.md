@@ -46,7 +46,7 @@ function: "Musical instrument"
 
 ## Overview
 
-The Celectrum is a fictional electronic musical instrument designed to be played without physical strings or keys. Its crescent-shaped body and aurora-like energy effects allow performers to sculpt sound directly from electromagnetic fields, producing ethereal tones and layered textures.
+The celectrum is a fictional electronic musical instrument designed to be played without physical strings or keys. Its crescent-shaped body and aurora-like energy effects allow performers to sculpt sound directly from electromagnetic fields, producing ethereal tones and layered textures.
 
 </div> <div class="card-bg" markdown="1">
 
@@ -60,12 +60,12 @@ The Celectrum is a fictional electronic musical instrument designed to be played
     * Right hand manipulates pitch through proximity sensors.
     * Left hand triggers pulses and textures via energy fields.
     * No strings or keys; sound emerges from air and light interaction.
-    * 
+  
 </div> <div class="card-bg" markdown="1">
 
 ## Origins
 
-The Celectrum was created by Jaxon, an engineer and musician, as a personal project. The name derives from Celectra, the character who inspired its invention, combined with the suffix “-trum” (from-spectrum), emphasizing resonance and technical accuracy.
+The celectrum was created by Jaxon, an engineer and musician, as a personal project. The name derives from Celectra, the character who inspired its invention, combined with the suffix “-trum” (from-spectrum), emphasizing resonance and technical accuracy.
 
 </div> <div class="card-bg" markdown="1">
 
@@ -74,7 +74,7 @@ The Celectrum was created by Jaxon, an engineer and musician, as a personal proj
   * **Sound profile:** Ambient, atmospheric tones reminiscent of a theremin, layered with rhythmic pulses.
   * **Technique:** Gesture-based pitch control combined with aurora-triggered rhythm.
   * **Use case:** Enables real-time layering of sounds without requiring a full ensemble.
-  * 
+
 </div> <div class="card-bg" markdown="1">
 
 ## Cultural Significance
@@ -82,7 +82,7 @@ The Celectrum was created by Jaxon, an engineer and musician, as a personal proj
   * Named after Celectra, symbolizing both her celectricity and emotional resonance.
   * Represents vulnerability and connection, as Jaxon uses it to serenade her.
   * Serves as a metaphor for shaping unseen forces into tangible experiences.
-  * 
+
 </div> <div class="card-bg" markdown="1">
 
 ## Notable Appearances
