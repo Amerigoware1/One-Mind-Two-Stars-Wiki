@@ -228,6 +228,7 @@ title: Glossary
   <button class="tab-btn" data-tab="locations">🏯Locations</button>
   <button class="tab-btn" data-tab="politics">🏛️Politics &amp; Organizations</button>
   <button class="tab-btn" data-tab="arts">🖼️Arts &amp; 🎼Culture</button>
+<button class="tab-btn" data-tab="relationships">💞 Identity &amp; Relationships</button>
 
 </div>
 
