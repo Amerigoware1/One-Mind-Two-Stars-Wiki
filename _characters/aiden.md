@@ -37,6 +37,7 @@ book9_title: "Book 9 Title (Placeholder)"
 book9_arc: >
   Placeholder arc description for Book 9. Update with character development details.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

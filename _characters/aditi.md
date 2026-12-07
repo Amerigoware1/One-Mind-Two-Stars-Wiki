@@ -40,6 +40,7 @@ book9_title: "A Father & A Bridge Builder (age-31.5)"
 book9_arc: >
     At thirty-one, Aditi has become a respected Inter-Species Ethics Mediator and senior member of the Resonance Stewardship Program. His work has evolved from academic research into practical mediation between humans and Galinstanians. With an increasingly sophisticated, discreet ANI neural interface, possibly integrated directly into his nervous system, he can participate in natural two-way communication that once required Celectra's extraordinary neurological abilities. He helps establish ethical standards for scientific research, memory access, consent, and the rights of sentient individuals and collectives. His professional home is the Inter-Species Mediation Center, where he facilitates discussions and resolves conflicts in an environment designed to treat both civilizations as equals. He is particularly valued for his patience, ability to recognize misunderstandings others overlook, and willingness to listen without judgment. Outside his professional responsibilities, Aditi becomes a deeply involved father, bringing the same gentle patience and methodical care to parenting that characterized his childhood. Together with his sisters and their families, he helps ensure that the Chentel legacy of stewardship and quiet strength carries securely into the future.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 
