@@ -1,6 +1,6 @@
 ---
 layout: character
-title: Shandiin "Shandi" Ajei Yazzie
+title: Shandiin 'Shandi' Ajei Yazzie
 portrait: "/assets/images/shandi-book5.webp"
 portrait-book2: "/assets/images/shandi-book2.webp"
 portrait-book3: "/assets/images/shandi-book3.webp"
