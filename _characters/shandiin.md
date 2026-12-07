@@ -1,0 +1,100 @@
+---
+layout: character
+title: Shandiin "Shandi" Ajei Yazzie
+portrait: "/assets/images/shandi-book5.webp"
+portrait-book2: "/assets/images/shandi-book2.webp"
+portrait-book3: "/assets/images/shandi-book3.webp"
+portrait-book4: "/assets/images/shandi-book4.webp"
+portrait-book5: "/assets/images/shandi-book5.webp"
+portrait-book6: "/assets/images/shandi-book6.webp"
+portrait-book7: "/assets/images/shandi-book7.webp"
+portrait-book8: "/assets/images/shandi-book8.webp"
+portrait-book9: "/assets/images/shandi-book9.webp"
+affiliation: New Eden Acrobatics Guild
+birthday: July 19, 2236
+birthplace: New Eden, Ares
+book2_age: "3.3"
+book3_age: "10.2"
+book4_age: "18.6"
+book5_age: "25.5"
+book6_age: "32.5"
+book7_age: "41.0"
+book8_age: "48.0"
+book9_age: "55.0"
+gender assignment: "Female"
+gender: "Female"
+orientation: "Bisexual"
+orientation_awareness_age: 14
+status: Alive
+death_date: 
+death_place: 
+book2_title: "Toddler Years (age-3)"
+book2_arc: >
+  Shandi is the giggling baby seen in family holos, being tickled by a five-year-old Zuri. She is already incredibly physical, climbing on furniture and loving being tossed in the air. 
+book3_title: "The Gymnast (age-10)"
+book3_arc: >
+  At ten, Shandi is a prodigy in the New Eden acrobatics program. She is fearless on the mats, practicing tumbling and balance. She idolizes her older brother Zuri and his friend Spark, often trying to teach the Galinstanian how to do a cartwheel.
+book4_title: "Rising Star (age-18)"
+book4_arc: >
+  At eighteen, Shandi is a rising star in the acrobatics guild. She begins instructing younger children in tumbling and flexibility, discovering a passion for teaching. She is the "cool aunt" to the newborn twins, Lumi and Sol, often babysitting for Emma and Zuri.
+book5_title: "Acrobatics Instructor & Aunt (age-25)"
+book5_arc: >
+  At twenty-five, Shandi is a lead acrobatics instructor. She is married to Sebastian Vogel, a soft-spoken colonial agriculturalist and botanist. They have a three-year-old child, Andrina. Shandi is the designated "fun aunt" for Aiden, Lumi, and Sol. She teaches them how to balance, tumble, and safely fall—skills she insists are essential for life.
+book6_title: "Book 6 Title (Placeholder)"
+book6_arc: >
+  At thirty-two, Shandi continues to run the acrobatics guild. She and Sebastian navigate the joys and challenges of parenting a highly energetic child. Andrina (now 4) is a constant blur of motion, already showing signs of inheriting Shandi's physical fearlessness.
+book7_title: "The Gender Reveal (age-41)"
+book7_arc: >
+  At forty-one, Shandi supports her child through a major milestone. Born with a female body but raised entirely without gender labels or expectations, Andy (now 12) decides to take his identity into his own hands. He plans a spectacular, acrobatics-filled "gender reveal" party—not for his parents, but for himself. Surrounded by his family and the colony, he proudly announces to the world that he is a boy. Shandi is incredibly proud, helping to organize the event and celebrating her son's joyful self-discovery.
+book8_title: "Book 8 Title (Placeholder)"
+book8_arc: >
+  Placeholder arc description for Book 8. Update with character development details.
+book9_title: "Book 9 Title (Placeholder)"
+book9_arc: >
+  Placeholder arc description for Book 9. Update with character development details.
+---
+<div class="article-content">
+<div class="card-bg" markdown="1">
+
+### Overview
+Shandiin "Shandi" Ajei Yazzie is Zuri's younger sister, born four years after him. She is a professional acrobat and instructor in New Eden, known for her boundless energy, physical prowess, and the effortless way she connects with children—especially her nieces/nephews and her own son.
+</div>
+<div class="card-bg" markdown="1">
+
+### Physical Description
+Shandi is incredibly fit and flexible, with a dancer's poise and a gymnast's strength. She has long dark hair usually tied in a high bun or braid, and she is almost always barefoot or wearing specialized grip socks. She has a wide, infectious smile and moves with a fluid, gravity-defying grace.
+</div>
+<div class="card-bg" markdown="1">
+
+### Personality & Skills
+Shandi is defined by:
+- high-energy enthusiasm
+- a natural talent for teaching and encouragement
+- fearlessness (both physically and socially)
+- deep loyalty to her family
+Her strengths include:
+- acrobatics and physical instruction
+- child engagement (she's a master at wrangling toddlers)
+- falling safely and getting back up
+Her weaknesses include:
+- can be a bit reckless with her own safety
+- doesn't always take "no" for an answer
+</div>
+<div class="card-bg" markdown="1">
+
+### Relationships
+- **Zuri Yazzie** — older brother; she adores him and loves teasing him.
+- **Sebastian Vogel** — husband; a grounding, quiet botanist who balances her kinetic energy. 
+- **Andrina "Andy" Lubna Vogel** — son (born 2265). Andy is a whirlwind of energy who plans a spectacular gender reveal party at age 12 to announce he is a boy.
+- **Lumi, Sol, & Aiden** — niblings; the absolute center of her world. She is their favorite babysitter.
+- **Emma Johnson** — sister-in-law; they have a mutual respect, and Emma often asks Shandi for advice on physical education for the kids.
+</div>
+<div class="card-bg" markdown="1">
+
+### Story Overview (non-spoiler)
+Shandi's arc is about the joy of movement and the importance of teaching the next generation. While Zuri teaches the youth about community and Emma and Ethan build the technology of tomorrow, Shandi literally teaches the children how to find their footing. She represents the physical, joyful heart of the family, and her unwavering support of Andy's identity showcases the colony's dedication to letting the next generation define themselves.
+</div>
+<div class="card-bg" markdown="1">
+{% include story-arcs.html %}
+</div>
+</div>

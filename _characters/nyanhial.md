@@ -13,7 +13,7 @@ portrait-book8: "/assets/images/nyanhial-book8.webp"
 portrait-book9: "/assets/images/nyanhial-book9.webp"
 affiliation: New Eden Youth Cohort; Dancer & Soccer Player; Ares Colonial Mining Corps (logistics-& data archiving division)
 status: Alive
-birthday: March 22, 2224
+birthday: March 22, 2228
 birthplace: New Eden, Ares
 brother: Nhial Dok (born-2223)
 book1_age: "8.6"

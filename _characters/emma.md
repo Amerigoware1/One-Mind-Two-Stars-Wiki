@@ -18,10 +18,10 @@ book2_age: "6.2"
 book3_age: "13.1"
 book4_age: "21.3"
 book5_age: "28.3"
-book6_age: ""
-book7_age: ""
-book8_age: ""
-book9_age: ""
+book6_age: "35.3"
+book7_age: "42.3"
+book8_age: "49.3"
+book9_age: "56.3"
 gender assignment: "Female"
 gender:  "Pangender"
 orientation: "heterosexual"
@@ -90,7 +90,7 @@ Her weaknesses include:
 
 ### Relationships
 - **Ethan Johnson** — twin brother; they named Flicker together and still work as a team, though their roles have diverged
-- **Nyanhial Dok** — wife
+- **Zuri Yazzie** — husband
 - **Lumi Hózhó Johnson** — child
 - **Sol Nizhóní Johnson** — child
 - **Flicker** — shared Galinstanian; Emma connects with Flicker through speed and brightness

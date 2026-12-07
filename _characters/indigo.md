@@ -19,8 +19,8 @@ book8_age: "27.9"
 book9_age: "34.9"
 gender assignment: "Female"
 gender: "Female"
-orientation: "Unknown"
-orientation_awareness_age:
+orientation: "Aromantic/bisexual"
+orientation_awareness_age: 10
 status: Alive
 death_date:
 death_place:
