@@ -26,7 +26,7 @@ title: "Utopis"
     <tr><th>Current Population</th><td>~195 (including-95 offspring)</td></tr>
     <tr><th>Orbit</th><td>Geostationary at an Altitude of 25,265 km above New Eden, Ares equator</td></tr>
     <tr><th>Detached Components</th><td>Utopis-Labs 1–3 (mobile-research platforms)</td></tr>
-    <tr><th>AI System</th><td><a href="{{ '/_characters/utara.html' | relative_url }}">Utara</a> (sentient-central computer)</td></tr>
+    <tr><th>AI System</th><td><a href="{{ '/characters/utara.html' | relative_url }}">Utara</a> (sentient-central computer)</td></tr>
 </table>
 </div>
 <div class="article-content">
