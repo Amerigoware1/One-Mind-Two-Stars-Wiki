@@ -371,7 +371,7 @@ title: Glossary
   </div>
 
   <div class="card-bg glossary-item" data-name="Utara" data-category="tech" data-search="ai sentient unified thought resource architecture">
-    <h2><a href="{{ '/_characters/utara.html' | relative_url }}">Utara</a></h2>
+    <h2><a href="{{ '/characters/utara.html' | relative_url }}">Utara</a></h2>
     <p><strong>Pronunciation:</strong> /uːˈtɑːrə/<button class="speak-button">🔊</button></p>
     <p>Unified Thought and Resource Architecture—sentient AI of the system.</p>
   </div>
