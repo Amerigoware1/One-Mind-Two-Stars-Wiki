@@ -65,6 +65,7 @@ book9_title: "Legacy of Stillness (age-65)"
 book9_arc: >
     In her mid-sixties, Aulii is a revered elder of the colony. She no longer travels the wilderness, but her translations form the foundation of human-Galinstanian historical understanding. She spends her days at the Sundome Dojo, teaching the next generation that true strength is not about force, but about the profound, receptive stillness required to truly listen to the world.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

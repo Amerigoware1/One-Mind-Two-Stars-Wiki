@@ -30,7 +30,7 @@ Academic progression is individualized and mastery-based, spanning pre-kindergar
 
 ## Academic Education (utara-managed)
 
-Core subjects are delivered exclusively in the home via holographic interfaces and interactive modules overseen by [Utara](_characters/utara.html). Progression depends on demonstrated mastery rather than age or fixed timelines. (ages-below are typical)
+Core subjects are delivered exclusively in the home via holographic interfaces and interactive modules overseen by [Utara](characters/utara.html). Progression depends on demonstrated mastery rather than age or fixed timelines. (ages-below are typical)
 
   * **Pre-Kindergarten (ages-3–5):** Foundational literacy, numeracy, emotional regulation, and environmental awareness.
   * **Primary (ages-5–12):** Mathematics, sciences, languages, Earth and Ares history, ethics.

@@ -142,6 +142,7 @@ book7_arc: >
   - A memorial plaque inside Segment 2 (the Heart) bears her name and her 
     words: "The spaces between us matter as much as the spaces we occupy."
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

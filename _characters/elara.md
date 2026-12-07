@@ -40,14 +40,15 @@ book6_arc: >
     At twenty-two, Elara is a brilliant Bio-Harmonic Engineer and geneticist. While her partner, Jenni, experiences resonance as an intuitive, emotional feeling, Elara translates those feelings into hard data, biological models, and structural algorithms. During the "Polar Opposites" crisis, when Jenni instinctively knows how to fix a harmonic anomaly but lacks the scientific framework to prove it, Elara bridges the gap. She trusts Jenni's "feel first" instincts over her own "think first" data, synthesizing Jenni's intuition with her own engineering to save the colony. Following the crisis, Elara utilizes her expertise in bio-harmonics to pioneer the "Harmonic IVG Protocol," allowing them to conceive their daughter, Jasmine, a perfect genetic blend of both mothers.
 book7_title: "Roots and Resonance (age-29)"
 book7_arc: >
-    [Placeholder: Elara balances her demanding role as a senior Bio-Harmonic Engineer with motherhood to toddler Jasmine. She establishes a specialized lab focused on the biological impacts of resonance on human development. Elara learns to let go of her need for absolute control in her domestic life, realizing that raising a "resonance baby" requires as much feeling as it does science. Her relationship with Jenni deepens as they navigate the beautiful, chaotic reality of their family.]
+    Elara balances her demanding role as a senior Bio-Harmonic Engineer with motherhood to toddler Jasmine. She establishes a specialized lab focused on the biological impacts of resonance on human development. Elara learns to let go of her need for absolute control in her domestic life, realizing that raising a "resonance baby" requires as much feeling as it does science. Her relationship with Jenni deepens as they navigate the beautiful, chaotic reality of their family.
 book8_title: "The Architecture of Empathy (age-36)"
 book8_arc: >
-    [Placeholder: Elara is now a leading authority in bio-harmonic integration. Jasmine (age 7) begins showing advanced harmonic anchoring traits, naturally calming chaotic EM fields just by being near them. Elara mentors a new wave of Stewardship bio-engineers, teaching them that data isn't the only truth and that empathy is a measurable, vital metric in planetary stewardship. She and Jenni's partnership is the bedrock of the colony's new generation.]
+    Elara is now a leading authority in bio-harmonic integration. Jasmine (age 7) begins showing advanced harmonic anchoring traits, naturally calming chaotic EM fields just by being near them. Elara mentors a new wave of Stewardship bio-engineers, teaching them that data isn't the only truth and that empathy is a measurable, vital metric in planetary stewardship. She and Jenni's partnership is the bedrock of the colony's new generation.
 book9_title: "Legacy of the Anchor (age-43)"
 book9_arc: >
-    [Placeholder: In her early forties, Elara is a revered elder stateswoman of bio-harmonic science on Ares. Jasmine is a young teen, confidently navigating her unique resonance and acting as a living stabilizer for the colony. Elara's life's work culminates in a new evolutionary step in human-Galinstanian biological harmony, proving that the "anchor" didn't just hold the ship steady—she helped it evolve.]
+    In her early forties, Elara is a revered elder stateswoman of bio-harmonic science on Ares. Jasmine is a young teen, confidently navigating her unique resonance and acting as a living stabilizer for the colony. Elara's life's work culminates in a new evolutionary step in human-Galinstanian biological harmony, proving that the "anchor" didn't just hold the ship steady—she helped it evolve.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

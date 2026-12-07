@@ -30,124 +30,74 @@ death_date: May 13, 2282
 death_place: Utopis
 book1_title: "The Diagnosis That Changed Everything"
 book1_arc: >
-
   In 2225, Dr. Chen is the attending physician when Jenni Carisco is exposed to
-
   Niamh's coronal mass ejection aboard Utopis-Lab 3. During the post-exposure
-
   examination, she makes two critical discoveries:
-
   - **Twin Pregnancy:** "You're carrying twins. The scan resolution wasn't high
-
     enough to detect them before, but now..."
-
   - **Radiation Risk:** An estimated 180 millisievert exposure during early
-
     embryonic development
-
   - **Professional Compassion:** Delivers the grim prognosis with clinical
-
     honesty: "Standard outcomes would be developmental defects. Microcephaly,
-
     neural tube closure problems. Often miscarriage."
-
   - **Mitochondrial Anomaly:** Notes Jenni's unusual mitochondrial DNA repair
-
     enzyme expression as a potential mitigating factor
-
   Her diagnosis sets in motion the events that lead to Celectra's unique
-
   condition and the eventual human–Galinstanian bridge.
 book2_title: "Steady Leadership"
 book2_arc: >
-
   Now Chief Physician of Utopis Station, Dr. Chen provides stable medical
-
   leadership during a period of colony growth. She continues to specialize in
-
   radiation medicine, advising on health protocols for settlers working under
-
   Niamh's unpredictable solar activity. While not a central POV character in
-
   Book 2, her expertise underpins many of the colony's medical decisions, and
-
   she remains a trusted resource for the Carisco family and Listener Corps
-
   personnel.
 book3_title: "Monitoring the Bridge"
 book3_arc: >
-
   Dr. Chen conducts critical monitoring of Celectra's telepathic capabilities:
-
   - **EM-Shielded Chamber:** Uses Utopis Station's electromagnetic-shielded
-
     testing room to obtain clean measurements free from planetary interference
-
   - **Sobering Discovery:** Documents an 8% amplitude loss in Celectra's field
-
     over three years
-
   - **Clinical Detachment:** Delivers difficult news with professional
-
     precision: "Your baseline is deteriorating... increased noise in the
-
     modulation patterns—like static interference."
-
   - **Prognosis:** Projects significant impairment by age 30, with complex
-
     communion becoming unreliable within 5–7 years
-
   - **Hypothesis:** Suggests the deterioration may be due to sustained active
-
     use of her telepathic abilities rather than passive aging
-
   Her findings create urgent pressure to develop technological alternatives to
-
   Celectra's biological bridge function.
 book4_title: "Preparing for Transition"
 book4_arc: >
-
   At 75.9, Dr. Chen continues to serve as Chief Physician while consulting on the
-
   Communion Interface project. She works with Chen Wei, Ananya Patel, and Jaxon
-
   Bowers to validate the technological bridge's safety protocols. During the
-
   northern cluster rescue, she provides remote medical oversight for field teams
-
   exposed to anomalous resonance fields. Her decades of radiation-medicine
-
   expertise prove invaluable as the colony navigates new physiological risks.
 book5_title: "Legacy & Mentorship"
 book5_arc: >
-
   At 82.9, Dr. Chen has transitioned into a mentorship role, training the next
-
   generation of colony physicians in radiation medicine and xenophysiology. She
-
   helps formalize the Resonance Health Protocols that govern human–Galinstanian
-
   interaction. When the twins uncover the trapped Galinstanian cluster, Dr. Chen
-
   provides historical context and medical guidance for the rescue effort. Her
-
   arc culminates in her becoming a living archive of colony medicine—the
-
   physician who diagnosed the beginning of Celectra's story and helped ensure
-
   its sustainable future.
 book6_title: "Book 6 Title (Placeholder)"
 book6_arc: >
-
   Placeholder arc description for Book 6. Update with character development details.
 book7_title: "Book 7 Title (Placeholder)"
 book7_arc: >
-
   Placeholder arc description for Book 7. Update with character development details.
 book8_title: "Deceased"
 book8_arc: >
   Having lived 103 waking years, plus 90 years in cryosleep, Dr. Chen lived long and prospered.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 
