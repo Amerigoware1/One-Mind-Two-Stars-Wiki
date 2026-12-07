@@ -1,6 +1,6 @@
 ---
 layout: character
-title: Andrina "Andy" Lubna Vogel
+title: Andrina 'Andy' Lubna Vogel
 portrait: "/assets/images/andy-book8.webp"
 portrait-book6: "/assets/images/andy-book6.webp"
 portrait-book7: "/assets/images/andy-book7.webp"
