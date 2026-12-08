@@ -472,7 +472,7 @@ title: Glossary
 <!-- SLANG -->
 <div class="tab-panel" id="panel-slang">
   <h2 class="category-header">Slang</h2>
-  <div class="card-bg">
+  <div class="glossary-group">
     <p>Common informal terminology used by teens and young adults on Ares and Utopis, often rooted in astronomy or orbital life.</p>
 
     <h3>Positive / Affectionate</h3>
@@ -832,7 +832,7 @@ title: Glossary
 <!-- IDENTITY & RELATIONSHIPS -->
 <div class="tab-panel" id="panel-relationships">
   <h2 class="category-header">Identity &amp; Relationships</h2>
-  <div class="card-bg">
+  <div class="glossary-group">
     <p>A living reference for the spectrum of gender identities, sexual and romantic orientations, and relationship structures recognized across Ares, Utopis, and the wider Niamh–Ciara system. These terms describe human experience; Galinstanian concepts of self and connection are structured differently and are covered under their own entries.</p>
 
     <h3>Gender Identities</h3>

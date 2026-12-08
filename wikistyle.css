@@ -3159,3 +3159,13 @@ body.theme-gold #themeToggleBtn:hover {
   white-space: nowrap;
   border-width: 0;
 }
+
+.glossary-group {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glow);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin: 25px 25px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6), 0 0 15px var(--glow-violet);
+  backdrop-filter: blur(4px);
+}
