@@ -437,6 +437,69 @@ title: Glossary
     <p>Rocky moon orbiting Oisín.</p>
   </div>
 
+  <div class="card-bg glossary-item" data-name="Hermes" data-category="astronomy" data-search="hermes moon chaos volcanic tidal heating orange">
+  <h2>Hermes</h2>
+  <p><strong>Pronunciation:</strong> /ˈhɜːrmiːz/ <button class="speak-button">🔊</button></p>
+  <p>The innermost moon of Chaos. Volcanic and glowing orange due to intense tidal heating.</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Athena" data-category="astronomy" data-search="athena moon chaos cold airless crystalline">
+  <h2>Athena</h2>
+  <p><strong>Pronunciation:</strong> /əˈθiːnə/ <button class="speak-button">🔊</button></p>
+  <p>A cold, airless moon of Chaos, glittering with crystalline deposits.</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Poseidon" data-category="astronomy" data-search="poseidon moon chaos ancient cratered resilient">
+  <h2>Poseidon</h2>
+  <p><strong>Pronunciation:</strong> /pəˈsaɪdən/ <button class="speak-button">🔊</button></p>
+  <p>An ancient and resilient moon of Chaos, marked by a heavily cratered surface.</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Demeter" data-category="astronomy" data-search="demeter moon chaos adaptive stable mid-orbit">
+  <h2>Demeter</h2>
+  <p><strong>Pronunciation:</strong> /dɪˈmiːtər/ <button class="speak-button">🔊</button></p>
+  <p>An adaptive moon of Chaos residing in a stable mid-orbit.</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Ra" data-category="astronomy" data-search="ra planet gas giant egyptian anubis isis osiris">
+  <h2>Ra</h2>
+  <p><strong>Pronunciation:</strong> /rɑː/ <button class="speak-button">🔊</button></p>
+  <p>A gas giant named for the Egyptian sun god, accompanied by the moons Anubis, Isis, and Osiris.</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Odin" data-category="astronomy" data-search="odin planet super-earth norse dark geologically active thor loki">
+  <h2>Odin</h2>
+  <p><strong>Pronunciation:</strong> /ˈoʊdɪn/ <button class="speak-button">🔊</button></p>
+  <p>A dark, geologically active Super-Earth with Norse-named moons (Thor, Loki, Freyja, Baldr).</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Vishnu" data-category="astronomy" data-search="vishnu planet ocean world frozen subsurface indian">
+  <h2>Vishnu</h2>
+  <p><strong>Pronunciation:</strong> /ˈvɪʃnuː/ <button class="speak-button">🔊</button></p>
+  <p>A frozen ocean world with subsurface oceans and Indian-named moons (Lakshmi, Shiva, Krishna).</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Quetzalcoatl" data-category="astronomy" data-search="quetzalcoatl planet gas giant aztec feathered serpent">
+  <h2>Quetzalcoatl</h2>
+  <p><strong>Pronunciation:</strong> /ˌkɛtsɑːlˈkoʊɑːtəl/ <button class="speak-button">🔊</button></p>
+  <p>A gas giant named for the Aztec Feathered Serpent deity, with Aztec-named moons.</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Amaterasu" data-category="astronomy" data-search="amaterasu planet frozen gas giant japanese sun goddess">
+  <h2>Amaterasu</h2>
+  <p><strong>Pronunciation:</strong> /əˌmætəˈrɑːtsuː/ <button class="speak-button">🔊</button></p>
+  <p>A frozen gas giant named for the Japanese sun goddess.</p>
+  <p><small>📖 See full details → <a href="{{ '/solarsystemoverview.html' | relative_url }}">System Overview</a></small></p>
+</div>
+
 </div><!-- end panel-astronomy -->
 
 <!-- CHARACTERS -->
@@ -810,6 +873,27 @@ title: Glossary
     <p><strong>Pronunciation:</strong> /traɪˈbjuːnəl/<button class="speak-button">🔊</button></p>
     <p>The formal legal proceeding that found Dr. Kret guilty of unauthorized medical procedures and endangerment, leading to his probation and demotion.</p>
   </div>
+
+  <div class="card-bg glossary-item" data-name="New Eden Council" data-category="politics" data-search="council government technocracy democracy 12 seats new eden plenum administrator">
+  <h2><a href="{{ '/council.html' | relative_url }}">New Eden Council</a></h2>
+  <p><strong>Pronunciation:</strong> /njuː ˈiːdən ˈkaʊnsəl/ <button class="speak-button">🔊</button></p>
+  <p>The 12-seat, democratic technocratic governing body of New Eden. Daily administration, resource allocation, and judicial tribunals are facilitated by department experts, but ultimate sovereignty remains with the citizens, who retain an absolute democratic veto via referendum.</p>
+  <p><small>📖 See full details → <a href="{{ '/council.html' | relative_url }}">The Plenum and the Council Chamber</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Directorate" data-category="politics" data-search="directorate executive department heads policy implementation budget">
+  <h2>Directorate</h2>
+  <p><strong>Pronunciation:</strong> /dɪˈrɛktərɪt/ <button class="speak-button">🔊</button></p>
+  <p>The executive body that executes the policies set by the Council. Key Department Heads report to the Council but do not hold voting seats, attending sessions to defend budgets, present feasibility assessments, and implement council decisions.</p>
+  <p><small>📖 See full details → <a href="{{ '/council.html' | relative_url }}">The Plenum and the Council Chamber</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Technocracy" data-category="politics" data-search="technocracy governance merit competence experts council">
+  <h2>Technocracy</h2>
+  <p><strong>Pronunciation:</strong> /tɛkˈnɒkrəsi/ <button class="speak-button">🔊</button></p>
+  <p>New Eden's system of governance, where authority is derived from proven competence and merit. Field heads automatically assume Council seats, but their power is checked by direct popular vote and citizen referendums.</p>
+  <p><small>📖 See full details → <a href="{{ '/council.html' | relative_url }}">The Plenum and the Council Chamber</a></small></p>
+</div>
 
 </div><!-- end panel-politics -->
 
