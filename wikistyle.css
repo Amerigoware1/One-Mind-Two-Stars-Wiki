@@ -188,12 +188,18 @@ a:hover {
   backdrop-filter: blur(4px)
 }
 
+/* existing rule — fix casing while we're here */
 .card-bg:hover,
 .infobox:hover,
 .toc:hover,
 .top-banner:hover {
   box-shadow: 0 0 30px var(--glow-violet), 0 0 50px var(--glow-cyan);
-  transform: translatey(-4px)
+  transform: translateY(-4px);
+}
+
+/* Prevent double-transform / hover jitter on nested card wrappers */
+.card-bg:has(.glossary-item):hover {
+  transform: none;
 }
 
 .index-links {
@@ -220,11 +226,11 @@ a:hover {
   color: var(--neon-magenta);
   border-color: var(--neon-cyan);
   box-shadow: 0 0 20px var(--glow-cyan), 0 0 30px var(--glow-violet);
-  transform: translatey(-3px)
+  transform: translateY(-3px)
 }
 
 .index-links a:active {
-  transform: translatey(0);
+  transform: translateY(0);
   box-shadow: 0 0 12px rgba(245, 230, 163, 0.25)
 }
 
@@ -420,7 +426,7 @@ tbody tr:nth-child(2) {
 
 .timeline-event:hover {
   box-shadow: 0 0 25px var(--glow-cyan), 0 0 35px var(--glow-violet);
-  transform: translatey(-3px);
+  transform: translateY(-3px);
   transition: 0.3s ease
 }
 
@@ -675,7 +681,7 @@ input[type="submit"] {
 }
 
 button:hover {
-  transform: translatey(-3px);
+  transform: translateY(-3px);
   box-shadow: 0 0 30px var(--glow-violet)
 }
 
@@ -762,7 +768,7 @@ input:focus {
   color: var(--neon-magenta);
   border-color: var(--neon-cyan);
   box-shadow: 0 0 20px var(--glow-cyan), 0 0 30px var(--glow-violet);
-  transform: translatey(-3px)
+  transform: translateY(-3px)
 }
 
 .meta-cards {
@@ -1203,7 +1209,7 @@ hr {
 }
 
 .building-card:hover {
-  transform: translatey(-5px);
+  transform: translateY(-5px);
   background: rgba(36, 31, 24, 0.9)
 }
 
@@ -1592,7 +1598,7 @@ hr {
 .gallery-nav {
   position: absolute;
   top: 50%;
-  transform: translatey(-50%);
+  transform: translateY(-50%);
   background: rgba(0, 0, 0, 0.6);
   color: #fa3;
   border: 2px solid #fa3;
@@ -1932,7 +1938,7 @@ hr {
 }
 
 .team-card:hover {
-  transform: translatey(-5px);
+  transform: translateY(-5px);
   background: rgba(40, 33, 22, 0.9)
 }
 
