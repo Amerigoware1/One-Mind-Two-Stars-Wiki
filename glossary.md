@@ -829,7 +829,335 @@ title: Glossary
     <p>A song written by Maya for Celectra sung by Maya at her art exhibition in Book 2. Rather than the romantic song Celectra feared it would be, its a song celebrating differences in friendship.</p>
   </div>
 </div><!-- end panel-arts -->
+<!-- IDENTITY & RELATIONSHIPS -->
+<div class="tab-panel" id="panel-relationships">
+  <h2 class="category-header">Identity &amp; Relationships</h2>
+  <div class="card-bg">
+    <p>A living reference for the spectrum of gender identities, sexual and romantic orientations, and relationship structures recognized across Ares, Utopis, and the wider Niamh–Ciara system. These terms describe human experience; Galinstanian concepts of self and connection are structured differently and are covered under their own entries.</p>
 
+    <h3>Gender Identities</h3>
+
+    <div class="card-bg glossary-item" data-name="Agender" data-category="relationships" data-search="gender no gender null gender neutral">
+      <h2>Agender</h2>
+      <p><strong>Pronunciation:</strong> /eɪˈdʒɛndər/<button class="speak-button">🔊</button></p>
+      <p>A person who does not identify with any gender, or who experiences a complete absence of gender identity.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Bigender" data-category="relationships" data-search="gender two genders dual">
+      <h2>Bigender</h2>
+      <p><strong>Pronunciation:</strong> /baɪˈdʒɛndər/<button class="speak-button">🔊</button></p>
+      <p>A person who identifies with two genders, either simultaneously or fluidly.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Cisgender" data-category="relationships" data-search="gender identity birth sex aligned">
+      <h2>Cisgender</h2>
+      <p><strong>Pronunciation:</strong> /sɪsˈdʒɛndər/<button class="speak-button">🔊</button></p>
+      <p>A person whose gender identity aligns with the sex they were assigned at birth.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Demiboy" data-category="relationships" data-search="gender partial boy man non-binary">
+      <h2>Demiboy</h2>
+      <p><strong>Pronunciation:</strong> /ˈdɛmi bɔɪ/<button class="speak-button">🔊</button></p>
+      <p>A person who partially, but not fully, identifies as a boy or man—regardless of assigned sex at birth.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Demigirl" data-category="relationships" data-search="gender partial girl woman non-binary">
+      <h2>Demigirl</h2>
+      <p><strong>Pronunciation:</strong> /ˈdɛmi ɡɜːrl/<button class="speak-button">🔊</button></p>
+      <p>A person who partially, but not fully, identifies as a girl or woman—regardless of assigned sex at birth.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Genderfluid" data-category="relationships" data-search="gender shifting fluid change">
+      <h2>Genderfluid</h2>
+      <p><strong>Pronunciation:</strong> /ˈdʒɛndər fluːɪd/<button class="speak-button">🔊</button></p>
+      <p>A person whose gender identity shifts over time or depending on context.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Genderflux" data-category="relationships" data-search="gender intensity fluctuating">
+      <h2>Genderflux</h2>
+      <p><strong>Pronunciation:</strong> /ˈdʒɛndər flʌks/<button class="speak-button">🔊</button></p>
+      <p>A person whose experience of gender varies in intensity—sometimes strong, sometimes faint, sometimes absent.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Genderqueer" data-category="relationships" data-search="gender non-normative queer umbrella">
+      <h2>Genderqueer</h2>
+      <p><strong>Pronunciation:</strong> /ˈdʒɛndər kwɪər/<button class="speak-button">🔊</button></p>
+      <p>A person whose gender identity falls outside conventional gender norms. Often used as an umbrella term alongside non-binary.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Neutrois" data-category="relationships" data-search="gender neutral null agender">
+      <h2>Neutrois</h2>
+      <p><strong>Pronunciation:</strong> /ˈnjuːtrɔɪs/<button class="speak-button">🔊</button></p>
+      <p>A person with a neutral or null gender identity—often described as genderless with a sense of neutrality rather than absence.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Non-binary" data-category="relationships" data-search="gender outside binary enby umbrella">
+      <h2>Non-binary</h2>
+      <p><strong>Pronunciation:</strong> /nɒn ˈbaɪnəri/<button class="speak-button">🔊</button></p>
+      <p>An umbrella term for genders that fall outside the strict man/woman binary. Often shortened to "enby" (from NB).</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Pangender" data-category="relationships" data-search="gender all genders many">
+      <h2>Pangender</h2>
+      <p><strong>Pronunciation:</strong> /ˈpændʒɛndər/<button class="speak-button">🔊</button></p>
+      <p>A person who identifies with all genders, or with a vast multiplicity of genders.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Transgender" data-category="relationships" data-search="gender trans birth sex different">
+      <h2>Transgender</h2>
+      <p><strong>Pronunciation:</strong> /trænzˈdʒɛndər/<button class="speak-button">🔊</button></p>
+      <p>A person whose gender identity differs from the sex they were assigned at birth. Often shortened to "trans."</p>
+    </div>
+
+    <h3>Sexual Orientations</h3>
+
+    <div class="card-bg glossary-item" data-name="Asexual" data-category="relationships" data-search="orientation no sexual attraction ace">
+      <h2>Asexual</h2>
+      <p><strong>Pronunciation:</strong> /eɪˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences little to no sexual attraction to others. Often shortened to "ace."</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Bisexual" data-category="relationships" data-search="orientation two or more genders bi">
+      <h2>Bisexual</h2>
+      <p><strong>Pronunciation:</strong> /baɪˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person attracted to two or more genders. Often shortened to "bi."</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Demisexual" data-category="relationships" data-search="orientation emotional bond attraction demi">
+      <h2>Demisexual</h2>
+      <p><strong>Pronunciation:</strong> /ˈdɛmiˌsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person who only experiences sexual attraction after forming a strong emotional bond.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Gay" data-category="relationships" data-search="orientation same gender men">
+      <h2>Gay</h2>
+      <p><strong>Pronunciation:</strong> /ɡeɪ/<button class="speak-button">🔊</button></p>
+      <p>A person attracted to people of the same gender. Most commonly used for men attracted to men, but sometimes used as an umbrella term.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Graysexual" data-category="relationships" data-search="orientation rare attraction gray ace spectrum">
+      <h2>Graysexual</h2>
+      <p><strong>Pronunciation:</strong> /ˈɡreɪˌsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences sexual attraction rarely, weakly, or only under specific circumstances—falling on the ace spectrum between asexual and allosexual.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Heterosexual" data-category="relationships" data-search="orientation opposite gender straight">
+      <h2>Heterosexual</h2>
+      <p><strong>Pronunciation:</strong> /ˌhɛtərəˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person attracted to people of a gender different from their own. Commonly called "straight."</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Lesbian" data-category="relationships" data-search="orientation women same gender">
+      <h2>Lesbian</h2>
+      <p><strong>Pronunciation:</strong> /ˈlɛzbiən/<button class="speak-button">🔊</button></p>
+      <p>A woman who is attracted to women.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Omnisexual" data-category="relationships" data-search="orientation all genders aware omni">
+      <h2>Omnisexual</h2>
+      <p><strong>Pronunciation:</strong> /ˌɒmniˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person attracted to all genders, with gender still factoring into the attraction (unlike pansexual, where gender is not a factor).</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Pansexual" data-category="relationships" data-search="orientation all genders regardless pan">
+      <h2>Pansexual</h2>
+      <p><strong>Pronunciation:</strong> /pænˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person attracted to others regardless of gender. Often shortened to "pan."</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Polysexual" data-category="relationships" data-search="orientation multiple genders not all poly">
+      <h2>Polysexual</h2>
+      <p><strong>Pronunciation:</strong> /ˌpɒliˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person attracted to multiple genders, but not all genders.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Queer" data-category="relationships" data-search="orientation umbrella reclaimed non-straight">
+      <h2>Queer</h2>
+      <p><strong>Pronunciation:</strong> /kwɪər/<button class="speak-button">🔊</button></p>
+      <p>An umbrella term for sexual and gender identities outside the heterosexual/cisgender norm. Reclaimed from its historical use as a slur; not all people are comfortable with it, but it is widely used on Ares as a broad, inclusive label.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Questioning" data-category="relationships" data-search="orientation exploring unsure identity">
+      <h2>Questioning</h2>
+      <p><strong>Pronunciation:</strong> /ˈkwɛstʃənɪŋ/<button class="speak-button">🔊</button></p>
+      <p>A person exploring or unsure of their sexual orientation, romantic orientation, or gender identity.</p>
+    </div>
+
+    <h3>Romantic Orientations</h3>
+
+    <div class="card-bg glossary-item" data-name="Aromantic" data-category="relationships" data-search="romantic no attraction aro">
+      <h2>Aromantic</h2>
+      <p><strong>Pronunciation:</strong> /ˌeɪroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences little to no romantic attraction. Often shortened to "aro."</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Biromantic" data-category="relationships" data-search="romantic two or more genders">
+      <h2>Biromantic</h2>
+      <p><strong>Pronunciation:</strong> /baɪroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences romantic attraction to two or more genders.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Demiromantic" data-category="relationships" data-search="romantic emotional bond attraction">
+      <h2>Demiromantic</h2>
+      <p><strong>Pronunciation:</strong> /ˌdɛmiroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>A person who only experiences romantic attraction after forming a strong emotional bond.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Grayromantic" data-category="relationships" data-search="romantic rare attraction gray aro spectrum">
+      <h2>Grayromantic</h2>
+      <p><strong>Pronunciation:</strong> /ˌɡreɪroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences romantic attraction rarely, weakly, or only under specific circumstances—falling on the aro spectrum.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Heteroromantic" data-category="relationships" data-search="romantic opposite gender straight">
+      <h2>Heteroromantic</h2>
+      <p><strong>Pronunciation:</strong> /ˌhɛtəroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences romantic attraction to people of a gender different from their own.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Homoromantic" data-category="relationships" data-search="romantic same gender">
+      <h2>Homoromantic</h2>
+      <p><strong>Pronunciation:</strong> /ˌhoʊmoʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences romantic attraction to people of the same gender.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Panromantic" data-category="relationships" data-search="romantic all genders regardless">
+      <h2>Panromantic</h2>
+      <p><strong>Pronunciation:</strong> /pænroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences romantic attraction to others regardless of gender.</p>
+    </div>
+
+    <h3>Relationship Structures &amp; Preferences</h3>
+
+    <div class="card-bg glossary-item" data-name="Ambiamorous" data-category="relationships" data-search="relationship mono poly comfortable either">
+      <h2>Ambiamorous</h2>
+      <p><strong>Pronunciation:</strong> /ˌæmbiˈæmərəs/<button class="speak-button">🔊</button></p>
+      <p>A person comfortable with either monogamous or polyamorous relationship structures, without a strong preference for one over the other.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Casual" data-category="relationships" data-search="relationship no strings attached uncommitted hookup">
+      <h2>Casual / No Strings Attached</h2>
+      <p><strong>Pronunciation:</strong> /ˈkæʒuəl/<button class="speak-button">🔊</button></p>
+      <p>A relationship or encounter without expectation of long-term commitment or exclusivity. Boundaries and expectations are openly discussed rather than assumed.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Celibate" data-category="relationships" data-search="relationship no sex abstinence celibacy">
+      <h2>Celibate / Celibacy</h2>
+      <p><strong>Pronunciation:</strong> /ˈsɛlɪbət/<button class="speak-button">🔊</button></p>
+      <p>The conscious choice to abstain from sexual activity, whether temporarily or permanently. Distinct from asexuality (which is about attraction, not action).</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Hedonist" data-category="relationships" data-search="relationship pleasure pursuit hedonism sensory joy">
+      <h2>Hedonist / Hedonism</h2>
+      <p><strong>Pronunciation:</strong> /ˈhiːdənɪst/<button class="speak-button">🔊</button></p>
+      <p>A person who pursues pleasure and sensory enjoyment as a central value. In relationship contexts, hedonism may describe someone who prioritizes shared joy, physical affection, and novel experiences—generally with informed consent and mutual respect.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Hierarchical Polyamory" data-category="relationships" data-search="relationship poly primary secondary hierarchy">
+      <h2>Hierarchical Polyamory</h2>
+      <p><strong>Pronunciation:</strong> /ˌhaɪəˈrɑːrkɪkəl ˌpɒliˈæməri/<button class="speak-button">🔊</button></p>
+      <p>A polyamorous structure where partners are explicitly ranked—often as "primary" and "secondary"—with different levels of commitment, entanglement, or priority.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Kitchen Table Polyamory" data-category="relationships" data-search="relationship poly KTP family communal">
+      <h2>Kitchen Table Polyamory (KTP)</h2>
+      <p><strong>Pronunciation:</strong> /ˈkɪtʃɪn ˈteɪbəl ˌpɒliˈæməri/<button class="speak-button">🔊</button></p>
+      <p>A polyamorous style where partners and metamours (partners' partners) are comfortable interacting socially—sharing meals, conversation, and community—even if they are not romantically involved with one another.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Monogamish" data-category="relationships" data-search="relationship mostly monogamous exceptions">
+      <h2>Monogamish</h2>
+      <p><strong>Pronunciation:</strong> /məˈnɒɡəmɪʃ/<button class="speak-button">🔊</button></p>
+      <p>A primarily monogamous relationship that permits occasional exceptions—such as a shared encounter, a hall pass, or specific negotiated openness.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Monogamous" data-category="relationships" data-search="relationship one partner monogamist exclusive">
+      <h2>Monogamous / Monogamist</h2>
+      <p><strong>Pronunciation:</strong> /məˈnɒɡəməs/<button class="speak-button">🔊</button></p>
+      <p>A relationship structure in which two people commit to romantic and sexual exclusivity with one another.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Open Relationship" data-category="relationships" data-search="relationship sexually open romantically exclusive">
+      <h2>Open Relationship</h2>
+      <p><strong>Pronunciation:</strong> /ˈoʊpən rɪˈleɪʃənʃɪp/<button class="speak-button">🔊</button></p>
+      <p>A committed romantic relationship that is sexually open—partners may pursue sexual encounters with others under agreed boundaries, while the romantic partnership remains primary.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Parallel Polyamory" data-category="relationships" data-search="relationship poly separate parallel">
+      <h2>Parallel Polyamory</h2>
+      <p><strong>Pronunciation:</strong> /ˈpærəlɛl ˌpɒliˈæməri/<button class="speak-button">🔊</button></p>
+      <p>A polyamorous style where partners maintain separate relationships with minimal overlap or interaction between metamours. Sometimes called "DADT" (don't ask, don't tell) in more extreme forms.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Polyamorous" data-category="relationships" data-search="relationship multiple partners consensual polyamorist poly">
+      <h2>Polyamorous / Polyamorist</h2>
+      <p><strong>Pronunciation:</strong> /ˌpɒliˈæmərəs/<button class="speak-button">🔊</button></p>
+      <p>A relationship structure (or a person practicing it) in which multiple simultaneous romantic and/or sexual relationships are pursued openly, honestly, and with the informed consent of all involved. Often shortened to "poly."</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Polyfidelity" data-category="relationships" data-search="relationship closed poly faithful group">
+      <h2>Polyfidelity</h2>
+      <p><strong>Pronunciation:</strong> /ˌpɒli fɪˈdɛlɪti/<button class="speak-button">🔊</button></p>
+      <p>A closed polyamorous structure—often a triad or larger group—in which all members commit to exclusivity within the group. No outside partners are taken.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Relationship Anarchy" data-category="relationships" data-search="relationship no hierarchy autonomy RA rules">
+      <h2>Relationship Anarchy (RA)</h2>
+      <p><strong>Pronunciation:</strong> /rɪˈleɪʃənʃɪp ˈænɑːrki/<button class="speak-button">🔊</button></p>
+      <p>A relationship philosophy that rejects imposed hierarchies and social scripts. Relationships are defined by the people in them rather than by labels, and no relationship is automatically assumed to take priority over another.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Solo Poly" data-category="relationships" data-search="relationship poly solo autonomous single">
+      <h2>Solo Poly</h2>
+      <p><strong>Pronunciation:</strong> /ˈsoʊloʊ pɒli/<button class="speak-button">🔊</button></p>
+      <p>A polyamorous approach in which a person prioritizes autonomy, non-hierarchy, and independence—often eschewing the "relationship escalator" (cohabitation, marriage, shared finances) with any partner.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Swinging" data-category="relationships" data-search="relationship partner swap consensual recreational">
+      <h2>Swinging</h2>
+      <p><strong>Pronunciation:</strong> /ˈswɪŋɪŋ/<button class="speak-button">🔊</button></p>
+      <p>A consensual recreational activity in which committed partners engage in sexual encounters with others, often together or at organized events. Distinct from polyamory in that emotional/romantic exclusivity may still be maintained.</p>
+    </div>
+
+    <h3>Attraction Spectrum &amp; Adjacent Terms</h3>
+
+    <div class="card-bg glossary-item" data-name="Alloromantic" data-category="relationships" data-search="romantic standard attraction not aro">
+      <h2>Alloromantic</h2>
+      <p><strong>Pronunciation:</strong> /ˌæloʊroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences romantic attraction in the conventional way—i.e., not on the aromantic spectrum.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Allosexual" data-category="relationships" data-search="sexual standard attraction not ace">
+      <h2>Allosexual</h2>
+      <p><strong>Pronunciation:</strong> /ˌæloʊˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>A person who experiences sexual attraction in the conventional way—i.e., not on the asexual spectrum.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Alterous Attraction" data-category="relationships" data-search="attraction between platonic romantic gray area">
+      <h2>Alterous Attraction</h2>
+      <p><strong>Pronunciation:</strong> /ˈɔːltərəs əˈtrækʃən/<button class="speak-button">🔊</button></p>
+      <p>A form of attraction that falls between platonic and romantic—characterized by emotional closeness and a desire for partnership that is neither fully romantic nor fully platonic.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="QPR" data-category="relationships" data-search="queerplatonic relationship committed non-romantic partnership">
+      <h2>QPR (Queerplatonic Relationship)</h2>
+      <p><strong>Pronunciation:</strong> /kjuː piː ɑːr/<button class="speak-button">🔊</button></p>
+      <p>A committed, emotionally intimate partnership that is not romantic in nature. QPRs often involve shared life goals, cohabitation, or deep mutual support, but are explicitly defined by the people involved rather than by romantic or sexual expectations.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Squish" data-category="relationships" data-search="platonic crush friend attraction">
+      <h2>Squish</h2>
+      <p><strong>Pronunciation:</strong> /skwɪʃ/<button class="speak-button">🔊</button></p>
+      <p>A strong desire for platonic friendship or emotional closeness with a specific person—essentially a "platonic crush."</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Amatonormativity" data-category="relationships" data-search="societal assumption romantic love universal">
+      <h2>Amatonormativity</h2>
+      <p><strong>Pronunciation:</strong> /ˌæmətənoʊrˈmætɪvɪti/<button class="speak-button">🔊</button></p>
+      <p>The societal assumption that romantic love is universally desired and that a monogamous romantic partnership is the natural or superior life path. Frequently discussed in aromantic and relationship-anarchist communities.</p>
+    </div>
+  </div><!-- end card-bg wrapper for relationships -->
+</div><!-- end panel-relationships -->
 <!-- ==========================================================================
      JAVASCRIPT: Search + Tabs
      ========================================================================== -->
