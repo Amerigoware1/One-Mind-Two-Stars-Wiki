@@ -40,6 +40,7 @@ book9_title: "The Curator (age-34.9)"
 book9_arc: >
     At thirty-five, Kalea is the lead curator of the Samaya Gallery and an accomplished cross-species cultural researcher. She oversees exhibitions that explore the artistic and expressive traditions of humans and Galinstanians, working with contributors from both communities to ensure their work is represented respectfully. She continues creating her own mixed-media art and develops virtual exhibitions that can be experienced throughout New Eden and beyond. Her flexible schedule and home studio allow her to remain actively involved in raising the children alongside her sisters.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

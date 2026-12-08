@@ -25,6 +25,7 @@ status: Alive
 death_date:
 death_place:
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

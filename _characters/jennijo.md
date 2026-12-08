@@ -51,6 +51,7 @@ book9_title: "Legacy of the Heart (age-42)"
 book9_arc: >
     In her early forties, Jenni is a revered elder of emotional resonance and psychology on Ares. Jasmine (age 14) is a confident young steward in her own right. Jenni's life's work culminates in a deep, empathic communion with the Galinstanians, establishing the first formalized psychological care protocols for human-Galinstanian interface trauma. She proves that the "heart" of the colony is just as vital, and just as scientifically rigorous, as its "mind."
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

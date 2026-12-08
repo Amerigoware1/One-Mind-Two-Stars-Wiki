@@ -45,6 +45,7 @@ book9_title: "A Family & A Community (age-38.3)"
 book9_arc: >
     At thirty-eight, Jia is a senior community health nurse in New Eden. Although she has taken on greater responsibility for coordinating nursing services, community health initiatives, and emergency preparedness, she remains actively involved in patient care. Her experience with children and families has made pediatric and family health an important part of her work. She is settled and thriving, raising her own children while maintaining close relationships with her siblings and their families. The three Chentel siblings form a strong core for the extended Chentel and Patel families.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">Overview
 Jia Kiran Chentel is the second daughter of Ananya and Chen Wei. Born in 2251, she grows up as the spirited, energetic middle child. Fiercely loyal, humorous, and independent, Jia carves out her own path in New Eden while maintaining a tight-knit bond with her siblings and parents.

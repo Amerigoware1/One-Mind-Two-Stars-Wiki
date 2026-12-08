@@ -76,6 +76,7 @@ book9_arc: >
   collective answers in harmony. The Drummer of Hope's son closes the circle his
   father accidentally opened.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

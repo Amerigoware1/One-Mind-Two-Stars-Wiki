@@ -70,6 +70,7 @@ book9_arc: >
   and luminous, watching the wall that once swallowed a boy's drumming now sing back
   in harmony.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 
