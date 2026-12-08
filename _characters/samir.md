@@ -33,6 +33,7 @@ book9_title: "Legacy of the Sky (age-48)"
 book9_arc: >
   In his late forties, Samir is a legendary figure in Ares aviation and logistics. He has successfully mapped and navigated routes that were previously thought impassable. As Sora and Nia step into their own roles as wilderness scouts, Samir reflects on the family he helped build—not through traditional romance, but through radical honesty, chosen commitment, and a shared love for the frontier. He remains the steady hand on the controls, ready for whatever horizon lies next.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

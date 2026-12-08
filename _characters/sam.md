@@ -93,6 +93,7 @@ book9_title: "Grandparent & Master Engineer"
 book9_arc: >
   At sixty-two, Sam is a legendary figure in New Eden's cultural landscape. Their daughters have created a communal family pod, raising their children together. Sam is a frequent and beloved visitor to the trio's home, spoiling their grandchildren with elaborate, homemade musical instruments. They continue to tinker with sound and light, serving as an elder and mentor to anyone curious enough to listen to the rhythms of the colony.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

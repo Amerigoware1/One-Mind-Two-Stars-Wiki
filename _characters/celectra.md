@@ -88,6 +88,7 @@ book9_arc: >
   Placeholder arc description for Book 9. Update with character development details.
   
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 
@@ -127,12 +128,12 @@ Following the birth, Dr. Alex Cruiz (uncle-doc) re-engineered the formula into a
 
 ### 1. The "Celectricity Shake" Composition
 The CMS-1 formula is designed to be absorbed rapidly, bypassing typical slow digestion to provide immediate "rocket fuel" for the neural bridge.
-| Ingredient | Purpose | Biological Function |
-|-|-|-|
-| **MCT Emulsions** | Brain Fuel | Medium-Chain Triglycerides convert directly to ketones, powering high-frequency neural firing. |
-| **Magnesium Glycinate** | Structural Integrity | Maintains the magnesium-laced "waveguide" matrix within the skull bone. |
-| **Sodium/Potassium Salts** | Ion Balance | Replenishes electrolytes lost to the constant rapid-fire ion exchange of the standing wave. |
-| **Complex Lipids** | Thermal Insulation | Provides a baseline fat reserve to prevent core temperature drops in cold environments. |
+| Ingredient                 | Purpose              | Biological Function                                                                            |
+| -------------------------- | -------------------- | ---------------------------------------------------------------------------------------------- |
+| **MCT Emulsions**          | Brain Fuel           | Medium-Chain Triglycerides convert directly to ketones, powering high-frequency neural firing. |
+| **Magnesium Glycinate**    | Structural Integrity | Maintains the magnesium-laced "waveguide" matrix within the skull bone.                        |
+| **Sodium/Potassium Salts** | Ion Balance          | Replenishes electrolytes lost to the constant rapid-fire ion exchange of the standing wave.    |
+| **Complex Lipids**         | Thermal Insulation   | Provides a baseline fat reserve to prevent core temperature drops in cold environments.        |
 
 ### 2. Metabolic States & Requirements
 Celectra’s caloric needs shift dramatically based on the "bandwidth" of her connection.

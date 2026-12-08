@@ -51,6 +51,7 @@ book6_arc: >
 
   Abrahamson dies off-page after book 5 on September 14, 2267.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

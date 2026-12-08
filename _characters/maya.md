@@ -58,6 +58,7 @@ book9_title: "Legacy of Light"
 book9_arc: >
   At sixty-three, Maya spends her days mentoring the newest generation of artists, curating the Samaya Gallery's archives, and creating art that captures the enduring spirit of New Eden. Her legacy is secure—not just in the paintings she leaves behind, but in the vibrant, loving family she and Sam built.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

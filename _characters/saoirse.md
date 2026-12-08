@@ -40,6 +40,7 @@ book9_title: "Legacy of Sound (age-34.9)"
 book9_arc: >
     At thirty-five, Saoirse is an established acoustic ecologist and sonic experience designer, pushing the boundaries of acoustic art and cross-species sensory design. She collaborates with Indigo on interactive installations that explore how humans and Galinstanians perceive and interpret patterns of vibration. Her children are growing up surrounded by art, music, and the unwavering love of their three mothers.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

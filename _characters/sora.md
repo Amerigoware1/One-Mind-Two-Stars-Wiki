@@ -70,6 +70,7 @@ book9_arc: >
   calloused hands at his sides, his grandmother's stillness finally settled into his
   bones.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

@@ -2,6 +2,7 @@
 layout: default
 title: "Sonic Pacifier (SP-4)"
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 
@@ -35,25 +36,25 @@ Fabrication: The MRE holds the frozen pattern. No colonial fab lab is licensed t
 
 ## Technical Specifications
 
-| Parameter | Value |
-|---|---|
-| Designation | SP-4 (Sonic Pacifier, Mark 4); Earth-certified 2124; pattern frozen |
-| Mass | 1.5 kg including 0.35 kg solid-state cell and loaded cartridge |
-| Dimensions | 226 × 152 × 68 mm |
-| Emitter | 120 mm aperture; 1,600-element PMUT phased array (40 × 40, 3.0 mm pitch) |
-| Carriers | 56 kHz fixed + 57–61 kHz steered; difference-tone synthesis 1–5 kHz |
-| Beam | ≈3.5° (−6 dB); ≈0.5 m spot at 8 m |
-| Compliance output | 124–130 dB(A) at target, 3–8 m; governed ceiling 132 dB(A) |
-| Hail output | ≤90 dB(A) at 10 m; intelligible speech to 25 m; warning tones to 80 m |
-| Carrier attenuation | ≈1.5 dB/m in standard habitat air (21 °C, 45% RH) |
-| Probe module | Two tethered barbed probes; nitrogen cartridge; 1.2–7.6 m envelope |
-| Probe output | ≈0.3 J shaped pulses, ~19/s; standard 5 s cycle; neuromuscular, not pain-based |
-| Cartridge | Single-use; MRE-reprinted under Chief biometric gate; ledgered |
-| Dose limits | Lullaby ≤15 s per engagement, ≤30 s per individual per 24 h; probe cycles individually biometric-authorized |
-| Power | 160 W peak acoustic; 96 Wh cell; ≈8 h patrol duty; ≥60 compliance bursts per charge |
-| Sensing | Lidar rangefinder (output governance), IMU (emitter-down interlock), biometric grip sensor |
-| Environment | Acoustic modes: 0.7–1.1 atm, 0–45 °C, ineffective in vacuum, degraded by wind >8 m/s. Probe module: functions in thin air and vacuum; ineffective against pressure suits |
-| Governance | Chief of Security only; live biometric for fabrication, carry, and probe arming; no autonomous discharge |
+| Parameter           | Value                                                                                                                                                                    |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Designation         | SP-4 (Sonic Pacifier, Mark 4); Earth-certified 2124; pattern frozen                                                                                                      |
+| Mass                | 1.5 kg including 0.35 kg solid-state cell and loaded cartridge                                                                                                           |
+| Dimensions          | 226 × 152 × 68 mm                                                                                                                                                        |
+| Emitter             | 120 mm aperture; 1,600-element PMUT phased array (40 × 40, 3.0 mm pitch)                                                                                                 |
+| Carriers            | 56 kHz fixed + 57–61 kHz steered; difference-tone synthesis 1–5 kHz                                                                                                      |
+| Beam                | ≈3.5° (−6 dB); ≈0.5 m spot at 8 m                                                                                                                                        |
+| Compliance output   | 124–130 dB(A) at target, 3–8 m; governed ceiling 132 dB(A)                                                                                                               |
+| Hail output         | ≤90 dB(A) at 10 m; intelligible speech to 25 m; warning tones to 80 m                                                                                                    |
+| Carrier attenuation | ≈1.5 dB/m in standard habitat air (21 °C, 45% RH)                                                                                                                        |
+| Probe module        | Two tethered barbed probes; nitrogen cartridge; 1.2–7.6 m envelope                                                                                                       |
+| Probe output        | ≈0.3 J shaped pulses, ~19/s; standard 5 s cycle; neuromuscular, not pain-based                                                                                           |
+| Cartridge           | Single-use; MRE-reprinted under Chief biometric gate; ledgered                                                                                                           |
+| Dose limits         | Lullaby ≤15 s per engagement, ≤30 s per individual per 24 h; probe cycles individually biometric-authorized                                                              |
+| Power               | 160 W peak acoustic; 96 Wh cell; ≈8 h patrol duty; ≥60 compliance bursts per charge                                                                                      |
+| Sensing             | Lidar rangefinder (output governance), IMU (emitter-down interlock), biometric grip sensor                                                                               |
+| Environment         | Acoustic modes: 0.7–1.1 atm, 0–45 °C, ineffective in vacuum, degraded by wind >8 m/s. Probe module: functions in thin air and vacuum; ineffective against pressure suits |
+| Governance          | Chief of Security only; live biometric for fabrication, carry, and probe arming; no autonomous discharge                                                                 |
 
 </div>
 <div class="card-bg" markdown="1">

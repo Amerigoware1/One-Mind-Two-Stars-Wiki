@@ -72,6 +72,7 @@ book9_arc: >
   bright, already planning the next archive. The song of Ares is long, and she has
   only just begun to learn its words.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

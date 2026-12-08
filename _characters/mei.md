@@ -54,6 +54,7 @@ book9_arc: >
   In her mid-forties, Mei is the foremost expert on artificial oasis ecology on Ares. The network of sustainable, resonance-safe surface gardens she designed along the expedition's route has become the blueprint for the colony's expansion. 
   As Sora and Nia step into their own roles as wilderness scouts, Mei reflects on the dual gardens she has cultivated: the physical oases that allow humanity to breathe on Ares, and the beautiful, non-traditional family she built with Samir. She proves that life on a barren world doesn't require forcing the planet to bend to human will; it requires the patience to learn how to grow alongside it.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

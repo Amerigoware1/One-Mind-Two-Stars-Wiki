@@ -50,6 +50,7 @@ book9_title: "Legacy of the Pattern Weaver (age-42)"
 book9_arc: >
     In her early forties, Xara is a revered elder stateswoman of harmonic geometry on Ares. She has fully stepped out of Jenni's shadow, recognized not just as a twin, but as the architect of the colony's modern resonance frameworks. Jasper (age 20) premieres his first human-Galinstanian composition, and Xara watches from the front row, finally understanding that the most beautiful patterns are the ones you cannot predict.
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 

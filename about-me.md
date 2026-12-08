@@ -5,6 +5,7 @@ portrait: "/assets/images/emmery.webp"
 birthday: July 20, 1973
 birthplace: Ft. Benning, Georgia, USA
 ---
+
 <div class="article-content">
 <div class="card-bg" markdown="1">
 
