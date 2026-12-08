@@ -895,6 +895,20 @@ title: Glossary
   <p><small>📖 See full details → <a href="{{ '/council.html' | relative_url }}">The Plenum and the Council Chamber</a></small></p>
 </div>
 
+<div class="card-bg glossary-item" data-name="Listener Corps" data-category="politics" data-search="listener corps celectra galinstanian translation em electromagnetic bismuth network volunteers unfocusing">
+  <h2>Listener Corps</h2>
+  <p><strong>Pronunciation:</strong> /ˈlɪsənər kɔːr/ <button class="speak-button">🔊</button></p>
+  <p>Humanity's foundational auxiliary translation team, founded by Celectra in 2239. Before the Artificial Neural Interface (ANI), volunteers were trained in mental "unfocusing" to passively receive and document Galinstanian electromagnetic impressions.</p>
+  <p><small>📖 See full history → <a href="{{ '/listener-corps.html' | relative_url }}">Listener Corps & Stewardship</a></small></p>
+</div>
+
+<div class="card-bg glossary-item" data-name="Resonance Stewardship Program" data-category="politics" data-search="resonance stewardship program listener corps evolution bismuth network monitoring protection crust harmonic">
+  <h2>Resonance Stewardship Program</h2>
+  <p><strong>Pronunciation:</strong> /ˈrɛzənəns ˈstjuːərdʃɪp ˈproʊɡræm/ <button class="speak-button">🔊</button></p>
+  <p>The 2255 evolution of the Listener Corps. With the ANI standardizing daily translation, this joint human-Galinstanian initiative shifted focus to monitoring, protecting, and studying the physical and harmonic health of the subsurface bismuth network and planetary crust.</p>
+  <p><small>📖 See full history → <a href="{{ '/listener-corps.html' | relative_url }}">Listener Corps & Stewardship</a></small></p>
+</div>
+
 </div><!-- end panel-politics -->
 
 <!-- ARTS -->
