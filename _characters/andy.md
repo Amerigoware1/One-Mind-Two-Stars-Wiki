@@ -21,16 +21,16 @@ death_date:
 death_place: 
 book6_title: "Toddlerhood"
 book6_arc: >
-  Placeholder arc description for Book 6. Update with character development details.
+  As a toddler, Andy can already do the splits and bend over backwards.
 book7_title: "Gender reveal"
 book7_arc: >
   Idenified as female at birth but raised without gender lables or expectations, Andy plans a gender reveal party at age 12 to let the world know that he is a boy.
 book8_title: "Book 8 Title (Placeholder)"
 book8_arc: >
-  Placeholder arc description for Book 8. Update with character development details.
+  Athletically, Andy transistions from acrobatics to acro dance. Accidemically, he is studying to be a ?
 book9_title: "Book 9 Title (Placeholder)"
 book9_arc: >
-  Placeholder arc description for Book 9. Update with character development details.
+  Along side his career, Andy choreographs acro dances and preforms on occation with or without a troup.
   
 ---
 
