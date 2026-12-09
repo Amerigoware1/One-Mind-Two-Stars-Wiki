@@ -19,12 +19,12 @@ book2_age: "14.7"
 book3_age: "21.6"
 book4_age: "29.8"
 book5_age: "36.8"
-book6_age: ""
-book7_age: ""
-book8_age: ""
-book9_age: ""
+book6_age: "43.8"
+book7_age: "52.4"
+book8_age: "59.4"
+book9_age: "66.4"
 gender assignment: "Male"
-gender:  "Male"
+gender: "Male"
 orientation: "Pansexual"
 orientation_awareness_age: 14
 status: Alive
@@ -39,77 +39,86 @@ book2_arc: >
 book3_title: "Technical Development & Courtship"
 book3_arc: >
   Chen works on the urgent project to develop technology that can replace Celectra's deteriorating biological bridge. He helps build and test prototype telepathic field amplifiers and translators, using his precision mindset to fine-tune sensitive equipment. He monitors Celectra's field degradation patterns to inform technical requirements, working alongside Dr. Yuki Chen and other medical/technical staff. He is aware of the timeline pressure—Celectra's field is deteriorating faster than expected. Late in the book, his close collaboration with Ananya Patel becomes courtship; by the closing chapters, Ananya is pregnant with their first child, Tara.
-book4_title: "Northern Disturbance Support & Fatherhood"
+book4_title: "The Resonant Echo"
 book4_arc: >
-  Chen serves as a technical specialist during the northern disturbance investigation. He helps deploy Communion Interfaces and bismuth amplification relay stations to extend communication range where Celectra cannot reach. His work proves that technological bridges can handle complex situations Celectra can't personally reach, validating years of research. He continues to refine the hybrid communication protocols that integrate Celectra's natural communion with technological interfaces. At home, he and Ananya are raising Tara (~6) and Jia (~3), learning to balance field deployments, calibration work, and family routines.
-book5_title: "Stewardship, Legacy & Family"
+  Chime's sensitivity to resonance anomalies proves invaluable as the 7-year-old twins decode the acoustic signal at Samaya Gallery. Chime helps them distinguish between natural fluctuations and harmful interference.
+book5_title: "The Four Rivers Resonance"
 book5_arc: >
-  Chen is an established technician within the Resonance Stewardship Program. He helps train the next generation of Listener Corps members in signal processing and interface calibration. His work ensures that human–Galinstanian communication remains stable and accessible even as Celectra transitions into emeritus roles. He represents the continuity of the colony's technical infrastructure—the quiet expertise that keeps the bridges standing long after the originals have stepped back. At home, he and Ananya are raising Tara (~13), Jia (~10), and Aditi (~3); Aditi was born after Ananya's pregnancy while Tara was nine and Jia was six.
-book6_title: "Book 6 Title (Placeholder)"
+  During the expedition, Chime bonds with the 14-year-old Bowers twins, recognizing in them the same open curiosity that Celectra first brought to Galinstanian relations. This bond becomes foundational—Chime learns to trust humans again.
+book6_title: "The Resonance Anchor"
 book6_arc: >
-  Placeholder arc description for Book 6. Update with character development details.
-book7_title: "Book 7 Title (Placeholder)"
+  As the twins enter adulthood and take separate polar paths, Chime's bond with them deepens into a permanent, symbiotic resonance anchor. Chime takes on a mentorship role for younger Galinstanians like Ripple.
+book7_title: "The Silence of the Wayfarer"
 book7_arc: >
-  Placeholder arc description for Book 7. Update with character development details.
-book8_title: "Book 8 Title (Placeholder)"
+  The departure of the Wayfarer creates a "phantom limb" sensation in Chime's nervous system. They struggle with the separation but learn to maintain a faint, long-range quantum resonance link via holochat.
+book8_title: "Guardian of the Deep Network"
 book8_arc: >
-  Placeholder arc description for Book 8. Update with character development details.
-book9_title: "Book 9 Title (Placeholder)"
+  As the Oden mining initiative expands, Chime's deep understanding of resonance makes them a vital consultant for the exo-suit teams, ensuring heavy mining tech doesn't disrupt deep-planetary resonance networks.
+book9_title: "The Echo Across the Stars"
 book9_arc: >
-  Placeholder arc description for Book 9. Update with character development details.
+  Chime has fully adapted to the "long silence" of the Wayfarer. They spend their time weaving the history of the Northern Territory and the human-Galinstanian bond into the collective memory of their cluster.
 ---
 
 <div class="article-content">
+
 <div class="card-bg" markdown="1">
 
 ## Overview
 Chen Wei is a technically-minded Ares-born colonist who transitions from competitive karate to cross-species communication technology. After losing in the first round of a tournament to a 14-year-old Celectra Carisco when he was the same age, he shifted his focus from physical competition to technical fields where analytical thinking mattered more than physiology. He joined the Listener Corps in Book 2 and by Book 3 works as a technician assisting with the development of technology designed to eventually replace Celectra's biological telepathic bridge. He later marries Ananya Patel and raises three children with her: Tara, Jia, and Aditi.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Physical Description
 Chen carries himself with the posture of a former martial artist—straight-backed and precise. He has dark hair kept short for practicality, observant eyes that often focus on details others miss, and hands steady enough for fine technical work. He favors functional colony attire, often wearing technician vests with multiple pockets for tools and datapads. As he matures, he trades dojo uniforms for lab coats and interface headsets.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Personality & Skills
 Chen is defined by:
-- **analytical precision** 
-- **disciplined focus**
-- **adaptive career mindset**
-- **quiet determination**
-- **technical curiosity**
+* analytical precision
+* disciplined focus
+* adaptive career mindset
+* quiet determination
+* technical curiosity
+
 His strengths include:
-- signal processing and calibration
-- cross-species communication tech
-- data analysis and noise reduction
-- collaborative problem-solving
+* signal processing and calibration
+* cross-species communication tech
+* data analysis and noise reduction
+* collaborative problem-solving
+
 His weaknesses include:
-- initial reluctance to accept physical limitations
-- tendency to prioritize systems over emotional context
-- occasional professional distance with former peers
+* initial reluctance to accept physical limitations
+* tendency to prioritize systems over emotional context
+* occasional professional distance with former peers
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Relationships
-- **Celectra Carisco** — former tournament opponent, now technical subject and colleague; respects her abilities but maintains professional distance
-- **Sensei Onishi Kisa** — former teacher; still respects their wisdom but has moved beyond martial arts
-- **Kai Vasquez & Aulii Vongphachanh** — former dojo peers; paths have diverged but mutual respect remains
-- **Listener Corps Team** — works collaboratively with Ananya Patel, Maya Keahi, and other corps members
-- **Dr. Yuki Chen** — professional colleague in monitoring and tech development (no-familial relation)
-- **Jaxon Bowers** — engineering collaborator on interface development
-- **Ananya Patel (later Ananya Chentel, née Patel)** — engineering collaborator on interface development and love interest and eventual wife
-- **Tara Hui Chentel** — first born, daughter; born December 20, 2248
-- **Jia Kiran Chentel** — second born, daughter; born September 5, 2251
-- **Aditi Ming Chentel** — third born, son; born July 14, 2258
+* **Celectra Carisco** — former tournament opponent, now technical subject and colleague; respects her abilities but maintains professional distance.
+* **Sensei Onishi Kisa** — former teacher; still respects their wisdom but has moved beyond martial arts.
+* **Kai Vasquez & Aulii Vongphachanh** — former dojo peers; paths have diverged but mutual respect remains.
+* **Listener Corps Team** — works collaboratively with Ananya Patel, Maya Keahi, and other corps members.
+* **Dr. Yuki Chen** — professional colleague in monitoring and tech development (no familial relation).
+* **Jaxon Bowers** — engineering collaborator on interface development.
+* **Ananya Patel (later Ananya Chentel)** — engineering collaborator, love interest, and eventual wife.
+* **Tara Hui Chentel** — first born, daughter; born December 20, 2248.
+* **Jia Kiran Chentel** — second born, daughter; born September 5, 2251.
+* **Aditi Ming Chentel** — third born, son; born July 14, 2258.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Story Overview (non-spoiler)
 Chen's arc is about finding value beyond physical prowess. His early disappointment in the dojo becomes the catalyst for a career that helps secure the colony's future. He represents the generation that builds the systems allowing human–Galinstanian relations to continue without dependence on a single biological bridge. His story mirrors the colony's shift from physical survival to complex technical coexistence. In the later books, that arc expands to include courtship, marriage to Ananya, and raising their three children while maintaining the technical infrastructure that keeps New Eden's bridges standing.
 </div>
+
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
 </div>
+
 </div>

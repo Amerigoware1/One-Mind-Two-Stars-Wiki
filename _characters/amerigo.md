@@ -17,12 +17,12 @@ birthplace: Earth (pre-Ares migration)
 book1_age: "39.4"
 book2_age: "46.5"
 book3_age: "53.4"
-book4_age: "61.7"
-book5_age: "68.7"
-book6_age: "75.7"
-book7_age: "82.7"
-book8_age: "89.7"
-book9_age: "96.7"
+book4_age: "61.6"
+book5_age: "68.6"
+book6_age: "75.6"
+book7_age: "82.6"
+book8_age: "91.2"
+book9_age: "98.2"
 gender assignment: "Male"
 gender: "Male"
 orientation: "Heterosexual"
@@ -39,24 +39,24 @@ book2_arc: >
 book3_title: "The Communion Interface"
 book3_arc: >
   With Dr. Troy's retirement, Amerigo becomes Chief Scientist and a councilman, marking the beginning of his political and scientific leadership. As Chief Scientist, Amerigo leads the development of the Communion Interface — technology meant to replicate Celectra's natural EM abilities. He pushes the team hard, driven by the need to protect Celectra as her natural range declines during pregnancy. His stance on using Kret's research is pragmatic but morally grounded: "Science doesn't have morality. Scientists do." His relationship with Jaxon becomes more complex as Jaxon becomes both his subordinate and Celectra's partner.
-book4_title: "The Four Rivers Resonance"
+book4_title: "The Resonant Echo"
 book4_arc: >
-  Amerigo plays a central role in analyzing the resonance anomalies across the Four Rivers settlements. He helps identify the geometric pattern linking the disturbances and works with engineers and Galinstanians to stabilize the network. His scientific leadership is crucial to understanding the ancient bismuth anchors beneath Ares. As a grandfather, he becomes a softer, more reflective presence in the Carisco home.
-book5_title: "Stewardship and the Next Generation"
+  Amerigo supports the acoustic research as the 7-year-old twins decode the signal at Samaya Gallery. He recognizes the potential of Xan's glockenspiel system and integrates it into the colony's early resonance monitoring.
+book5_title: "The Four Rivers Resonance"
 book5_arc: >
-  In his late sixties, Amerigo becomes a senior advisor to the Resonance Stewardship Program. He mentors younger scientists, including members of Xan's generation, and helps refine long-term monitoring systems for the planetary network. His arc centers on legacy — ensuring that the scientific foundations he built will support Ares long after he is gone. He watches with pride as Jenni, Xara, and Ripple begin shaping the future he once feared Celectra would have to carry alone.
-book6_title: "The Transition of Power"
+  As the 14-year-old twins uncover harmonic fractures beneath the river settlements, Amerigo guides the scientific response. He helps identify the geometric patterns linking the disturbances, working alongside Celectra and the Listener Corps.
+book6_title: "Polar Opposites"
 book6_arc: >
-  At seventy-five, Amerigo officially steps down as Chief Scientist and vacates his council seat, handing both roles to Celectra. The transition is a profound milestone, marking the shift from the Founding Generation to the Ares-born leadership. Amerigo spends his final months in office mentoring Celectra on the political nuances of the council, ensuring she is fully prepared to lead the Science Directorate and represent their family's legacy.
-book7_title: "The Retired Patriarch"
+  The 21-year-old twins take separate polar paths with Chime and Ripple. Amerigo officially retires as Chief Scientist, passing his council seat and the Science Directorate to Celectra. He spends his final months in office mentoring her on the political nuances of the council.
+book7_title: "The Wayfarer Departure"
 book7_arc: >
-  Fully retired, Amerigo enjoys a slower pace of life with his wife, Zoë. He spends his days in the colony's archives and botanical gardens, watching with immense pride as Celectra excels in her dual roles as Chief Scientist and council member. He is a doting, playful grandfather to Jenni Jo and Xara Zo, and serves as a trusted, behind-the-scenes sounding board for Celectra without ever overstepping his boundaries.
+  Fully retired and frail but alive, Amerigo watches the Wayfarer expedition depart. He spends his days in the archives and botanical gardens, serving as a trusted, behind-the-scenes sounding board for Celectra without overstepping.
 book8_title: "Legacy and Reflection"
 book8_arc: >
-  In his late eighties, Amerigo is a revered elder of New Eden. He dedicates his time to writing his memoirs, documenting the early days of the colony, the first Galinstanian contact, and the scientific breakthroughs that defined their survival. He remains physically active but relies on a cane for longer walks. His focus is entirely on family and preserving the history of the Founding Generation for the future.
+  Amerigo dedicates his time to writing his memoirs, documenting the early days of the colony and the first Galinstanian contact. He remains physically active but relies on a cane, focusing entirely on family and preserving the history of the Founding Generation.
 book9_title: "The Final Equation"
 book9_arc: >
-  At nearly a century old, Amerigo witnesses the culmination of his life's work and his family's rise. He watches proudly as Celectra replaces Santos as the Council Administrator, cementing her status as the leader of New Eden. Surrounded by Zoë, his children, and his grandchildren, Amerigo reflects on the incredible journey from Earth to Ares, deeply satisfied with the world he helped build and the family he raised.
+  At nearly a century old, Amerigo witnesses Celectra replace Santos as Council Administrator. Surrounded by Zoë, his children, and grandchildren, he reflects on the incredible journey from Earth to Ares, deeply satisfied with the world he helped build.
 ---
 
 <div class="article-content">

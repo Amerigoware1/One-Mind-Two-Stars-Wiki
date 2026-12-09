@@ -21,8 +21,8 @@ book4_age: "30.4"
 book5_age: "37.4"
 book6_age: "44.4"
 book7_age: "51.4"
-book8_age: "58.4"
-book9_age: "65.4"
+book8_age: "60.0"
+book9_age: "67.0"
 gender assignment: "Female"
 gender: "Female"
 orientation: "Heterosexual"
@@ -56,41 +56,24 @@ book3_arc: >
   professional partnership with Chen Wei turns into courtship, grounded in shared
   work, direct honesty, and the same steady support she has always offered. By the
   closing chapters she is pregnant with their first child, Tara.
-book4_title: "Building the Network & Family (age-30)"
+book4_title: "The Resonant Echo"
 book4_arc: >
-  At thirty, Ananya is an established biologist and senior Listener Corps trainer.
-  She helps design the hybrid communication protocols that integrate Celectra's
-  natural communion, the technological interface, and Xan's glockenspiel system.
-  During the northern cluster rescue and subsequent policy shifts, she advocates for
-  acoustic methods and ethical oversight. Her steady presence helps the colony
-  navigate the transition from "one bridge" to "many bridges." At home, she and Chen
-  Wei are raising Tara (~6) and Jia (~3), balancing fieldwork, training, and the
-  practical chaos of a young family.
-book5_title: "Mentor, Legacy & Family (age-37)"
+  Ananya applies her xenobiology training to study the acoustic resonance decoded by the 7-year-old twins at Samaya Gallery. She helps refine the hybrid communication protocols that integrate Celectra's natural communion with Xan's glockenspiel system.
+book5_title: "The Four Rivers Resonance"
 book5_arc: >
-  At thirty-seven, Ananya trains the next generation of Listeners and researchers.
-  She helps formalize the Resonance Stewardship Program, ensuring that
-  human–Galinstanian communication remains consensual, transparent, and adaptable.
-  When the twins uncover the trapped Galinstanian cluster, Ananya supports their
-  investigation with technical expertise and ethical guidance. Her arc culminates in
-  her becoming a quiet cornerstone of New Eden's scientific and diplomatic
-  infrastructure—the friend who showed up, stayed, and helped build something that
-  lasts. She and Chen Wei are raising three children: Tara (~13), Jia (~10), and
-  Aditi (~3), the youngest born after Ananya's pregnancy while Tara was nine and Jia
-  was six.
-book6_title: "The Oden Biosphere & The Next Generation"
+  As a senior Listener Corps trainer, Ananya advocates for acoustic methods and ethical oversight during the 14-year-old twins' discovery of harmonic fractures. Her steady presence helps the colony navigate the transition from "one bridge" to "many bridges."
+book6_title: "Senior Signal Architect"
 book6_arc: >
-  At forty-four, Ananya takes on the role of Lead Xenobiologist for the Oden Initiative. As the colony looks toward the super-Earth, she analyzes preliminary data from Oden's harsh environment, searching for biological adaptations and resonance patterns that could aid the upcoming mining operations. At home, she navigates the teenage years with her eldest, Tara, balancing deep field research with the chaotic, joyful reality of raising three kids.
+  Ananya takes on a senior role in the Listener Corps, overseeing the integration of new resonance-relay technology for the Oden initiative. She becomes the go-to expert for troubleshooting complex signal interference in the colony's expanding infrastructure.
 book7_title: "Director of Xenobiology"
 book7_arc: >
-  At fifty-one, Ananya is appointed Director of the Xenobiology Department and oversees the expanded Listener Corps. She formalizes the training curriculum for the 3rd generation, ensuring the next wave of scientists and translators are as grounded and empathetic as the founders. With Tara and Jia entering adulthood, Ananya and Chen Wei begin to enjoy the quieter moments of their marriage, though Aditi keeps them on their toes.
+  Ananya is appointed Director of the Xenobiology Department. She formalizes the training curriculum for the 3rd generation, ensuring the next wave of scientists are as grounded and empathetic as the founders.
 book8_title: "The Oden Initiative & Elder Stateswoman"
-book6_age: "58.4"
 book8_arc: >
-  At fifty-eight, the Oden mining initiative is in full swing. Ananya's research on extreme-environment biology and resonance adaptation proves crucial for the miners' exo-suits and life support systems. She is a respected elder in the scientific community, focusing on long-term ecological preservation and ensuring that the expansion to Oden respects any potential native micro-biospheres.
+  As the Oden mining initiative expands, Ananya's research on extreme-environment biology proves crucial for the miners' exo-suits. She is a respected elder, focusing on long-term ecological preservation.
 book9_title: "Legacy of the Listener"
 book9_arc: >
-  At sixty-five, Ananya transitions into an emeritus advisory role. She dedicates her time to writing the definitive texts on human-Galinstanian integration and Oden's biosphere. Surrounded by her family, and perhaps a new generation of grandchildren, she reflects on her journey from a curious child on Utopis Station to a foundational pillar of New Eden's scientific and diplomatic legacy.
+  Ananya transitions into an emeritus advisory role. She dedicates her time to writing the definitive texts on human-Galinstanian integration and Oden's biosphere, surrounded by her family and a new generation of grandchildren.
 ---
 
 <div class="article-content">

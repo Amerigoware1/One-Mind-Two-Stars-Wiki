@@ -12,9 +12,9 @@ birthday: November 8, 2258
 birthplace: New Eden, Ares
 book5_age: "3.5"
 book6_age: "10.5"
-book7_age: "17.5"
-book8_age: "24.5"
-book9_age: "31.5"
+book7_age: "19.1"
+book8_age: "26.1"
+book9_age: "33.0"
 gender assignment: "Unassigned"
 gender: "Male"
 orientation: "Heterosexual/erosian"

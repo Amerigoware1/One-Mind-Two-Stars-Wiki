@@ -14,19 +14,19 @@ portrait-book9: "/assets/images/alex-book9.webp"
 affiliation: New Eden Medical Corps; Chief of Medicine; New Eden Council
 birthday: November 2, 2103
 birthplace: Earth (pre-ares-migration)
-book1_age: "38.9 Earth / 34.7 Ares"
-book2_age: "46.0 Earth / 41.1 Ares"
-book3_age: "52.9 Earth / 47.3 Ares"
-book4_age: "61.2 Earth / 54.7 Ares"
-book5_age: "68.2 Earth / 61.0 Ares"
-book6_age: "75.2 Earth / 68.0 Ares"
-book7_age: "82.2 Earth / 75.0 Ares"
-book8_age: "89.2 Earth / 82.0 Ares"
-book9_age: "96.2 Earth / 89.0 Ares"
+book1_age: "38.9"
+book2_age: "46.0"
+book3_age: "52.9"
+book4_age: "61.2"
+book5_age: "68.2"
+book6_age: "75.2"
+book7_age: "82.2"
+book8_age: "90.7"
+book9_age: "97.7"
 gender assignment: "Male"
 gender: "Male"
 orientation: "Heterosexual"
-orientation_awareness_age: 17
+orientation_awareness_age: 14
 status: Deceased
 death_date: "2299"
 death_place: New Eden
@@ -39,24 +39,24 @@ book2_arc: >
 book3_title: "Pregnancy and Decline"
 book3_arc: >
   Alex diagnoses Celectra’s pregnancy and explains the asymmetrical symptoms between her two bodies. He monitors the dangerous decline in her communion range and becomes the voice of medical reality during the ethical debates over using Kret’s research. He delivers the news of twins with a rare, unguarded smile. His guidance becomes essential to keeping Celectra and the babies safe.
-book4_title: "The Resonance Crisis"
+book4_title: "The Resonant Echo"
 book4_arc: >
-  Alex works alongside Amerigo and Celectra to interpret the medical implications of the resonance disturbances. He warns that Galinstanians may experience “resonance fatigue” and helps coordinate safe fieldwork for the twins. His role shifts toward elder advisor as the colony faces the Four Rivers crisis.
-book5_title: "Elder Statesman of Medicine"
+  Alex monitors the 7-year-old twins' health during their early acoustic experiments. He warns that Galinstanians may experience "resonance fatigue" and helps coordinate safe fieldwork, shifting toward an elder advisor role.
+book5_title: "The Four Rivers Resonance"
 book5_arc: >
-  In his late sixties, Alex remains the senior-most medical authority on Ares. He mentors younger physicians, helps design long-term health protocols for resonance exposure, and supports the twins as they begin their stewardship roles. His arc centers on legacy — ensuring the colony’s medical systems will endure long after he retires.
+  Alex provides medical oversight for the 14-year-old twins' fieldwork as they uncover harmonic fractures. He designs long-term health protocols for resonance exposure, supporting the twins as they begin their stewardship roles.
 book6_title: "The Retired Mentor"
 book6_arc: >
-  At seventy-five, Alex officially steps down as Chief of Medicine, handing the reins to the next generation of Ares-born doctors. He transitions into a part-time advisory role, focusing on writing the definitive medical texts on Galinstanian-human physiology and dual-body communion. He spends more time with his family, thoroughly enjoying his grand-nieces and the slower pace of life.
+  Alex officially steps down as Chief of Medicine, handing the reins to the next generation of Ares-born doctors. He transitions into a part-time advisory role, focusing on writing the definitive medical texts on Galinstanian-human physiology.
 book7_title: "The Living Legend"
 book7_arc: >
-  Now in his early eighties, Alex is a revered elder of New Eden. Though physically slowed by age, his mind remains razor-sharp. He consults on rare medical anomalies and serves as the colony's moral compass during ethical debates regarding the Oden expansion. He becomes a beloved storyteller, sharing the history of the Founding and the early Galinstanian contact with the youth.
+  Now in his early eighties, Alex is a revered elder. Though physically slowed, his mind remains razor-sharp. He consults on rare medical anomalies and serves as the colony's moral compass during the emotional toll of the Wayfarer departure.
 book8_title: "The Final Rounds"
 book8_arc: >
-  Alex's health begins to genuinely decline, requiring him to rely on the very medical protocols he helped design decades ago. He spends his days in the colony's archives and gardens, mentoring a select few prodigies. He finalizes his life's work: a comprehensive encyclopedia of Ares medicine, ensuring his knowledge outlives him.
+  Alex's health begins to genuinely decline, requiring him to rely on the very medical protocols he helped design decades ago. He spends his days in the colony's archives and gardens, mentoring a select few prodigies and finalizing his life's work.
 book9_title: "Legacy of the Healer"
 book9_arc: >
-  At nearly a century old, Alex passes away peacefully in his sleep, surrounded by the Carisco family and his medical protégés. His death marks the end of the Founding Generation's medical era. He is remembered not just as a doctor, but as the man who taught humanity how to heal on a new world, and how to care for its alien neighbors.
+  Frail but alive, Alex watches Celectra achieve her ultimate political and scientific harmony. He reflects on his long journey from Earth, deeply satisfied that the medical foundation he built will endure for generations to come.
 ---
 
 <div class="article-content">
