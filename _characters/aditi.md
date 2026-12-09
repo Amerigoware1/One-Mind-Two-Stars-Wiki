@@ -49,12 +49,14 @@ Aditi Ming Chentel is the youngest child and only son of Ananya and Chen Wei. Bo
 Gentle, methodical, and observant, Aditi grows up surrounded by the accomplishments of the previous generation without feeling compelled to imitate them. Instead, he develops a deep interest in the ethical responsibilities that accompany communication between fundamentally different forms of intelligence.
 Eventually becoming an Inter-Species Ethics Mediator, he helps maintain and strengthen the relationship between humanity and the Galinstanians while building a quiet, stable family life of his own.
 </div><div class="card-bg" markdown="1">
+
 ## Physical Description
 Aditi has a calm, steady gaze, warm brown eyes, and a friendly, approachable smile. He has his father's dark hair and his mother's warm skin tone. His hair is naturally dark brown, nearly black, and he generally keeps it neatly styled.
 As an adult, he develops an athletic but naturally proportioned physique. His appearance matures from a youthful, somewhat boyish face into a more defined and confident adult appearance without losing his approachable expression.
 His clothing tends toward comfortable, sophisticated futuristic attire. In professional settings, he favors charcoal and black cryo-silk outfits with understated silver detailing.
 By adulthood, he uses a discreet, advanced ANI neural interface, potentially integrated directly into his nervous system.
 </div><div class="card-bg" markdown="1">
+
 ## Personality & Skills
 Aditi is defined by:
 - Gentle patience — He rarely rushes to judgment and gives others time to express themselves.
@@ -75,6 +77,7 @@ His weaknesses include:
 - Holding onto stress internally.
 - Sometimes overanalyzing situations when a decision requires intuition.
 </div><div class="card-bg" markdown="1">
+
 ## Education & Career
 Occupation: Inter-Species Ethics Mediator
 Affiliation: Resonance Stewardship Program
@@ -110,6 +113,7 @@ Features include:
 - Private adjoining rooms for confidential consultations and research.
 Aditi spends much of his professional life helping individuals and groups understand one another. His authority comes primarily from the trust he has earned rather than from institutional rank.
 </div><div class="card-bg" markdown="1">
+
 ## Relationships
 - Ananya Chentel — Mother; she dotes on him, and he loves her deeply. Her scientific work and friendship with Celectra expose him to the history of human-Galinstanian relations from an early age.
 - Chen Wei Chentel — Father; Aditi shares his quiet, analytical nature. They bond over technical puzzles, systems, and intellectual exploration, although Aditi ultimately chooses a different professional direction.
@@ -117,6 +121,7 @@ Aditi spends much of his professional life helping individuals and groups unders
 - Celectra Carisco-Bowers (Aunt Celectra) — A close family friend and an especially important influence. Because Celectra and Ananya are best friends, Aditi grows up with Celectra as a familiar and affectionate presence. He is fascinated by her experiences with the Galinstanians and eventually benefits from her mentorship. Their relationship is both personal and intellectual: she understands the extraordinary history of human-Galinstanian communication, while he represents a generation that can take that relationship further through technology and professional expertise.
 - His own children — By Book 9, Aditi is a dedicated father. He brings the same gentle patience and thoughtful attention to parenting that characterized his childhood.
 </div><div class="card-bg" markdown="1">
+
 ## Story Overview (non-spoiler)
 Aditi's story is about becoming a bridge between civilizations in his own right.
 He doesn't seek to outdo his parents, grandparents, or Aunt Celectra. Instead, he builds upon their accomplishments and addresses the ethical challenges that emerge as human and Galinstanian societies become increasingly integrated.
@@ -124,6 +129,8 @@ Where Celectra once served as the extraordinary living connection between two ci
 His greatest professional strength isn't knowing all the answers. It's recognizing when he doesn't.
 Ultimately, Aditi represents the success of New Eden: a child born into a peaceful, integrated society who grows up with the freedom to pursue a meaningful career, establish a family, and help protect the relationships that made his world possible.
 </div><div class="card-bg" markdown="1">
+
 {% include story-arcs.html %}
+
 </div>
 </div>

@@ -19,13 +19,13 @@ book2_age: "15.3"
 book3_age: "22.2"
 book4_age: "30.4"
 book5_age: "37.4"
-book6_age: ""
-book7_age: ""
-book8_age: ""
-book9_age: ""
+book6_age: "44.4"
+book7_age: "51.4"
+book8_age: "58.4"
+book9_age: "65.4"
 gender assignment: "Female"
-gender:  "Female"
-orientation: "heterosexual"
+gender: "Female"
+orientation: "Heterosexual"
 orientation_awareness_age: 14
 status: Alive
 death_date:
@@ -78,73 +78,80 @@ book5_arc: >
   lasts. She and Chen Wei are raising three children: Tara (~13), Jia (~10), and
   Aditi (~3), the youngest born after Ananya's pregnancy while Tara was nine and Jia
   was six.
-book6_title: "Book 6 Title (Placeholder)"
+book6_title: "The Oden Biosphere & The Next Generation"
 book6_arc: >
-  Placeholder arc description for Book 6. Update with character development details.
-book7_title: "Book 7 Title (Placeholder)"
+  At forty-four, Ananya takes on the role of Lead Xenobiologist for the Oden Initiative. As the colony looks toward the super-Earth, she analyzes preliminary data from Oden's harsh environment, searching for biological adaptations and resonance patterns that could aid the upcoming mining operations. At home, she navigates the teenage years with her eldest, Tara, balancing deep field research with the chaotic, joyful reality of raising three kids.
+book7_title: "Director of Xenobiology"
 book7_arc: >
-  Placeholder arc description for Book 7. Update with character development details.
-book8_title: "Book 8 Title (Placeholder)"
+  At fifty-one, Ananya is appointed Director of the Xenobiology Department and oversees the expanded Listener Corps. She formalizes the training curriculum for the 3rd generation, ensuring the next wave of scientists and translators are as grounded and empathetic as the founders. With Tara and Jia entering adulthood, Ananya and Chen Wei begin to enjoy the quieter moments of their marriage, though Aditi keeps them on their toes.
+book8_title: "The Oden Initiative & Elder Stateswoman"
+book6_age: "58.4"
 book8_arc: >
-  Placeholder arc description for Book 8. Update with character development details.
-book9_title: "Book 9 Title (Placeholder)"
+  At fifty-eight, the Oden mining initiative is in full swing. Ananya's research on extreme-environment biology and resonance adaptation proves crucial for the miners' exo-suits and life support systems. She is a respected elder in the scientific community, focusing on long-term ecological preservation and ensuring that the expansion to Oden respects any potential native micro-biospheres.
+book9_title: "Legacy of the Listener"
 book9_arc: >
-  Placeholder arc description for Book 9. Update with character development details.
+  At sixty-five, Ananya transitions into an emeritus advisory role. She dedicates her time to writing the definitive texts on human-Galinstanian integration and Oden's biosphere. Surrounded by her family, and perhaps a new generation of grandchildren, she reflects on her journey from a curious child on Utopis Station to a foundational pillar of New Eden's scientific and diplomatic legacy.
 ---
 
 <div class="article-content">
+
 <div class="card-bg" markdown="1">
 
 ## Overview
 Ananya Patel moved from Utopis to New Eden when she was nine. Direct, energetic, and scientifically disciplined, she treats Celectra's extraordinary life like regular teenage drama—offering grounded humor and unwavering support. Known as "The Snack Queen" for her habit of showing up with treats during stressful moments, Ananya becomes one of the first volunteers for the Listener Corps and later applies her xenobiology training to advance human–Galinstanian communication research. She later marries Chen Wei and raises three children with him: Tara, Jia, and Aditi.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Physical Description
 Ananya has warm brown skin, dark wavy hair she often wears in a practical high ponytail, and expressive eyes that shift from playful to intensely focused depending on the task. She favors comfortable, functional clothing with pockets for snacks and datapads. As she matures, she carries herself with the quiet confidence of someone who knows her strengths and isn't afraid to use them.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Personality & Skills
 Ananya is defined by:
-- **direct, no-nonsense communication**
-- **sharp, grounding humor**
-- **disciplined scientific observation**
-- **emotional perceptiveness without drama**
-- **loyalty that shows up in action, not words**
+* direct, no-nonsense communication
+* sharp, grounding humor
+* disciplined scientific observation
+* emotional perceptiveness without drama
+* loyalty that shows up in action, not words
+
 Her strengths include:
-- xenobiology research and field analysis
-- Listener Corps translation and documentation
-- crisis calm—she's the person who remembers the snacks and the protocol
-- bridging social gaps with humor and honesty
+* xenobiology research and field analysis
+* Listener Corps translation and documentation
+* crisis calm—she's the person who remembers the snacks and the protocol
+* bridging social gaps with humor and honesty
+
 Her weaknesses include:
-- impatience with bureaucratic delays
-- tendency to take on too much to help friends
-- occasional bluntness that needs gentle correction
+* impatience with bureaucratic delays
+* tendency to take on too much to help friends
+* occasional bluntness that needs gentle correction
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Relationships
-- **Dr. Padma Sharma** — aunt; a grounding, warm presence in her life who encourages her work as a Listener and keeps her supplied with direct advice and fresh cookies.
-- **Sofia Patel** — cousin; fellow member of the extended Patel family network in New Eden.
-- **Celectra Carisco** — best friend since childhood; Ananya treats her like a person, not a phenomenon.
-- **Chen Wei** — fellow Listener Corps translator; research collaborator; eventual love interest. Eventual husband.
-- **Tara Hui Chentel** — first born, daughter; born December 20, 2248.
-- **Jia Kiran Chentel** — second born, daughter; born September 5, 2251.
-- **Aditi Ming Chentel** — third born, son; born July 14, 2258.
-- **Maya Keahi & Jaxon Bowers** — close friends in the youth cohort; part of the core support circle.
-- **Xan Carisco** — peers; mutual respect for each other's communication innovations.
-- **Lira Keahi** — mentor figure in psychology/Listener training.
-- **Stan & the Galinstanian collective** — professional respect; she learns to receive communion with clarity and care.
+* **Dr. Padma Sharma** — aunt; a grounding, warm presence in her life who encourages her work as a Listener and keeps her supplied with direct advice and fresh cookies.
+* **Sofia Patel** — cousin; fellow member of the extended Patel family network in New Eden.
+* **Celectra Carisco** — best friend since childhood; Ananya treats her like a person, not a phenomenon.
+* **Chen Wei** — fellow Listener Corps translator; research collaborator; eventual husband.
+* **Tara, Jia, & Aditi Chentel** — her three children, who keep her grounded and laughing.
+* **Maya Keahi & Jaxon Bowers** — close friends in the youth cohort; part of the core support circle.
+* **Xan Carisco** — peer; mutual respect for each other's communication innovations.
+* **Lira Keahi** — mentor figure in psychology/Listener training.
+* **Stan & the Galinstanian collective** — professional respect; she learns to receive communion with clarity and care.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Story Overview (non-spoiler)
-Ananya's arc is about turning friendship into function—using her scientific training and emotional intelligence to help build systems that outlast any one person. She never seeks the spotlight, but her steady presence, sharp mind, and willingness to show up (often-with snacks) make her indispensable to Celectra, the Listener Corps, and the broader project of human–Galinstanian integration. Her later arc includes marriage to Chen Wei and raising their three children while continuing to shape New Eden's communication infrastructure.
+Ananya's arc is about turning friendship into function—using her scientific training and emotional intelligence to help build systems that outlast any one person. She never seeks the spotlight, but her steady presence, sharp mind, and willingness to show up (often with snacks) make her indispensable to Celectra, the Listener Corps, and the broader project of human–Galinstanian integration. Her later arc includes marriage to Chen Wei, raising their three children, and shaping New Eden's scientific approach to the Oden expansion.
 </div>
--
+
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
 </div>
+
 </div>
