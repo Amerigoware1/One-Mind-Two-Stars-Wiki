@@ -50,7 +50,7 @@ book7_arc: >
   The Wayfarer departs into Ares's deep-crust Memory Veins. Guardian feels the profound silence of the departure acutely. They step into a crucial emotional role, anchoring the younger Galinstanians and human children who are struggling with the absence of the crew. Guardian teaches the next generation that protection extends across any distance, even into the deep crust.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  The Oden vessel launches off-page, but Guardian helps the colony process this second major departure. Working closely with Hiro, Guardian ensures the deep-crust comms relays transmit comforting, protective resonance frequencies to the children at night. They become the undisputed emotional guardian of New Eden's youth, a living shield against the anxieties of the expansion era.
+  The Odin vessel launches off-page, but Guardian helps the colony process this second major departure. Working closely with Hiro, Guardian ensures the deep-crust comms relays transmit comforting, protective resonance frequencies to the children at night. They become the undisputed emotional guardian of New Eden's youth, a living shield against the anxieties of the expansion era.
 book9_title: "Legacy of the Protector"
 book9_arc: >
   An elder of the Northern Territory cluster, Guardian has fully embraced their role as the guardian of the colony's collective memory and emotional safety. They watch the next generation thrive, knowing their fierce love helped build a world where no child has to hide in the dark. Their legacy is one of presence: the promise that when the hiding ends, someone will always be there to wrap around you and hold you safe.

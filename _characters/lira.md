@@ -58,15 +58,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Steady Guide"
 book6_arc: >
   At fifty-one, Lira develops the foundational psychological protocols for "Resonance Acclimation" and deep-crust isolation. As the adult twins take separate polar paths with Chime and Ripple, Lira works alongside a young Jenni (who is earning her PsyD) to ensure the colony's youth and the families left behind have the mental tools to handle the silence of the long-distance journeys. She becomes the quiet architect of the colony's emotional resilience.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Lira's psychological frameworks become the bedrock for the crew's mental health during long wilderness transits, ensuring they don't suffer from sensory overload or ANI dissociation. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Lira adapts her protocols for the extreme physical and psychological demands of super-Earth gravity preparation, ensuring the miners and their families are psychologically resilient before they ever leave the ground.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Lira's psychological frameworks become the bedrock for the crew's mental health during long wilderness transits, ensuring they don't suffer from sensory overload or ANI dissociation. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Lira adapts her protocols for the extreme physical and psychological demands of super-Earth gravity preparation, ensuring the miners and their families are psychologically resilient before they ever leave the ground.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At sixty-seven, Lira transitions into a full emeritus advisory role. The Oden vessel launches off-page, and she watches her former students (like Jenni) lead the psychological care for both expeditions. She teaches her youngest students that true strength isn't just about holding a stance; it's about knowing how to process the weight of the world without breaking. Her dojo of the mind remains a pillar of the community.
+  At sixty-seven, Lira transitions into a full emeritus advisory role. The Odin vessel launches off-page, and she watches her former students (like Jenni) lead the psychological care for both expeditions. She teaches her youngest students that true strength isn't just about holding a stance; it's about knowing how to process the weight of the world without breaking. Her dojo of the mind remains a pillar of the community.
 book9_title: "Legacy of the Quiet Architect"
 book9_arc: >
-  At seventy-four, Lira is a living legend of New Eden's psychological community. The Wayfarer and Oden journeys are the steady backdrop news of her days. She spends her time mentoring the youngest generation, teaching them that empathy is a rigorous, vital form of strength. Her legacy is secure: she taught a colony born in the stars how to find their emotional footing on a new world, and how to stay grounded when the ground shakes.
+  At seventy-four, Lira is a living legend of New Eden's psychological community. The Wayfarer and Odin journeys are the steady backdrop news of her days. She spends her time mentoring the youngest generation, teaching them that empathy is a rigorous, vital form of strength. Her legacy is secure: she taught a colony born in the stars how to find their emotional footing on a new world, and how to stay grounded when the ground shakes.
 ---
 
 <div class="article-content">

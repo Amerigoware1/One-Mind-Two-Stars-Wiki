@@ -46,15 +46,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Data Anchor"
 book6_arc: >
   As the adult twins take separate polar paths with Chime and Ripple, Logic remains a steady anchor in New Eden. They help calibrate the deep-crust comms relays by providing a pure, unmodulated Galinstanian baseline signal, ensuring the twins' links don't degrade in the harsh magnetic storms. Their precision is the gold standard against which all new human-Galinstanian interface tech is measured.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Logic feels the physical absence of the crew's resonance in the deep crust, a profound silence that echoes through the bismuth network. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Logic analyzes the preliminary environmental data streams from Oden, helping the colony understand the complex data challenges of the super-Earth's gravity and atmosphere before the first miners even land.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Logic feels the physical absence of the crew's resonance in the deep crust, a profound silence that echoes through the bismuth network. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Logic analyzes the preliminary environmental data streams from Odin, helping the colony understand the complex data challenges of the super-Earth's gravity and atmosphere before the first miners even land.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  The Oden vessel launches off-page, but Logic helps the colony process this second major departure. Working closely with Kowan, Logic ensures the deep-crust comms relays transmit stable, high-fidelity data to the Wayfarer crew. They become the undisputed historical anchor of New Eden's cross-species community, a living library of the planet's acoustic memory and the technical history of the Founding Generation.
+  The Odin vessel launches off-page, but Logic helps the colony process this second major departure. Working closely with Kowan, Logic ensures the deep-crust comms relays transmit stable, high-fidelity data to the Wayfarer crew. They become the undisputed historical anchor of New Eden's cross-species community, a living library of the planet's acoustic memory and the technical history of the Founding Generation.
 book9_title: "Legacy of the Data Weaver"
 book9_arc: >
-  Logic has fully adapted to the "long silence" of the Wayfarer and the distant hum of Oden. They weave the history of the human-Galinstanian bond into the collective memory of their cluster, proving that sharp precision and deep warmth can coexist across centuries. Their legacy is one of clarity: the promise that even in the deepest dark, a single, pure note of data can guide the way home.
+  Logic has fully adapted to the "long silence" of the Wayfarer and the distant hum of Odin. They weave the history of the human-Galinstanian bond into the collective memory of their cluster, proving that sharp precision and deep warmth can coexist across centuries. Their legacy is one of clarity: the promise that even in the deepest dark, a single, pure note of data can guide the way home.
 ---
 
 <div class="article-content">

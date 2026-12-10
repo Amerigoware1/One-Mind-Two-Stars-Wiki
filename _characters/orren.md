@@ -49,15 +49,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Deep-Crust Relay"
 book6_arc: >
   As the adult twins take separate polar paths with Chime and Ripple, Orren remains a steady anchor in New Eden. He helps calibrate the deep-crust comms relays by providing a pure, unmodulated Galinstanian baseline signal—the oldest, most stable frequency in the network—ensuring the twins' links don't degrade in the harsh magnetic storms. His patience is the gold standard against which all new human-Galinstanian interface tech is measured.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Orren feels the physical absence of the crew's resonance in the deep crust, a profound silence that echoes through the bismuth network. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Orren reflects on the dual nature of exploration—some go inward to the mind and planet, some go outward to the stars. He begins teaching younger Galinstanians about the "long silence" and how to maintain connection across vast distances.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Orren feels the physical absence of the crew's resonance in the deep crust, a profound silence that echoes through the bismuth network. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Orren reflects on the dual nature of exploration—some go inward to the mind and planet, some go outward to the stars. He begins teaching younger Galinstanians about the "long silence" and how to maintain connection across vast distances.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  The Oden vessel launches off-page, but Orren helps the colony process this second major departure. He works closely with human engineers to ensure the Oden mining tech doesn't accidentally disrupt the deep-planetary resonance networks he has spent millennia memorizing. He becomes the undisputed historical anchor of New Eden's cross-species community, a living library of the planet's acoustic memory.
+  The Odin vessel launches off-page, but Orren helps the colony process this second major departure. He works closely with human engineers to ensure the Odin mining tech doesn't accidentally disrupt the deep-planetary resonance networks he has spent millennia memorizing. He becomes the undisputed historical anchor of New Eden's cross-species community, a living library of the planet's acoustic memory.
 book9_title: "Legacy of the Ancient One"
 book9_arc: >
-  Orren has fully adapted to the "long silence" of the Wayfarer and the distant hum of Oden. He weaves the history of the human-Galinstanian bond into the collective memory of his cluster, proving that deep warmth and ancient wisdom can coexist across centuries. His legacy is one of presence: the promise that even in the deepest dark, the oldest, purest note can guide the way home.
+  Orren has fully adapted to the "long silence" of the Wayfarer and the distant hum of Odin. He weaves the history of the human-Galinstanian bond into the collective memory of his cluster, proving that deep warmth and ancient wisdom can coexist across centuries. His legacy is one of presence: the promise that even in the deepest dark, the oldest, purest note can guide the way home.
 ---
 
 <div class="article-content">

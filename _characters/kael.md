@@ -45,15 +45,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Downbeat"
 book6_arc: >
   At twenty-one, Kael guides Xara through a harmonic anomaly at the Southern Pole via long-range acoustic relay, teaching her to "feel the downbeat" when her data fails. Their profound connection deepens into a life partnership, and they conceive their son, Jasper, organically—a perfect synthesis of Xara's geometry and Kael's rhythm.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Kael's acoustic arrays are critical for mapping the subterranean caverns without drilling. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Kael's subsonic resonance tech is adapted to test the structural integrity of the heavy-duty exo-suits being programmed by Andy Vogel. Through the deep-crust comms relay, the crew receives the first major updates about the Oden project, and Kael reflects on how the colony's outward expansion mirrors their own inward journey into the deep crust.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Kael's acoustic arrays are critical for mapping the subterranean caverns without drilling. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Kael's subsonic resonance tech is adapted to test the structural integrity of the heavy-duty exo-suits being programmed by Andy Vogel. Through the deep-crust comms relay, the crew receives the first major updates about the Odin project, and Kael reflects on how the colony's outward expansion mirrors their own inward journey into the deep crust.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  The Oden vessel launches off-page, but Kael receives the news through the colony's acoustic networks. He uses this milestone to teach his cadets about the dual nature of their era—while the colony reaches outward to the stars, their family is diving inward to map the soul of Ares. He mentors a new wave of acoustic seismologists, teaching them that rhythm isn't just a beat, but a measurable, vital metric in planetary survival.
+  The Odin vessel launches off-page, but Kael receives the news through the colony's acoustic networks. He uses this milestone to teach his cadets about the dual nature of their era—while the colony reaches outward to the stars, their family is diving inward to map the soul of Ares. He mentors a new wave of acoustic seismologists, teaching them that rhythm isn't just a beat, but a measurable, vital metric in planetary survival.
 book9_title: "Legacy of the Drummer"
 book9_arc: >
-  In his early forties, Kael is a revered elder of acoustic seismology on Ares. Jasper (age 14) is a confident young Resonance Composer in his own right. Kael's life's work culminates in a deep, empathic communion with the Galinstanians, establishing the first formalized acoustic care protocols for human-Galinstanian interface. He proves that the "drummer" didn't just keep time—he helped the entire colony find its rhythm. The Oden mission remains the steady background news of his days, a testament to the colony's reach.
+  In his early forties, Kael is a revered elder of acoustic seismology on Ares. Jasper (age 14) is a confident young Resonance Composer in his own right. Kael's life's work culminates in a deep, empathic communion with the Galinstanians, establishing the first formalized acoustic care protocols for human-Galinstanian interface. He proves that the "drummer" didn't just keep time—he helped the entire colony find its rhythm. The Odin mission remains the steady background news of his days, a testament to the colony's reach.
 ---
 
 <div class="article-content">

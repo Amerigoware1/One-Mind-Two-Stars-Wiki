@@ -48,12 +48,12 @@ book5_arc: >
 book6_title: "The Ghost in the Machine"
 book6_arc: >
   As the colony expands, fragments of Kret's old, unauthorized data are occasionally found in the deep archives. They are strictly quarantined and studied only to understand how to prevent similar ethical breaches. His legacy serves as the ultimate negative example: a reminder that scientific progress without consent is not progress at all, but violation.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  As the Wayfarer departs and the Oden super-Earth initiative begins, Kret's name is explicitly invoked in the ethics briefings for the new exo-suit programmers (like Andy Vogel) and deep-crust teams. "We do not repeat the Kret protocols." His ghost becomes the ethical baseline for the colony's expansion, ensuring that the next generation of explorers and engineers never forget the cost of unchecked ambition.
+  As the Wayfarer departs and the Odin super-Earth initiative begins, Kret's name is explicitly invoked in the ethics briefings for the new exo-suit programmers (like Andy Vogel) and deep-crust teams. "We do not repeat the Kret protocols." His ghost becomes the ethical baseline for the colony's expansion, ensuring that the next generation of explorers and engineers never forget the cost of unchecked ambition.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  The Oden vessel launches off-page. The ethical frameworks governing the mission are explicitly written as the antithesis of Kret's methods. His legacy is no longer just a personal tragedy for the Northern Cluster, but the foundational law of New Eden's outward reach.
+  The Odin vessel launches off-page. The ethical frameworks governing the mission are explicitly written as the antithesis of Kret's methods. His legacy is no longer just a personal tragedy for the Northern Cluster, but the foundational law of New Eden's outward reach.
 book9_title: "Legacy of the Warning"
 book9_arc: >
   A century after his birth, Kret is remembered not as a scientist, but as the ultimate warning. His name is synonymous with the violation of consent. His story is taught to every child in New Eden, ensuring that the colony's greatest achievements are always balanced by the memory of its darkest mistake.

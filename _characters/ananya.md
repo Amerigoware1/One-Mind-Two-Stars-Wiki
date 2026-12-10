@@ -64,16 +64,16 @@ book5_arc: >
   As a senior Listener Corps trainer, Ananya advocates for acoustic methods and ethical oversight during the 14-year-old twins' discovery of harmonic fractures. Her steady presence helps the colony navigate the transition from "one bridge" to "many bridges."
 book6_title: "Senior Signal Architect"
 book6_arc: >
-  Ananya takes on a senior role in the Listener Corps, overseeing the integration of new resonance-relay technology for the Oden initiative. She becomes the go-to expert for troubleshooting complex signal interference in the colony's expanding infrastructure.
+  Ananya takes on a senior role in the Listener Corps, overseeing the integration of new resonance-relay technology for the Odin initiative. She becomes the go-to expert for troubleshooting complex signal interference in the colony's expanding infrastructure.
 book7_title: "Director of Xenobiology"
 book7_arc: >
   Ananya is appointed Director of the Xenobiology Department. She formalizes the training curriculum for the 3rd generation, ensuring the next wave of scientists are as grounded and empathetic as the founders.
-book8_title: "The Oden Initiative & Elder Stateswoman"
+book8_title: "The Odin Initiative & Elder Stateswoman"
 book8_arc: >
-  As the Oden mining initiative expands, Ananya's research on extreme-environment biology proves crucial for the miners' exo-suits. She is a respected elder, focusing on long-term ecological preservation.
+  As the Odin mining initiative expands, Ananya's research on extreme-environment biology proves crucial for the miners' exo-suits. She is a respected elder, focusing on long-term ecological preservation.
 book9_title: "Legacy of the Listener"
 book9_arc: >
-  Ananya transitions into an emeritus advisory role. She dedicates her time to writing the definitive texts on human-Galinstanian integration and Oden's biosphere, surrounded by her family and a new generation of grandchildren.
+  Ananya transitions into an emeritus advisory role. She dedicates her time to writing the definitive texts on human-Galinstanian integration and Odin's biosphere, surrounded by her family and a new generation of grandchildren.
 ---
 
 <div class="article-content">
@@ -129,7 +129,7 @@ Her weaknesses include:
 <div class="card-bg" markdown="1">
 
 ## Story Overview (non-spoiler)
-Ananya's arc is about turning friendship into function—using her scientific training and emotional intelligence to help build systems that outlast any one person. She never seeks the spotlight, but her steady presence, sharp mind, and willingness to show up (often with snacks) make her indispensable to Celectra, the Listener Corps, and the broader project of human–Galinstanian integration. Her later arc includes marriage to Chen Wei, raising their three children, and shaping New Eden's scientific approach to the Oden expansion.
+Ananya's arc is about turning friendship into function—using her scientific training and emotional intelligence to help build systems that outlast any one person. She never seeks the spotlight, but her steady presence, sharp mind, and willingness to show up (often with snacks) make her indispensable to Celectra, the Listener Corps, and the broader project of human–Galinstanian integration. Her later arc includes marriage to Chen Wei, raising their three children, and shaping New Eden's scientific approach to the Odin expansion.
 </div>
 
 <div class="card-bg" markdown="1">

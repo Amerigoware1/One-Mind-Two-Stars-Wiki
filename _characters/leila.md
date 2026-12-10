@@ -48,15 +48,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Physical Foundation"
 book6_arc: >
   At forty-four, Leila's "resonance-safe falling" protocols become critical as the adult twins take separate polar paths with Chime and Ripple. She designs the extreme-environment physical conditioning and break-fall routines required for the polar expeditions, ensuring the teams can withstand the harshest magnetic storms and physical tolls. At home, she balances her clinic responsibilities with her polyamorous marriage, relying on her structured routines to keep her household grounded.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Leila feels the emotional shift in the colony, but channels her energy into preparing the crew's physical resilience for the wilderness transits. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Leila's "resonance-safe falling" curriculum is adapted for the heavy-duty exo-suits being programmed by Andy Vogel. She receives the first major updates about the Oden project, fascinated by the challenge of keeping human muscles and joints healthy under super-Earth gravity.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Leila feels the emotional shift in the colony, but channels her energy into preparing the crew's physical resilience for the wilderness transits. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Leila's "resonance-safe falling" curriculum is adapted for the heavy-duty exo-suits being programmed by Andy Vogel. She receives the first major updates about the Odin project, fascinated by the challenge of keeping human muscles and joints healthy under super-Earth gravity.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At fifty-nine, Leila navigates an era of double absence: the Wayfarer deep in the crust and the Oden vessel now en route to the super-Earth. The Oden launch remains the news the Wayfarer crew most eagerly receives, and Leila helps shape the physical rehabilitation dispatches that reach them. She continues to refine the colony's sports medicine protocols, ensuring that the reliability of the human body remains a cornerstone of New Eden's culture, while mentoring a new generation of physical therapists.
+  At fifty-nine, Leila navigates an era of double absence: the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth. The Odin launch remains the news the Wayfarer crew most eagerly receives, and Leila helps shape the physical rehabilitation dispatches that reach them. She continues to refine the colony's sports medicine protocols, ensuring that the reliability of the human body remains a cornerstone of New Eden's culture, while mentoring a new generation of physical therapists.
 book9_title: "Elder of Colony Health"
 book9_arc: >
-  At sixty-six, Leila is a revered elder of New Eden's medical and physical community. The Wayfarer and Oden journeys are the steady backdrop news of her days. She devotes herself to preserving the physical history of the Founding and the two expeditions, watching her students carry on the family's legacy of healing. She finds deep satisfaction in a world where the spaces between species—and between stars—have been made physically safe and sustainable.
+  At sixty-six, Leila is a revered elder of New Eden's medical and physical community. The Wayfarer and Odin journeys are the steady backdrop news of her days. She devotes herself to preserving the physical history of the Founding and the two expeditions, watching her students carry on the family's legacy of healing. She finds deep satisfaction in a world where the spaces between species—and between stars—have been made physically safe and sustainable.
 ---
 
 <div class="article-content">

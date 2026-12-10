@@ -62,7 +62,7 @@ book8_arc: >
   Isabella Santos passes away peacefully on February 12, 2284, just months before the start of Book 8. Her death marks the end of the Founding Generation's political era. In the wake of her passing, Celectra is unanimously elected as the new Council Administrator, fulfilling Santos's vision of a colony led by someone who bridges both worlds. Santos's final journal entry—"Every decision we make plants seeds for forests we may never sit under"—is read at her memorial, cementing her legacy as the architect of New Eden's political soul.
 book9_title: "The Forest She Planted"
 book9_arc: >
-  Santos's legacy is the stable, ethical, and inclusive governance structure that allows Celectra to lead effectively during the Wayfarer and Oden eras. She is remembered not just as an administrator, but as the matriarch who taught a fledgling colony how to govern itself with compassion. Her procedural frameworks continue to guide the colony, proving that true leadership is measured by the strength of the institutions you leave behind.
+  Santos's legacy is the stable, ethical, and inclusive governance structure that allows Celectra to lead effectively during the Wayfarer and Odin eras. She is remembered not just as an administrator, but as the matriarch who taught a fledgling colony how to govern itself with compassion. Her procedural frameworks continue to guide the colony, proving that true leadership is measured by the strength of the institutions you leave behind.
 ---
 
 <div class="article-content">

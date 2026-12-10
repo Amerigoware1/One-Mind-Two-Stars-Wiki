@@ -51,15 +51,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Steady Hand"
 book6_arc: >
   At seventy-eight, Okafor's dojo and youth programs become a sanctuary for the colony's children as the adult twins take separate polar paths with Chime and Ripple. He develops specialized physical conditioning routines to help the next generation cope with the anxiety of the deep-crust and polar expeditions. His "stillness protocol" evolves into a colony-wide mindfulness practice, ensuring that the children left behind have the physical and mental tools to handle the silence of the long-distance journeys.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Okafor's physical education frameworks become the bedrock for the crew's mental and physical resilience. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Okafor incorporates the extreme-environment physical conditioning protocols—needed for Andy Vogel's heavy-duty exo-suits—into his advanced classes. He receives the first major updates about the Oden project, ensuring the next generation of miners and explorers are physically and mentally prepared for the rigors of super-Earth gravity.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Okafor's physical education frameworks become the bedrock for the crew's mental and physical resilience. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Okafor incorporates the extreme-environment physical conditioning protocols—needed for Andy Vogel's heavy-duty exo-suits—into his advanced classes. He receives the first major updates about the Odin project, ensuring the next generation of miners and explorers are physically and mentally prepared for the rigors of super-Earth gravity.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At ninety-four, Okafor transitions fully to an advisory role. The Oden vessel launches off-page, and he watches his former students (like Kai and Aulii) lead the physical training for the Oden and Wayfarer crews. He teaches his youngest students that true strength isn't just about holding a stance; it's about knowing when to let go and trust the foundations you've built. His dojo remains a pillar of the community, a place where the colony's physical history is preserved through movement.
+  At ninety-four, Okafor transitions fully to an advisory role. The Odin vessel launches off-page, and he watches his former students (like Kai and Aulii) lead the physical training for the Odin and Wayfarer crews. He teaches his youngest students that true strength isn't just about holding a stance; it's about knowing when to let go and trust the foundations you've built. His dojo remains a pillar of the community, a place where the colony's physical history is preserved through movement.
 book9_title: "Legacy of Fairness"
 book9_arc: >
-  At over a hundred and one, Okafor is a living legend of New Eden. The Wayfarer and Oden journeys are the steady backdrop news of his days. He spends his time mentoring the youngest generation, teaching them that discipline isn't about restriction, but about finding the freedom to move safely in any world. His legacy is secure: he taught a colony born in the stars how to find its footing on a new world, and how to stand firm when the ground shakes.
+  At over a hundred and one, Okafor is a living legend of New Eden. The Wayfarer and Odin journeys are the steady backdrop news of his days. He spends his time mentoring the youngest generation, teaching them that discipline isn't about restriction, but about finding the freedom to move safely in any world. His legacy is secure: he taught a colony born in the stars how to find its footing on a new world, and how to stand firm when the ground shakes.
 ---
 
 <div class="article-content">

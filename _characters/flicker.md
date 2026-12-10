@@ -46,12 +46,12 @@ book5_arc: >
 book6_title: "Polar Opposites & The Deep-Crust Relay"
 book6_arc: >
   As the adult twins take separate polar paths with Chime and Ripple, Flicker remains in New Eden, bonded to Emma and Ethan as they engineer the ultra-low-latency comms gear for the extreme polar environments. Flicker becomes the ultimate stress-tester for the new hardware, zipping through the physical connections faster than any machine could, ensuring the relays are robust enough to handle the harshest magnetic storms.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Flicker feels the emotional shift in Emma and Ethan, offering bright, comforting pulses to keep their spirits up as they work. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Flicker becomes Emma and Ethan's constant companion in the lab, helping with rapid prototyping for the heavy-duty exo-suit interfaces. They are the fastest being in the colony, finally able to outrun the memory of hiding.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Flicker feels the emotional shift in Emma and Ethan, offering bright, comforting pulses to keep their spirits up as they work. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Flicker becomes Emma and Ethan's constant companion in the lab, helping with rapid prototyping for the heavy-duty exo-suit interfaces. They are the fastest being in the colony, finally able to outrun the memory of hiding.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  The Oden vessel launches off-page, but Flicker receives the news through Emma and Ethan's excitement. They help test the final Oden interface hardware, moving at blinding speeds to stress-test the physical connections under simulated super-Earth gravity loads. Flicker's bond with the twins has matured into a deep, unspoken rhythm—they are the speed to Emma's momentum and the bright spark to Ethan's steady foundations.
+  The Odin vessel launches off-page, but Flicker receives the news through Emma and Ethan's excitement. They help test the final Odin interface hardware, moving at blinding speeds to stress-test the physical connections under simulated super-Earth gravity loads. Flicker's bond with the twins has matured into a deep, unspoken rhythm—they are the speed to Emma's momentum and the bright spark to Ethan's steady foundations.
 book9_title: "Legacy of the Messenger"
 book9_arc: >
   An elder of the Northern Territory cluster, Flicker remains as quick and bright as ever. They spend their time mentoring younger Galinstanians in speed and agility, and watching the next generation of humans and Galinstanians interact. A living legend of the colony's integration, Flicker's legacy is one of movement as survival, and light that refuses to hide.

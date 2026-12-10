@@ -53,7 +53,7 @@ book7_arc: >
   Celectra faces the profound silence left by the Wayfarer's departure. She throws herself into her work and establishes a strict routine of holochat visits, holding onto the hope that the crew will return by October 11 to celebrate her birthday and First Contact Day together.
 book8_title: "Council Administrator"
 book8_arc: >
-  Celectra replaces Santos as the Council Administrator, cementing her status as the political and scientific leader of New Eden. She guides the colony through the early phases of the Oden expansion, applying the same ethical, coexistence-driven principles she learned as a child.
+  Celectra replaces Santos as the Council Administrator, cementing her status as the political and scientific leader of New Eden. She guides the colony through the early phases of the Odin expansion, applying the same ethical, coexistence-driven principles she learned as a child.
 book9_title: "The Matriarch of New Eden"
 book9_arc: >
   Celectra is the undisputed heart of the colony. She continues her daily communion with the planet, maintains her holochat connection with the Wayfarer crew, and looks forward to the day her grandchildren return. Her legacy is secure: she taught humanity how to listen to a new world.

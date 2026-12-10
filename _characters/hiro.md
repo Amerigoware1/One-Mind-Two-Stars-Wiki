@@ -47,15 +47,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Deep-Crust Relay"
 book6_arc: >
   At thirty-five, Hiro and Guardian provide physical security and training for the extreme polar environments as the adult twins take separate polar paths with Chime and Ripple. He helps engineer the physical conditioning protocols required for the expedition, ensuring the twins can maintain their resonance links even in the harshest magnetic storms. At home, he balances his dojo responsibilities with his polyamorous marriage to Kowan and Sofia.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Hiro feels the emotional shift in the colony, offering a steady, protective presence to those left behind. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Hiro's physical training protocols are adapted for the heavy-duty exo-suits being programmed by Andy Vogel. He receives the first major updates about the Oden project, fascinated by the challenge of keeping human-machine interfaces physically stable under super-Earth gravity.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Hiro feels the emotional shift in the colony, offering a steady, protective presence to those left behind. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Hiro's physical training protocols are adapted for the heavy-duty exo-suits being programmed by Andy Vogel. He receives the first major updates about the Odin project, fascinated by the challenge of keeping human-machine interfaces physically stable under super-Earth gravity.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At fifty, Hiro navigates an era of double absence: the Wayfarer deep in the crust and the Oden vessel now en route to the super-Earth. The Oden launch remains the news the Wayfarer crew most eagerly receives, and Hiro helps shape the physical training dispatches that reach them. He continues to refine the physical conditioning protocols for the colony, ensuring that the reliability of the body remains a cornerstone of New Eden's culture, while mentoring a new generation of martial artists and security specialists.
+  At fifty, Hiro navigates an era of double absence: the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth. The Odin launch remains the news the Wayfarer crew most eagerly receives, and Hiro helps shape the physical training dispatches that reach them. He continues to refine the physical conditioning protocols for the colony, ensuring that the reliability of the body remains a cornerstone of New Eden's culture, while mentoring a new generation of martial artists and security specialists.
 book9_title: "Elder of the Dojo"
 book9_arc: >
-  At fifty-seven, Hiro is a revered elder of New Eden's physical and security community. The Wayfarer and Oden journeys are the steady backdrop news of his days. He devotes himself to preserving the physical history of the Founding and the two expeditions, watching his students carry on the family's legacy of protection. He finds deep satisfaction in a world where the spaces between species—and between stars—have been made to feel secure and lasting.
+  At fifty-seven, Hiro is a revered elder of New Eden's physical and security community. The Wayfarer and Odin journeys are the steady backdrop news of his days. He devotes himself to preserving the physical history of the Founding and the two expeditions, watching his students carry on the family's legacy of protection. He finds deep satisfaction in a world where the spaces between species—and between stars—have been made to feel secure and lasting.
 ---
 
 <div class="article-content">

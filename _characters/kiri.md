@@ -51,15 +51,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Deep-Crust Relay (~165)"
 book6_arc: >
   As the adult twins take separate polar paths with Chime and Ripple, Kiri remains a steady anchor in New Eden. She helps calibrate the deep-crust comms relays by providing a pure, unmodulated Galinstanian baseline signal, ensuring the twins' links don't degrade in the harsh magnetic storms. Her precision is the gold standard against which all new human-Galinstanian interface tech is measured.
-book7_title: "The Wayfarer's Wake & The Oden Horizon (~172)"
+book7_title: "The Wayfarer's Wake & The Odin Horizon (~172)"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Kiri feels the physical absence of the crew's resonance in the deep crust, a profound silence that echoes through the bismuth network. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Kiri reflects on the dual nature of exploration—some go inward to the mind and planet, some go outward to the stars. She begins teaching younger Galinstanians about the "long silence" and how to maintain connection across vast distances.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Kiri feels the physical absence of the crew's resonance in the deep crust, a profound silence that echoes through the bismuth network. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Kiri reflects on the dual nature of exploration—some go inward to the mind and planet, some go outward to the stars. She begins teaching younger Galinstanians about the "long silence" and how to maintain connection across vast distances.
 book8_title: "Two Ships, One Home (~179)"
 book8_arc: >
-  The Oden vessel launches off-page, but Kiri helps the colony process this second major departure. She works closely with human engineers to ensure the Oden mining tech doesn't accidentally disrupt the deep-planetary resonance networks she has spent centuries memorizing. She becomes the undisputed historical anchor of New Eden's cross-species community, a living library of the planet's acoustic memory.
+  The Odin vessel launches off-page, but Kiri helps the colony process this second major departure. She works closely with human engineers to ensure the Odin mining tech doesn't accidentally disrupt the deep-planetary resonance networks she has spent centuries memorizing. She becomes the undisputed historical anchor of New Eden's cross-species community, a living library of the planet's acoustic memory.
 book9_title: "Legacy of the Crystal (~186)"
 book9_arc: >
-  At ~186, Kiri is a revered elder of the Northern Cluster. She has fully adapted to the "long silence" of the Wayfarer and the distant hum of Oden. She weaves the history of the human-Galinstanian bond into the collective memory of her cluster, proving that sharp precision and deep warmth can coexist across centuries. Her legacy is one of clarity: the promise that even in the deepest dark, a single, pure note can guide the way home.
+  At ~186, Kiri is a revered elder of the Northern Cluster. She has fully adapted to the "long silence" of the Wayfarer and the distant hum of Odin. She weaves the history of the human-Galinstanian bond into the collective memory of her cluster, proving that sharp precision and deep warmth can coexist across centuries. Her legacy is one of clarity: the promise that even in the deepest dark, a single, pure note can guide the way home.
 ---
 
 <div class="article-content">

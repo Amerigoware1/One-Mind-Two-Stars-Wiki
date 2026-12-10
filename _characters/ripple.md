@@ -33,12 +33,12 @@ book5_arc: >
 book6_title: "Polar Opposites & The First Song"
 book6_arc: >
   Ripple matures into an adult Galinstanian. As the twins take separate polar paths, Ripple's bond with them stretches across the planet, a testament to the strength of their connection. In the quiet moments between expeditions, Ripple begins to develop their personal "First Song"—a unique harmonic composition that travels the restored bismuth network, lighting up distant anchors in shimmering resonance.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  Ripple accompanies the twins aboard The Wayfarer into the deep-crust Memory Veins. The transition from the surface network to the deep crust is profound, a shift from the bright, chaotic song of the surface to the slow, ancient hum of the deep rock. Through the deep-crust comms relay, Ripple feels the distant, rhythmic pulse of the Oden super-Earth prep—a new, complex layer of the planetary song that speaks of humanity's outward reach.
+  Ripple accompanies the twins aboard The Wayfarer into the deep-crust Memory Veins. The transition from the surface network to the deep crust is profound, a shift from the bright, chaotic song of the surface to the slow, ancient hum of the deep rock. Through the deep-crust comms relay, Ripple feels the distant, rhythmic pulse of the Odin super-Earth prep—a new, complex layer of the planetary song that speaks of humanity's outward reach.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  Deep in the crust, Ripple's "First Song" becomes a vital tool for the crew, calming the chaotic EM fields of the Memory Veins and providing a harmonic anchor for the expedition. When the Oden vessel launches, Ripple's song harmonizes with the telemetry, acting as a living bridge between the inward journey of The Wayfarer and the outward reach of the Oden mission. Ripple's final pulse, "For friends," becomes a signature waveform recognized across the crew.
+  Deep in the crust, Ripple's "First Song" becomes a vital tool for the crew, calming the chaotic EM fields of the Memory Veins and providing a harmonic anchor for the expedition. When the Odin vessel launches, Ripple's song harmonizes with the telemetry, acting as a living bridge between the inward journey of The Wayfarer and the outward reach of the Odin mission. Ripple's final pulse, "For friends," becomes a signature waveform recognized across the crew.
 book9_title: "Legacy of the Song"
 book9_arc: >
   Ripple is an elder of the transient cluster and a foundational member of The Wayfarer crew. Their "First Song" is now a part of the colony's acoustic history, preserved in Nia's Resonance Logs. Ripple proves that a Galinstanian's voice can hold the memory of both the deep crust and the stars, a living testament to the harmony that binds the colony together.

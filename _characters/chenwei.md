@@ -53,7 +53,7 @@ book7_arc: >
   The departure of the Wayfarer creates a "phantom limb" sensation in Chime's nervous system. They struggle with the separation but learn to maintain a faint, long-range quantum resonance link via holochat.
 book8_title: "Guardian of the Deep Network"
 book8_arc: >
-  As the Oden mining initiative expands, Chime's deep understanding of resonance makes them a vital consultant for the exo-suit teams, ensuring heavy mining tech doesn't disrupt deep-planetary resonance networks.
+  As the Odin mining initiative expands, Chime's deep understanding of resonance makes them a vital consultant for the exo-suit teams, ensuring heavy mining tech doesn't disrupt deep-planetary resonance networks.
 book9_title: "The Echo Across the Stars"
 book9_arc: >
   Chime has fully adapted to the "long silence" of the Wayfarer. They spend their time weaving the history of the Northern Territory and the human-Galinstanian bond into the collective memory of their cluster.

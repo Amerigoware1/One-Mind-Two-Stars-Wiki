@@ -42,15 +42,15 @@ book6_arc: >
 book7_title: "The Resonance Psychologist"
 book7_arc: >
   Jenni officially earns her PsyD, following directly in the footsteps of her grandmother, Dr. Zoë Carisco. As the Global Planetary Survey Team travels the Ares wilderness aboard The Wayfarer, Jenni's role becomes critical. She studies the psychological toll of living in wildly different harmonic biomes, developing protocols for "Resonance Acclimation" to ensure colonists don't suffer from sensory overload or ANI dissociation. She learns to establish strict emotional boundaries, ensuring she no longer absorbs the ambient stress of the colony at the expense of her own mental health, while raising toddler Jasmine with Elara.
-  Through the deep-crust comms relay, the crew receives the first major updates from the surface: the Oden super-Earth initiative is in full prep, with Andy Vogel's exo-suit kinematics dominating the headlines. Jenni reflects on how the colony's outward expansion mirrors their own inward journey into the deep crust.
+  Through the deep-crust comms relay, the crew receives the first major updates from the surface: the Odin super-Earth initiative is in full prep, with Andy Vogel's exo-suit kinematics dominating the headlines. Jenni reflects on how the colony's outward expansion mirrors their own inward journey into the deep crust.
 book8_title: "The Empathic Architect"
 book8_arc: >
   Jenni and Elara co-author a new framework for empathic stewardship, officially integrating emotional intelligence and psychological resilience into the colony's hard science protocols. Jasmine (age 7) begins showing advanced harmonic anchoring traits. Jenni transitions from a field psychologist to a senior mentor, teaching Stewardship cadets that empathy is not just a feeling, but a rigorous, measurable metric in planetary survival and diplomatic integration.
-  The off-page launch of the Oden vessel brings a new wave of data to the rover. Jenni uses this milestone to teach her cadets about the dual nature of their era—while the colony reaches outward to the stars, their family is diving inward to map the soul of Ares.
+  The off-page launch of the Odin vessel brings a new wave of data to the rover. Jenni uses this milestone to teach her cadets about the dual nature of their era—while the colony reaches outward to the stars, their family is diving inward to map the soul of Ares.
 book9_title: "Legacy of the Heart"
 book9_arc: >
   In her early forties, Jenni is a revered elder of emotional resonance and psychology on Ares. Jasmine (age 14) is a confident young steward in her own right. Jenni's life's work culminates in a deep, empathic communion with the Galinstanians, establishing the first formalized psychological care protocols for human-Galinstanian interface trauma. She proves that the "heart" of the colony is just as vital, and just as scientifically rigorous, as its "mind."
-  The Oden mission remains the steady background news of her days, a testament to the colony's reach. Jenni's legacy is secure: she taught humanity how to feel the song of a new world without losing themselves in the music.
+  The Odin mission remains the steady background news of her days, a testament to the colony's reach. Jenni's legacy is secure: she taught humanity how to feel the song of a new world without losing themselves in the music.
 ---
 
 <div class="article-content">

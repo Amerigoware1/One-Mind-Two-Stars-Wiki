@@ -55,7 +55,7 @@ book8_arc: >
   This moment establishes Nia's unique role in the team. She is not an anchor, not a
   weaver, not a scout. She is a mirror—a living record of the emotional song of the
   world.
-  As the deep-crust comms relay crackles with the off-page news of the Oden vessel's
+  As the deep-crust comms relay crackles with the off-page news of the Odin vessel's
   launch, Nia and Jasper's duet becomes a celebration of the colony's dual expansion.
   She begins keeping a private archive of every resonance field she has mirrored,
   storing them as emotional audio-logs that capture not just the data, but the feeling

@@ -49,15 +49,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Deep-Crust Relay"
 book6_arc: >
   At 82.9, Lian transitions to an emeritus advisory role. As the adult twins take separate polar paths with Chime and Ripple, she helps design the closed-loop water recycling and geothermal power systems required for the extreme polar environments. She ensures the deep-crust comms relays have stable, sustainable power sources, proving that her life's work in water security extends to keeping the colony's most distant outposts alive.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Lian feels the profound silence of the departure, but channels her energy into ensuring the colony's surface infrastructure remains robust. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Lian consults on the theoretical hydrological models for the mining initiative. She is fascinated by the challenge of water management and closed-ecosystem agriculture in a super-Earth's higher gravity, ensuring the next generation of engineers is prepared for the leap.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Lian feels the profound silence of the departure, but channels her energy into ensuring the colony's surface infrastructure remains robust. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Lian consults on the theoretical hydrological models for the mining initiative. She is fascinated by the challenge of water management and closed-ecosystem agriculture in a super-Earth's higher gravity, ensuring the next generation of engineers is prepared for the leap.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At 98.5, the Oden vessel launches off-page. Lian's early aquifer proposals are now foundational law, and the "Chen Collective" legacy thrives. She watches the colony's outward expansion with quiet pride, knowing the water systems she built decades ago are still keeping New Eden alive. She spends her days mentoring the next generation of hydrological engineers, teaching them that survival and ethics are not mutually exclusive, and that engineering must always listen to the planet it inhabits.
+  At 98.5, the Odin vessel launches off-page. Lian's early aquifer proposals are now foundational law, and the "Chen Collective" legacy thrives. She watches the colony's outward expansion with quiet pride, knowing the water systems she built decades ago are still keeping New Eden alive. She spends her days mentoring the next generation of hydrological engineers, teaching them that survival and ethics are not mutually exclusive, and that engineering must always listen to the planet it inhabits.
 book9_title: "Legacy of Water"
 book9_arc: >
-  At 105.5, Lian is the oldest active emeritus engineer on the colony. The Wayfarer and Oden journeys are the steady backdrop news of her days. She reflects on a century of keeping New Eden alive, proving that engineering can listen, adapt, and coexist. Her legacy is not just in the water systems that keep the colony alive, but in the precedent she set: that human survival doesn't have to come at the expense of the planet's indigenous life.
+  At 105.5, Lian is the oldest active emeritus engineer on the colony. The Wayfarer and Odin journeys are the steady backdrop news of her days. She reflects on a century of keeping New Eden alive, proving that engineering can listen, adapt, and coexist. Her legacy is not just in the water systems that keep the colony alive, but in the precedent she set: that human survival doesn't have to come at the expense of the planet's indigenous life.
 ---
 
 <div class="article-content">

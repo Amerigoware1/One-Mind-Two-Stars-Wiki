@@ -53,15 +53,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Physical Foundation"
 book6_arc: >
   At seventy-two, Sensei Kisa's dojo becomes a sanctuary for the colony's youth as the adult twins take separate polar paths with Chime and Ripple. She develops specialized physical conditioning routines to help the next generation cope with the anxiety of the deep-crust and polar expeditions. Her "stillness protocol" evolves into a colony-wide mindfulness practice, ensuring that the children left behind have the physical and mental tools to handle the silence of the long-distance journeys.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Sensei Kisa's dojo becomes a vital emotional anchor for those dealing with the profound silence of the departure. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Kisa incorporates the extreme-environment physical conditioning protocols—needed for Andy Vogel's heavy-duty exo-suits—into her advanced classes. She ensures the next generation of miners and explorers are physically and mentally prepared for the rigors of super-Earth gravity.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Sensei Kisa's dojo becomes a vital emotional anchor for those dealing with the profound silence of the departure. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Kisa incorporates the extreme-environment physical conditioning protocols—needed for Andy Vogel's heavy-duty exo-suits—into her advanced classes. She ensures the next generation of miners and explorers are physically and mentally prepared for the rigors of super-Earth gravity.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At eighty-seven, Sensei Kisa transitions fully to an advisory role. The Oden vessel launches off-page, and she watches her former students (like Kai and Aulii) lead the physical training for the Oden and Wayfarer crews. She teaches her youngest students that true strength isn't just about holding a stance; it's about knowing when to let go and trust the foundations you've built. Her dojo remains a pillar of the community, a place where the colony's physical history is preserved through movement.
+  At eighty-seven, Sensei Kisa transitions fully to an advisory role. The Odin vessel launches off-page, and she watches her former students (like Kai and Aulii) lead the physical training for the Odin and Wayfarer crews. She teaches her youngest students that true strength isn't just about holding a stance; it's about knowing when to let go and trust the foundations you've built. Her dojo remains a pillar of the community, a place where the colony's physical history is preserved through movement.
 book9_title: "Legacy of the Stillness"
 book9_arc: >
-  At nearly ninety-five, Sensei Kisa is a living legend of New Eden. The Wayfarer and Oden journeys are the steady backdrop news of her days. She spends her time mentoring the youngest generation, teaching them that discipline isn't about restriction, but about finding the freedom to move safely in any world. Her legacy is secure: she taught a colony born in the stars how to find its footing on a new world, and how to stand firm when the ground shakes.
+  At nearly ninety-five, Sensei Kisa is a living legend of New Eden. The Wayfarer and Odin journeys are the steady backdrop news of her days. She spends her time mentoring the youngest generation, teaching them that discipline isn't about restriction, but about finding the freedom to move safely in any world. Her legacy is secure: she taught a colony born in the stars how to find its footing on a new world, and how to stand firm when the ground shakes.
 ---
 
 <div class="article-content">

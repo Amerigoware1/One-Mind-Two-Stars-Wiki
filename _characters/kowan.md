@@ -45,15 +45,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Data Anchor"
 book6_arc: >
   At thirty-five, Kowan manages the massive influx of polar resonance data as the adult twins take separate polar paths with Chime and Ripple. He and Logic develop the filtering algorithms that allow the colony to track the twins' links through the extreme magnetic storms. At home, he and his spouses, Hiro and Sofia, navigate the anxiety of the deep-crust and polar departures, relying on their polyamorous bond to keep their household grounded and emotionally supported.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Kowan's data analysis skills are critical in maintaining the deep-crust comms relay integrity, ensuring the telemetry remains stable. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Kowan analyzes the preliminary environmental data streams from Oden, helping the colony understand the complex data challenges of the super-Earth's gravity and atmosphere before the first miners even land.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Kowan's data analysis skills are critical in maintaining the deep-crust comms relay integrity, ensuring the telemetry remains stable. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Kowan analyzes the preliminary environmental data streams from Odin, helping the colony understand the complex data challenges of the super-Earth's gravity and atmosphere before the first miners even land.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At fifty-one, Kowan navigates an era of double absence: the Wayfarer deep in the crust and the Oden vessel now en route to the super-Earth. The Oden launch remains the news the Wayfarer crew most eagerly receives, and Kowan helps shape the technical data dispatches that reach them. He continues to refine the colony's data protocols, ensuring that the reliability of information remains a cornerstone of New Eden's culture, while mentoring a new generation of data specialists on the importance of evidence-based advocacy.
+  At fifty-one, Kowan navigates an era of double absence: the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth. The Odin launch remains the news the Wayfarer crew most eagerly receives, and Kowan helps shape the technical data dispatches that reach them. He continues to refine the colony's data protocols, ensuring that the reliability of information remains a cornerstone of New Eden's culture, while mentoring a new generation of data specialists on the importance of evidence-based advocacy.
 book9_title: "Elder of the Archive"
 book9_arc: >
-  At fifty-eight, Kowan is a revered elder of New Eden's data and research community. The Wayfarer and Oden journeys are the steady backdrop news of his days. He oversees the colony's historical data archives, ensuring the legacy of the Founding and the two expeditions is perfectly preserved for future generations. He watches his students carry on the family's legacy of truth and evidence, finding deep satisfaction in a world where the spaces between species—and between stars—have been mapped, understood, and connected.
+  At fifty-eight, Kowan is a revered elder of New Eden's data and research community. The Wayfarer and Odin journeys are the steady backdrop news of his days. He oversees the colony's historical data archives, ensuring the legacy of the Founding and the two expeditions is perfectly preserved for future generations. He watches his students carry on the family's legacy of truth and evidence, finding deep satisfaction in a world where the spaces between species—and between stars—have been mapped, understood, and connected.
 ---
 
 <div class="article-content">

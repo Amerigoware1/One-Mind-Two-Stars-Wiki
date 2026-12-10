@@ -51,7 +51,7 @@ book7_arc: >
   The Wayfarer departs into Ares's deep-crust Memory Veins. Harbor feels the profound silence of the departure acutely. They step into a crucial emotional role, anchoring the younger Galinstanians and human children who are struggling with the absence of the crew. Harbor teaches the next generation that protection and love extend across any distance, even into the deep crust.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  The Oden vessel launches off-page, but Harbor helps the colony process this second major departure. Working closely with Sofia, Harbor ensures the deep-crust comms relays transmit comforting, protective resonance frequencies to the children at night. They become the undisputed emotional harbor of New Eden's youth, a living shield against the anxieties of the expansion era.
+  The Odin vessel launches off-page, but Harbor helps the colony process this second major departure. Working closely with Sofia, Harbor ensures the deep-crust comms relays transmit comforting, protective resonance frequencies to the children at night. They become the undisputed emotional harbor of New Eden's youth, a living shield against the anxieties of the expansion era.
 book9_title: "Legacy of the Harbor"
 book9_arc: >
   An elder of the Northern Territory cluster, Harbor has fully embraced their role as the guardian of the colony's collective memory and emotional safety. They watch the next generation thrive, knowing their fierce patience helped build a world where no one has to weather the storm alone. Their legacy is one of presence: the promise that when the waves crash, there will always be a safe place to land.

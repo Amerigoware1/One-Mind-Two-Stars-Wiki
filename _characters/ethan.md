@@ -45,15 +45,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Deep-Crust Relay"
 book6_arc: >
   At thirty-five, Ethan's interface tech becomes critical as the adult twins take separate polar paths with Chime and Ripple. He engineers the ultra-reliable structural foundations for the deep-crust comms gear required for the extreme polar environments, ensuring the twins can maintain their resonance links even in the harshest magnetic storms. At home, he and Nyanhial are raising their son, Aiden, instilling in him the same quiet, methodical patience he's known for since childhood.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Ethan is instrumental in building the deep-crust comms relays that will keep the crew connected to the surface, ensuring the latency protocols are robust enough to handle the extreme depth. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Ethan's interface tech is adapted for the heavy-duty exo-suits being programmed by Andy Vogel. He receives the first major updates about the Oden project, fascinated by the challenge of making human-machine interfaces remain stable under super-Earth gravity.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Ethan is instrumental in building the deep-crust comms relays that will keep the crew connected to the surface, ensuring the latency protocols are robust enough to handle the extreme depth. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Ethan's interface tech is adapted for the heavy-duty exo-suits being programmed by Andy Vogel. He receives the first major updates about the Odin project, fascinated by the challenge of making human-machine interfaces remain stable under super-Earth gravity.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At fifty, Ethan navigates an era of double absence: the Wayfarer deep in the crust and the Oden vessel now en route to the super-Earth. The Oden launch remains the news the Wayfarer crew most eagerly receives, and Ethan helps shape the technical dispatches that reach them. He continues to refine the ANI interfaces for the colony, ensuring that the reliability of connection remains a cornerstone of New Eden's culture, while mentoring a new generation of interface engineers on building foundations that last.
+  At fifty, Ethan navigates an era of double absence: the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth. The Odin launch remains the news the Wayfarer crew most eagerly receives, and Ethan helps shape the technical dispatches that reach them. He continues to refine the ANI interfaces for the colony, ensuring that the reliability of connection remains a cornerstone of New Eden's culture, while mentoring a new generation of interface engineers on building foundations that last.
 book9_title: "Elder of the Interface"
 book9_arc: >
-  At fifty-seven, Ethan is a revered elder of New Eden's tech community. The Wayfarer and Oden journeys are the steady backdrop news of his days. He devotes himself to preserving the technical history of the Founding and the two expeditions, watching his son Aiden carry on the family's legacy of connection. He finds deep satisfaction in a world where the spaces between species—and between stars—have been made to feel secure and lasting.
+  At fifty-seven, Ethan is a revered elder of New Eden's tech community. The Wayfarer and Odin journeys are the steady backdrop news of his days. He devotes himself to preserving the technical history of the Founding and the two expeditions, watching his son Aiden carry on the family's legacy of connection. He finds deep satisfaction in a world where the spaces between species—and between stars—have been made to feel secure and lasting.
 ---
 
 <div class="article-content">

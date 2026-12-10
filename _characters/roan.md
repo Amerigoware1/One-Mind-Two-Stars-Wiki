@@ -57,15 +57,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Security Perimeter"
 book6_arc: >
   At seventy-four, Roan's security protocols are adapted for the extreme environments as the adult twins take separate polar paths with Chime and Ripple. She ensures the surface-side logistics and family support networks remain stable while the deep-crust and polar expeditions launch. Her calm, methodical presence becomes a vital anchor for the colony's anxiety, proving that true security is about holding the space for others to explore safely.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Roan helps establish the surface-side security and support protocols for the families left behind, ensuring no one has to face the silence alone. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, she consults on the physical security and emergency response frameworks for the heavy-duty exo-suit testing and mining crew deployments, ensuring the next generation is protected before they even leave the ground.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Roan helps establish the surface-side security and support protocols for the families left behind, ensuring no one has to face the silence alone. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, she consults on the physical security and emergency response frameworks for the heavy-duty exo-suit testing and mining crew deployments, ensuring the next generation is protected before they even leave the ground.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At ninety, Roan is a living legend of New Eden Security. The Oden vessel launches off-page, and she watches her former students lead the physical security for both expeditions. She transitions into a full emeritus advisory role, teaching the next generation of security personnel that true safety isn't about control, but about creating a community resilient enough to weather any storm—whether it's a cave-in or a super-Earth launch. Her dojo of the shield remains a pillar of the community.
+  At ninety, Roan is a living legend of New Eden Security. The Odin vessel launches off-page, and she watches her former students lead the physical security for both expeditions. She transitions into a full emeritus advisory role, teaching the next generation of security personnel that true safety isn't about control, but about creating a community resilient enough to weather any storm—whether it's a cave-in or a super-Earth launch. Her dojo of the shield remains a pillar of the community.
 book9_title: "Legacy of the Shield"
 book9_arc: >
-  At nearly a century old, Roan reflects on her journey from a skeptical security chief to the architect of New Eden's cross-species safety. The Wayfarer and Oden missions are the steady backdrop of her days. She spends her time mentoring the youngest generation, teaching them that discipline isn't just about restriction, but about finding the freedom to live safely in any world. Her legacy is secure: she taught a colony born in the stars how to protect itself without losing its soul.
+  At nearly a century old, Roan reflects on her journey from a skeptical security chief to the architect of New Eden's cross-species safety. The Wayfarer and Odin missions are the steady backdrop of her days. She spends her time mentoring the youngest generation, teaching them that discipline isn't just about restriction, but about finding the freedom to live safely in any world. Her legacy is secure: she taught a colony born in the stars how to protect itself without losing its soul.
 ---
 
 <div class="article-content">

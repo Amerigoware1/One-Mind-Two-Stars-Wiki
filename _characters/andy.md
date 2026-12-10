@@ -29,10 +29,10 @@ book7_arc: >
   Identified as female at birth but raised without gender labels or expectations, Andy plans a spectacular, acrobatics-filled gender reveal party at age 12 to let the world know that he is a boy.
 book8_title: "Kinematics & Choreography"
 book8_arc: >
-  Athletically, Andy transitions from pure acrobatics to acro dance. Academically, he dives into biomechanical engineering and holographic programming, realizing his physical talents can be translated into code for the Oden exo-suit project.
-book9_title: "The Oden Exo-Suit Project"
+  Athletically, Andy transitions from pure acrobatics to acro dance. Academically, he dives into biomechanical engineering and holographic programming, realizing his physical talents can be translated into code for the Odin exo-suit project.
+book9_title: "The Odin Exo-Suit Project"
 book9_arc: >
-  Now working as a lead programmer for the Oden Exo-Suit project, Andy spends his days mapping human movement into heavy machinery. Alongside his demanding career, he continues to choreograph acro dances and performs occasionally with or without a troupe, keeping his artistic passion alive.
+  Now working as a lead programmer for the Odin Exo-Suit project, Andy spends his days mapping human movement into heavy machinery. Alongside his demanding career, he continues to choreograph acro dances and performs occasionally with or without a troupe, keeping his artistic passion alive.
 ---
 
 <div class="article-content">
@@ -40,7 +40,7 @@ book9_arc: >
 <div class="card-bg" markdown="1">
 
 ## Overview
-Andy Vogel (born Andrina Lubna Vogel) is a third-generation New Eden colonist and the only child of Shandiin "Shandi" Yazzie and Sebastian Vogel. Assigned female at birth but raised in a gender-neutral environment, Andy confidently identified as a boy at age twelve. Shedding his birth name and middle name entirely to simply become "Andy," he is now a vital contributor to the colony's expansion. Working as an Exo-Suit Kinematics Programmer and Biomechanical Simulation Engineer, he blends his lifelong passion for acro-dance with advanced holographic coding to program the movement physics for the heavy-duty exosuits needed for the Oden super-Earth mining initiative.
+Andy Vogel (born Andrina Lubna Vogel) is a third-generation New Eden colonist and the only child of Shandiin "Shandi" Yazzie and Sebastian Vogel. Assigned female at birth but raised in a gender-neutral environment, Andy confidently identified as a boy at age twelve. Shedding his birth name and middle name entirely to simply become "Andy," he is now a vital contributor to the colony's expansion. Working as an Exo-Suit Kinematics Programmer and Biomechanical Simulation Engineer, he blends his lifelong passion for acro-dance with advanced holographic coding to program the movement physics for the heavy-duty exosuits needed for the Odin super-Earth mining initiative.
 </div>
 
 <div class="card-bg" markdown="1">
@@ -80,7 +80,7 @@ His weaknesses include:
 <div class="card-bg" markdown="1">
 
 ## Story Overview (non-spoiler)
-Andy’s journey is one of physical and digital evolution. Raised without gender labels by his vibrant mother and grounding father, he confidently stepped into his identity as a boy during a spectacular, acrobatics-filled gender reveal at age twelve, shedding his birth name and middle name to fully embrace who he is. As he grew, his innate understanding of human movement transitioned from the gym mats to the colony's holographic labs. Today, Andy bridges the gap between art and engineering, teaching massive mining exosuits how to "dance" so that the next generation of colonists can safely explore the harsh terrain of Oden.
+Andy’s journey is one of physical and digital evolution. Raised without gender labels by his vibrant mother and grounding father, he confidently stepped into his identity as a boy during a spectacular, acrobatics-filled gender reveal at age twelve, shedding his birth name and middle name to fully embrace who he is. As he grew, his innate understanding of human movement transitioned from the gym mats to the colony's holographic labs. Today, Andy bridges the gap between art and engineering, teaching massive mining exosuits how to "dance" so that the next generation of colonists can safely explore the harsh terrain of Odin.
 </div>
 
 <div class="card-bg" markdown="1">

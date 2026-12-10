@@ -43,15 +43,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Deep-Crust Relay"
 book6_arc: >
   At thirty-five, Emma's interface tech becomes critical as the adult twins take separate polar paths with Chime and Ripple. She engineers the ultra-low-latency comms gear required for the extreme polar environments, ensuring the twins can maintain their resonance links even in the harshest magnetic storms. At home, she and Zuri are raising their children, Lumi and Sol, instilling in them the same fearless curiosity she's known for since childhood.
-book7_title: "The Wayfarer's Wake & The Oden Horizon"
+book7_title: "The Wayfarer's Wake & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Emma is instrumental in building the deep-crust comms relays that will keep the crew connected to the surface. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Emma's interface tech is adapted for the heavy-duty exo-suits being programmed by Andy Vogel. She receives the first major updates about the Oden project, fascinated by the challenge of making human-machine interfaces feel instantaneous under super-Earth gravity.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Emma is instrumental in building the deep-crust comms relays that will keep the crew connected to the surface. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Emma's interface tech is adapted for the heavy-duty exo-suits being programmed by Andy Vogel. She receives the first major updates about the Odin project, fascinated by the challenge of making human-machine interfaces feel instantaneous under super-Earth gravity.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At fifty, Emma navigates an era of double absence: the Wayfarer deep in the crust and the Oden vessel now en route to the super-Earth. The Oden launch remains the news the Wayfarer crew most eagerly receives, and Emma helps shape the technical dispatches that reach them. She continues to refine the ANI interfaces for the colony, ensuring that the speed of connection remains a cornerstone of New Eden's culture, while mentoring a new generation of interface engineers.
+  At fifty, Emma navigates an era of double absence: the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth. The Odin launch remains the news the Wayfarer crew most eagerly receives, and Emma helps shape the technical dispatches that reach them. She continues to refine the ANI interfaces for the colony, ensuring that the speed of connection remains a cornerstone of New Eden's culture, while mentoring a new generation of interface engineers.
 book9_title: "Elder of the Interface"
 book9_arc: >
-  At fifty-seven, Emma is a revered elder of New Eden's tech community. The Wayfarer and Oden journeys are the steady backdrop news of her days. She devotes herself to preserving the technical history of the Founding and the two expeditions, watching her children Lumi and Sol carry on the family's legacy of connection. She finds deep satisfaction in a world where the spaces between species—and between stars—have been made to feel instantaneous.
+  At fifty-seven, Emma is a revered elder of New Eden's tech community. The Wayfarer and Odin journeys are the steady backdrop news of her days. She devotes herself to preserving the technical history of the Founding and the two expeditions, watching her children Lumi and Sol carry on the family's legacy of connection. She finds deep satisfaction in a world where the spaces between species—and between stars—have been made to feel instantaneous.
 ---
 
 <div class="article-content">
@@ -105,7 +105,7 @@ Her weaknesses include:
 <div class="card-bg" markdown="1">
 
 ## Story Overview (non-spoiler)
-Emma’s arc is about the value of speed—not just technical speed, but the speed of connection itself. She named Flicker as a child because the Galinstanian moved like light; as an adult, she builds interfaces that move fast enough to feel like thought. In the later books, her expertise in rapid response helps the colony maintain its vital links during the Wayfarer and Oden expeditions. She represents the generation that learned that waiting too long can be a form of silence, and that sometimes speed is the most compassionate thing you can offer.
+Emma’s arc is about the value of speed—not just technical speed, but the speed of connection itself. She named Flicker as a child because the Galinstanian moved like light; as an adult, she builds interfaces that move fast enough to feel like thought. In the later books, her expertise in rapid response helps the colony maintain its vital links during the Wayfarer and Odin expeditions. She represents the generation that learned that waiting too long can be a form of silence, and that sometimes speed is the most compassionate thing you can offer.
 </div>
 
 <div class="card-bg" markdown="1">

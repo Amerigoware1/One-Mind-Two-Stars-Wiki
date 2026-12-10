@@ -47,7 +47,7 @@ book7_arc: >
   walks over, sits beside him, and simply stays. The field settles. So does he. He
   learns the first lesson of his life: he does not have to hold the whole song alone.
   Aboard The Wayfarer, the crew receives the first big surface news through the
-  deep-crust comms relay: the Oden super-Earth initiative is in full prep, and Andy
+  deep-crust comms relay: the Odin super-Earth initiative is in full prep, and Andy
   Vogel's exo-suit kinematics dominate the headlines. To young Jasper it is just
   another bright, fast part of the song—a rhythm from far above that he hums along to
   without yet understanding its weight.
@@ -67,7 +67,7 @@ book8_arc: >
   full of something nobody has seen before: a composite notation. A score that can be
   read as geometry and played as rhythm. His mother's map and his father's tempo,
   written on the same page.
-  When the Oden vessel's launch is confirmed and the news reaches the rover, Jasper
+  When the Odin vessel's launch is confirmed and the news reaches the rover, Jasper
   sees what his notation was always reaching for: a single score that can hold the
   outward song of a ship leaving for another world and the inward song of a crew
   mapping the deep crust. His composite notation becomes, in part, a way of writing
@@ -81,7 +81,7 @@ book9_arc: >
   compositional framework between human and Galinstanian perception: not a translation
   layer, but a genuine common language. Humans contribute rhythm and intention; the
   Galinstanians contribute structure and flow. Neither has to become the other.
-  The Oden mission remains the steady background news of the era—the outward half of a
+  The Odin mission remains the steady background news of the era—the outward half of a
   song the colony is learning to sing in two directions at once. Jasper's premiere in
   the same gallery courtyard where, as a seven-year-old, Kael once drummed unknowingly
   toward a sealed wall, is the inward half of that same idea made audible. This time,

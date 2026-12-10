@@ -49,15 +49,15 @@ book5_arc: >
 book6_title: "Polar Opposites & Physical Conditioning"
 book6_arc: >
   At forty-four, Kai's sports medicine expertise becomes critical as the adult twins take separate polar paths with Chime and Ripple. He designs the extreme-environment physical conditioning and rehabilitation protocols required for the polar expeditions, ensuring the teams can withstand the harshest magnetic storms and physical tolls. At home, he balances his clinic responsibilities with his polyamorous marriage to Kowan and Sofia.
-book7_title: "The Wayfarer's Medic & The Oden Horizon"
+book7_title: "The Wayfarer's Medic & The Odin Horizon"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Kai feels the emotional shift in the colony, but channels his energy into preparing the crew's physical health for the wilderness transits. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Kai's physical therapy protocols are adapted for the heavy-duty exo-suits being programmed by Andy Vogel. He receives the first major updates about the Oden project, fascinated by the challenge of keeping human muscles and joints healthy under super-Earth gravity.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Kai feels the emotional shift in the colony, but channels his energy into preparing the crew's physical health for the wilderness transits. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Kai's physical therapy protocols are adapted for the heavy-duty exo-suits being programmed by Andy Vogel. He receives the first major updates about the Odin project, fascinated by the challenge of keeping human muscles and joints healthy under super-Earth gravity.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  At sixty, Kai navigates an era of double absence: the Wayfarer deep in the crust and the Oden vessel now en route to the super-Earth. The Oden launch remains the news the Wayfarer crew most eagerly receives, and Kai helps shape the physical rehabilitation dispatches that reach them. He continues to refine the colony's sports medicine protocols, ensuring that the reliability of the human body remains a cornerstone of New Eden's culture, while mentoring a new generation of physical therapists.
+  At sixty, Kai navigates an era of double absence: the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth. The Odin launch remains the news the Wayfarer crew most eagerly receives, and Kai helps shape the physical rehabilitation dispatches that reach them. He continues to refine the colony's sports medicine protocols, ensuring that the reliability of the human body remains a cornerstone of New Eden's culture, while mentoring a new generation of physical therapists.
 book9_title: "Elder of Colony Health"
 book9_arc: >
-  At sixty-seven, Kai is a revered elder of New Eden's medical and physical community. The Wayfarer and Oden journeys are the steady backdrop news of his days. He devotes himself to preserving the physical history of the Founding and the two expeditions, watching his students carry on the family's legacy of healing. He finds deep satisfaction in a world where the spaces between species—and between stars—have been made physically safe and sustainable.
+  At sixty-seven, Kai is a revered elder of New Eden's medical and physical community. The Wayfarer and Odin journeys are the steady backdrop news of his days. He devotes himself to preserving the physical history of the Founding and the two expeditions, watching his students carry on the family's legacy of healing. He finds deep satisfaction in a world where the spaces between species—and between stars—have been made physically safe and sustainable.
 ---
 
 <div class="article-content">
