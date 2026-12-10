@@ -7,7 +7,7 @@ portrait-book7: "/assets/images/jasper-book7.webp"
 portrait-book8: "/assets/images/jasper-book8.webp"
 portrait-book9: "/assets/images/jasper-book9.webp"
 affiliation: Carisco-Bowers Extended Family; Global Planetary Survey Team (Junior Resonance Composer)
-birthday: February 14, 2270
+birthday: December 22, 2269
 birthplace: New Eden, Ares
 book6_age: "Unborn"
 book7_age: "7.6"
@@ -46,6 +46,11 @@ book7_arc: >
   tries to correct the field with both channels and overloads. His cousin Jasmine
   walks over, sits beside him, and simply stays. The field settles. So does he. He
   learns the first lesson of his life: he does not have to hold the whole song alone.
+  Aboard The Wayfarer, the crew receives the first big surface news through the
+  deep-crust comms relay: the Oden super-Earth initiative is in full prep, and Andy
+  Vogel's exo-suit kinematics dominate the headlines. To young Jasper it is just
+  another bright, fast part of the song—a rhythm from far above that he hums along to
+  without yet understanding its weight.
 book8_title: "The Right to Be Off-Key (age-14.6)"
 book8_arc: >
   Thirteen, and suddenly the gift is a label. Prodigy. Asset. Next Generation. Jasper
@@ -62,55 +67,68 @@ book8_arc: >
   full of something nobody has seen before: a composite notation. A score that can be
   read as geometry and played as rhythm. His mother's map and his father's tempo,
   written on the same page.
+  When the Oden vessel's launch is confirmed and the news reaches the rover, Jasper
+  sees what his notation was always reaching for: a single score that can hold the
+  outward song of a ship leaving for another world and the inward song of a crew
+  mapping the deep crust. His composite notation becomes, in part, a way of writing
+  both directions of travel on one page.
 book9_title: "The Weaver of Song (age-21.6)"
 book9_arc: >
-  At twenty, Jasper is no longer a prodigy to be managed. He is a Resonance
-  Composer—a new discipline that did not exist when he was born—working alongside his
-  cousin Jasmine, whose anchoring presence makes his weaves possible.
+  At twenty, Jasper is no longer a prodigy to be managed. He is a Resonance Composer—a
+  new discipline that did not exist when he was born—working alongside his cousin
+  Jasmine, whose anchoring presence makes his weaves possible.
   Together with the Listener Corps and Resonant Echo, he develops the first shared
   compositional framework between human and Galinstanian perception: not a translation
   layer, but a genuine common language. Humans contribute rhythm and intention; the
   Galinstanians contribute structure and flow. Neither has to become the other.
-  The book culminates in a premiere in the same gallery courtyard where, as a
-  seven-year-old, Kael once drummed unknowingly toward a sealed wall. This time, the
-  collective answers in harmony. The Drummer of Hope's son closes the circle his
+  The Oden mission remains the steady background news of the era—the outward half of a
+  song the colony is learning to sing in two directions at once. Jasper's premiere in
+  the same gallery courtyard where, as a seven-year-old, Kael once drummed unknowingly
+  toward a sealed wall, is the inward half of that same idea made audible. This time,
+  the collective answers in harmony. The Drummer of Hope's son closes the circle his
   father accidentally opened.
 ---
 
 <div class="article-content">
+
 <div class="card-bg" markdown="1">
 
 ## Overview
 Jasper Aoki-Carisco is the son of Xara Zo Carisco and Kael Aoki, conceived in the aftermath of the Polar Opposites crisis. He is the first documented child with genuine dual-channel resonance perception: he hears structure and sees rhythm as a single, unified sensation. Where Xara maps the song and Kael keeps its tempo, Jasper weaves the two together. His arc is not a traditional prodigy story; it is a story about a child learning that he is allowed to be unfinished, and a family learning that love is not the same thing as optimization.
-* career_title: "Resonance Composer (founding discipline)"
-* education:
-  Self-paced education under Utara's satellite curriculum. Focus areas:
-  - Acoustic engineering and harmonic rhythm (under Kael's mentorship)
-  - Harmonic geometry and pattern mapping (under Xara's mentorship)
-  - Galinstanian flow-pattern translation
-  - Composite notation development (original discipline, no prior curriculum)
-  By Book 9, Jasper has established Resonance Composition as a formal Stewardship
-  discipline—the first new field created entirely by the second generation.
+
+* **Career:** Resonance Composer (founding discipline)
+* **Education:** Self-paced education under Utara's satellite curriculum. Focus areas:
+  * Acoustic engineering and harmonic rhythm (under Kael's mentorship)
+  * Harmonic geometry and pattern mapping (under Xara's mentorship)
+  * Galinstanian flow-pattern translation
+  * Composite notation development (original discipline, no prior curriculum)
+
+By Book 9, Jasper has established Resonance Composition as a formal Stewardship discipline—the first new field created entirely by the second generation.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Physical Description
 Jasper is a living midpoint between his parents. He has medium-tan skin (5) with a warm undertone, sitting naturally between Kael's light olive and Xara's medium brown. His hair is very dark brown (8), medium-thick, and falls in soft, defined curls—looser than Xara's ringlets, tighter than Kael's waves. His eyes are dark brown and almond-shaped, with the subtle epicanthic fold he inherits from Kael, carrying Xara's intense, evaluating stillness but moving to a beat she would never admit to hearing. He is almost always barefoot, reading floor vibration through his feet just like his father, and by age nine, his fingertips develop the same heavy callouses as Kael's.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Personality & Skills
-Jasper is defined by his **dual perception, quiet wit, and hard-won permission to be imperfect**. Unlike his cousin Jasmine, who naturally anchors chaotic fields, Jasper actively weaves them, requiring intense mental and physical coordination.
+Jasper is defined by his dual perception, quiet wit, and hard-won permission to be imperfect. Unlike his cousin Jasmine, who naturally anchors chaotic fields, Jasper actively weaves them, requiring intense mental and physical coordination.
+
 His strengths include:
 * **Dual-Channel Perception:** Experiences acoustic rhythm and geometric structure as one sensation; can detect a harmonic fault before either instrument registers it.
 * **Improvisational Bridging:** Translates a Galinstanian flow pattern into a rhythm a human ensemble can actually play, without flattening its meaning.
 * **Composite Notation:** Develops a written language that is simultaneously a map and a score—his parents' two ways of knowing, finally sharing a page.
 * **Dry, Deflecting Humor:** A Carisco defense mechanism, softened by an Aoki warmth. He makes people laugh before they can make him a specimen.
+
 His weaknesses include:
 * **Channel Conflict:** When what he hears and what he sees disagree, he freezes rather than choosing a channel. Incomplete information is his hardest enemy.
 * **Self-Diagnosis:** Tends to describe his own emotions as "out of tune" instead of naming them.
-* **Inherited Perfectionism:** Xara's need for structural certainty, expressed through music. He can sabotage a good performance because it wasn't the *right* one.
+* **Inherited Perfectionism:** Xara's need for structural certainty, expressed through music. He can sabotage a good performance because it wasn't the right one.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Relationships
@@ -122,12 +140,13 @@ His weaknesses include:
 * **Sora & Nia** — fellow rover-born children; Sora is his closest wilderness cohort, sharing a boisterous, physical pairing that balances Jasper's more internalized sensory processing.
 * **Resonant Echo / Ripple** — the collective that knew his father before he existed. Ripple refers to Xara and Kael's courtship as "the first duet" and to Jasper as its answer.
 </div>
-<div class="article-content">
+
 <div class="card-bg" markdown="1">
 
 ## Story Overview (non-spoiler)
 Jasper grows up inside a legend he did not write. His father is the Drummer of Hope; his mother is the Pattern Weaver; his aunt and her partner saved a colony by trusting each other's opposites. Everyone expects him to be the next step in human-Galinstanian integration. What nobody expects is that he might simply want to make music. His journey is the movement from being used as a bridge to choosing to build one, and from believing that his gift is an obligation to discovering that it is a language, and languages belong to the people who speak them.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Key Moments
@@ -137,15 +156,17 @@ Jasper grows up inside a legend he did not write. His father is the Drummer of H
 * **The Composite Score (Book 8):** He returns to a crisis on his own terms, carrying a notation that can be read and played. Xara and Kael look at the same page and finally see the same thing.
 * **The Answering (Book 9):** His premiere in the gallery courtyard. Resonant Echo answers. The wall that once swallowed a boy's drumming now sings back.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Jasper's Observations
-> "It's not two songs. It's one song with two eyes." — Jasper, age 6, explaining his perception to a confused instructor (Book 7)
-> "Auntie Jenni says I don't have to be right. I keep thinking she means I don't have to try." — Jasper, age 6 (Book 7)
-> "I don't want to fix the field. I want to write something in it." — Jasper, age 13, to Kael (Book 8)
-> "You taught me to keep time, Baba. Nobody taught me I was allowed to stop." — Jasper, age 13 (Book 8)
-> "Mama builds the map. Papa sets the tempo. I'm learning to write the part where they meet." — Jasper, age 20, program note for the premiere (Book 9)
+* "It's not two songs. It's one song with two eyes." — Jasper, age 6, explaining his perception to a confused instructor (Book 7)
+* "Auntie Jenni says I don't have to be right. I keep thinking she means I don't have to try." — Jasper, age 6 (Book 7)
+* "I don't want to fix the field. I want to write something in it." — Jasper, age 13, to Kael (Book 8)
+* "You taught me to keep time, Baba. Nobody taught me I was allowed to stop." — Jasper, age 13 (Book 8)
+* "Mama builds the map. Papa sets the tempo. I'm learning to write the part where they meet." — Jasper, age 20, program note for the premiere (Book 9)
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Themes
@@ -154,6 +175,7 @@ Jasper grows up inside a legend he did not write. His father is the Drummer of H
 * **Inheritance vs. Authorship:** Becoming the child of legends without becoming their sequel.
 * **The Circle Closed:** The accidental hope-beacon of Book 5 becomes, two generations later, a deliberate and shared song.
 </div>
+
 <div class="card-bg" markdown="1">
 
 ## Trivia
@@ -162,11 +184,13 @@ Jasper grows up inside a legend he did not write. His father is the Drummer of H
 * Xara wove him a bismuth-thread wristband when he was four. He still wears it, stretched and frayed, in Book 9.
 * He hums in perfect pitch while drawing, and draws perfect fractals while humming. Elara has forty pages of observations on this and has never once shown them to him.
 * His rivalry with Jasmine is legendary: he claims rhythm can fix anything; she claims presence can. They have been settling it with demonstrations since they were six.
-* He keeps a private notebook titled *Bad Music*. It contains deliberately imperfect pieces. It is the healthiest thing about him.
+* He keeps a private notebook titled Bad Music. It contains deliberately imperfect pieces. It is the healthiest thing about him.
 * Kael's calloused hands are mirrored in Jasper's fingertips by age nine. Xara notices first, says nothing, and is secretly delighted.
 </div>
+
 <div class="card-bg" markdown="1">
 
 {% include story-arcs.html %}
 </div>
+
 </div>
