@@ -46,15 +46,15 @@ book5_arc: >
 book6_title: "Polar Opposites & The Medical Anchor (age-34.5)"
 book6_arc: >
   At thirty-four, Sofia's medical expertise becomes critical as the adult twins take separate polar paths with Chime and Ripple. She monitors the health and psychological resilience of the polar expedition teams, ensuring they can withstand the harshest magnetic storms. At home, she and her spouses, Hiro and Kowan, navigate the anxiety of the deep-crust and polar departures, relying on their polyamorous bond to keep their household grounded and emotionally supported.
-book7_title: "The Wayfarer's Wake & The Oden Horizon (age-43.1)"
+book7_title: "The Wayfarer's Wake & The Odin Horizon (age-43.1)"
 book7_arc: >
-  The Wayfarer departs into Ares's deep-crust Memory Veins. Sofia manages the medical and psychological prep for the families left behind, ensuring no one has to face the silence alone. As the home front buzzes with the off-page prep for the Oden super-Earth initiative, Sofia conducts the rigorous physical and resonance-safety screenings for the heavy-duty exo-suit testers and miners. She receives the first major updates about the Oden project, ensuring the next generation of explorers is physically and mentally resilient for the rigors of super-Earth gravity.
+  The Wayfarer departs into Ares's deep-crust Memory Veins. Sofia manages the medical and psychological prep for the families left behind, ensuring no one has to face the silence alone. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Sofia conducts the rigorous physical and resonance-safety screenings for the heavy-duty exo-suit testers and miners. She receives the first major updates about the Odin project, ensuring the next generation of explorers is physically and mentally resilient for the rigors of super-Earth gravity.
 book8_title: "Two Ships, One Home (age-50.1)"
 book8_arc: >
-  At fifty, Sofia navigates an era of double absence: the Wayfarer deep in the crust and the Oden vessel now en route to the super-Earth. The Oden launch remains the news the Wayfarer crew most eagerly receives, and Sofia helps shape the medical dispatches that reach them. She continues to refine the colony's medical protocols, ensuring that the reliability of human health remains a cornerstone of New Eden's culture, while mentoring a new generation of medical support specialists.
+  At fifty, Sofia navigates an era of double absence: the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth. The Odin launch remains the news the Wayfarer crew most eagerly receives, and Sofia helps shape the medical dispatches that reach them. She continues to refine the colony's medical protocols, ensuring that the reliability of human health remains a cornerstone of New Eden's culture, while mentoring a new generation of medical support specialists.
 book9_title: "Elder of Colony Health (age-57.1)"
 book9_arc: >
-  At fifty-seven, Sofia is a revered elder of New Eden's medical community. The Wayfarer and Oden journeys are the steady backdrop news of her days. She devotes herself to preserving the medical history of the Founding and the two expeditions, watching her students carry on the family's legacy of healing. She finds deep satisfaction in a world where the spaces between species—and between stars—have been made physically safe and sustainable.
+  At fifty-seven, Sofia is a revered elder of New Eden's medical community. The Wayfarer and Odin journeys are the steady backdrop news of her days. She devotes herself to preserving the medical history of the Founding and the two expeditions, watching her students carry on the family's legacy of healing. She finds deep satisfaction in a world where the spaces between species—and between stars—have been made physically safe and sustainable.
 ---
 
 <div class="article-content">
