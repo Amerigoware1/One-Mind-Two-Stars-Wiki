@@ -1007,6 +1007,30 @@ title: Glossary
       <p>A person whose gender identity differs from the sex they were assigned at birth. Often shortened to "trans."</p>
     </div>
 
+    <div class="card-bg glossary-item" data-name="Androromantic" data-category="relationships" data-search="romantic men masculinity attraction">
+      <h2>Androromantic</h2>
+      <p><strong>Pronunciation:</strong> /ˌændroʊroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>Romantic attraction to men or masculinity, regardless of the attractor's own gender identity.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Gyneromantic" data-category="relationships" data-search="romantic women femininity attraction">
+      <h2>Gyneromantic</h2>
+      <p><strong>Pronunciation:</strong> /ˌdʒaɪnoʊroʊˈmæntɪk/<button class="speak-button">🔊</button></p>
+      <p>Romantic attraction to women or femininity, regardless of the attractor's own gender identity.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="AFAB" data-category="relationships" data-search="assigned female at birth sex modality">
+      <h2>AFAB (Assigned Female at Birth)</h2>
+      <p><strong>Pronunciation:</strong> /ˈeɪ fæb/ or /eɪ ɛf eɪ biː/<button class="speak-button">🔊</button></p>
+      <p>Indicates that an individual was designated female at birth based on anatomical and biological markers; distinct from current gender identity.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="AMAB" data-category="relationships" data-search="assigned male at birth sex modality">
+      <h2>AMAB (Assigned Male at Birth)</h2>
+      <p><strong>Pronunciation:</strong> /ˈeɪ mæb/ or /eɪ ɛm eɪ biː/<button class="speak-button">🔊</button></p>
+      <p>Indicates that an individual was designated male at birth based on anatomical and biological markers; distinct from current gender identity.</p>
+    </div>
+    
     <h3>Sexual Orientations</h3>
 
     <div class="card-bg glossary-item" data-name="Asexual" data-category="relationships" data-search="orientation no sexual attraction ace">
@@ -1081,6 +1105,47 @@ title: Glossary
       <p>A person exploring or unsure of their sexual orientation, romantic orientation, or gender identity.</p>
     </div>
 
+    <div class="card-bg glossary-item" data-name="Androsexual" data-category="relationships" data-search="orientation men masculinity androphilic attraction">
+      <h2>Androsexual / Androphilic</h2>
+      <p><strong>Pronunciation:</strong> /ˌændroʊˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>Sexual attraction to men, boys, or masculinity, regardless of the attractor's own gender identity.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Ceterosexual" data-category="relationships" data-search="orientation non-binary enby genderqueer attraction">
+      <h2>Ceterosexual</h2>
+      <p><strong>Pronunciation:</strong> /ˌsɛtəroʊˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>Sexual attraction specifically toward non-binary, genderqueer, or otherwise non-binary-identified people.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Diamoric" data-category="relationships" data-search="orientation non-binary attraction umbrella">
+      <h2>Diamoric</h2>
+      <p><strong>Pronunciation:</strong> /ˌdaɪəˈmɔːrɪk/<button class="speak-button">🔊</button></p>
+      <p>An umbrella term for attraction experienced by non-binary individuals that exists outside of monosexual or binary-anchored framing.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Enbian" data-category="relationships" data-search="orientation non-binary attracted to non-binary enby">
+      <h2>Enbian</h2>
+      <p><strong>Pronunciation:</strong> /ˈɛnbiən/<button class="speak-button">🔊</button></p>
+      <p>A non-binary person who experiences attraction to other non-binary people (derived from "enby").</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Gynesexual" data-category="relationships" data-search="orientation women femininity gynephilic attraction">
+      <h2>Gynesexual / Gynephilic</h2>
+      <p><strong>Pronunciation:</strong> /ˌdʒaɪnoʊˈsɛkʃuəl/<button class="speak-button">🔊</button></p>
+      <p>Sexual attraction to women, girls, or femininity, regardless of the attractor's own gender identity.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Toric" data-category="relationships" data-search="orientation non-binary attracted to men">
+      <h2>Toric</h2>
+      <p><strong>Pronunciation:</strong> /ˈtɔːrɪk/<button class="speak-button">🔊</button></p>
+      <p>A non-binary or agender person who is exclusively or primarily attracted to men.</p>
+    </div>
+
+    <div class="card-bg glossary-item" data-name="Trixic" data-category="relationships" data-search="orientation non-binary attracted to women">
+      <h2>Trixic</h2>
+      <p><strong>Pronunciation:</strong> /ˈtrɪksɪk/<button class="speak-button">🔊</button></p>
+      <p>A non-binary or agender person who is exclusively or primarily attracted to women.</p>
+    </div>
     <h3>Romantic Orientations</h3>
 
     <div class="card-bg glossary-item" data-name="Aromantic" data-category="relationships" data-search="romantic no attraction aro">
