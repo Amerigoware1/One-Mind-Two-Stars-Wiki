@@ -7,10 +7,10 @@ portrait-book2: "/assets/images/troy-book2.webp"
 portrait-book3: "/assets/images/troy-book3.webp"
 portrait-book4: "/assets/images/troy-book4.webp"
 portrait-book5: "/assets/images/troy-book4.webp"
-portrait-book6: "/assets/images/troy-book6.webp"
-portrait-book7: "/assets/images/troy-book7.webp"
-portrait-book8: "/assets/images/troy-book8.webp"
-portrait-book9: "/assets/images/troy-book9.webp"
+portrait-book6: "/assets/images/troy-book4.webp"
+portrait-book7: "/assets/images/troy-book4.webp"
+portrait-book8: "/assets/images/troy-book4.webp"
+portrait-book9: "/assets/images/troy-book4.webp"
 affiliation: New Eden Colony Science Division; Chief Scientist (retired); Senior Council Member
 birthday: November 8, 2099
 birthplace: Cambridge, Massachusetts, Earth

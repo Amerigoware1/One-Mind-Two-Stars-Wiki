@@ -7,10 +7,10 @@ portrait-book2: "/assets/images/kret-book2.webp"
 portrait-book3: "/assets/images/kret-book5.webp"
 portrait-book4: "/assets/images/kret-book5.webp"
 portrait-book5: "/assets/images/kret-book5.webp"
-portrait-book6: "/assets/images/kret-book6.webp"
-portrait-book7: "/assets/images/kret-book7.webp"
-portrait-book8: "/assets/images/kret-book8.webp"
-portrait-book9: "/assets/images/kret-book9.webp"
+portrait-book6: "/assets/images/kret-book5.webp"
+portrait-book7: "/assets/images/kret-book5.webp"
+portrait-book8: "/assets/images/kret-book5.webp"
+portrait-book9: "/assets/images/kret-book5.webp"
 affiliation: Formerly New Eden Medical Corps; Formerly New Eden Council
 birthday: January 15, 2084
 birthplace: Earth (pre-Ares migration)
