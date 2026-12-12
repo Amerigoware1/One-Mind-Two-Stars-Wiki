@@ -33,15 +33,15 @@ book3_title: "Communion Interface Testing"
 book3_arc: >
   By 2246, Utara assists with the Communion Interface project, providing baseline data on Galinstanian signal patterns. She works alongside Chen Wei and Ananya Patel to calibrate equipment, distinguishing between human neural noise and genuine Galinstanian signals. Her ability to process vast amounts of data in real-time makes her invaluable for testing synthetic EM field generation.
   During Celectra's pregnancy monitoring, Utara tracks both maternal and fetal health, alerting Dr. Yuki Chen to any anomalies. Her presence is a constant reassurance: even when humans sleep, Utara watches. She also begins archiving historical records of human–Galinstanian interaction, creating a living database for future generations.
-book4_title: "Four Rivers Resonance"
+book4_title: "Resonant Echo & Legacy"
 book4_arc: >
-  At the time of the Four Rivers investigation (2256), Utara coordinates communications between surface and orbital assets. She monitors resonance anchor stability and alerts the team to dangerous fluctuations in the bismuth network. When the Great Resonance occurs, Utara implements emergency protocols across the colony, ensuring that critical systems remain operational.
-  She also assists with the Samaya Gallery's acoustic design, providing data on optimal frequency ranges for human–Galinstanian communication. Her collaboration with Sam Calder helps create the standardized frequency libraries that make synthetic communion more intuitive. By the Book 4 Epilogue, Utara's role has expanded from infrastructure manager to cultural archivist.
-book5_title: "Resonant Echo & Legacy"
-book5_arc: >
-  In 2262, Utara plays a pivotal role in the Resonant Echo rescue. When the twins (Jenni and Xara) discover the trapped Galinstanian cluster, Utara's historical records help them understand the acoustic signatures they're detecting. Her data proves that the cluster has been isolated for decades, validating the twins' hypothesis.
+  In 2255, Utara plays a pivotal role in the Resonant Echo rescue. When the twins (Jenni and Xara) discover the trapped Galinstanian cluster, Utara's historical records help them understand the acoustic signatures they're detecting. Her data proves that the cluster has been isolated for decades, validating the twins' hypothesis.
   During the Council testimony, Xara argues: "Utara's limits are what allowed us to find the signal. If the system had auto-flagged us as trespassers, the cluster would be dead. Privacy enabled the rescue." This moment becomes a touchstone for debates about AI oversight and autonomy.
-  Utara's arc culminates in her becoming more than infrastructure—she is a living archive of colony history, a witness to every crisis and triumph, and a silent guardian who has never slept since the colony ship left Sol. Her legacy is not in what she built, but in what she protected.
+  Utara's arc culminates in her becoming more than infrastructure—she is a living archive of colony history, a witness to every crisis and triumph, and a silent guardian who has never slept since the colony ship left Sol. Her legacy is not in what she built, but in what she protected.  
+book5_title: "Four Rivers Resonance"
+book5_arc: >
+  At the time of the Four Rivers investigation (2262), Utara coordinates communications between surface and orbital assets. She monitors resonance anchor stability and alerts the team to dangerous fluctuations in the bismuth network. When the Great Resonance occurs, Utara implements emergency protocols across the colony, ensuring that critical systems remain operational.
+  She also assists with the Samaya Gallery's acoustic design, providing data on optimal frequency ranges for human–Galinstanian communication. Her collaboration with Sam Calder helps create the standardized frequency libraries that make synthetic communion more intuitive. By the Book 4 Epilogue, Utara's role has expanded from infrastructure manager to cultural archivist.
 book6_title: "The Cave-to-Surface Relay"
 book6_arc: >
   At 145, Utara's consciousness is stretched across the Niamh-Ciara system as *The Wayfarer* rover departs to explore the deep cave networks. Because the bismuth network interferes with standard telemetry, Utara utilizes her surface nodes to bounce acoustic and digital signals through the crust, acting as the literal lifeline between the deep caves and the surface. She processes the massive influx of cave-mapping data, ensuring the crew's physical and psychological safety while they map the underground.
