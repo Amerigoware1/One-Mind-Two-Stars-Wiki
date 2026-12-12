@@ -37,7 +37,7 @@ status: "Active"
 <div class="card-bg" markdown="1">
 
 ## Overview
-The Wayfarer is a colossal, custom-built, four-segmented planetary exploration crawler designed specifically for the Global Planetary Survey Team. Commissioned in the mid-2270s by Councilor Rhea Babić—her final major initiative before her death in 2274—it represents the pinnacle of New Eden's engineering. Built to traverse the unmapped, treacherous wilderness of Ares and descend into its vast cave systems, The Wayfarer serves as a mobile laboratory, a sanctuary, and a home for the multi-generational crew exploring the planet's harmonic networks.
+The Wayfarer is a colossal, custom-built, four-segmented planetary exploration crawler designed specifically for the Global Planetary Survey Team. Commissioned in the mid-2270s by Councilor Rhea Babić—her final major initiative before her death in 2274—it represents the pinnacle of New Eden's engineering. Built to traverse the unmapped, treacherous wilderness of Ares, The Wayfarer serves as a mobile laboratory, a sanctuary, and a home for the multi-generational crew exploring the planet's harmonic networks.
 </div>
 
 <div class="card-bg" markdown="1">
