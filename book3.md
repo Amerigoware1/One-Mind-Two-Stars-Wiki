@@ -7,7 +7,7 @@ return_label: "Series Overview"
 ---
 
 <div class="card-bg" markdown="1">
-[← Back to Wiki Home]({{ '/index.html' | relative_url }}) | [Series Overview]({{ '/series-overview.html' | relative_url }}) | [Book 1]({{ '/book1.html' | relative_url }}) | [Book 2]({{ '/book2.html' | relative_url }}) | [Book 3]({{ '/book3.html' | relative_url }})
+[← Back to Wiki Home]({{ '/index.html' | relative_url }}) | [Series Overview]({{ '/series-overview.html' | relative_url }}) | [Book 1]({{ '/book1.html' | relative_url }}) | [Book 2]({{ '/book2.html' | relative_url }})
 
 </div>
 <div class="card-bg" markdown="1">
@@ -20,20 +20,7 @@ return_label: "Series Overview"
 
 **Setting:** New Eden colony, medical & research facilities, the northern territories, and the colony ridge
 
-**Working Title:** One Mind, Two Stars: The Bridge of Ares
-
-**Status:** Complete (~93,000-words)
-
-**Timeline:** Age 7–8 (first-contact occurs days after her 7th birthday; concludes on her 8th birthday)
-
-**Setting:** Utopis Station and the colony moon Ares (niamh-ciara-system)
-
 [ 📖 Read Sample Chapter (chapter-1) ]({{ '/book3samplechapter.html' | relative_url }})
-
-</div>
-<div class="card-bg" markdown="1">
-
-## Synopsis
 
 </div>
 <div class="card-bg" markdown="1">

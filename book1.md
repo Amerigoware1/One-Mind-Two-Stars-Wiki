@@ -8,7 +8,7 @@ return_label: "Series Overview"
 
 <div class="card-bg" markdown="1">
 
-[← Back to Wiki Home]({{ '/index.html' | relative_url }}) | [Series Overview]({{ '/series-overview.html' | relative_url }}) | [Book 1]({{ '/book1.html' | relative_url }}) | [Book 2]({{ '/book2.html' | relative_url }}) | [Book 3]({{ '/book3.html' | relative_url }})
+[← Back to Wiki Home]({{ '/index.html' | relative_url }}) | [Series Overview]({{ '/series-overview.html' | relative_url }}) | [Book 2]({{ '/book2.html' | relative_url }}) | [Book 3]({{ '/book3.html' | relative_url }})
 
 </div> <div class="card-bg" markdown="1">
 
