@@ -22,7 +22,7 @@ title: "Samaya Gallery and Museum of Integration"
       </tr>
       <tr>
         <th>Construction</th>
-        <td><span class="timeline-marker">Between Books 4 & 5</span></td>
+        <td><span class="timeline-marker">Between Books 3 & 4</span></td>
       </tr>
       <tr>
         <th>Co-Directors</th>
@@ -46,7 +46,7 @@ title: "Samaya Gallery and Museum of Integration"
 
 ## Overview
 
-The **Samaya Gallery and Museum of Integration** stands as the sixth and final building around New Eden's central roundabout, constructed between Books 4 and 5 of the series. Named after the colony's first dedicated artist, it serves a dual purpose: a fine art gallery celebrating human creativity, and a museum documenting the profound integration between human colonists and the indigenous Galinstanians — a process in which Dr. Celectra Carisco-Bowers played an integral role.
+The **Samaya Gallery and Museum of Integration** stands as the sixth and final building around New Eden's central roundabout, constructed between Books 3 and 4 of the series. Named after the colony's first dedicated artist, it serves a dual purpose: a fine art gallery celebrating human creativity, and a museum documenting the profound integration between human colonists and the indigenous Galinstanians — a process in which Dr. Celectra Carisco-Bowers played an integral role.
 
 Unlike the original five buildings with their identical exteriors, the Gallery was designed to harmonize with its predecessors while expressing its unique cultural mission. Its completion transformed the central hexagon from purely functional to fully human, adding art to the colony's circle of health, knowledge, activity, governance, and community.
 
@@ -64,7 +64,7 @@ Co-Director & Primary Visual Artist
 
 she/her
 
-A painter, sculptor, and installation artist whose work explores the intersection of human emotion and alien experience. In **Books 2-4** , Maya became known throughout New Eden for organizing exhibitions in unlikely spaces — primarily the Activity Center, where she transformed empty dojos, spare dance studios, and even yoga rooms into temporary galleries. These "guerrilla exhibitions" built public demand for a permanent cultural space.
+A painter, sculptor, and installation artist whose work explores the intersection of human emotion and alien experience. In **Books 2-3** , Maya became known throughout New Eden for organizing exhibitions in unlikely spaces — primarily the Activity Center, where she transformed empty dojos, spare dance studios, and even yoga rooms into temporary galleries. These "guerrilla exhibitions" built public demand for a permanent cultural space.
 
 _“A dojo at dawn, with mats rolled up and light slanting through the windows — that's a gallery. It always was. We just needed the walls to remember it.”_ — Maya
 
@@ -78,7 +78,7 @@ A composer and sound artist who joined the colony in **Book 3**. Sam works with 
 
 _“Maya gives the Integration something to see. I give it something to hear. Together, we give it a voice.”_ — Sam
 
-### The Pre-Gallery Years (books-2-4)
+### The Pre-Gallery Years (books-2-3)
 
 Before the Samaya Gallery existed, Maya Keahi was already bringing art to New Eden — she simply had to be creative about venues. The **Activity Center** became her unofficial gallery space:
 
@@ -111,7 +111,7 @@ The Integration theme appears across media:
 **Built in a meteor crater**  
 The Gallery's basement level was constructed within a small, ancient meteor crater — a natural depression that became the perfect climate-stable environment for archival storage.
 
-When excavation began for the Gallery, workers discovered a small but well-preserved meteor crater beneath the building site. Rather than fill it, the architects designed the basement to incorporate it — creating a naturally cool, seismically stable environment ideal for preserving delicate artifacts. The crater's walls were lined with climate-control systems, but its natural thermal mass reduces energy consumption by 40% compared to surface storage.
+When excavation began for the Gallery, workers repurposed a small but well-preserved meteor crater. Rather than fill it, the architects designed the basement to incorporate it — creating a naturally cool, seismically stable environment ideal for preserving delicate artifacts. The crater's walls were lined with climate-control systems, but its natural thermal mass reduces energy consumption by 40% compared to surface storage.
 
 ### Levels of the Vault
 
@@ -184,14 +184,14 @@ Highlights of the Archive include:
 
 ## Cultural Significance
 
-The Samaya Gallery represents New Eden's cultural coming-of-age. Its construction between Books 4 and 5 marks a turning point in the series — from a colony focused on survival and efficiency toward one that values expression, reflection, and the preservation of memory.
+The Samaya Gallery represents New Eden's cultural coming-of-age. Its construction between Books 3 and 4 marks a turning point in the series — from a colony focused on survival and efficiency toward one that values expression, reflection, and the preservation of memory.
 
 ### In the Novels
 
-  * **Books 2-4:** Maya's guerilla exhibitions in the Activity Center appear in several scenes, building the case for a permanent gallery. Her frustration with packing and unpacking art in borrowed spaces becomes a running theme.
+  * **Books 2-3:** Maya's guerilla exhibitions in the Activity Center appear in several scenes, building the case for a permanent gallery. Her frustration with packing and unpacking art in borrowed spaces becomes a running theme.
   * **Book 3:** Sam Calder arrives, and their first collaboration with Maya (a-sound-and-light installation in a dance studio) becomes a pivotal moment in both their artistic and personal relationship.
-  * **Between Books 4 & 5:** The Gallery's construction is a major subplot — debates over funding, design, and whether art is "essential" to colony life.
-  * **Book 5 onward:** The Gallery features prominently as a setting for key scenes: Integration ceremonies, diplomatic visits from Galinstanianans, and quiet moments of reflection for characters processing the colony's history.
+  * **Between Books 3 & 4:** The Gallery's construction is a major subplot — debates over funding, design, and whether art is "essential" to colony life.
+  * **Book 4 onward:** The Gallery features prominently as a setting for key scenes: Integration ceremonies, diplomatic visits from Galinstanianans, and quiet moments of reflection for characters processing the colony's history.
 
 ### Maya & Sam's Partnership
 
@@ -204,12 +204,12 @@ Their relationship — creative and personal — is woven into the Gallery's ide
 Aspect | Detail  
 ---|---  
 **Named For** | Founders and directors Maya Keahi and Sam Calder  
-**Founded** | Between Books 4 & 5 in 2256  
+**Founded** | Between Books 3 & 4 in 2254  
 **Co-Directors** | Maya Keahi (she/her) • Sam Calder (they/them)  
 **Key Theme** | Human-Galinstanian Integration  
 **Integral Consultant** | Dr. Celectra Carisco-Bowers  
 **Notable Feature** | Meteor Crater Basement Archive  
-**Predecessor** | Activity Center exhibitions (books-2-4)  
+**Predecessor** | Activity Center exhibitions (books-2-3)  
 **Technical Highlight** | Solid-Light projection in Earth Legacy Wing
 
 </div>
