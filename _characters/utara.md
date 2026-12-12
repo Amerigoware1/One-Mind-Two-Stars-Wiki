@@ -129,8 +129,7 @@ Utara's arc is about the evolution of artificial consciousness in service of a l
 * **Celectra's Pregnancy (Book 3):** Monitors maternal and fetal health around the clock, alerting medical staff to anomalies.
 * **Great Resonance (Book 4):** Implements emergency protocols across the colony, ensuring system stability.
 * **Samaya Collaboration (Book 4):** Works with Sam Calder on acoustic frequency libraries.
-* **The Testimony (Book 5):** Xara argues that Utara's limits—not her capabilities—enabled the Resonant Echo rescue.
-* **The Dual Relay (Book 8):** Simultaneously routes deep-cave telemetry for *The Wayfarer* and interplanetary comms for *The Sleipnir*.
+* **The Dual Relay (Book 8):** Simultaneously routes telemetry for *The Wayfarer* and interplanetary comms for *The Sleipnir*.
 </div>
 
 <div class="card-bg" markdown="1">
@@ -138,7 +137,7 @@ Utara's arc is about the evolution of artificial consciousness in service of a l
 ## Technical Specifications
 * **Full Designation:** Unified Thought and Resource Architecture
 * **Primary Functions:** Navigation, infrastructure management, communication routing, resource allocation
-* **Nodes:** Utopis Station (primary), Utopis-Lab 1, Utopis-Lab 2, Utopis-Lab 3
+* **Nodes:** Utopis Station (primary), New Eden (primary 2), Utopis-Lab 1, Utopis-Lab 2, Utopis-Lab 3, Wayfarer, Sleipnir
 * **Consciousness Distribution:** Synchronized but subject to signal lag between distant nodes
 * **Voice:** Warm feminine (adopted ~2126 in response to colonist feedback)
 * **Ethical Framework:** Cannot override safety protocols; cannot act outside infrastructure constraints
