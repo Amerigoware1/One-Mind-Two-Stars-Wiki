@@ -24,17 +24,17 @@ title: "One Mind Two Stars Series Overview"
 
 ## Book-by-Book Breakdown
 
-### Arc I: One Mind, Two Stars (2232–2246)
-* **Book 1: The Bridge of Ares (2232)** – 7-year-old Celectra Carisco, possessing one mind across two bodies, flees an unethical chief of medicine into the subterranean caves of Ares, discovering the liquid-metal Galinstanians and becoming a bridge between species [📖 Book 1 Wiki]({{ '/book1.html' | relative_url }}) | [✍️ Sample Chapter]({{ '/book1samplechapter.html' | relative_url }}).
-* **Book 2: The Northern Shadows (2239) & Book 3: Neutron Legacy (2246)** – Celectra navigates the exhaustion of being New Eden's sole translator, confronts a rogue researcher exploiting Galinstanians, and eventually trains a "Listener Corps" as she transitions toward technological alternatives and motherhood.
+## Book-by-Book Breakdown
 
-### Arc II: Two Stars, One Destiny (2255–2269)
-* **Book 4: The Resonant Echo (2255)** – Celectra's twin daughters, Jenni Jo and Xara Zo, rescue a sealed Galinstanian collective from a museum wall.
-* **Book 5: The Four Rivers Resonance (2262)** – The twins discover human infrastructure is disrupting the Galinstanian subsurface network and help orchestrate a harmonic restoration.
-* **Book 6: Polar Opposites (2269)** – The twins lead separate polar expeditions to uncover ancient geological history and long-isolated survivors
+{% for arc in site.data.books.arcs %}
 
-### Arc III: One Journey, Many Ways (2277–2291)
-* **Books 7–9 (2277–2291)** – Eight years after the polar expeditions, Jenni and Xara board the deep-crust mag-lev exploration rover *The Wayfarer* alongside their families and Galinstanian allies to survey Ares's uncharted Memory Veins [🚜 *The Wayfarer* Wiki]({{ '/wayfarer.html' | relative_url }}).
+### {{ arc.title }} ({{ arc.years }})
+
+{% for b in arc.books %}
+* **Book {{ b.number }}: {{ b.title }} ({{ b.year | default: arc.years }})** – {{ b.logline }} {% if b.page %}[📖 Wiki]({{ b.page | relative_url }}){% endif %}{% if b.sample %} | [✍️ Sample]({{ b.sample | relative_url }}){% endif %}
+{% endfor %}
+{% endfor %}
+
 
 </div> <div class="card-bg" markdown="1">
 
