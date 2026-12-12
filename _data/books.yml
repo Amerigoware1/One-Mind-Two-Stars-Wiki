@@ -1,0 +1,58 @@
+# _data/books.yml
+# Single source of truth for series structure.
+# index.html and series-overview.html both loop over this.
+
+arcs:
+  - key: arc1
+    title: "Arc I: The Bridge Generation"
+    years: "2232–2246"
+    books:
+      - number: 1
+        title: "One Mind, Two Stars: The Bridge of Ares"
+        status: "Ready for Professional Edit"
+        logline: "Introduces the Niamh–Ciara system, Utopis Station, Celectra's disoma physiology, and first contact."
+        page: "/book1.html"
+        sample: "/book1samplechapter.html"
+      - number: 2
+        title: "One Mind, Two Stars: The Northern Shadows"
+        status: "Ready for Professional Edit"
+        logline: "Deepens political friction and ethical dilemmas surrounding sentient experimentation."
+        page: "/book2.html"
+      - number: 3
+        title: "One Mind, Two Stars: Neutron Legacy"
+        status: "In Revision"
+        logline: "Arc I climax resolving immediate threats to Celectra and the Ares Colony."
+        page: "/book3.html"
+
+  - key: arc2
+    title: "Arc II: The Resonance Generation"
+    years: "2255–2269"
+    books:
+      - number: 4
+        title: "Two Stars, One Destiny: The Resonant Echo"
+        status: "Outline Complete"
+        year: "2255"
+        logline: "7-year-old twins Jenni and Xara decode an acoustic signal at Samaya Gallery."
+        page: "/book4.html"
+      - number: 5
+        title: "Two Stars, One Destiny: The Four Rivers Resonance"
+        status: "Outline Complete"
+        year: "2262"
+        logline: "At age 14, Jenni and Xara uncover harmonic fractures beneath river settlements."
+        page: "/book5.html"
+      - number: 6
+        title: "Two Stars, One Destiny: Polar Opposites"
+        status: "Outline Complete"
+        year: "2269"
+        logline: "Young adult twins take separate polar paths with Chime and Ripple."
+        page: "/book6.html"
+
+  - key: arc3
+    title: "Arc III: The Wayfarer Expeditions"
+    years: "2276–2290"
+    books:
+      - number: "7–9"
+        title: "One Trek, Many Ways: The Deep-Crust Frontier"
+        status: "Series Bible & Cast Established"
+        logline: "Jenni, Xara, partners, children (Jasmine and Jasper), and Aulii's descendants traverse Ares's deep-crust Memory Veins aboard The Wayfarer exploration rover."
+        page: "/wayfarer.html"
