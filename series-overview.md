@@ -24,8 +24,6 @@ title: "One Mind Two Stars Series Overview"
 
 ## Book-by-Book Breakdown
 
-## Book-by-Book Breakdown
-
 {% for arc in site.data.books.arcs %}
 
 ### {{ arc.title }} ({{ arc.years }})

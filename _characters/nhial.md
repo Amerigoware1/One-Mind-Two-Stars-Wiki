@@ -101,7 +101,6 @@ His weaknesses include:
 ## Relationships
 * **Nyanhial Dok** — younger sister (born 2225); data archivist and logistics coordinator who frequently partners with Nhial on survey documentation.
 * **Celectra Carisco** — respected opponent; her tactical foresight in their tournament match influenced his shift toward analytical disciplines.
-* **Dr. Aris Thorne** — senior mentor in mineralogy; guided Nhial’s transition from athletics to geological fieldwork.
 * **Jenni & Xara Carisco-Bowers** — occasional trainees in Nhial’s environmental-awareness drills before they specialize in other colony roles.
 * **Duška Santoso Carisco & Kael** — cross-disciplinary collaborators on integrating acoustic survey data with structural safety protocols.
 * **Kai Vasquez & Leila Al-Farsi** — cohort peers and occasional sparring/dance partners.
