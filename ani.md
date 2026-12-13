@@ -8,16 +8,23 @@ title: "Artificial Neural Interface (ANI)"
 <div class="card-bg" markdown="1">
 
 # Overview
-The **Artificial Neural Interface (ANI)** is an intent-driven broadcast and translation headband engineered to synthesize non-humanoid EM communication. By replicating and standardizing cross-species neural connectivity on Ares, the device successfully eliminates the need for a single organic anchor with a finite lifespan. Co-designed by Dr. Celectra Carisco, Jaxon Bowers, and the colonial AI framework Utara, the ANI utilizes synthetic electromagnetic field generation to simulate the natural biological communion properties of Celectricity.
+The **Artificial Neural Interface (ANI)** is an intent-driven electromagnetic broadcast and translation system that allows humans to generate coherent ELF-band signals compatible with the Galinstanian bismuth network. It was developed to remove the colony’s dependence on a single biological bridge (Celectra’s natural Celectricity) and to create a standardized, scalable method of cross-species communication.
+
+The original form factor was an open titanium helmet-style prototype. Later iterations refined the design into lighter headbands and pediatric caps. By the late 2270s a cortical-implant pathway was under active development for adult operators who required continuous high-bandwidth access.
 
 </div>
 
 <div class="card-bg" markdown="1">
 
-# Origin & Development
-* **Theoretical Blueprint:** The device was conceived in the doctoral dissertation of **Dr. Celectra Carisco**. It was initially designed as a long-term, voluntary transition tool to decentralize the inter-species EM relay. The ultimate goal was to allow Celectra to eventually step back from full-time ambassadorial duties to focus on pedagogical science and youth curriculum design.  
-* **Timeline Compression:** While the original R&D roadmap projected a 5+ year development cycle, an acute medical crisis drastically accelerated the project. Celectra suffered severe Celectricity degradation, facing imminent autonomic cascade failure if forced to remain the colony's primary biological broadcast bridge.  
-* **The Kret Archives:** To achieve a functional prototype within roughly twelve months, hardware lead Jaxon Bowers integrated Celectra's theoretical framework with forbidden files retrieved from Douglas Kret's archive. The team utilized Kret's dark research on intent-driven modulation to bypass years of trial-and-error hardware development.
+# Origin & Development (Book 3 Canon)
+
+* **Theoretical Foundation:** The core architecture was first outlined in Dr. Celectra Carisco’s doctoral dissertation on synthetic neural bridging and exo-consciousness modeling.
+* **Medical Imperative:** Development was compressed from a projected multi-year timeline into roughly twelve months when Celectra began experiencing severe Celectricity degradation. Continued full-time biological bridging risked autonomic cascade failure.
+* **Hardware Lead:** Jaxon Bowers translated the theoretical framework into working hardware, incorporating restricted modulation research recovered from Douglas Kret’s archives.
+* **Computational Backbone:** Utara supplied real-time translation algorithms, intent decoding, and safety monitoring layers.
+
+The prototype was successfully demonstrated in March 2247. By the end of Book 3 the device had permanently relieved Celectra of continuous broadcast duty and stabilized the colonial communication network.
+</div>
   <div class="card-bg" markdown="1">
 <div class="text-center">
 <a href="{{ '/assets/images/gallery/ani.png' | relative_url }}" target="_blank" rel="noopener noreferrer" class="diagram-thumbnail">
@@ -27,47 +34,82 @@ The **Artificial Neural Interface (ANI)** is an intent-driven broadcast and tran
 </div>
 </div>
 </div>
+</div>
+
+<div class="card-bg" markdown="1">
+
+# Technical Phases of the Original Prototype
+
+The first-generation open-helmet ANI (the titanium frame shown in the gallery) was deliberately developed in two sequential phases:
+
+### Phase 1 — Human → Galinstanian Broadcast
+Humans already possessed the passive ability to receive Galinstanian ELF broadcasts (the Listener Corps had been training on this for years). Phase 1 added the missing outbound channel: a synthetic electromagnetic field generator capable of producing phase-coherent signals that the bismuth network could interpret as intentional communication.  
+This phase solved the original “bridge” problem and allowed trained operators to speak to Galinstanian clusters without Celectra’s biological mediation.
+
+### Phase 2 — Bidirectional Integration with Utara
+Once outbound broadcast was reliable, Phase 2 added a second, parallel channel:
+- Direct mental communication with the colonial AI framework Utara.
+- Continuous, low-latency biometric and intent monitoring so that Utara could proactively adjust environmental controls, medical alerts, and resource allocation without requiring verbal or manual input.
+
+Phase 2 effectively turned the ANI into a three-way interface: human ↔ Galinstanian ↔ Utara. This dual-function design became the foundation for all subsequent versions.
+
+</div>
 
 <div class="card-bg" markdown="1">
 
 # Engineering & Key Contributors
-The successful deployment of the ANI was a massive collaborative effort bridging human engineering, theoretical biology, and artificial intelligence:
+* **Dr. Celectra Carisco** — Theoretical architect and primary author of the neural-bridge model.
+* **Jaxon Bowers** — Lead systems engineer; designed and fabricated the original open-helmet hardware and integrated the Kret modulation data.
+* **Utara** — Computational co-designer; supplied translation, intent decoding, and continuous safety monitoring.
+* **Ananya Patel** — First human operator to successfully transmit and verify a Phase-1 broadcast.
+* **Chen Wei & Amerigo Carisco** — Systems calibration, signal integrity, and field stabilization.
+* **Xan Carisco** — Developed the secondary acoustic (glockenspiel) translation pathway used as a fallback and training tool.
 
-* **Dr. Celectra Carisco:** Primary theoretical architect who authored the foundational neural bridge dissertation.  
-* **Jaxon Bowers:** Lead systems engineer who built the physical headband hardware and integrated Kret's modulation archive data.  
-* **Utara (Colonial AI Framework):** Co-designer and computational backbone, providing the automated language translation and data tracking algorithms required for seamless bidirectional EM broadcasting.  
-* **Ananya Patel:** First human operator to successfully transmit and verify a broadcast signal using the prototype headband.  
-* **Chen Wei & Amerigo Carisco:** Responsible for systems calibration, signal integrity verification, and EM field stabilization.  
-* **Xan Carisco:** Architect of the acoustic glockenspiel alternative, establishing secondary resonance translation pathways.
- 
+</div>
+
+<div class="card-bg" markdown="1">
+
+# Form-Factor Evolution
+
+| Period                | Form Factor                  | Primary Users                                    | Notes                                                                                                   |
+| --------------------- | ---------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| 2247 (prototype)      | Open titanium helmet         | Adult researchers & early Listener Corps         | Two-phase development (see above)                                                                       |
+| Mid-2250s onward      | Lightweight headband / cap   | General adult population & Resonance Stewardship | Standardized, mass-produced                                                                             |
+| Books 4–6 (2255–2269) | Pediatric ANI caps           | Jenni & Xara (and later cohort children)         | Calibrated for developing brains; lower bandwidth & stricter thermal limits                             |
+| Late 2270s →          | Cortical implants (emerging) | Adult high-bandwidth operators                   | Still experimental at the start of the Wayfarer expeditions; intended for long-duration deep-crust work |
+
+Pediatric caps remained the standard for children and adolescents through the early Wayfarer years (Book 7). Full cortical implantation was reserved for adults who had completed neurological maturity assessments and required continuous or high-load access.
+
 </div>
 
 <div class="card-bg" markdown="1">
 
 # Societal & Political Impact
-The invention of the A.N.I. serves as the single greatest historical pivot point for human-Galinstanian relations, changing the social fabric of Ares through two revolutionary pillars:
 
-## A. Institutional Liberation & Delegation of Ambassadorship
-By digitizing and democratizing bidirectional EM broadcasting, the A.N.I. successfully decentralized humanity's bridge. It allowed formal diplomatic ambassadorship, routine Council negotiations, and administrative communication to shift entirely away from Celectra's shoulders and into the hands of trained, adult government officials and policy representatives.
+### Institutional Liberation
+The ANI removed the single-point-of-failure that Celectra’s biology represented. Formal diplomacy, routine Council business, and administrative communication could now be handled by any trained adult operator. This freed Celectra to shift her focus to pedagogy, curriculum design, and longer-term exo-consciousness research.
 
-This structural change fundamentally emancipated Celectra from institutional exhaustion, freeing her to re-allocate her unique dual-body life toward her primary passions: pedagogical science, youth curriculum design, and foundational exo-consciousness research.
+### Everyday Integration
+Once the hardware footprint expanded past the initial research teams, cross-species interaction moved out of laboratories and into ordinary colonial life:
+- Social spaces and collaborative art (Samaya Gallery and later joint projects)
+- Classroom and youth learning circles
+- Joint resource management, agricultural tuning, and non-destructive geological survey work
 
-## B. Universal Day-to-Day Integration
-The hardware transitioned cross-species interaction out of clinical laboratory settings and high-stakes tribunals, turning communion into an invisible, ubiquitous environmental asset. This allowed deep integration across three distinct spheres of colonial life:
+By 2255 the ANI infrastructure had grown large enough to support the creation of the **Resonance Stewardship Program**, which shifted the primary mission from translation to active protection and study of the planetary bismuth network itself.
 
-* **Social:** Enabling casual proximity interactions, mutual art and gallery development (such as the Samaya gallery initiatives), and open cross-species community spaces.  
-* **Educational:** Facilitating immediate classroom adjustments, establishing collaborative human-Galinstanian learning circles, and paving the way for adaptive youth learning frameworks.  
-* **Professional:** Accelerating joint resource management, agricultural environmental tuning, and safe, non-destructive geological mapping alongside the Galinstanian clusters.
-*   
 </div>
 
 <div class="card-bg" markdown="1">
 
-# Technical Evolution & The Successor Legacy
-Initially deployed during the height of the mid-2247 communication surge to aid the expanding [Listener Corps]({{ '/listener-corps.html' | relative_url }}), the hardware footprint expanded rapidly across all four river outposts. By automating language translation and data tracking via Utara's frameworks, the A.N.I. reached an active infrastructure of over 200 certified devices by 2255.
+# Technical Constraints & Safety
 
-This technical foundation directly enabled the creation of the **Resonance Stewardship Program** in 2255. With language translation handled seamlessly by A.N.I. arrays, the next generation utilizes external, wrist-mounted resonance arrays to shift focus entirely onto protecting the physical and harmonic balance of the planet itself.
-  <div class="card-bg" markdown="1">
+All external ANI devices (helmets, headbands, and pediatric caps) operate under strict thermal, bandwidth, and calibration limits. Prolonged high-load use produces measurable physiological side-effects (elevated metabolic demand, residual EM after-effects, calibration drift). These effects are especially carefully monitored in pediatric users.  
+
+The original open-helmet design included visible waveguide channels and a modular processor module; later caps traded some peak power for comfort, lower profile, and tighter pediatric safety envelopes. Cortical implants, when they mature, are expected to reduce external hardware mass and latency but introduce new medical and ethical considerations around permanence and consent.
+
+</div>
+
+
 <div class="text-center">
 <a href="{{ '/assets/images/gallery/anis.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" class="diagram-thumbnail">
 <img src="{{ '/assets/images/gallery/anis.webp' | relative_url }}" alt="ANIs" class="img-thumbnail">
@@ -76,12 +118,9 @@ This technical foundation directly enabled the creation of the **Resonance Stewa
 </div>
 </div>
 </div>
-
 <div class="card-bg" markdown="1">
 
 # Historical Impact
-The successful deployment of the ANI prototype stabilized the colonial telepathic network and permanently relieved Celectra from full-time broadcast duty, effectively halting her biological degradation. The breakthrough not only saved her life but established the technical foundation for standardized artificial neural communication, paving the way for a new era of integration prior to the marriage of Celectra and Jaxon Bowers.
-
-</div>
+The successful 2247 demonstration of the Phase-1 and Phase-2 prototype permanently stabilized the colonial communication network, halted Celectra’s biological degradation, and established the technical foundation for all subsequent human–Galinstanian interaction. Every later generation of interface—lightweight adult headbands, pediatric caps, and the emerging cortical implants—descends directly from that first open titanium helmet and the two-phase architecture it embodied.
 
 </div>
