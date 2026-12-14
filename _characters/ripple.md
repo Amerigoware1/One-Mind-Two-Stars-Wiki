@@ -1,7 +1,7 @@
 ---
 layout: character
 title: Ripple
-portrait: "/assets/images/ripple-book6.webp"
+portrait: "/assets/images/ripple-book4.webp"
 portrait-book4: "/assets/images/ripple-book4.webp"
 portrait-book5: "/assets/images/ripple-book5.webp"
 portrait-book6: "/assets/images/ripple-book6.webp"
