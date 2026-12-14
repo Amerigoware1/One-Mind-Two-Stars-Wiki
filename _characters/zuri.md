@@ -118,5 +118,3 @@ Zuri’s arc is about the power of joy. He named Spark seeking fun as a child; a
 
 {% include story-arcs.html %}
 </div>
-
-</div>

@@ -3,7 +3,7 @@ layout: identity
 title: "Tara Hui Chentel Identity Sheet"
 character: tara
 insignia: sci-tech
-first_book: 3
+first_book: 4
 last_book: 9
 hair:
   - "Default: long dark brown waves, tied back for fieldwork"
