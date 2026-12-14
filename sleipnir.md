@@ -67,8 +67,10 @@ Operating on a super-Earth like Odin presents a massive physics challenge: the e
 **The Fusion Torch Drive**
 The Sleipnir is powered by a Dual-Core Deuterium-Helium-3 (D-T) Fusion Torch. Unlike the low-thrust ion drives of early Earth satellites, a fusion torch injects propellant (liquid hydrogen or even atomized waste rock) directly into the fusion reaction chamber. The resulting plasma is heated to millions of degrees and directed out a magnetic nozzle, creating a literal "torch" of exhaust. This provides the high thrust-to-weight ratio necessary to fight Odin’s gravity, allowing the ship and its shuttles to land and take off, though it is fuel-intensive.
 
-**The "Iron Rain" Logistics (Mass Driver)**
-To avoid burning the ship’s fusion fuel lifting thousands of tons of metal out of the gravity well, the expedition uses a Kinetic Mass Driver on the surface. The Mining Disintegrators atomize the bedrock, sort the valuable metals, and compress them into dense, aerodynamic ingots. These ingots are loaded into the Mass Driver—a magnetic railgun—that shoots them into a sub-orbital trajectory. The Sleipnir remains in a stable high orbit, using small fusion-powered tugs to intercept and catch the "Iron Rain" of metal ingots. This system allows the ship to haul massive cargo loads without ever having to lift them from the surface.
+**Ballistic Mass-Driver Logistics**
+To avoid burning the ship’s fusion fuel lifting thousands of tons of metal out of the gravity well, the expedition uses a Kinetic Mass Driver on the surface. The Mining Disintegrators atomize the bedrock, sort the valuable metals, and compress them into dense, aerodynamic ingots. While ferrous metals like iron and nickel respond directly to magnetic fields, non-magnetic metals (such as titanium, copper, and rare earths) are pressed inside a sintered iron **sabot**—a protective outer carrier shell that allows a non-magnetic payload to be accelerated and caught magnetically without damaging the core. 
+
+Loaded into the Mass Driver—a surface-based electromagnetic railgun—the ingots and sabot rounds are fired along a sub-orbital trajectory. The Sleipnir remains in a stable high orbit, using small fusion-powered tugs and electromagnetic deceleration coils to intercept and catch the incoming volley of "bullets." Once secured in the hold, the iron sabots are stripped and added to the ship's structural and shielding stockpile, allowing the vessel to haul massive cargo loads without ever lifting them from the surface.
 </div>
 
 <div class="card-bg" markdown="1">
@@ -100,9 +102,9 @@ Contains the Dual-Core Fusion Torch, propellant tanks, and the magnetic nozzle a
 
 ## Key Systems & Technology
 * **Mining Disintegrators:** Two standard-model mobile excavation units. Deployed to the surface via shuttle, these bus-sized machines atomize rock and sort metals. Once deployed, the Disintegrators remain permanently on Odin to serve as fixed extraction infrastructure for future automated runs.
-* **Kinetic Mass Driver:** A surface-based magnetic railgun that launches pre-sorted metal ingots into orbit for the ship to catch.
 * **Fusion Torch Drive:** The primary propulsion system, capable of sustained 1G+ acceleration for interplanetary transit and super-Earth orbital maneuvers.
-* **Magnetic Catchment Nets:** Electromagnetic baffles in the cargo hold that safely decelerate incoming cargo ingots from orbital velocities.
+* **Kinetic Mass Driver:** A surface-based electromagnetic railgun that launches pre-sorted metal ingots—and iron-sabot rounds for non-ferrous metals—into sub-orbital trajectories for the ship to catch.
+* **Magnetic Catchment Nets:** Electromagnetic deceleration coils and physical baffles in the cargo hold that safely brake and capture incoming cargo slugs from orbital velocities.
 </div>
 
 <div class="card-bg" markdown="1">
@@ -115,7 +117,7 @@ The Sleipnir is a vessel of isolation and endurance. Unlike the Wayfarer, which 
 
 ## Trivia
 * The name *The Sleipnir* was chosen by the Council to reflect the ship’s role as a bridge between worlds, much like Odin’s eight-legged steed in mythology.
-* The "Iron Rain" protocol is colloquially known among the crew as "catching bullets," due to the high velocity of the incoming cargo ingots.
+* Incoming mass-driver payloads are colloquially known among the crew as "bullets," while iron-sabot rounds packed with precious or non-ferrous cores are nicknamed "Easter eggs."
 * The ship’s fusion drive is so powerful that its exhaust plume can be seen from the surface of Odin as a brief, bright "second sun" during orbital maneuvers.
 * The Mining Disintegrators are nicknamed "The Teeth" by the crew, as they are the only part of the ship that actually touches the planet—and they never come back.
 * The Sleipnir’s habitation ring rotates at exactly 3 RPM to simulate 0.9g, matching the gravity of New Eden.
