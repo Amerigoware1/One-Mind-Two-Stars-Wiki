@@ -3,7 +3,7 @@ layout: identity
 title: "Nia Vongphachanh Identity Sheet"
 character: nia
 insignia: bridge
-first_book: 6
+first_book: 7
 last_book: 9
 hair:
   - "Default: dark golden blonde curls, two practical braids or a messy half-up"
