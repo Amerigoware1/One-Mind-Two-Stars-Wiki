@@ -22,8 +22,9 @@ title: "Utopis"
     <tr><th>Rotation Rate</th><td>2 RPM (post-arrival, as station)</td></tr>
     <tr><th>Artificial Gravity</th><td>0.9 g centrifugal (post-arrival); 0.9 g propulsion during journey</td></tr>
     <tr><th>Habitat Levels</th><td>3 stories</td></tr>
-    <tr><th>Original Population post separation</th><td>100 colonists</td></tr>
-    <tr><th>Book 1 Population</th><td>~195 (including 95 offspring)</td></tr>
+    <tr><th>Colonists Transported</th><td>300 adults (no children aboard)</td></tr>
+    <tr><th>Population after rehabilitation, lab separation, and surface move</th><td>~100 adults remaining aboard Utopis station</td></tr>
+    <tr><th>Book 1 Station Population</th><td>~195 residents aboard Utopis, including 95 children born after arrival</td></tr>
     <tr><th>Orbit</th><td>Geostationary at an altitude of 25,265 km above the New Eden equator, Ares</td></tr>
     <tr><th>Detached Components</th><td>Utopis-Labs 1–3 (mobile research platforms)</td></tr>
     <tr><th>AI System</th><td><a href="{{ '/characters/utara.html' | relative_url }}">Utara</a> (sentient central computer)</td></tr>
@@ -32,7 +33,7 @@ title: "Utopis"
 <div class="article-content">
 <div class="card-bg" markdown="1">
 
-**Utopis** is an interstellar spaceship and subsequent orbital space station. Launched on October 9, 2125, at 02:40 PM CDT, it transported 300 colonists 45 light-years to the moon Ares, establishing the colony town of New Eden near the equator. Controlled by the sentient AI Utara, the ship completed its journey under continuous 0.9 g propulsion, with colonists in cryosleep for ~78.53 years (proper time) or ~90 years (objective time) and awakening post-arrival in 2215. The core cylinder now operates as the Utopis space station in geostationary orbit 25,265 km above New Eden, while three detached habitat rings became mobile research platforms, Utopis-Labs 1–3. Seventeen years post-arrival, the colony's population is distributed across Utopis, three mobile research labs, and New Eden. Despite its expansion, the community remains tight-knit, with a total population of ~800, including offspring like Celectra.
+**Utopis** is an interstellar spaceship and subsequent orbital space station. Launched on October 9, 2125, at 02:40 PM CDT, it transported 300 adult colonists 45 light-years to the moon Ares, establishing the colony town of New Eden near the equator. All passengers were adults; no children made the journey or were subjected to cryosleep. Controlled by the sentient AI Utara, the ship completed its journey under continuous 0.9 g propulsion, with colonists in cryosleep for ~78.53 years proper time or ~90 years objective time, awakening post-arrival in 2215. After a one-year rehabilitation period in orbit, the three habitat rings separated as Utopis-Labs 1–3, and most colonists moved down to Ares as construction made surface habitation possible. About 100 adults remained aboard the core cylinder, which now operates as the Utopis space station in geostationary orbit 25,265 km above New Eden. With fewer residents aboard, the station’s modular quarters could be combined—two or more original quarters converted into multiroom family units—allowing families to start comfortably. By Book 1, the station houses ~195 residents, including 95 children born after arrival. Seventeen years post-arrival, the colony’s population is distributed across Utopis, three mobile research labs, and New Eden, with a total population of ~800, including offspring like Celectra.
 
 </div> <div class="card-bg" markdown="1">
 
@@ -78,9 +79,13 @@ The Utopis maintained 0.9g throughout its ~78.53-year journey. During the 216-da
 
 ## Post-Arrival Configuration
 
+### Population and Occupation
+
+After the one-year rehabilitation period, Utopis-Labs 1–3 separated from the core cylinder, and most colonists relocated to New Eden as surface construction progressed. Approximately 100 adults remained aboard Utopis station. This reduced population allowed the station’s modular quarters to be reconfigured as designed: two or more original quarters could be combined into multiroom family units, making it practical for residents to start families aboard. No children were transported on the original voyage or placed in cryosleep; all children in the Book 1 population were born after arrival.
+
 ### Utopis Space Station
 
-In geostationary orbit above New Eden, Utopis houses ~195 residents, including 95 children in sprawling suites. It supports a tight-knit community with a hydroponics bay for food production and oversight of the surface colony, guided by Utara.
+In geostationary orbit above New Eden, Utopis houses ~195 residents by Book 1, including 95 children born after arrival. After the initial rehabilitation period, lab separation, and surface move, only ~100 adults remained aboard; the reduced population enabled modular quarters to be merged into larger multiroom family units.
 
 </div> <div class="card-bg" markdown="1">
 
