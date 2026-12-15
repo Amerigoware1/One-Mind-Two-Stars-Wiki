@@ -2,7 +2,7 @@
 layout: character
 title: Oxion 'Oxi' Carisco
 portrait: "/assets/images/oxion-book6.webp"
-portrait-book4: "/assets/images/oxion-book4.webp"
+portrait-book4: "/assets/images/prenatal.webp"
 portrait-book5: "/assets/images/oxion-book5.webp"
 portrait-book6: "/assets/images/oxion-book6.webp"
 portrait-book7: "/assets/images/oxion-book7.webp"
@@ -11,7 +11,7 @@ portrait-book9: "/assets/images/oxion-book9.webp"
 affiliation: Carisco Family; New Eden Student; Next-Generation Resonance Cohort
 birthday: July 31, 2255
 birthplace: New Eden, Ares
-book4_age: "Unborn"
+book4_age: "prenatal"
 book5_age: "6.4"
 book6_age: "13.4"
 book7_age: "22.0"
