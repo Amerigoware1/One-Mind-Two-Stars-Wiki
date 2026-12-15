@@ -364,6 +364,12 @@ title: Glossary
     <p>The chamber the Galinstanians built to amplify Celectra’s neural signal using bismuth vein geometry tuned to her interbody frequency (~21.7-hz).</p>
   </div>
 
+<div class="card-bg glossary-item" data-name="Sleipnir, The" data-category="tech" data-search="sleipnir freighter ship odin expedition fusion torch mass driver bullets easter eggs super-earth">
+    <h2><a href="{{ '/sleipnir.html' | relative_url }}">The Sleipnir</a></h2>
+    <p><strong>Pronunciation:</strong> /ˈslaɪpnɪər/<button class="speak-button">🔊</button></p>
+    <p>New Eden's first heavy interplanetary freighter, assembled in the orbital shipyards of Utopis Station and first deployed in 2280 for the Odin Expedition. At 184 meters, the fusion-torch ship is built for brute-force physics: a Dual-Core fusion drive for high-G burns, water-and-polyethylene-shielded spine, and a rotating habitation ring spinning at 3 RPM to match New Eden's 0.9g. Rather than burning fuel lifting cargo out of Odin's brutal gravity well, the Sleipnir loiters in high orbit and catches metal ingots fired up by a surface Mass Driver — plain ferrous slugs the crew calls "bullets," and non-ferrous metals packed in iron sabot shells nicknamed "Easter eggs." Named for Odin's eight-legged steed, it rides between worlds. See full entry → <a href="{{ '/sleipnir.html' | relative_url }}">Sleipnir page</a></p>
+  </div>
+
   <!-- NEW: Glide Pod -->
   <div class="card-bg glossary-item" data-name="Glide Pod" data-category="tech" data-search="maglev buggy vehicle all-terrain mlv-01 dust-skimmer glider-kart">
     <h2><a href="{{ '/glide-pod.html' | relative_url }}">MLV‑01 "Glide Pod" Maglev Buggy</a></h2>
