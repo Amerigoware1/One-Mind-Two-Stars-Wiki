@@ -7,7 +7,7 @@ title: "Utopis-Labs 1–3"
     <table class="infobox">
         <tr>
             <td colspan="2" class="text-center pb-2">
-                <img src="{{ '/assets/images/utopis-lab.webp' | relative_url }}"
+                <img src="{{ '/assets/images/gallery/utopis-lab.webp' | relative_url }}"
  alt="Utopis-Lab mobile research platform" class="portrait">
                 <div class="image-caption">A Utopis-Lab module (generic-representation)</div>
             </td>
