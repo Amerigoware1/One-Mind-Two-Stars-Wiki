@@ -26,7 +26,7 @@ title: "Samaya Gallery and Museum of Integration"
       </tr>
       <tr>
        <th>Founded</th>
-       <td>Opened  on March 18, 2254</td>
+       <td>Opened on March 18, 2254</td>
       </tr> 
       <tr>  
         <th>Co-Founders, Curators, and Directors</th>
@@ -50,7 +50,7 @@ title: "Samaya Gallery and Museum of Integration"
 
 ## Overview
 
-The **Samaya Gallery and Museum of Integration** stands as the sixth and final building around New Eden's central roundabout, constructed between Books 3 and 4 of the series. Named after the colony's first dedicated artist, it serves a dual purpose: a fine art gallery celebrating human creativity, and a museum documenting the profound integration between human colonists and the indigenous Galinstanians — a process in which Dr. Celectra Carisco-Bowers played an integral role.
+The **Samaya Gallery and Museum of Integration** stands as the sixth and final building around New Eden's central roundabout, constructed between Books 3 and 4 of the series and opened on **March 18, 2254**. Named after the colony's first dedicated artist, it serves a dual purpose: a fine art gallery celebrating human creativity, and a museum documenting the profound integration between human colonists and the indigenous Galinstanians — a process in which Dr. Celectra Carisco-Bowers played an integral role.
 
 Unlike the original five buildings with their identical exteriors, the Gallery was designed to harmonize with its predecessors while expressing its unique cultural mission. Its completion transformed the central hexagon from purely functional to fully human, adding art to the colony's circle of health, knowledge, activity, governance, and community.
 
@@ -60,7 +60,7 @@ Unlike the original five buildings with their identical exteriors, the Gallery w
 
 ## Founding & Leadership
 
-The Gallery's creation was driven by two visionary artists whose partnership — both personal and professional — shaped its identity. Before the Gallery existed, they made art anywhere they could find space.
+The Gallery's creation was driven by two visionary artists whose partnership — both personal and professional — shaped its identity. Before the Gallery opened on **March 18, 2254**, they made art anywhere they could find space.
 
 #### [Maya Keahi]({{ '/_characters/maya.html' | relative_url }})
 
@@ -84,7 +84,7 @@ _“Maya gives the Integration something to see. I give it something to hear. To
 
 ### The Pre-Gallery Years (books-2-3)
 
-Before the Samaya Gallery existed, Maya Keahi was already bringing art to New Eden — she simply had to be creative about venues. The **Activity Center** became her unofficial gallery space:
+Before the Samaya Gallery opened on **March 18, 2254**, Maya Keahi was already bringing art to New Eden — she simply had to be creative about venues. The **Activity Center** became her unofficial gallery space:
 
   * **Empty Dojos:** The martial arts spaces, unused during off-hours, hosted Maya's first major solo exhibition: "Bodies Like Ours," exploring human form through Galinstanian-influenced perspectives.
   * **Dance Studios:** With their mirrored walls and sprung floors, these became immersive installation spaces — Sam Calder's first collaborative piece with Maya was staged in one such studio in late Book 3.
@@ -135,14 +135,14 @@ When excavation began for the Gallery, workers repurposed a small but well-prese
 
 ## Gallery Levels
 
-Level | Name | Function  
----|---|---  
-B | Crater Vault | Archives, storage, conservation (see-above)  
-1 | Samaya Wing | Permanent collection: the colony's first artist, original works  
-2 | Integration Hall | The story of human-Galinstanian coexistence, Dr. Carisco-Bowers' legacy  
-3 | Earth Legacy Wing | Digital recreations of humanity's greatest artworks (solid-light-projection)  
-4 | Contemporary & Rotating Exhibitions | Living artists, including Maya & Sam's current work  
-R | Roof Terrace & Performance Space | Sculpture garden, intimate concerts, view of the roundabout  
+| Level | Name                                | Function                                                                     |
+| ----- | ----------------------------------- | ---------------------------------------------------------------------------- |
+| B     | Crater Vault                        | Archives, storage, conservation (see-above)                                  |
+| 1     | Samaya Wing                         | Permanent collection: the colony's first artist, original works              |
+| 2     | Integration Hall                    | The story of human-Galinstanian coexistence, Dr. Carisco-Bowers' legacy      |
+| 3     | Earth Legacy Wing                   | Digital recreations of humanity's greatest artworks (solid-light-projection) |
+| 4     | Contemporary & Rotating Exhibitions | Living artists, including Maya & Sam's current work                          |
+| R     | Roof Terrace & Performance Space    | Sculpture garden, intimate concerts, view of the roundabout                  |
   
 ### Featured Spaces
 
@@ -205,15 +205,15 @@ Their relationship — creative and personal — is woven into the Gallery's ide
 
 ## At a Glance
 
-Aspect | Detail  
----|---  
-**Named For** | Founders and directors Maya Keahi and Sam Calder  
-**Founded** | Between Books 3 & 4 in 2254  
-**Co-Directors** | Maya Keahi (she/her) • Sam Calder (they/them)  
-**Key Theme** | Human-Galinstanian Integration  
-**Integral Consultant** | Dr. Celectra Carisco-Bowers  
-**Notable Feature** | Meteor Crater Basement Archive  
-**Predecessor** | Activity Center exhibitions (books-2-3)  
-**Technical Highlight** | Solid-Light projection in Earth Legacy Wing
+| Aspect                  | Detail                                                         |
+| ----------------------- | -------------------------------------------------------------- |
+| **Named For**           | Founders and directors Maya Keahi and Sam Calder               |
+| **Founded**             | Opened on March 18, 2254 (constructed between Books 3 &amp; 4) |
+| **Co-Directors**        | Maya Keahi (she/her) • Sam Calder (they/them)                  |
+| **Key Theme**           | Human-Galinstanian Integration                                 |
+| **Integral Consultant** | Dr. Celectra Carisco-Bowers                                    |
+| **Notable Feature**     | Meteor Crater Basement Archive                                 |
+| **Predecessor**         | Activity Center exhibitions (books-2-3)                        |
+| **Technical Highlight** | Solid-Light projection in Earth Legacy Wing                    |
 
 </div>
