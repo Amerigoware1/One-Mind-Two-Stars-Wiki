@@ -10,32 +10,32 @@ portrait-book9: "/assets/images/lumi-book9.webp"
 affiliation: New Eden Youth Cohort; Community Mediator; Ecological Balance Specialist
 birthday: May 12, 2258
 birthplace: New Eden, Ares
-book5_age: "4.0"
-book6_age: "11.0"
-book7_age: "18.0"
-book8_age: "25.0"
-book9_age: "32.0"
+book5_age: "3.6"
+book6_age: "10.6"
+book7_age: "19.2"
+book8_age: "26.2"
+book9_age: "33.2"
 gender assignment: "Unassigned"
 gender: "Agender"
 orientation: "Androsexual"
 status: Alive
 death_date:
 death_place:
-book5_title: "Toddler Years (age-4)"
+book5_title: "Toddler Years (age-3.6)"
 book5_arc: >
-  At four years old, Lumi is the calmer, more observant half of the Yazzie twins. Raised without a gender assignment, Lumi is a serene presence, often found quietly stacking colorful blocks on the living room rug while their twin, Sol, zooms around them. Their name, Hózhó (Harmony/Balance), perfectly fits their personality. They have a natural ability to de-escalate tension and share easily with their cousin, Aiden.
-book6_title: "The Quiet Observer (age-11)"
+  At three and a half years old, Lumi is the calmer, more observant half of the Yazzie twins. Raised without a gender assignment, Lumi is a serene presence, often found quietly stacking colorful blocks on the living room rug while their twin, Sol, zooms around them. Their name, Hózhó (Harmony/Balance), perfectly fits their personality. They have a natural ability to de-escalate tension and share easily with their cousin, Aiden.
+book6_title: "The Quiet Observer (age-10.6)"
 book6_arc: >
-  At eleven, Lumi is a pre-teen deeply attuned to the emotional and ecological rhythms of New Eden. While Sol is busy exploring the physical limits of the colony, Lumi prefers the quiet corners of the botanical gardens and the community centers. They begin acting as an unofficial mediator among their peer group, naturally smoothing over conflicts between the more volatile youth. Their parents, Emma and Zuri, recognize that Lumi’s quiet empathy is a powerful tool, and they encourage their interest in the colony's social and environmental balance.
-book7_title: "The Harmony of the Deep (age-18)"
+  At ten, Lumi is a pre-teen deeply attuned to the emotional and ecological rhythms of New Eden. While Sol is busy exploring the physical limits of the colony, Lumi prefers the quiet corners of the botanical gardens and the community centers. They begin acting as an unofficial mediator among their peer group, naturally smoothing over conflicts between the more volatile youth. Their parents, Emma and Zuri, recognize that Lumi’s quiet empathy is a powerful tool, and they encourage their interest in the colony's social and environmental balance.
+book7_title: "The Harmony of the Deep (age-19.2)"
 book7_arc: >
-  At eighteen, Lumi is a young adult studying community mediation and ecological integration. As the Wayfarer departs into the deep crust and the colony buzzes with the off-page prep for the Odin super-Earth initiative, Lumi steps into a vital support role. They help organize community cohesion programs, ensuring the families left behind maintain their emotional equilibrium during the long silence. Lumi receives the first major updates about the Odin project and the Wayfarer's progress, using their deep understanding of balance to help their peers process the dual nature of the colony's expansion.
-book8_title: "The Anchor of the Home Front (age-25)"
+  At nineteen, Lumi is a young adult studying community mediation and ecological integration. As the Wayfarer departs into the deep crust and the colony buzzes with the off-page prep for the Odin super-Earth initiative, Lumi steps into a vital support role. They help organize community cohesion programs, ensuring the families left behind maintain their emotional equilibrium during the long silence. Lumi receives the first major updates about the Odin project and the Wayfarer's progress, using their deep understanding of balance to help their peers process the dual nature of the colony's expansion.
+book8_title: "The Anchor of the Home Front (age-26.2)"
 book8_arc: >
-  At twenty-five, Lumi is a certified Community Mediator and Ecological Balance Specialist. With the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth, Lumi's work becomes essential. They monitor the social and environmental stress points of the colony, ensuring that the rapid technological advancements (like Andy Vogel's exo-suit integrations) don't disrupt the delicate coexistence with the Galinstanians. They are a grounding force for their twin Sol and their parents, embodying the true meaning of their name: Hózhó.
-book9_title: "The Keeper of Hózhó (age-32)"
+  At twenty-six, Lumi is a certified Community Mediator and Ecological Balance Specialist. With the Wayfarer deep in the crust and the Odin vessel now en route to the super-Earth, Lumi's work becomes essential. They monitor the social and environmental stress points of the colony, ensuring that the rapid technological advancements (like Andy Vogel's exo-suit integrations) don't disrupt the delicate coexistence with the Galinstanians. They are a grounding force for their twin Sol and their parents, embodying the true meaning of their name: Hózhó.
+book9_title: "The Keeper of Hózhó (age-33.2)"
 book9_arc: >
-  At thirty-two, Lumi is a revered pillar of New Eden's social infrastructure. The Wayfarer and Odin journeys are the steady backdrop news of their days, and Lumi helps the next generation understand the delicate balance required to maintain a multi-species civilization. They teach young colonists that true harmony isn't the absence of conflict, but the ability to navigate it with grace and empathy. Their legacy is one of quiet, enduring peace—a living testament to the beauty of balance in a rapidly expanding universe.
+  At thirty-three, Lumi is a revered pillar of New Eden's social infrastructure. The Wayfarer and Odin journeys are the steady backdrop news of their days, and Lumi helps the next generation understand the delicate balance required to maintain a multi-species civilization. They teach young colonists that true harmony isn't the absence of conflict, but the ability to navigate it with grace and empathy. Their legacy is one of quiet, enduring peace—a living testament to the beauty of balance in a rapidly expanding universe.
 ---
 
 <div class="article-content">

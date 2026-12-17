@@ -10,33 +10,33 @@ portrait-book9: "/assets/images/sol-book9.webp"
 affiliation: New Eden Youth Cohort; Wilderness Scout; Physical Acclimation Specialist
 birthday: May 12, 2258
 birthplace: New Eden, Ares
-book5_age: "4.0"
-book6_age: "11.0"
-book7_age: "18.0"
-book8_age: "25.0"
-book9_age: "32.0"
+book5_age: "3.6"
+book6_age: "10.6"
+book7_age: "19.2"
+book8_age: "26.2"
+book9_age: "33.2"
 gender assignment: "Unassigned"
 gender: "Female"
 orientation: "TBD"
 status: Alive
 death_date:
 death_place:
-book5_title: "Toddler Years (age-4.0)"
+book5_title: "Toddler Years (age-3.6)"
 book5_arc: >
-  At four years old, Sol is a whirlwind of energy and laughter. Raised without a gender assignment, Sol is the one running across the living room rug, launching herself onto the sofa, and instigating games of tag with her twin and cousin. Her name, Nizhóní (Beautiful), captures the sheer brightness she brings into a room. She has a tendency to speak her mind and has recently entered a very loud "why?" phase.
-book6_title: "Know Thyself (age-11.0)"
+  At three and a half years old, Sol is a whirlwind of energy and laughter. Raised without a gender assignment, Sol is the one running across the living room rug, launching herself onto the sofa, and instigating games of tag with her twin and cousin. Her name, Nizhóní (Beautiful), captures the sheer brightness she brings into a room. She has a tendency to speak her mind and has recently entered a very loud "why?" phase.
+book6_title: "Know Thyself (age-10.6)"
 book6_arc: >
-  At twelve, Sol navigates the complexities of self-discovery in a society that leaves the choice up to the individual. When a friend asks how Sol knows, she shrugs it off with typical pre-teen bluntness: "It's not like I woke up one day and picked it. I just know. My body is just a body. But I'm a girl. It's just how my brain works." 
+  At ten, Sol navigates the complexities of self-discovery in a society that leaves the choice up to the individual. When a friend asks how Sol knows, she shrugs it off with typical pre-teen bluntness: "It's not like I woke up one day and picked it. I just know. My body is just a body. But I'm a girl. It's just how my brain works." 
   Her choice is celebrated with the same matter-of-fact joy that defines her family. Sol fully embraces her identity, channeling her boundless energy into the New Eden wilderness scout program. She learns to read the physical landscape of Ares with the same fearless curiosity she applies to life, becoming a beacon of vibrant, uninhibited joy for her peers.
-book7_title: "The Joyful Scout (age-18.0)"
+book7_title: "The Joyful Scout (age-19.2)"
 book7_arc: >
-  At eighteen, Sol is a fully certified Wilderness Scout and physical education instructor. As the *Wayfarer* departs into the deep crust, Sol feels the profound silence of the expedition's absence. She channels her grief into action, leading high-energy surface excursions and physical resilience workshops for the families left behind. She ensures the home front stays vibrant and physically active, proving that joy and movement are just as vital to the colony's survival as data and engineering.
-book8_title: "The Gravity Trainer (age-25.0)"
+  At nineteen, Sol is a fully certified Wilderness Scout and physical education instructor. As the *Wayfarer* departs into the deep crust, Sol feels the profound silence of the expedition's absence. She channels her grief into action, leading high-energy surface excursions and physical resilience workshops for the families left behind. She ensures the home front stays vibrant and physically active, proving that joy and movement are just as vital to the colony's survival as data and engineering.
+book8_title: "The Gravity Trainer (age-26.2)"
 book8_arc: >
-  At twenty-five, Sol is a senior physical acclimation specialist. With the *Wayfarer* deep in the crust and the Odin vessel launching off-page, Sol's expertise becomes critical. She helps design the physical acclimation and joy-based resilience programs for the Odin miners, ensuring they can handle the psychological and physical rigors of super-Earth gravity with the same adaptable, fearless spirit she embodies. She balances her high-energy career with her deep, grounding bond with her twin, Lumi.
-book9_title: "Legacy of the Spark (age-32.0)"
+  At twenty-six, Sol is a senior physical acclimation specialist. With the *Wayfarer* deep in the crust and the Odin vessel launching off-page, Sol's expertise becomes critical. She helps design the physical acclimation and joy-based resilience programs for the Odin miners, ensuring they can handle the psychological and physical rigors of super-Earth gravity with the same adaptable, fearless spirit she embodies. She balances her high-energy career with her deep, grounding bond with her twin, Lumi.
+book9_title: "Legacy of the Spark (age-33.2)"
 book9_arc: >
-  At thirty-two, Sol is a revered elder of the colony's physical and exploratory community. The *Wayfarer* and Odin journeys are the steady backdrop news of her days. She spends her time mentoring the youngest generation of scouts, teaching them that discipline isn't just about restriction, but about finding the freedom to move joyfully in any world. Her legacy is secure: she taught a colony born in the stars how to find its footing on a new world, and how to laugh when the ground shakes.
+  At thirty-three, Sol is a revered elder of the colony's physical and exploratory community. The *Wayfarer* and Odin journeys are the steady backdrop news of her days. She spends her time mentoring the youngest generation of scouts, teaching them that discipline isn't just about restriction, but about finding the freedom to move joyfully in any world. Her legacy is secure: she taught a colony born in the stars how to find its footing on a new world, and how to laugh when the ground shakes.
 ---
 
 <div class="article-content">

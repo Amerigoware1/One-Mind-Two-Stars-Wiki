@@ -25,8 +25,12 @@ title: "Samaya Gallery and Museum of Integration"
         <td><span class="timeline-marker">Between Books 3 & 4</span></td>
       </tr>
       <tr>
-        <th>Co-Directors</th>
-        <td>Maya Keahi (visual-arts) • Sam Calder (sound)</td>
+       <th>Founded</th>
+       <td>Opened  on March 18, 2254</td>
+      </tr> 
+      <tr>  
+        <th>Co-Founders, Curators, and Directors</th>
+        <td>Maya Keahi (visual-arts) • Sam Calder (sound-arts)</td>
       </tr>
       <tr>
         <th>Key Theme</th>
