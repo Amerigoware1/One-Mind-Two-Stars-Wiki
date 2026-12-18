@@ -132,13 +132,20 @@ Neuroimaging Findings
   * Electra’s brain (left-body) shows dominant autonomic control centers; Celeste’s brain shows complementary activity.
   * Unprecedented neural synchronization density (observed-via qeeg and functional mri).
 
-</div> <div class="card-bg" markdown="1">
+<div class="card-bg" markdown="1">
 
 ### IV. Implications & Unique Vulnerabilities
 
 **✅ Advantages:** True cognitive redundancy – two brains running one consciousness. Enhanced problem‑solving (synergistic-intellect), physical coordination across two bodies, and doubled sensory input. Described by Celectra as “genius squared”.
 
-**⚠️ Risks & Unknowns:** Extreme electromagnetic sensitivity (unquantified). Potential psychological trauma if bodies are forcibly separated – Celectra has never experienced “apartness”. Long‑term neural bridge stability unknown; no precedent in medical literature.
+**⚠️ Risks & Unknowns:** Extreme electromagnetic sensitivity (unquantified). Forced separation is not merely theoretical: Dr. Kret separated her against her will twice in Book 1, the second nearly killing her. She later used voluntary separation on her own terms to defeat Kret. Long‑term neural bridge stability unknown; no precedent in medical literature.
+
+**📏 Separation Range & Aids:** Celectra’s self-separation limit is well established in the first three books, contrary to the earlier assumption that it had never been tested.
+- **Baseline:** ~40 m without aids.
+- **Book 2:** Bismuth circlets/necklaces double her natural range to ~80 m.
+- **Book 3:** Overuse of her Celectricity to communicate with Galinstanians, compounded by pregnancy, reduces her range.
+- **Book 4:** A pair of bio-power circlets and time without frequent communion restore her ~80 m limit; her unassisted range is about ~35 m.
+- **Precedent:** Dr. Kret forced separation twice in Book 1 (the second nearly fatal); she has also separated voluntarily to defeat Kret.
 
 **🛡️ Protective Factors:** Redundant circulatory/respiratory systems with centralized control. If one heart fails, the other brain’s motor control might maintain perfusion (theoretical). Early acceptance of singular identity reduces psychological fragmentation.
 

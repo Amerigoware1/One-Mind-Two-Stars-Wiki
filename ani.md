@@ -57,6 +57,25 @@ Phase 2 effectively turned the ANI into a three-way interface: human ↔ Galinst
 
 <div class="card-bg" markdown="1">
 
+# Limits of the Phase 2 Interface
+
+Utara cannot and will not take thoughts that are not directed at her. This is architectural and ethical at once, not a tuning parameter. The intent decoder resolves an addressed intent — a request framed and aimed. Ambient cognition has no addressee, so it is not a signal she can parse; it is private content she has no channel for.
+
+### Consequences
+
+* She cannot overhear, cannot infer from background thought, and cannot surveil. Nothing she holds came from an unaddressed mind.
+* She will refuse a request that would require reading one, and has — declining the 2255 expansion of broadcast-monitoring authority on the grounds that a system which takes undirected thought is no longer a system.
+* She cannot perceive anything outside her own sensor field. Rock, depth, and EM attenuation are blind spots regardless of consent.
+* She acts autonomously only inside consent parameters a user sets, and never on inferred need when an explicit command exists. Biometric data is opt-in, granular, encrypted, and locally processed.
+* She logs every request received and every autonomous action taken, and a user may see what she is monitoring and why.
+* Pediatric caps carry a stricter intent gate than adult headbands: a child wondering at a thing is explicitly not a command. This is why children can receive on the passive band while their outbound channel stays narrow.
+
+The interface can therefore be blind for two different reasons — because nothing was addressed, or because the signal never reached the sensor. In the 2255 Samaya Gallery incident it was both.
+
+</div>
+
+<div class="card-bg" markdown="1">
+
 # Engineering & Key Contributors
 * **Dr. Celectra Carisco** — Theoretical architect and primary author of the neural-bridge model.
 * **Jaxon Bowers** — Lead systems engineer; designed and fabricated the original open-helmet hardware and integrated the Kret modulation data.

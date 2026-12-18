@@ -82,6 +82,7 @@ Celectra’s physiology is the subject of three major medical dossiers maintaine
 Celectra possesses a unique dual-bodied condition known as mononous disomas, in which two fully functional bodies share a single consciousness and a unified sensory-emotional network. Both bodies exhibit synchronized autonomic responses, but can act independently with deliberate control. This condition is stable but requires ongoing monitoring for metabolic load, neural fatigue, and resonance overextension.
 * **Waveguide Skulls:** Her skulls are mineralized with trace iron and magnesium, acting as biogenic antennas to focus the "celectricity".
 * **Celectric Tax:** She maintains a BMR 2.5x higher than average; her body prioritizes powering the neural bridge over physical mass.
+* **Separation Range:** Her early baseline self-separation limit was ~40 m without aids. In Book 2, bismuth circlets/necklaces doubled it to ~80 m. Book 3 overuse of Celectricity plus pregnancy reduced the range; by Book 4, bio-power circlets and time without frequent communion restored ~80 m, while her unassisted range was ~35 m. Dr. Kret forced separation twice in Book 1 (the second nearly fatal), and she later separated voluntarily to defeat Kret; the idea that the limit was never tested is incorrect.
 [Mononous Disomas – Celectra's Neural Dossier](../mononous-disomas.html)
 
 **Albinism**
