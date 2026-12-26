@@ -4,7 +4,7 @@ title: Terry Fairchild Identity Sheet
 character: fairchild
 insignia: med
 first_book: 1
-last_book: 5
+last_book: 9
 hair:
   - "Default: short, intentionally neutral"
   - "Alternate: practical medical cap"
