@@ -1431,7 +1431,7 @@
     "height": 5024
   },
   {
-    "file": "kowan-sofia-hiro.webp",
+    "file": "kowan-sofia-hiro.mp4",
     "title": "Hiro, Sofia, and Kowan together",
     "description": "A throuple, Hiro, Sofia, and Kowan, saying goodbye before work in New Eden",
     "tags": [
@@ -1447,7 +1447,8 @@
       "book 4"
     ],
     "width": 3360,
-    "height": 5024
+    "height": 5024,
+    "poster": "kowan-sofia-hiro.webp"
   },    
   {
     "file": "swimming-hole.webp",
