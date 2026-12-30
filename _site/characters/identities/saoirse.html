@@ -219,6 +219,11 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
+  /* Wrapper captured by html2canvas */
+  #identity-sheet-container {
+    width: 100%;
+  }
+
   /* Grid Layout for the Photos */
   .identity-grid-container {
     display: grid;
@@ -226,7 +231,7 @@ body.theme-holo .page-title {
     gap: 5px;
     margin-bottom: 15px;
   }
-  
+
   /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
@@ -237,14 +242,16 @@ body.theme-holo .page-title {
     overflow: hidden;
   }
 
-  /* Image Box - Fixed height prevents massive/cropped composites */
+  /* Image Box - Enforces 2:3 portrait ratio */
   .img-box {
-    height: 450px; /* Adjust this number to make faces bigger/smaller */
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
-    aspect-ratio: 2 / 3
+    overflow: hidden;
   }
 
   .img-box img {
@@ -298,136 +305,139 @@ body.theme-holo .page-title {
   }
 
   /* Save Button */
-.download-sheet-btn {
-  display: block;
-  width: fit-content;
-  margin: 0 auto 20px;
-  padding: 10px 20px;
-  background: #007bff;
-  color: #fff;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 1em;
-}
+  .download-sheet-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+  }
 </style>
 
-<!-- Save Button for your Playwright script -->
+<!-- Save Button -->
 <p><button id="download-sheet-btn" class="download-sheet-btn">📸 Save Sheet as WebP</button></p>
 
-<!-- Photo Grid -->
-<div class="identity-grid-container">
-  
-     
-      <!-- Empty state for books before character appears -->
+<!-- Container captured by the export script -->
+<div id="identity-sheet-container">
+  <!-- Photo Grid -->
+  <div class="identity-grid-container">
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
+      
+        <!-- Empty state for books before character appears -->
+      
     
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book5.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 5" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book5.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 5" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 5 (Age: 6.9)</div>
         </div>
-        
-        <div class="photo-label">Book 5 (Age: 6.9)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book6.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book6.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 6 (Age: 13.9)</div>
         </div>
-        
-        <div class="photo-label">Book 6 (Age: 13.9)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book7.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book7.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 7 (Age: 22.4)</div>
         </div>
-        
-        <div class="photo-label">Book 7 (Age: 22.4)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book8.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book8.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 8 (Age: 29.4)</div>
         </div>
-        
-        <div class="photo-label">Book 8 (Age: 29.4)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book9.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book9.webp" alt="Saoirse Echo Keahi-Calder Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 9 (Age: 36.4)</div>
         </div>
-        
-        <div class="photo-label">Book 9 (Age: 36.4)</div>
-      </div>
+      
     
-  
-</div>
+  </div>
 
-<!-- Character Details -->
-<div class="identity-details">
-  <div>
-    <h3>Hair Styles</h3>
-    <ul>
-      <li>Default: dyed wild blues and purples, thick waves, usually mid-length</li><li>Alternate: fresh dye, half-shaved, or pinned up with audio clips</li><li>Color: variable by choice (lightness 3/10 base)</li>
-    </ul>
+  <!-- Character Details -->
+  <div class="identity-details">
+    <div>
+      <h3>Hair Styles</h3>
+      <ul>
+        <li>Default: dyed wild blues and purples, thick waves, usually mid-length</li><li>Alternate: fresh dye, half-shaved, or pinned up with audio clips</li><li>Color: variable by choice (lightness 3/10 base)</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Color Swatches</h3>
+      <ul>
+        <li>Skin tone: 5 / 10, warm — Maya's Hawaiian golden-tan</li><li>Hair tone: dyed cobalt, indigo and violet</li><li>Clothing: eclectic layers hung with sonic jewellery and audio gear</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Outfit Silhouettes</h3>
+      <ul>
+        <li>Everyday: layered thrifted colour, audio equipment worn as jewellery</li><li>Formal: sonic experience designer attire — one sculptural sound piece</li><li>Cultural: sound installation workwear, festival layers</li>
+      </ul>
+    </div>
   </div>
-  <div>
-    <h3>Color Swatches</h3>
-    <ul>
-      <li>Skin tone: 5 / 10, warm — Maya's Hawaiian golden-tan</li><li>Hair tone: dyed cobalt, indigo and violet</li><li>Clothing: eclectic layers hung with sonic jewellery and audio gear</li>
-    </ul>
-  </div>
-  <div>
-    <h3>Outfit Silhouettes</h3>
-    <ul>
-      <li>Everyday: layered thrifted colour, audio equipment worn as jewellery</li><li>Formal: sonic experience designer attire — one sculptural sound piece</li><li>Cultural: sound installation workwear, festival layers</li>
-    </ul>
-  </div>
-</div>
 
-<!-- Footer Info -->
-<div class="identity-footer">
-  
-    <p><strong>Insignia:</strong> cult-rel</p>
-  
-  <p><strong>Props:</strong> Sonic jewellery and portable audio rig • Field recorder • Headphones around the neck, always</p>
-  <p><strong>Scene:</strong> Home: Keahi-Calder shared home, full of sound • Workplace: acoustic ecology field sites and sound studios • Cultural: sound installations, Four Rivers Festival</p>
-  <p><strong>Expressions:</strong> Neutral: bright, restless • Happy: loud and infectious • Angry: flares hot and fast • Afraid: covers it with noise • Determined: inventive, improvisational</p>
+  <!-- Footer Info -->
+  <div class="identity-footer">
+    
+      <p><strong>Insignia:</strong> cult-rel</p>
+    
+    <p><strong>Props:</strong> Sonic jewellery and portable audio rig • Field recorder • Headphones around the neck, always</p>
+    <p><strong>Scene:</strong> Home: Keahi-Calder shared home, full of sound • Workplace: acoustic ecology field sites and sound studios • Cultural: sound installations, Four Rivers Festival</p>
+    <p><strong>Expressions:</strong> Neutral: bright, restless • Happy: loud and infectious • Angry: flares hot and fast • Afraid: covers it with noise • Determined: inventive, improvisational</p>
+  </div>
 </div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {
     const btn = document.getElementById('download-sheet-btn');
     const originalText = btn.innerText;
-    
+
     try {
       btn.innerText = '⏳ Preparing Export...';
       let outputFolderHandle = await getSavedHandle();
@@ -449,13 +459,16 @@ body.theme-holo .page-title {
       }
 
       const gridElement = document.getElementById('identity-sheet-container');
+      if (!gridElement) {
+        throw new Error('Could not find #identity-sheet-container on the page.');
+      }
 
       // 1. Wait for every <img> to actually decode.
       const imgs = gridElement.querySelectorAll('img');
       await Promise.all([...imgs].map(img =>
         img.complete
-        ? Promise.resolve()
-        : new Promise(res => { img.onload = res; img.onerror = res; })
+          ? Promise.resolve()
+          : new Promise(res => { img.onload = res; img.onerror = res; })
       ));
 
       // 2. One frame for reflow after decode.

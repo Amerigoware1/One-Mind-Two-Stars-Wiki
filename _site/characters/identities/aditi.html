@@ -219,6 +219,11 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
+  /* Wrapper captured by html2canvas */
+  #identity-sheet-container {
+    width: 100%;
+  }
+
   /* Grid Layout for the Photos */
   .identity-grid-container {
     display: grid;
@@ -226,7 +231,7 @@ body.theme-holo .page-title {
     gap: 5px;
     margin-bottom: 15px;
   }
-  
+
   /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
@@ -237,14 +242,16 @@ body.theme-holo .page-title {
     overflow: hidden;
   }
 
-  /* Image Box - Fixed height prevents massive/cropped composites */
+  /* Image Box - Enforces 2:3 portrait ratio */
   .img-box {
-    height: 450px; /* Adjust this number to make faces bigger/smaller */
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
-    aspect-ratio: 2 / 3
+    overflow: hidden;
   }
 
   .img-box img {
@@ -298,136 +305,139 @@ body.theme-holo .page-title {
   }
 
   /* Save Button */
-.download-sheet-btn {
-  display: block;
-  width: fit-content;
-  margin: 0 auto 20px;
-  padding: 10px 20px;
-  background: #007bff;
-  color: #fff;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 1em;
-}
+  .download-sheet-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+  }
 </style>
 
-<!-- Save Button for your Playwright script -->
+<!-- Save Button -->
 <p><button id="download-sheet-btn" class="download-sheet-btn">📸 Save Sheet as WebP</button></p>
 
-<!-- Photo Grid -->
-<div class="identity-grid-container">
-  
-     
-      <!-- Empty state for books before character appears -->
+<!-- Container captured by the export script -->
+<div id="identity-sheet-container">
+  <!-- Photo Grid -->
+  <div class="identity-grid-container">
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
+      
+        <!-- Empty state for books before character appears -->
+      
     
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book5.webp" alt="Aditi Ming Chentel Identity Sheet - Book 5" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book5.webp" alt="Aditi Ming Chentel Identity Sheet - Book 5" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 5 (Age: 3.5)</div>
         </div>
-        
-        <div class="photo-label">Book 5 (Age: 3.5)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book6.webp" alt="Aditi Ming Chentel Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book6.webp" alt="Aditi Ming Chentel Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 6 (Age: 10.5)</div>
         </div>
-        
-        <div class="photo-label">Book 6 (Age: 10.5)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book7.webp" alt="Aditi Ming Chentel Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book7.webp" alt="Aditi Ming Chentel Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 7 (Age: 17.5)</div>
         </div>
-        
-        <div class="photo-label">Book 7 (Age: 17.5)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book8.webp" alt="Aditi Ming Chentel Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book8.webp" alt="Aditi Ming Chentel Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 8 (Age: 24.5)</div>
         </div>
-        
-        <div class="photo-label">Book 8 (Age: 24.5)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book9.webp" alt="Aditi Ming Chentel Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book9.webp" alt="Aditi Ming Chentel Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 9 (Age: 31.5)</div>
         </div>
-        
-        <div class="photo-label">Book 9 (Age: 31.5)</div>
-      </div>
+      
     
-  
-</div>
+  </div>
 
-<!-- Character Details -->
-<div class="identity-details">
-  <div>
-    <h3>Hair Styles</h3>
-    <ul>
-      <li>Default: dark brown, straight, medium density — kept neat and short</li><li>Alternate: softly grown out at the temples during long research stints</li><li>Color: dark brown (lightness 8/10)</li>
-    </ul>
+  <!-- Character Details -->
+  <div class="identity-details">
+    <div>
+      <h3>Hair Styles</h3>
+      <ul>
+        <li>Default: dark brown, straight, medium density — kept neat and short</li><li>Alternate: softly grown out at the temples during long research stints</li><li>Color: dark brown (lightness 8/10)</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Color Swatches</h3>
+      <ul>
+        <li>Skin tone: 5.5 / 10, warm — warm medium, mother's tone with father's cast</li><li>Hair tone: dark brown, nearly black in low light</li><li>Clothing: simple neat colony wear in muted tones; mediation whites for formal duty</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Outfit Silhouettes</h3>
+      <ul>
+        <li>Everyday: simple, tidy colony wear — nothing that draws attention</li><li>Formal: Inter-Species Mediation Center dress whites with bridge insignia</li><li>Cultural: soft layered clothing for long ANI interface sessions</li>
+      </ul>
+    </div>
   </div>
-  <div>
-    <h3>Color Swatches</h3>
-    <ul>
-      <li>Skin tone: 5.5 / 10, warm — warm medium, mother's tone with father's cast</li><li>Hair tone: dark brown, nearly black in low light</li><li>Clothing: simple neat colony wear in muted tones; mediation whites for formal duty</li>
-    </ul>
-  </div>
-  <div>
-    <h3>Outfit Silhouettes</h3>
-    <ul>
-      <li>Everyday: simple, tidy colony wear — nothing that draws attention</li><li>Formal: Inter-Species Mediation Center dress whites with bridge insignia</li><li>Cultural: soft layered clothing for long ANI interface sessions</li>
-    </ul>
-  </div>
-</div>
 
-<!-- Footer Info -->
-<div class="identity-footer">
-  
-    <p><strong>Insignia:</strong> bridge</p>
-  
-  <p><strong>Props:</strong> ANI neural interface headset • Ethics case files and consent charters • Hand-bound notebook of mediation notes</p>
-  <p><strong>Scene:</strong> Home: Chentel family dwelling, New Eden • Workplace: Inter-Species Mediation Center; Resonance Research Center • Cultural: quiet reading corners, mediation chambers, family dinners</p>
-  <p><strong>Expressions:</strong> Neutral: calm, listening stillness • Happy: slow, unguarded warmth • Angry: rare — quiet, precise disappointment • Afraid: withdraws into methodical checklists • Determined: patient, immovable bridge-building</p>
+  <!-- Footer Info -->
+  <div class="identity-footer">
+    
+      <p><strong>Insignia:</strong> bridge</p>
+    
+    <p><strong>Props:</strong> ANI neural interface headset • Ethics case files and consent charters • Hand-bound notebook of mediation notes</p>
+    <p><strong>Scene:</strong> Home: Chentel family dwelling, New Eden • Workplace: Inter-Species Mediation Center; Resonance Research Center • Cultural: quiet reading corners, mediation chambers, family dinners</p>
+    <p><strong>Expressions:</strong> Neutral: calm, listening stillness • Happy: slow, unguarded warmth • Angry: rare — quiet, precise disappointment • Afraid: withdraws into methodical checklists • Determined: patient, immovable bridge-building</p>
+  </div>
 </div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {
     const btn = document.getElementById('download-sheet-btn');
     const originalText = btn.innerText;
-    
+
     try {
       btn.innerText = '⏳ Preparing Export...';
       let outputFolderHandle = await getSavedHandle();
@@ -449,13 +459,16 @@ body.theme-holo .page-title {
       }
 
       const gridElement = document.getElementById('identity-sheet-container');
+      if (!gridElement) {
+        throw new Error('Could not find #identity-sheet-container on the page.');
+      }
 
       // 1. Wait for every <img> to actually decode.
       const imgs = gridElement.querySelectorAll('img');
       await Promise.all([...imgs].map(img =>
         img.complete
-        ? Promise.resolve()
-        : new Promise(res => { img.onload = res; img.onerror = res; })
+          ? Promise.resolve()
+          : new Promise(res => { img.onload = res; img.onerror = res; })
       ));
 
       // 2. One frame for reflow after decode.

@@ -2,6 +2,11 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
+  /* Wrapper captured by html2canvas */
+  #identity-sheet-container {
+    width: 100%;
+  }
+
   /* Grid Layout for the Photos */
   .identity-grid-container {
     display: grid;
@@ -9,7 +14,7 @@
     gap: 5px;
     margin-bottom: 15px;
   }
-  
+
   /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
@@ -20,14 +25,16 @@
     overflow: hidden;
   }
 
-  /* Image Box - Fixed height prevents massive/cropped composites */
+  /* Image Box - Enforces 2:3 portrait ratio */
   .img-box {
-    height: 450px; /* Adjust this number to make faces bigger/smaller */
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
-    aspect-ratio: 2 / 3
+    overflow: hidden;
   }
 
   .img-box img {
@@ -81,85 +88,88 @@
   }
 
   /* Save Button */
-.download-sheet-btn {
-  display: block;
-  width: fit-content;
-  margin: 0 auto 20px;
-  padding: 10px 20px;
-  background: #007bff;
-  color: #fff;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 1em;
-}
+  .download-sheet-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+  }
 </style>
 
-<!-- Save Button for your Playwright script -->
+<!-- Save Button -->
 <button id="download-sheet-btn" class="download-sheet-btn">📸 Save Sheet as WebP</button>
 
-<!-- Photo Grid -->
-<div class="identity-grid-container">
-  {% for i in (1..9) %}
-    {% if page.first_book and i < page.first_book %} 
-      <!-- Empty state for books before character appears -->
-    {% elsif page.last_book and i > page.last_book %}
-      <!-- Empty state for books after character's arc -->
-    {% else %}
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img
-            src="{{ '/assets/images/' | relative_url }}{{ page.character }}-book{{ i }}.webp"
-            alt="{{ page.title }} - Book {{ i }}"
-            data-placeholder="{{ '/assets/images/portrait-placeholder.png' | relative_url }}"
-            onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }"
-          >
+<!-- Container captured by the export script -->
+<div id="identity-sheet-container">
+  <!-- Photo Grid -->
+  <div class="identity-grid-container">
+    {% for i in (1..9) %}
+      {% if page.first_book and i < page.first_book %}
+        <!-- Empty state for books before character appears -->
+      {% elsif page.last_book and i > page.last_book %}
+        <!-- Empty state for books after character's arc -->
+      {% else %}
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img
+              src="{{ '/assets/images/' | relative_url }}{{ page.character }}-book{{ i }}.webp"
+              alt="{{ page.title }} - Book {{ i }}"
+              data-placeholder="{{ '/assets/images/portrait-placeholder.png' | relative_url }}"
+              onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }"
+            >
+          </div>
+          {% assign age_key = 'book' | append: i | append: '_age' %}
+          <div class="photo-label">Book {{ i }} (Age: {{ page[age_key] | default: "N/A" }})</div>
         </div>
-        {% assign age_key = 'book' | append: i | append: '_age' %}
-        <div class="photo-label">Book {{ i }} (Age: {{ page[age_key] | default: "N/A" }})</div>
-      </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <!-- Character Details -->
+  <div class="identity-details">
+    <div>
+      <h3>Hair Styles</h3>
+      <ul>
+        {% for item in page.hair %}<li>{{ item }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h3>Color Swatches</h3>
+      <ul>
+        {% for item in page.colors %}<li>{{ item }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h3>Outfit Silhouettes</h3>
+      <ul>
+        {% for item in page.outfits %}<li>{{ item }}</li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer Info -->
+  <div class="identity-footer">
+    {% if page.insignia %}
+      <p><strong>Insignia:</strong> {{ page.insignia }}</p>
     {% endif %}
-  {% endfor %}
-</div>
-
-<!-- Character Details -->
-<div class="identity-details">
-  <div>
-    <h3>Hair Styles</h3>
-    <ul>
-      {% for item in page.hair %}<li>{{ item }}</li>{% endfor %}
-    </ul>
+    <p><strong>Props:</strong> {{ page.props | join: " • " }}</p>
+    <p><strong>Scene:</strong> {{ page.scene | join: " • " }}</p>
+    <p><strong>Expressions:</strong> {{ page.expressions | join: " • " }}</p>
   </div>
-  <div>
-    <h3>Color Swatches</h3>
-    <ul>
-      {% for item in page.colors %}<li>{{ item }}</li>{% endfor %}
-    </ul>
-  </div>
-  <div>
-    <h3>Outfit Silhouettes</h3>
-    <ul>
-      {% for item in page.outfits %}<li>{{ item }}</li>{% endfor %}
-    </ul>
-  </div>
-</div>
-
-<!-- Footer Info -->
-<div class="identity-footer">
-  {% if page.insignia %}
-    <p><strong>Insignia:</strong> {{ page.insignia }}</p>
-  {% endif %}
-  <p><strong>Props:</strong> {{ page.props | join: " • " }}</p>
-  <p><strong>Scene:</strong> {{ page.scene | join: " • " }}</p>
-  <p><strong>Expressions:</strong> {{ page.expressions | join: " • " }}</p>
 </div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {
     const btn = document.getElementById('download-sheet-btn');
     const originalText = btn.innerText;
-    
+
     try {
       btn.innerText = '⏳ Preparing Export...';
       let outputFolderHandle = await getSavedHandle();
@@ -181,13 +191,16 @@
       }
 
       const gridElement = document.getElementById('identity-sheet-container');
+      if (!gridElement) {
+        throw new Error('Could not find #identity-sheet-container on the page.');
+      }
 
       // 1. Wait for every <img> to actually decode.
       const imgs = gridElement.querySelectorAll('img');
       await Promise.all([...imgs].map(img =>
         img.complete
-        ? Promise.resolve()
-        : new Promise(res => { img.onload = res; img.onerror = res; })
+          ? Promise.resolve()
+          : new Promise(res => { img.onload = res; img.onerror = res; })
       ));
 
       // 2. One frame for reflow after decode.

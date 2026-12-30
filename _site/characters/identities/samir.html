@@ -215,6 +215,11 @@ body.theme-holo .page-title {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
+  /* Wrapper captured by html2canvas */
+  #identity-sheet-container {
+    width: 100%;
+  }
+
   /* Grid Layout for the Photos */
   .identity-grid-container {
     display: grid;
@@ -222,7 +227,7 @@ body.theme-holo .page-title {
     gap: 5px;
     margin-bottom: 15px;
   }
-  
+
   /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
@@ -233,14 +238,16 @@ body.theme-holo .page-title {
     overflow: hidden;
   }
 
-  /* Image Box - Fixed height prevents massive/cropped composites */
+  /* Image Box - Enforces 2:3 portrait ratio */
   .img-box {
-    height: 450px; /* Adjust this number to make faces bigger/smaller */
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
-    aspect-ratio: 2 / 3
+    overflow: hidden;
   }
 
   .img-box img {
@@ -294,129 +301,132 @@ body.theme-holo .page-title {
   }
 
   /* Save Button */
-.download-sheet-btn {
-  display: block;
-  width: fit-content;
-  margin: 0 auto 20px;
-  padding: 10px 20px;
-  background: #007bff;
-  color: #fff;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 1em;
-}
+  .download-sheet-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+  }
 </style>
 
-<!-- Save Button for your Playwright script -->
+<!-- Save Button -->
 <p><button id="download-sheet-btn" class="download-sheet-btn">📸 Save Sheet as WebP</button></p>
 
-<!-- Photo Grid -->
-<div class="identity-grid-container">
-  
-     
-      <!-- Empty state for books before character appears -->
+<!-- Container captured by the export script -->
+<div id="identity-sheet-container">
+  <!-- Photo Grid -->
+  <div class="identity-grid-container">
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
-     
-      <!-- Empty state for books before character appears -->
+      
+        <!-- Empty state for books before character appears -->
+      
     
-  
+      
+        <!-- Empty state for books before character appears -->
+      
     
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book6.webp" alt="Samir Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book6.webp" alt="Samir Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 6 (Age: 26.4)</div>
         </div>
-        
-        <div class="photo-label">Book 6 (Age: 26.4)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book7.webp" alt="Samir Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book7.webp" alt="Samir Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 7 (Age: 34.9)</div>
         </div>
-        
-        <div class="photo-label">Book 7 (Age: 34.9)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book8.webp" alt="Samir Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book8.webp" alt="Samir Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 8 (Age: 41.9)</div>
         </div>
-        
-        <div class="photo-label">Book 8 (Age: 41.9)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book9.webp" alt="Samir Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book9.webp" alt="Samir Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 9 (Age: 48.9)</div>
         </div>
-        
-        <div class="photo-label">Book 9 (Age: 48.9)</div>
-      </div>
+      
     
-  
-</div>
+  </div>
 
-<!-- Character Details -->
-<div class="identity-details">
-  <div>
-    <h3>Hair Styles</h3>
-    <ul>
-      <li>Default: dark brown, neat low fade, minimal maintenance for field conditions</li><li>Alternate: slightly tousled after long pilot shifts</li><li>Color: dark brown</li>
-    </ul>
+  <!-- Character Details -->
+  <div class="identity-details">
+    <div>
+      <h3>Hair Styles</h3>
+      <ul>
+        <li>Default: dark brown, neat low fade, minimal maintenance for field conditions</li><li>Alternate: slightly tousled after long pilot shifts</li><li>Color: dark brown</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Color Swatches</h3>
+      <ul>
+        <li>Skin tone: medium-tan, warm undertone</li><li>Hair tone: dark brown</li><li>Clothing: Chief Pilot flight jackets, utility pants with tool pockets</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Outfit Silhouettes</h3>
+      <ul>
+        <li>Everyday: well-worn flight jacket, practical utility pants, sturdy boots</li><li>Expedition: mag-lev harness gear, resonance-shielded pilot layers</li><li>Formal: Stewardship Program logistics director attire, crisp and professional</li>
+      </ul>
+    </div>
   </div>
-  <div>
-    <h3>Color Swatches</h3>
-    <ul>
-      <li>Skin tone: medium-tan, warm undertone</li><li>Hair tone: dark brown</li><li>Clothing: Chief Pilot flight jackets, utility pants with tool pockets</li>
-    </ul>
-  </div>
-  <div>
-    <h3>Outfit Silhouettes</h3>
-    <ul>
-      <li>Everyday: well-worn flight jacket, practical utility pants, sturdy boots</li><li>Expedition: mag-lev harness gear, resonance-shielded pilot layers</li><li>Formal: Stewardship Program logistics director attire, crisp and professional</li>
-    </ul>
-  </div>
-</div>
 
-<!-- Footer Info -->
-<div class="identity-footer">
-  
-    <p><strong>Insignia:</strong> sky</p>
-  
-  <p><strong>Props:</strong> Flight datapad, mag-lev control yoke, Butterfly drone deployment rig • Book 6-9: silvery scar on left forearm, meticulously organized drone logs</p>
-  <p><strong>Scene:</strong> Home: Family quarters with Mei, Sora, and Nia, New Eden / Wayfarer • Workplace: Wayfarer 'Head' Command &amp; Seismic segment, pilot's chair • Cultural: New Eden aviation guild halls, deep-crust canyon landing zones</p>
-  <p><strong>Expressions:</strong> Neutral: constantly scanning, calculating trajectories and weather patterns • Happy: quiet, warm smile, eyes softening when looking at his family • Angry: tightly controlled, jaw set, voice dropping to a steady calm • Afraid: hyper-focused on the controls, trusting the machine and his training • Determined: unwavering, the steady hand on the controls in any storm</p>
+  <!-- Footer Info -->
+  <div class="identity-footer">
+    
+      <p><strong>Insignia:</strong> sky</p>
+    
+    <p><strong>Props:</strong> Flight datapad, mag-lev control yoke, Butterfly drone deployment rig • Book 6-9: silvery scar on left forearm, meticulously organized drone logs</p>
+    <p><strong>Scene:</strong> Home: Family quarters with Mei, Sora, and Nia, New Eden / Wayfarer • Workplace: Wayfarer 'Head' Command &amp; Seismic segment, pilot's chair • Cultural: New Eden aviation guild halls, deep-crust canyon landing zones</p>
+    <p><strong>Expressions:</strong> Neutral: constantly scanning, calculating trajectories and weather patterns • Happy: quiet, warm smile, eyes softening when looking at his family • Angry: tightly controlled, jaw set, voice dropping to a steady calm • Afraid: hyper-focused on the controls, trusting the machine and his training • Determined: unwavering, the steady hand on the controls in any storm</p>
+  </div>
 </div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {
     const btn = document.getElementById('download-sheet-btn');
     const originalText = btn.innerText;
-    
+
     try {
       btn.innerText = '⏳ Preparing Export...';
       let outputFolderHandle = await getSavedHandle();
@@ -438,13 +448,16 @@ body.theme-holo .page-title {
       }
 
       const gridElement = document.getElementById('identity-sheet-container');
+      if (!gridElement) {
+        throw new Error('Could not find #identity-sheet-container on the page.');
+      }
 
       // 1. Wait for every <img> to actually decode.
       const imgs = gridElement.querySelectorAll('img');
       await Promise.all([...imgs].map(img =>
         img.complete
-        ? Promise.resolve()
-        : new Promise(res => { img.onload = res; img.onerror = res; })
+          ? Promise.resolve()
+          : new Promise(res => { img.onload = res; img.onerror = res; })
       ));
 
       // 2. One frame for reflow after decode.

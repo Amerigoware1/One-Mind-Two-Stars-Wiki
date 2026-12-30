@@ -219,6 +219,11 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
+  /* Wrapper captured by html2canvas */
+  #identity-sheet-container {
+    width: 100%;
+  }
+
   /* Grid Layout for the Photos */
   .identity-grid-container {
     display: grid;
@@ -226,7 +231,7 @@ body.theme-holo .page-title {
     gap: 5px;
     margin-bottom: 15px;
   }
-  
+
   /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
@@ -237,14 +242,16 @@ body.theme-holo .page-title {
     overflow: hidden;
   }
 
-  /* Image Box - Fixed height prevents massive/cropped composites */
+  /* Image Box - Enforces 2:3 portrait ratio */
   .img-box {
-    height: 450px; /* Adjust this number to make faces bigger/smaller */
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
-    aspect-ratio: 2 / 3
+    overflow: hidden;
   }
 
   .img-box img {
@@ -298,164 +305,167 @@ body.theme-holo .page-title {
   }
 
   /* Save Button */
-.download-sheet-btn {
-  display: block;
-  width: fit-content;
-  margin: 0 auto 20px;
-  padding: 10px 20px;
-  background: #007bff;
-  color: #fff;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 1em;
-}
+  .download-sheet-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+  }
 </style>
 
-<!-- Save Button for your Playwright script -->
+<!-- Save Button -->
 <p><button id="download-sheet-btn" class="download-sheet-btn">📸 Save Sheet as WebP</button></p>
 
-<!-- Photo Grid -->
-<div class="identity-grid-container">
-  
+<!-- Container captured by the export script -->
+<div id="identity-sheet-container">
+  <!-- Photo Grid -->
+  <div class="identity-grid-container">
     
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book1.webp" alt="Shawanna Morris Identity Sheet - Book 1" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book1.webp" alt="Shawanna Morris Identity Sheet - Book 1" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 1 (Age: 8.6)</div>
         </div>
-        
-        <div class="photo-label">Book 1 (Age: 8.6)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book2.webp" alt="Shawanna Morris Identity Sheet - Book 2" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book2.webp" alt="Shawanna Morris Identity Sheet - Book 2" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 2 (Age: 15.7)</div>
         </div>
-        
-        <div class="photo-label">Book 2 (Age: 15.7)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book3.webp" alt="Shawanna Morris Identity Sheet - Book 3" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book3.webp" alt="Shawanna Morris Identity Sheet - Book 3" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 3 (Age: 22.6)</div>
         </div>
-        
-        <div class="photo-label">Book 3 (Age: 22.6)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book4.webp" alt="Shawanna Morris Identity Sheet - Book 4" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book4.webp" alt="Shawanna Morris Identity Sheet - Book 4" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 4 (Age: 30.9)</div>
         </div>
-        
-        <div class="photo-label">Book 4 (Age: 30.9)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book5.webp" alt="Shawanna Morris Identity Sheet - Book 5" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book5.webp" alt="Shawanna Morris Identity Sheet - Book 5" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 5 (Age: 37.9)</div>
         </div>
-        
-        <div class="photo-label">Book 5 (Age: 37.9)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book6.webp" alt="Shawanna Morris Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book6.webp" alt="Shawanna Morris Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 6 (Age: 44.8)</div>
         </div>
-        
-        <div class="photo-label">Book 6 (Age: 44.8)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book7.webp" alt="Shawanna Morris Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book7.webp" alt="Shawanna Morris Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 7 (Age: 51.8)</div>
         </div>
-        
-        <div class="photo-label">Book 7 (Age: 51.8)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book8.webp" alt="Shawanna Morris Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book8.webp" alt="Shawanna Morris Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 8 (Age: 60.4)</div>
         </div>
-        
-        <div class="photo-label">Book 8 (Age: 60.4)</div>
-      </div>
+      
     
-  
-    
-      <div class="identity-photo-block">
-        <div class="img-box">
-          <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book9.webp" alt="Shawanna Morris Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+      
+        <div class="identity-photo-block">
+          <div class="img-box">
+            <!-- relative_url fixes the 404 base URL issue -->
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book9.webp" alt="Shawanna Morris Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
+          </div>
+          
+          <div class="photo-label">Book 9 (Age: 67.4)</div>
         </div>
-        
-        <div class="photo-label">Book 9 (Age: 67.4)</div>
-      </div>
+      
     
-  
-</div>
+  </div>
 
-<!-- Character Details -->
-<div class="identity-details">
-  <div>
-    <h3>Hair Styles</h3>
-    <ul>
-      <li>Default: sweat-dampened, pushed back with wrist</li><li>Alternate: practical for zero-G</li><li>Color: TBD — verify against portrait</li>
-    </ul>
+  <!-- Character Details -->
+  <div class="identity-details">
+    <div>
+      <h3>Hair Styles</h3>
+      <ul>
+        <li>Default: sweat-dampened, pushed back with wrist</li><li>Alternate: practical for zero-G</li><li>Color: TBD — verify against portrait</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Color Swatches</h3>
+      <ul>
+        <li>Skin tone: TBD — verify against portrait</li><li>Hair tone: TBD — verify against portrait</li><li>Clothing: utilitarian, pockets for data-pads and samples</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Outfit Silhouettes</h3>
+      <ul>
+        <li>Everyday: athletic, sturdy field gear</li><li>Formal: Utopis-Lab 3 exogeologist attire</li><li>Cultural: pressurized suits, survey gear</li>
+      </ul>
+    </div>
   </div>
-  <div>
-    <h3>Color Swatches</h3>
-    <ul>
-      <li>Skin tone: TBD — verify against portrait</li><li>Hair tone: TBD — verify against portrait</li><li>Clothing: utilitarian, pockets for data-pads and samples</li>
-    </ul>
-  </div>
-  <div>
-    <h3>Outfit Silhouettes</h3>
-    <ul>
-      <li>Everyday: athletic, sturdy field gear</li><li>Formal: Utopis-Lab 3 exogeologist attire</li><li>Cultural: pressurized suits, survey gear</li>
-    </ul>
-  </div>
-</div>
 
-<!-- Footer Info -->
-<div class="identity-footer">
-  
-    <p><strong>Insignia:</strong> sci-tech</p>
-  
-  <p><strong>Props:</strong> Rock samples • Mineral dust • Data-pads • Core samples</p>
-  <p><strong>Scene:</strong> Home: Utopis Station quarters • Workplace: Utopis-Lab 3, deep-crust analysis • Cultural: zero-G gym, pressurized tunnels</p>
-  <p><strong>Expressions:</strong> Neutral: sharp, scanning • Happy: rare, satisfied • Angry: rare, bureaucratic impatience • Afraid: practical assessment • Determined: methodical curiosity</p>
+  <!-- Footer Info -->
+  <div class="identity-footer">
+    
+      <p><strong>Insignia:</strong> sci-tech</p>
+    
+    <p><strong>Props:</strong> Rock samples • Mineral dust • Data-pads • Core samples</p>
+    <p><strong>Scene:</strong> Home: Utopis Station quarters • Workplace: Utopis-Lab 3, deep-crust analysis • Cultural: zero-G gym, pressurized tunnels</p>
+    <p><strong>Expressions:</strong> Neutral: sharp, scanning • Happy: rare, satisfied • Angry: rare, bureaucratic impatience • Afraid: practical assessment • Determined: methodical curiosity</p>
+  </div>
 </div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {
     const btn = document.getElementById('download-sheet-btn');
     const originalText = btn.innerText;
-    
+
     try {
       btn.innerText = '⏳ Preparing Export...';
       let outputFolderHandle = await getSavedHandle();
@@ -477,13 +487,16 @@ body.theme-holo .page-title {
       }
 
       const gridElement = document.getElementById('identity-sheet-container');
+      if (!gridElement) {
+        throw new Error('Could not find #identity-sheet-container on the page.');
+      }
 
       // 1. Wait for every <img> to actually decode.
       const imgs = gridElement.querySelectorAll('img');
       await Promise.all([...imgs].map(img =>
         img.complete
-        ? Promise.resolve()
-        : new Promise(res => { img.onload = res; img.onerror = res; })
+          ? Promise.resolve()
+          : new Promise(res => { img.onload = res; img.onerror = res; })
       ));
 
       // 2. One frame for reflow after decode.
