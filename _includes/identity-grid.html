@@ -67,20 +67,18 @@
   <div class="age-grid">
     {% for i in (1..9) %}
     {% if page.first_book and i < page.first_book %} 
-      <!-- Optional: Empty state or placeholder for books before character appears -->
+      <!-- Empty state for books before character appears -->
     {% elsif page.last_book and i > page.last_book %}
-      <!-- Optional: Empty state or placeholder for books after character's arc -->
+      <!-- Empty state for books after character's arc -->
     {% else %}
       <div class="identity-photo-block">
-        <!-- Assumes image naming convention: [character]-book[i].webp -->
         <img src="{{ '/assets/images/' | relative_url }}{{ page.character }}-book{{ i }}.webp" alt="{{ page.title }} - Book {{ i }}">
         
-        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
         {% assign age_key = 'book' | append: i | append: '_age' %}
         <div class="photo-label">Book {{ i }} (Age: {{ page[age_key] | default: "N/A" }})</div>
       </div>
     {% endif %}
-    {% endfor %}
+  {% endfor %}
   </div>
 
   <!-- Identity Anchors -->
