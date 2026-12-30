@@ -73,7 +73,7 @@
     {% else %}
       <div class="identity-photo-block">
         <!-- Assumes image naming convention: [character]-book[i].webp -->
-        <img src="/assets/images/{{ page.character }}-book{{ i }}.webp" alt="{{ page.title }} - Book {{ i }}">
+        <img src="{{ '/assets/images/' | relative_url }}{{ page.character }}-book{{ i }}.webp" alt="{{ page.title }} - Book {{ i }}">
         
         <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
         {% assign age_key = 'book' | append: i | append: '_age' %}
