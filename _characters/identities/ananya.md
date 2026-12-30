@@ -32,5 +32,15 @@ expressions:
   - "Angry: impatient, no-nonsense"
   - "Afraid: grounding humor"
   - "Determined: disciplined support"
+
+book1_age: "8.2"
+book2_age: "15.3"
+book3_age: "22.2"
+book4_age: "30.4"
+book5_age: "37.4"
+book6_age: "44.4"
+book7_age: "51.4"
+book8_age: "60.0"
+book9_age: "67.0"
 ---
 - {% include identity-grid.html %}

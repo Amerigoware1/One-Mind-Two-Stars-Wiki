@@ -31,5 +31,14 @@ expressions:
   - "Angry: quiet boundary-setting"
   - "Afraid: protective of family"
   - "Determined: grounded creative resolve"
+
+book2_age: "5.5"
+book3_age: "12.4"
+book4_age: "20.7"
+book5_age: "27.7"
+book6_age: "34.7"
+book7_age: "43.2"
+book8_age: "50.2"
+book9_age: "57.2"
 ---
 - {% include identity-grid.html %}

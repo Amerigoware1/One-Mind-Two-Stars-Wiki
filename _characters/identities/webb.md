@@ -31,5 +31,15 @@ expressions:
   - "Angry: gravelly, lecturing"
   - "Afraid: stubborn refusal to show"
   - "Determined: old-world practicality"
+
+book1_age: "57.0"
+book2_age: "64.2"
+book3_age: "71.1"
+book4_age: "79.4"
+book5_age: "86.4"
+book6_age: "93.6"
+book7_age: "Deceased"
+book8_age: "Deceased"
+book9_age: "Deceased"
 ---
 - {% include identity-grid.html %}

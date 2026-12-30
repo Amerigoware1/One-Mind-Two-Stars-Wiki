@@ -32,5 +32,15 @@ expressions:
   - "Angry: rare, systems-thinking frustration"
   - "Afraid: calm rerouting"
   - "Determined: flow-focused resolve"
+
+book1_age: "35.8"
+book2_age: "42.9"
+book3_age: "49.8"
+book4_age: "58.0"
+book5_age: "65.0"
+book6_age: "72.0"
+book7_age: "80.6"
+book8_age: "87.6"
+book9_age: "94.6"
 ---
 - {% include identity-grid.html %}

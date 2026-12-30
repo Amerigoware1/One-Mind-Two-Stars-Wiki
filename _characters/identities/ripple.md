@@ -27,5 +27,12 @@ expressions:
   - "Angry: rare, flattening"
   - "Afraid: flattened, distressed"
   - "Determined: harmonic focus"
+
+book4_age: "Unknown (youngling)"
+book5_age: "Unknown (youngling)"
+book6_age: "Unknown (adult)"
+book7_age: "Unknown (adult)"
+book8_age: "Unknown (elder)"
+book9_age: "Unknown (elder)"
 ---
 - {% include identity-grid.html %}

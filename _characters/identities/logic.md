@@ -27,5 +27,14 @@ expressions:
   - "Angry: rare, erratic pulse"
   - "Afraid: overcalculated stillness"
   - "Determined: optimal-solution focus"
+
+book2_age: "Unknown (adult)"
+book3_age: "Unknown (adult)"
+book4_age: "Unknown (adult)"
+book5_age: "Unknown (adult)"
+book6_age: "Unknown (adult)"
+book7_age: "Unknown (elder)"
+book8_age: "Unknown (elder)"
+book9_age: "Unknown (elder)"
 ---
 - {% include identity-grid.html %}

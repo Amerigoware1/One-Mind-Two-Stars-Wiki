@@ -32,5 +32,15 @@ expressions:
   - "Angry: prickly, direct"
   - "Afraid: pragmatic recalculation"
   - "Determined: solutions-oriented resolve"
+
+book1_age: "46.7"
+book2_age: "53.8"
+book3_age: "60.7"
+book4_age: "68.9"
+book5_age: "75.9"
+book6_age: "82.9"
+book7_age: "91.5"
+book8_age: "98.5"
+book9_age: "105.5"
 ---
 - {% include identity-grid.html %}

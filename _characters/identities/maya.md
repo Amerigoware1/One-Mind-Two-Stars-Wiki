@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, self-contained"
   - "Afraid: overthinking, hands in sleeves"
   - "Determined: creative conviction"
+
+book1_age: "6.1"
+book2_age: "13.2"
+book3_age: "20.1"
+book4_age: "28.3"
+book5_age: "35.3"
+book6_age: "42.3"
+book7_age: "49.3"
+book8_age: "57.9"
+book9_age: "64.9"
 ---
 - {% include identity-grid.html %}

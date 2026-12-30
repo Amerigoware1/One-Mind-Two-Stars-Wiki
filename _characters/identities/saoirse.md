@@ -31,5 +31,12 @@ expressions:
   - "Angry: flares hot and fast"
   - "Afraid: covers it with noise"
   - "Determined: inventive, improvisational"
+
+book4_age: "Unborn"
+book5_age: "6.9"
+book6_age: "13.9"
+book7_age: "22.4"
+book8_age: "29.4"
+book9_age: "36.4"
 ---
 - {% include identity-grid.html %}

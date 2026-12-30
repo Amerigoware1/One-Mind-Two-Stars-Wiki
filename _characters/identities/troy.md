@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, diplomatic firmness"
   - "Afraid: quiet frailty beneath dignity"
   - "Determined: ethical rigor"
+
+book1_age: "42.9"
+book2_age: "50.0"
+book3_age: "56.9"
+book4_age: "Deceased"
+book5_age: "Deceased"
+book6_age: "Deceased"
+book7_age: "Deceased"
+book8_age: "Deceased"
+book9_age: "Deceased"
 ---
 - {% include identity-grid.html %}

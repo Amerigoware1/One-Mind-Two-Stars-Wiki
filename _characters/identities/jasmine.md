@@ -30,5 +30,10 @@ expressions:
  - "Angry: rare, but manifests as a sudden, profound drop in ambient temperature"
  - "Afraid: instinctively seeking physical contact with Mama or Mom"
  - "Determined: deeply centered, breathing in sync with the planetary field"
+
+book6_age: "Unborn"
+book7_age: "7.6"
+book8_age: "14.6"
+book9_age: "21.6"
 ---
 {% include identity-grid.html %}

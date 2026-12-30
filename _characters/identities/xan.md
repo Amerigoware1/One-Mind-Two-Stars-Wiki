@@ -31,5 +31,15 @@ expressions:
   - "Angry: furrowed brow, tense jaw"
   - "Afraid: wide eyes, defensive posture"
   - "Determined: focused gaze, upright stance"
+
+book1_age: "Unborn"
+book2_age: "5.0"
+book3_age: "11.0"
+book4_age: "18.4"
+book5_age: "24.6"
+book6_age: "31.6"
+book7_age: "40.2"
+book8_age: "47.2"
+book9_age: "54.2"
 ---
 - {% include identity-grid.html %}

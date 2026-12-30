@@ -1,17 +1,9 @@
 ---
-
 layout: default
-
 title: Three Legs, One Mind
-
 is_archive: true
-
 return_url: anthology.html
-
 return_label: "Return to Anthology index"
-
-<!-- page -->
-
 ---
 
 {% capture chapter_content %}

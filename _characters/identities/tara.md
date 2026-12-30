@@ -31,5 +31,13 @@ expressions:
   - "Angry: goes very still"
   - "Afraid: gathers data first"
   - "Determined: methodical, unhurried"
+
+book3_age: "Gestating"
+book4_age: "6.1"
+book5_age: "13.1"
+book6_age: "20.0"
+book7_age: "27.0"
+book8_age: "34.0"
+book9_age: "41.0"
 ---
 - {% include identity-grid.html %}

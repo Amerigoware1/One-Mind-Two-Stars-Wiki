@@ -30,5 +30,10 @@ expressions:
  - "Angry: fiercely protective of his pack, jaw set"
  - "Afraid: masking fear with physical movement or humor"
  - "Determined: grounded, loading the spring, absolute physical focus"
+
+book6_age: "1.8"
+book7_age: "8.8"
+book8_age: "15.8"
+book9_age: "22.8"
 ---
 {% include identity-grid.html %}

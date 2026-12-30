@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, protective boundary"
   - "Afraid: steady containment"
   - "Determined: quiet architectural support"
+
+book1_age: "15.5"
+book2_age: "22.6"
+book3_age: "29.5"
+book4_age: "37.7"
+book5_age: "44.7"
+book6_age: "51.7"
+book7_age: "58.7"
+book8_age: "67.3"
+book9_age: "74.3"
 ---
 - {% include identity-grid.html %}

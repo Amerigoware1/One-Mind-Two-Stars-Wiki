@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, principled disappointment"
   - "Afraid: calm, grounding"
   - "Determined: disciplined fairness"
+
+book1_age: "36.0"
+book2_age: "43.1"
+book3_age: "50.0"
+book4_age: "58.2"
+book5_age: "65.2"
+book6_age: "72.2"
+book7_age: "80.8"
+book8_age: "87.8"
+book9_age: "94.8"
 ---
 - {% include identity-grid.html %}

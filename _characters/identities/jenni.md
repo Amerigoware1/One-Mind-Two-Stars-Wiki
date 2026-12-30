@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, controlled"
   - "Afraid: steady under uncertainty"
   - "Determined: quiet pioneer resolve"
+
+book1_age: "30.7 in prologue"
+book2_age: "Deceased"
+book3_age: "Deceased"
+book4_age: "Deceased"
+book5_age: "Deceased"
+book6_age: "Deceased"
+book7_age: "Deceased"
+book8_age: "Deceased"
+book9_age: "Deceased"
 ---
 - {% include identity-grid.html %}

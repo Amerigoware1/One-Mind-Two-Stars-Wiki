@@ -31,6 +31,12 @@ expressions:
   - "Angry: rare — usually just frustrated when his body won’t let him climb quite high enough yet"
   - "Afraid: seeks immediate physical contact, burying his face in a parent’s or aunt’s shoulder"
   - "Determined: tongue poking out the corner of his mouth when focusing on a complex puzzle or physical challenge"
+
+book5_age: "3.5"
+book6_age: "10.5"
+book7_age: "19.1"
+book8_age: "26.1"
+book9_age: "33.0"
 ---
 
 {% include identity-grid.html %}

@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, conflict mediation"
   - "Afraid: fear of misunderstanding"
   - "Determined: creative conviction"
+
+book1_age: "4.8"
+book2_age: "11.9"
+book3_age: "18.8"
+book4_age: "27.0"
+book5_age: "34.0"
+book6_age: "41.0"
+book7_age: "49.0"
+book8_age: "56.0"
+book9_age: "62.0"
 ---
 - {% include identity-grid.html %}

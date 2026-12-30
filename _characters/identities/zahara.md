@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, disorganization frustration"
   - "Afraid: internalized stress"
   - "Determined: duty-focused resolve"
+
+book1_age: "7.3"
+book2_age: "14.4"
+book3_age: "21.3"
+book4_age: "29.6"
+book5_age: "36.6"
+book6_age: "43.6"
+book7_age: "52.2"
+book8_age: "59.2"
+book9_age: "66.2"
 ---
 - {% include identity-grid.html %}

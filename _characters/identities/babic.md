@@ -31,5 +31,13 @@ expressions:
   - "Angry: quiet, precise disapproval"
   - "Afraid: focused stillness"
   - "Determined: steady gaze, stylus ready"
+
+book1_age: "50.2"
+book2_age: "57.3"
+book3_age: "64.2"
+book4_age: "72.5"
+book5_age: "79.5"
+book6_age: "86.4"
+book7_age: "Deceased"
 ---
 - {% include identity-grid.html %}

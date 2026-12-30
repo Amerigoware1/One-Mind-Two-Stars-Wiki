@@ -31,5 +31,14 @@ expressions:
   - "Angry: protective, controlled"
   - "Afraid: vigilant, ready"
   - "Determined: steady protective stance"
+
+book2_age: "6.0"
+book3_age: "12.9"
+book4_age: "21.1"
+book5_age: "28.1"
+book6_age: "35.1"
+book7_age: "43.7"
+book8_age: "50.7"
+book9_age: "57.7"
 ---
 - {% include identity-grid.html %}

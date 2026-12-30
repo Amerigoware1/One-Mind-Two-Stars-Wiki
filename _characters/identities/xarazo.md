@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, focused frustration"
   - "Afraid: methodical assessment"
   - "Determined: pattern-weaving focus"
+
+book1_age: "Not yet born"
+book2_age: "Not yet born"
+book3_age: "Infant"
+book4_age: "7.2"
+book5_age: "14.2"
+book6_age: "21.1"
+book7_age: "28.1"
+book8_age: "35.1"
+book9_age: "42.1"
 ---
 - {% include identity-grid.html %}

@@ -32,5 +32,14 @@ expressions:
   - "Angry: rare, evidence-focused frustration"
   - "Afraid: methodical verification"
   - "Determined: data-backed resolve"
+
+book2_age: "6.7"
+book3_age: "13.6"
+book4_age: "21.8"
+book5_age: "28.8"
+book6_age: "35.8"
+book7_age: "44.4"
+book8_age: "51.4"
+book9_age: "58.4"
 ---
 - {% include identity-grid.html %}

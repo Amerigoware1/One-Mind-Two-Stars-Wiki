@@ -27,5 +27,15 @@ expressions:
   - "Angry: sharp, cutting signal"
   - "Afraid: withdrawn, focused"
   - "Determined: exact, deliberate clarity"
+
+book1_age: "~130"
+book2_age: "~137"
+book3_age: "~144"
+book4_age: "~151"
+book5_age: "~158"
+book6_age: "~165"
+book7_age: "~172"
+book8_age: "~179"
+book9_age: "~186"
 ---
 - {% include identity-grid.html %}

@@ -30,5 +30,13 @@ expressions:
  - "Angry: cold, precise, quietly formidable"
  - "Afraid: calculating, immediately shifting to protective problem-solving"
  - "Determined: unblinking, structured, fiercely grounded"
+
+book3_age: "0.6"
+book4_age: "8.9"
+book5_age: "15.9"
+book6_age: "22.8"
+book7_age: "29.8"
+book8_age: "36.8"
+book9_age: "43.8"
 ---
 {% include identity-grid.html %}

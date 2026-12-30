@@ -31,5 +31,15 @@ expressions:
   - "Angry: N/A — remembered as warmth"
   - "Afraid: N/A — remembered as stability"
   - "Determined: quiet strength"
+
+book1_age: "Deceased"
+book2_age: "Deceased"
+book3_age: "Deceased"
+book4_age: "Deceased"
+book5_age: "Deceased"
+book6_age: "Deceased"
+book7_age: "Deceased"
+book8_age: "Deceased"
+book9_age: "Deceased"
 ---
 - {% include identity-grid.html %}

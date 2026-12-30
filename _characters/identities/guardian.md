@@ -27,5 +27,14 @@ expressions:
   - "Angry: terrifying protective expansion"
   - "Afraid: tightened, compact defensive posture"
   - "Determined: unyielding shield"
+
+book2_age: "Unknown (adult)"
+book3_age: "Unknown (adult)"
+book4_age: "Unknown (adult)"
+book5_age: "Unknown (adult)"
+book6_age: "Unknown (elder)"
+book7_age: "Unknown (elder)"
+book8_age: "Unknown (elder)"
+book9_age: "Unknown (elder)"
 ---
 - {% include identity-grid.html %}

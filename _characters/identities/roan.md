@@ -31,5 +31,15 @@ expressions:
   - "Angry: measured, professional"
   - "Afraid: crisis management focus"
   - "Determined: protective resolve"
+
+book1_age: "38.3"
+book2_age: "45.4"
+book3_age: "52.3"
+book4_age: "60.5"
+book5_age: "67.5"
+book6_age: "74.5"
+book7_age: "81.5"
+book8_age: "90.1"
+book9_age: "97.1"
 ---
 - {% include identity-grid.html %}

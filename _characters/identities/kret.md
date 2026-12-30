@@ -31,5 +31,15 @@ expressions:
   - "Angry: paranoid, defensive"
   - "Afraid: hollowed, isolated"
   - "Determined: unethical rationalization"
+
+book1_age: "58.7"
+book2_age: "65.8"
+book3_age: "72.7"
+book4_age: "81.0"
+book5_age: "Deceased"
+book6_age: "Deceased"
+book7_age: "Deceased"
+book8_age: "Deceased"
+book9_age: "Deceased"
 ---
 - {% include identity-grid.html %}

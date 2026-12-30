@@ -31,6 +31,12 @@ expressions:
   - "Angry: rare — usually just frustrated when told to sit still"
   - "Afraid: seeks immediate physical contact, usually burying her face in Lumi's or a parent's shoulder"
   - "Determined: tongue poking out, eyes locked on the next climbing hold"
+
+book5_age: "3.6"
+book6_age: "10.6"
+book7_age: "19.2"
+book8_age: "26.2"
+book9_age: "33.2"
 ---
 
 {% include identity-grid.html %}

@@ -30,5 +30,13 @@ expressions:
  - "Angry: fiercely defensive of her family or her plants"
  - "Afraid: immediately assessing the structural/biological threat"
  - "Determined: pragmatic, nurturing, unwavering in her cultivation"
+
+book3_age: "2.4"
+book4_age: "10.7"
+book5_age: "17.7"
+book6_age: "24.6"
+book7_age: "31.6"
+book8_age: "38.6"
+book9_age: "45.6"
 ---
 {% include identity-grid.html %}

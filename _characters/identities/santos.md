@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, procedural firmness"
   - "Afraid: crisis management composure"
   - "Determined: institutional resolve"
+
+book1_age: "57.6"
+book2_age: "64.7"
+book3_age: "71.6"
+book4_age: "79.8"
+book5_age: "86.8"
+book6_age: "93.8"
+book7_age: "100.8"
+book8_age: "Deceased"
+book9_age: "Deceased"
 ---
 - {% include identity-grid.html %}

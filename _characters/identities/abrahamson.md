@@ -32,5 +32,12 @@ expressions:
   - "Angry: rare, firm builder’s concern"
   - "Afraid: structural risk assessment"
   - "Determined: build-around resolve"
+
+book1_age: "57.6"
+book2_age: "64.7"
+book3_age: "71.6"
+book4_age: "79.8"
+book5_age: "86.8"
+book6_age: "deceased"
 ---
 - {% include identity-grid.html %}

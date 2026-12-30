@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, operational frustration"
   - "Afraid: calm rerouting"
   - "Determined: synchronized flow"
+
+book1_age: "4.6"
+book2_age: "11.7"
+book3_age: "18.6"
+book4_age: "26.8"
+book5_age: "33.8"
+book6_age: "40.8"
+book7_age: "49.4"
+book8_age: "56.4"
+book9_age: "63.4"
 ---
 - {% include identity-grid.html %}

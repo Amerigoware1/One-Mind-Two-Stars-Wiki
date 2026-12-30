@@ -31,5 +31,14 @@ expressions:
   - "Angry: quiet, controlled concern"
   - "Afraid: deliberate, stabilizing"
   - "Determined: anchored resolve"
+
+book2_age: "6.2"
+book3_age: "13.1"
+book4_age: "21.3"
+book5_age: "28.3"
+book6_age: "35.3"
+book7_age: "43.9"
+book8_age: "50.9"
+book9_age: "57.9"
 ---
 - {% include identity-grid.html %}

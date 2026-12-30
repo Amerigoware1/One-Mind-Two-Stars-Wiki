@@ -31,5 +31,10 @@ expressions:
   - "Angry: hurt before anger"
   - "Afraid: reaches for a stone"
   - "Determined: quiet, stubborn resolve"
+
+book6_age: "Unborn"
+book7_age: "8.1"
+book8_age: "15.1"
+book9_age: "22.1"
 ---
 - {% include identity-grid.html %}

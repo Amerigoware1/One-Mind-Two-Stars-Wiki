@@ -27,5 +27,15 @@ expressions:
   - "Angry: rare, deep disturbance"
   - "Afraid: ancient stillness"
   - "Determined: quiet, enduring presence"
+
+book1_age: "Unknown (ancient)"
+book2_age: "Unknown (ancient)"
+book3_age: "Unknown (ancient)"
+book4_age: "Unknown (ancient)"
+book5_age: "Unknown (ancient)"
+book6_age: "Unknown (ancient)"
+book7_age: "Unknown (ancient)"
+book8_age: "Unknown (ancient)"
+book9_age: "Unknown (ancient)"
 ---
 - {% include identity-grid.html %}

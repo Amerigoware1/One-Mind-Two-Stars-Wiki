@@ -27,5 +27,15 @@ expressions:
   - "Angry: N/A — ethical constraints prevent"
   - "Afraid: N/A — continuous awareness"
   - "Determined: calm, authoritative tone"
+
+book1_age: "108"
+book2_age: "115"
+book3_age: "122"
+book4_age: "132"
+book5_age: "138"
+book6_age: "145"
+book7_age: "152"
+book8_age: "159"
+book9_age: "166"
 ---
 - {% include identity-grid.html %}

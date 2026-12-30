@@ -31,5 +31,12 @@ expressions:
   - "Angry: sharp, protective flare"
   - "Afraid: talks faster, moves faster"
   - "Determined: rolls up sleeves and gets practical"
+
+book4_age: "3.4"
+book5_age: "10.4"
+book6_age: "17.3"
+book7_age: "24.3"
+book8_age: "31.3"
+book9_age: "38.3"
 ---
 - {% include identity-grid.html %}

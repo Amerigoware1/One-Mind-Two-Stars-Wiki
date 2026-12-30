@@ -31,5 +31,15 @@ expressions:
   - "Angry: sharp, uncompromising"
   - "Afraid: failure mode analysis"
   - "Determined: redundancy-focused resolve"
+
+book1_age: "54.6"
+book2_age: "61.7"
+book3_age: "68.6"
+book4_age: "76.8"
+book5_age: "83.8"
+book6_age: "90.8"
+book7_age: "99.4"
+book8_age: "106.4"
+book9_age: "113.4"
 ---
 - {% include identity-grid.html %}

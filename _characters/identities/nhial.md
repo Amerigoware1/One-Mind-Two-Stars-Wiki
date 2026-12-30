@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, safety-focused frustration"
   - "Afraid: rapid environmental assessment"
   - "Determined: anticipatory survey focus"
+
+book1_age: "10.1"
+book2_age: "17.2"
+book3_age: "24.1"
+book4_age: "32.3"
+book5_age: "39.3"
+book6_age: "46.3"
+book7_age: "54.9"
+book8_age: "61.9"
+book9_age: "68.9"
 ---
 - {% include identity-grid.html %}

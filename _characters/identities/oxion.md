@@ -31,5 +31,12 @@ expressions:
   - "Angry: rare, childish frustration"
   - "Afraid: seeks older family members"
   - "Determined: enthusiastic participation"
+
+book4_age: "prenatal"
+book5_age: "6.4"
+book6_age: "13.4"
+book7_age: "22.0"
+book8_age: "29.0"
+book9_age: "36.0"
 ---
 - {% include identity-grid.html %}

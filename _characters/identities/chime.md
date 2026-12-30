@@ -27,5 +27,14 @@ expressions:
   - "Angry: discordant, fragmented field"
   - "Afraid: choppy, fragmented resonance"
   - "Determined: precise signal focus"
+
+book2_age: "Unknown (toddler)"
+book3_age: "Unknown (youngling)"
+book4_age: "Unknown (youngling)"
+book5_age: "Unknown (youngling)"
+book6_age: "Unknown (adult)"
+book7_age: "Unknown (adult)"
+book8_age: "Unknown (elder)"
+book9_age: "Unknown (elder)"
 ---
 - {% include identity-grid.html %}

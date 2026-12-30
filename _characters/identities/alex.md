@@ -31,5 +31,15 @@ expressions:
   - "Angry: clinical bluntness"
   - "Afraid: calm under crisis"
   - "Determined: medical authority"
+
+book1_age: "38.9"
+book2_age: "46.0"
+book3_age: "52.9"
+book4_age: "61.2"
+book5_age: "68.2"
+book6_age: "75.2"
+book7_age: "82.2"
+book8_age: "90.7"
+book9_age: "97.7"
 ---
 - {% include identity-grid.html %}

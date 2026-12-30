@@ -31,5 +31,14 @@ expressions:
   - "Angry: rare, firm boundary"
   - "Afraid: calm, patient care"
   - "Determined: nurturing resolve"
+
+book2_age: "5.4"
+book3_age: "12.3"
+book4_age: "20.5"
+book5_age: "27.5"
+book6_age: "34.5"
+book7_age: "43.1"
+book8_age: "50.1"
+book9_age: "57.1"
 ---
 - {% include identity-grid.html %}

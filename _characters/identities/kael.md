@@ -30,5 +30,15 @@ expressions:
  - "Angry: tightly controlled, protective, jaw set"
  - "Afraid: hyper-vigilant, immediately grounding himself and others"
  - "Determined: steady, unshakeable, the anchor in the storm"
+
+book1_age: "Unborn"
+book2_age: "Unborn"
+book3_age: "Unborn"
+book4_age: "7.1"
+book5_age: "14.1"
+book6_age: "21.1"
+book7_age: "29.6"
+book8_age: "36.6"
+book9_age: "43.6"
 ---
 {% include identity-grid.html %}

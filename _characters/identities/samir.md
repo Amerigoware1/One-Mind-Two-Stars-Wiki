@@ -30,5 +30,13 @@ expressions:
  - "Angry: tightly controlled, jaw set, voice dropping to a steady calm"
  - "Afraid: hyper-focused on the controls, trusting the machine and his training"
  - "Determined: unwavering, the steady hand on the controls in any storm"
+
+book3_age: "4.1"
+book4_age: "12.4"
+book5_age: "19.4"
+book6_age: "26.4"
+book7_age: "34.9"
+book8_age: "41.9"
+book9_age: "48.9"
 ---
 {% include identity-grid.html %}

@@ -31,5 +31,15 @@ expressions:
   - "Angry: moral outrage held in check"
   - "Afraid: composed under pressure"
   - "Determined: protective clinical resolve"
+
+book1_age: "49.4"
+book2_age: "56.5"
+book3_age: "63.4"
+book4_age: "71.6"
+book5_age: "78.6"
+book6_age: "85.6"
+book7_age: "92.6"
+book8_age: "101.2"
+book9_age: "Deceased"
 ---
 - {% include identity-grid.html %}

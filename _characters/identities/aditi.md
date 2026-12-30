@@ -31,5 +31,11 @@ expressions:
   - "Angry: rare — quiet, precise disappointment"
   - "Afraid: withdraws into methodical checklists"
   - "Determined: patient, immovable bridge-building"
+
+book5_age: "3.5"
+book6_age: "10.5"
+book7_age: "17.5"
+book8_age: "24.5"
+book9_age: "31.5"
 ---
 - {% include identity-grid.html %}

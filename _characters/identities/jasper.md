@@ -30,5 +30,10 @@ expressions:
  - "Angry: frustrated, hands clenching when channels conflict"
  - "Afraid: freezing, overwhelmed by dual-channel sensory input"
  - "Determined: focused, hands moving as if conducting an invisible orchestra"
+
+book6_age: "Unborn"
+book7_age: "7.6"
+book8_age: "14.6"
+book9_age: "21.6"
 ---
 {% include identity-grid.html %}

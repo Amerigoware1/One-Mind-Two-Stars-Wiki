@@ -31,6 +31,11 @@ expressions:
   - "Angry: rare — usually just frustrated when a trick doesn't land or he's told to sit still"
   - "Afraid: seeks immediate physical contact, usually burying his face in Shandiin's or Sebastian's shoulder"
   - "Determined: tongue poking out the corner of his mouth, intense focus before a complex flip"
+
+book6_age: "3.9"
+book7_age: "12.5"
+book8_age: "19.5"
+book9_age: "26.5"
 ---
 
 {% include identity-grid.html %}

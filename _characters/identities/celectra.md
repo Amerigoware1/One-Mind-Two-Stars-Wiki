@@ -32,5 +32,15 @@ expressions:
   - "Angry: sharp, controlled, waveform-still"
   - "Afraid: hyperaware, protective of both bodies"
   - "Determined: unified, bridge-steady"
+
+book1_age: "7.0"
+book2_age: "14.1"
+book3_age: "21.0"
+book4_age: "29.2"
+book5_age: "36.2"
+book6_age: "43.2"
+book7_age: "50.2"
+book8_age: "58.8"
+book9_age: "65.8"
 ---
 - {% include identity-grid.html %}

@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, formal disapproval"
   - "Afraid: strategic calm"
   - "Determined: surgical precision"
+
+book1_age:  "8.9 "
+book2_age:  "15.8 "
+book3_age:  "22.7 "
+book4_age:  "30.9 "
+book5_age:  "37.9 "
+book6_age:  "44.9 "
+book7_age:  "51.9 "
+book8_age:  "58.9 "
+book9_age:  "65.9 "
 ---
 - {% include identity-grid.html %}

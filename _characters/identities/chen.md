@@ -31,5 +31,14 @@ expressions:
   - "Angry: cold precision"
   - "Afraid: controlled diagnostic concern"
   - "Determined: steady, data-driven resolve"
+
+book1_age: "53.6"
+book2_age: "60.7"
+book3_age: "67.6"
+book4_age: "75.9"
+book5_age: "82.9"
+book6_age: "89.8"
+book7_age: "96.8"
+book8_age: "Deceased"
 ---
 - {% include identity-grid.html %}

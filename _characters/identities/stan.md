@@ -27,5 +27,15 @@ expressions:
   - "Angry: rare, deep disturbance"
   - "Afraid: steady, anchoring presence"
   - "Determined: elder’s quiet authority"
+
+book1_age: "~350"
+book2_age: "~357"
+book3_age: "~364"
+book4_age: "~371"
+book5_age: "~378"
+book6_age: "~385"
+book7_age: "~392"
+book8_age: "~399"
+book9_age: "~406"
 ---
 - {% include identity-grid.html %}

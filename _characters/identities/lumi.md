@@ -31,6 +31,12 @@ expressions:
   - "Angry: rare — usually just a quiet, firm boundary setting"
   - "Afraid: seeks physical contact with Sol or parents, retreating inward"
   - "Determined: a focused, unblinking stare when solving a puzzle or mediating a conflict"
+
+book5_age: "3.6"
+book6_age: "10.6"
+book7_age: "19.2"
+book8_age: "26.2"
+book9_age: "33.2"
 ---
 
 {% include identity-grid.html %}

@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, procedural firmness"
   - "Afraid: evidence-based caution"
   - "Determined: principle-based fairness"
+
+book1_age: "42.3"
+book2_age: "49.4"
+book3_age: "56.3"
+book4_age: "64.5"
+book5_age: "71.5"
+book6_age: "78.5"
+book7_age: "87.1"
+book8_age: "94.1"
+book9_age: "101.1"
 ---
 - {% include identity-grid.html %}

@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, deflected with humor"
   - "Afraid: maintains morale"
   - "Determined: joy-focused connection"
+
+book1_age: "0.7"
+book2_age: "7.8"
+book3_age: "14.7"
+book4_age: "22.9"
+book5_age: "29.9"
+book6_age: "36.9"
+book7_age: "43.9"
+book8_age: "50.9"
+book9_age: "57.9"
 ---
 - {% include identity-grid.html %}

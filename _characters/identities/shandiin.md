@@ -31,6 +31,15 @@ expressions:
   - "Angry: rare — usually just a frustrated, hands-on-hips look when someone isn't trying their best"
   - "Afraid: immediate protective stance, physically shielding her children or niblings"
   - "Determined: focused, intense gaze while spotting a complex flip or teaching a new routine"
+book1_age: "Unborn"
+book2_age: "3.3"
+book3_age: "10.2"
+book4_age: "18.5"
+book5_age: "25.5"
+book6_age: "32.5"
+book7_age: "41.0"
+book8_age: "48.0"
+book9_age: "55.0"
 ---
  
 {% include identity-grid.html %}

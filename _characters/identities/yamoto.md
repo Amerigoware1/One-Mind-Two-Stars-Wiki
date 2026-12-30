@@ -31,5 +31,15 @@ expressions:
   - "Angry: rare, data-driven frustration"
   - "Afraid: quiet vigilance"
   - "Determined: systems-focused resolve"
+
+book1_age: "47.1"
+book2_age: "54.2"
+book3_age: "61.1"
+book4_age: "69.3"
+book5_age: "76.3"
+book6_age: "83.5"
+book7_age: "90.5"
+book8_age: "99.1"
+book9_age: "106.1"
 ---
 - {% include identity-grid.html %}

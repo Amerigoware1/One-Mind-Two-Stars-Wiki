@@ -31,5 +31,15 @@ expressions:
   - "Angry: cool disappointment"
   - "Afraid: quiet concern for community"
   - "Determined: poised, articulate resolve"
+
+book1_age: "41.9"
+book2_age: "49.0"
+book3_age: "55.9"
+book4_age: "64.2"
+book5_age: "71.2"
+book6_age: "78.2"
+book7_age: "85.2"
+book8_age: "92.2"
+book9_age: "Deceased"
 ---
 - {% include identity-grid.html %}
