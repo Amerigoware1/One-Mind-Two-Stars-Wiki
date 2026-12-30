@@ -468,24 +468,29 @@ body.theme-holo .page-title {
 
     try {
       btn.innerText = '⏳ Preparing Export...';
-      let outputFolderHandle = await getSavedHandle();
 
-      // If no saved handle exists, or if permission cannot be verified/granted, prompt the picker fresh
-      if (!outputFolderHandle) {
-        outputFolderHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
-        await saveHandle(outputFolderHandle);
-      } else {
-        const perm = await outputFolderHandle.queryPermission({ mode: 'readwrite' });
-        if (perm !== 'granted') {
-          const newPerm = await outputFolderHandle.requestPermission({ mode: 'readwrite' });
-          if (newPerm !== 'granted') {
-            // Fallback to fresh picker if permission denied
-            outputFolderHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
-            await saveHandle(outputFolderHandle);
+      const useStandardDownload = Boolean(window.__playwrightExport || !window.showDirectoryPicker);
+      let outputFolderHandle = null;
+
+      if (!useStandardDownload) {
+        outputFolderHandle = await getSavedHandle();
+
+        // If no saved handle exists, or if permission cannot be verified/granted, prompt the picker fresh
+        if (!outputFolderHandle) {
+          outputFolderHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
+          await saveHandle(outputFolderHandle);
+        } else {
+          const perm = await outputFolderHandle.queryPermission({ mode: 'readwrite' });
+          if (perm !== 'granted') {
+            const newPerm = await outputFolderHandle.requestPermission({ mode: 'readwrite' });
+            if (newPerm !== 'granted') {
+              // Fallback to fresh picker if permission denied
+              outputFolderHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
+              await saveHandle(outputFolderHandle);
+            }
           }
         }
       }
-
       const gridElement = document.getElementById('identity-sheet-container');
       if (!gridElement) {
         throw new Error('Could not find #identity-sheet-container on the page.');
@@ -577,6 +582,21 @@ body.theme-holo .page-title {
           }
           try {
             const fileName = 'zoe-identity-sheet.webp';
+
+            if (useStandardDownload) {
+              const url = URL.createObjectURL(blob);
+              const a = document.createElement('a');
+              a.href = url;
+              a.download = fileName;
+              document.body.appendChild(a);
+              a.click();
+              a.remove();
+              URL.revokeObjectURL(url);
+              console.log(`Triggered browser download for ${fileName}!`);
+              resolve();
+              return;
+            }
+
             const fileHandle = await outputFolderHandle.getFileHandle(fileName, { create: true });
             const writable = await fileHandle.createWritable();
             await writable.write(blob);
