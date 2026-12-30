@@ -2,130 +2,79 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
-  /* Self-contained layout styling for the identity sheet */
-  #identity-sheet-container.identity-grid {
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
+    gap: 14px;
+    max-width: 1100px;          /* caps the saved webp width */
+  }
+  .identity-photo-block {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    background-color: #0f0a1c;
-    padding: 24px;
-    color: #fff;
-    font-family: inherit;
-    box-sizing: border-box;
-    width: fit-content;
-    margin: 0 auto;
-  }
-
-/* 3x3 Grid for Books 1 through 9 */
-  .age-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    width: 100%;
-    max-width: 600px; /* Adjust overall grid width as needed */
-  }
-
-  .age, .age.empty-slot {
-    width: 100%;
-    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
-    aspect-ratio: 2 / 3; 
-    object-fit: cover;
+    background: #0d0d14;
+    border: 1px solid #2a2a3a;
     border-radius: 8px;
+    overflow: hidden;
   }
-
-  .age.empty-slot {
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px dashed rgba(255, 255, 255, 0.15);
+  .identity-photo-block .img-box {
+    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-
-  .grid-actions {
-    margin-bottom: 12px;
+  .identity-photo-block .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* no cropping -> face always visible */
+    object-position: center top;
+    display: block;
+  }
+  .photo-label {
+    padding: 6px 8px;
+    font-size: 13px;
     text-align: center;
+    color: #cfd2e0;
   }
-
-  .export-btn {
-    padding: 10px 18px;
-    background: #6366f1;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  .export-btn:hover {
-    background: #4f46e5;
+  /* graceful placeholder when a book's webp doesn't exist yet */
+  .identity-photo-block.no-img .img-box img { display: none; }
+  .identity-photo-block.no-img .img-box::after {
+    content: "No image";
+    color: #4a4a5a;
+    font-size: 12px;
   }
 </style>
 
-<div class="grid-actions">
-  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
-</div>
-
-<div id="identity-sheet-container" class="identity-grid">
-  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
-  <div class="age-grid">
-    {% for i in (1..9) %}
-    {% if page.first_book and i < page.first_book %} 
-      <!-- Empty state for books before character appears -->
+<div class="identity-grid">
+  {% for i in (1..9) %}
+    {% if page.first_book and i < page.first_book %}
+      <!-- before character exists: render nothing -->
     {% elsif page.last_book and i > page.last_book %}
-      <!-- Empty state for books after character's arc -->
+      <!-- after character's arc: render nothing -->
     {% else %}
       <div class="identity-photo-block">
-        <img src="{{ '/assets/images/' | relative_url }}{{ page.character }}-book{{ i }}.webp" alt="{{ page.title }} - Book {{ i }}">
-        
+        <div class="img-box">
+          <img src="{{ '/assets/images/' | relative_url }}{{ page.character }}-book{{ i }}.webp"
+               alt="{{ page.title }} - Book {{ i }}"
+               onerror="this.closest('.identity-photo-block').classList.add('no-img')">
+        </div>
         {% assign age_key = 'book' | append: i | append: '_age' %}
         <div class="photo-label">Book {{ i }} (Age: {{ page[age_key] | default: "N/A" }})</div>
       </div>
     {% endif %}
   {% endfor %}
-  </div>
-
-  <!-- Identity Anchors -->
-  <div class="anchors">
-    <div>
-      <strong>Hair Styles</strong>
-      <ul>
-        {% for item in page.hair %}
-        <li>{{ item }}</li>
-        {% endfor %}
-      </ul>
-    </div>
-    <div>
-      <strong>Color Swatches</strong>
-      <ul>
-        {% for item in page.colors %}
-        <li>{{ item }}</li>
-        {% endfor %}
-      </ul>
-    </div>
-    <div>
-      <strong>Outfit Silhouettes</strong>
-      <ul>
-        {% for item in page.outfits %}
-        <li>{{ item }}</li>
-        {% endfor %}
-
-        {% if page.insignia %}
-        <li class="insignia-item">
-          <div class="insignia-box">
-            <img src="{{ '/assets/images/insignias/' | append: page.insignia | append: '.webp' | relative_url }}"
-              alt="{{ page.insignia | replace: '-', ' ' | capitalize }} Insignia" class="insignia-badge"
-              onerror="this.style.display='none';">
-          </div>
-        </li>
-        {% endif %}
-      </ul>
-    </div>
-  </div>
-
-  <!-- Context & Symbols -->
-  <div class="context">
-    <div><strong>Props:</strong> {{ page.props | join: " • " }}</div>
-    <div><strong>Scene:</strong> {{ page.scene | join: " • " }}</div>
-    <div><strong>Expressions:</strong> {{ page.expressions | join: " • " }}</div>
-  </div>
 </div>
+
+Hair Styles
+{% for item in page.hair %}{{ item }}{% endfor %}
+Color Swatches
+{% for item in page.colors %}{{ item }}{% endfor %}
+Outfit Silhouettes
+{% for item in page.outfits %}{{ item }}{% endfor %}
+{% if page.insignia %}{% endif %}
+Props: {{ page.props | join: " • " }}
+Scene: {{ page.scene | join: " • " }}
+Expressions: {{ page.expressions | join: " • " }}
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

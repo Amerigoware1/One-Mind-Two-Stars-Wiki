@@ -215,90 +215,72 @@ body.theme-holo .page-title {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
-  /* Self-contained layout styling for the identity sheet */
-  #identity-sheet-container.identity-grid {
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
+    gap: 14px;
+    max-width: 1100px;          /* caps the saved webp width */
+  }
+  .identity-photo-block {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    background-color: #0f0a1c;
-    padding: 24px;
-    color: #fff;
-    font-family: inherit;
-    box-sizing: border-box;
-    width: fit-content;
-    margin: 0 auto;
-  }
-
-/* 3x3 Grid for Books 1 through 9 */
-  .age-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    width: 100%;
-    max-width: 600px; /* Adjust overall grid width as needed */
-  }
-
-  .age, .age.empty-slot {
-    width: 100%;
-    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
-    aspect-ratio: 2 / 3; 
-    object-fit: cover;
+    background: #0d0d14;
+    border: 1px solid #2a2a3a;
     border-radius: 8px;
+    overflow: hidden;
   }
-
-  .age.empty-slot {
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px dashed rgba(255, 255, 255, 0.15);
+  .identity-photo-block .img-box {
+    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-
-  .grid-actions {
-    margin-bottom: 12px;
+  .identity-photo-block .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* no cropping -> face always visible */
+    object-position: center top;
+    display: block;
+  }
+  .photo-label {
+    padding: 6px 8px;
+    font-size: 13px;
     text-align: center;
+    color: #cfd2e0;
   }
-
-  .export-btn {
-    padding: 10px 18px;
-    background: #6366f1;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  .export-btn:hover {
-    background: #4f46e5;
+  /* graceful placeholder when a book's webp doesn't exist yet */
+  .identity-photo-block.no-img .img-box img { display: none; }
+  .identity-photo-block.no-img .img-box::after {
+    content: "No image";
+    color: #4a4a5a;
+    font-size: 12px;
   }
 </style>
 
-<div class="grid-actions">
-  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
-</div>
-
-<div id="identity-sheet-container" class="identity-grid">
-  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
-  <div class="age-grid">
+<div class="identity-grid">
+  
     
-     
-      <!-- Empty state for books before character appears -->
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book5.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 5" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book5.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 5 (Age: 3.6)</div>
       </div>
@@ -306,8 +288,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book6.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 6" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book6.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 6 (Age: 10.6)</div>
       </div>
@@ -315,8 +298,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book7.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 7" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book7.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 7 (Age: 19.2)</div>
       </div>
@@ -324,8 +308,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book8.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 8" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book8.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 8 (Age: 26.2)</div>
       </div>
@@ -333,70 +318,26 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book9.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 9" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book9.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 9 (Age: 33.2)</div>
       </div>
     
   
-  </div>
-
-  <!-- Identity Anchors -->
-  <div class="anchors">
-    <div>
-      <strong>Hair Styles</strong>
-      <ul>
-        
-        <li>Default: wild, untamed mix of curls and waves inherited from Zuri, often slightly messy from climbing</li>
-        
-        <li>Alternate: braided or tied back loosely when focused on a physical task</li>
-        
-        <li>Color: dark brown (lightness 8/10), catching sunlight</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Color Swatches</strong>
-      <ul>
-        
-        <li>Skin tone: 3.5 / 10, fair — retaining Emma's lighter, fairer complexion with a perpetual sun-kissed glow</li>
-        
-        <li>Hair tone: dark brown</li>
-        
-        <li>Clothing: bright, high-energy clothing in sunny yellows, greens, and warm accents</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Outfit Silhouettes</strong>
-      <ul>
-        
-        <li>Everyday: bright, durable play clothes (yellows, greens) with scuffed knees from climbing</li>
-        
-        <li>Athletic: flexible, high-energy gear for running and tumbling with Aunt Shandi</li>
-        
-        <li>Formal: crisp colony youth wear, though usually fidgeting or looking ready to bolt</li>
-        
-
-        
-        <li class="insignia-item">
-          <div class="insignia-box">
-            <img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/sun.webp" alt="Sun Insignia" class="insignia-badge" onerror="this.style.display='none';" />
-          </div>
-        </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  <!-- Context & Symbols -->
-  <div class="context">
-    <div><strong>Props:</strong> A colorful, textured ball (seen in toddler years) • A small rock or stick from the latest climbing adventure • Scuffed knees and a perpetual grin</div>
-    <div><strong>Scene:</strong> Home: Yazzie-Johnson dwelling, New Eden — usually in the center of the room, initiating a game • Play: the New Eden Acrobatics Guild mats, the zero-G gym, or climbing the furniture • Cultural: family gatherings, dragging Aiden or Lumi into a game of tag</div>
-    <div><strong>Expressions:</strong> Neutral: bright, alert, and already in motion • Happy: Zuri's broad, expressive smile and a perpetual grin • Angry: rare — usually just frustrated when told to sit still • Afraid: seeks immediate physical contact, usually burying her face in Lumi's or a parent's shoulder • Determined: tongue poking out, eyes locked on the next climbing hold</div>
-  </div>
 </div>
+
+<p>Hair Styles
+Default: wild, untamed mix of curls and waves inherited from Zuri, often slightly messy from climbingAlternate: braided or tied back loosely when focused on a physical taskColor: dark brown (lightness 8/10), catching sunlight
+Color Swatches
+Skin tone: 3.5 / 10, fair — retaining Emma’s lighter, fairer complexion with a perpetual sun-kissed glowHair tone: dark brownClothing: bright, high-energy clothing in sunny yellows, greens, and warm accents
+Outfit Silhouettes
+Everyday: bright, durable play clothes (yellows, greens) with scuffed knees from climbingAthletic: flexible, high-energy gear for running and tumbling with Aunt ShandiFormal: crisp colony youth wear, though usually fidgeting or looking ready to bolt</p>
+
+<p>Props: A colorful, textured ball (seen in toddler years) • A small rock or stick from the latest climbing adventure • Scuffed knees and a perpetual grin
+Scene: Home: Yazzie-Johnson dwelling, New Eden — usually in the center of the room, initiating a game • Play: the New Eden Acrobatics Guild mats, the zero-G gym, or climbing the furniture • Cultural: family gatherings, dragging Aiden or Lumi into a game of tag
+Expressions: Neutral: bright, alert, and already in motion • Happy: Zuri’s broad, expressive smile and a perpetual grin • Angry: rare — usually just frustrated when told to sit still • Afraid: seeks immediate physical contact, usually burying her face in Lumi’s or a parent’s shoulder • Determined: tongue poking out, eyes locked on the next climbing hold</p>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

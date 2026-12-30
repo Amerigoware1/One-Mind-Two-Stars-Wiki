@@ -215,94 +215,76 @@ body.theme-holo .page-title {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
-  /* Self-contained layout styling for the identity sheet */
-  #identity-sheet-container.identity-grid {
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
+    gap: 14px;
+    max-width: 1100px;          /* caps the saved webp width */
+  }
+  .identity-photo-block {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    background-color: #0f0a1c;
-    padding: 24px;
-    color: #fff;
-    font-family: inherit;
-    box-sizing: border-box;
-    width: fit-content;
-    margin: 0 auto;
-  }
-
-/* 3x3 Grid for Books 1 through 9 */
-  .age-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    width: 100%;
-    max-width: 600px; /* Adjust overall grid width as needed */
-  }
-
-  .age, .age.empty-slot {
-    width: 100%;
-    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
-    aspect-ratio: 2 / 3; 
-    object-fit: cover;
+    background: #0d0d14;
+    border: 1px solid #2a2a3a;
     border-radius: 8px;
+    overflow: hidden;
   }
-
-  .age.empty-slot {
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px dashed rgba(255, 255, 255, 0.15);
+  .identity-photo-block .img-box {
+    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-
-  .grid-actions {
-    margin-bottom: 12px;
+  .identity-photo-block .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* no cropping -> face always visible */
+    object-position: center top;
+    display: block;
+  }
+  .photo-label {
+    padding: 6px 8px;
+    font-size: 13px;
     text-align: center;
+    color: #cfd2e0;
   }
-
-  .export-btn {
-    padding: 10px 18px;
-    background: #6366f1;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  .export-btn:hover {
-    background: #4f46e5;
+  /* graceful placeholder when a book's webp doesn't exist yet */
+  .identity-photo-block.no-img .img-box img { display: none; }
+  .identity-photo-block.no-img .img-box::after {
+    content: "No image";
+    color: #4a4a5a;
+    font-size: 12px;
   }
 </style>
 
-<div class="grid-actions">
-  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
-</div>
-
-<div id="identity-sheet-container" class="identity-grid">
-  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
-  <div class="age-grid">
+<div class="identity-grid">
+  
     
-     
-      <!-- Empty state for books before character appears -->
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book6.webp" alt="Sora Vongphachanh Identity Sheet - Book 6" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book6.webp" alt="Sora Vongphachanh Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 6 (Age: 1.8)</div>
       </div>
@@ -310,8 +292,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book7.webp" alt="Sora Vongphachanh Identity Sheet - Book 7" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book7.webp" alt="Sora Vongphachanh Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 7 (Age: 8.8)</div>
       </div>
@@ -319,8 +302,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book8.webp" alt="Sora Vongphachanh Identity Sheet - Book 8" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book8.webp" alt="Sora Vongphachanh Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 8 (Age: 15.8)</div>
       </div>
@@ -328,70 +312,26 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book9.webp" alt="Sora Vongphachanh Identity Sheet - Book 9" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book9.webp" alt="Sora Vongphachanh Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 9 (Age: 22.8)</div>
       </div>
     
   
-  </div>
-
-  <!-- Identity Anchors -->
-  <div class="anchors">
-    <div>
-      <strong>Hair Styles</strong>
-      <ul>
-        
-        <li>Default: very dark brown, thick, loose waves, often tied back in a short practical tail</li>
-        
-        <li>Alternate: slightly messy after climbing excursions</li>
-        
-        <li>Color: very dark brown</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Color Swatches</strong>
-      <ul>
-        
-        <li>Skin tone: light-medium warm, sun-kissed undertone</li>
-        
-        <li>Hair tone: very dark brown</li>
-        
-        <li>Clothing: Youth wilderness scout gear, layered expedition attire</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Outfit Silhouettes</strong>
-      <ul>
-        
-        <li>Child (Book 6-7): soft cryo-silk play clothes, barefoot indoors</li>
-        
-        <li>Teen (Book 8-9): practical scout layers, Butterfly harness rig</li>
-        
-        <li>Formal: Youth vanguard attire for Council presentations</li>
-        
-
-        
-        <li class="insignia-item">
-          <div class="insignia-box">
-            <img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/vanguard.webp" alt="Vanguard Insignia" class="insignia-badge" onerror="this.style.display='none';" />
-          </div>
-        </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  <!-- Context & Symbols -->
-  <div class="context">
-    <div><strong>Props:</strong> Butterfly drone tethering gear, smooth non-resonant river stones • Book 8-9: personal climbing harness, Aulii's tactical drills datapad</div>
-    <div><strong>Scene:</strong> Home: Family quarters with Mei and Samir, New Eden / Wayfarer • Workplace: Wayfarer cargo bay, deep-crust canyon walls, surface oases • Cultural: Sundome Dojo training mats, wilderness scout camps</div>
-    <div><strong>Expressions:</strong> Neutral: alert, physically ready, observant of the terrain • Happy: boisterous, bright, infectious energy • Angry: fiercely protective of his pack, jaw set • Afraid: masking fear with physical movement or humor • Determined: grounded, loading the spring, absolute physical focus</div>
-  </div>
 </div>
+
+<p>Hair Styles
+Default: very dark brown, thick, loose waves, often tied back in a short practical tailAlternate: slightly messy after climbing excursionsColor: very dark brown
+Color Swatches
+Skin tone: light-medium warm, sun-kissed undertoneHair tone: very dark brownClothing: Youth wilderness scout gear, layered expedition attire
+Outfit Silhouettes
+Child (Book 6-7): soft cryo-silk play clothes, barefoot indoorsTeen (Book 8-9): practical scout layers, Butterfly harness rigFormal: Youth vanguard attire for Council presentations</p>
+
+<p>Props: Butterfly drone tethering gear, smooth non-resonant river stones • Book 8-9: personal climbing harness, Aulii’s tactical drills datapad
+Scene: Home: Family quarters with Mei and Samir, New Eden / Wayfarer • Workplace: Wayfarer cargo bay, deep-crust canyon walls, surface oases • Cultural: Sundome Dojo training mats, wilderness scout camps
+Expressions: Neutral: alert, physically ready, observant of the terrain • Happy: boisterous, bright, infectious energy • Angry: fiercely protective of his pack, jaw set • Afraid: masking fear with physical movement or humor • Determined: grounded, loading the spring, absolute physical focus</p>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

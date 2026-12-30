@@ -219,90 +219,72 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
-  /* Self-contained layout styling for the identity sheet */
-  #identity-sheet-container.identity-grid {
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
+    gap: 14px;
+    max-width: 1100px;          /* caps the saved webp width */
+  }
+  .identity-photo-block {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    background-color: #0f0a1c;
-    padding: 24px;
-    color: #fff;
-    font-family: inherit;
-    box-sizing: border-box;
-    width: fit-content;
-    margin: 0 auto;
-  }
-
-/* 3x3 Grid for Books 1 through 9 */
-  .age-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    width: 100%;
-    max-width: 600px; /* Adjust overall grid width as needed */
-  }
-
-  .age, .age.empty-slot {
-    width: 100%;
-    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
-    aspect-ratio: 2 / 3; 
-    object-fit: cover;
+    background: #0d0d14;
+    border: 1px solid #2a2a3a;
     border-radius: 8px;
+    overflow: hidden;
   }
-
-  .age.empty-slot {
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px dashed rgba(255, 255, 255, 0.15);
+  .identity-photo-block .img-box {
+    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-
-  .grid-actions {
-    margin-bottom: 12px;
+  .identity-photo-block .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* no cropping -> face always visible */
+    object-position: center top;
+    display: block;
+  }
+  .photo-label {
+    padding: 6px 8px;
+    font-size: 13px;
     text-align: center;
+    color: #cfd2e0;
   }
-
-  .export-btn {
-    padding: 10px 18px;
-    background: #6366f1;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  .export-btn:hover {
-    background: #4f46e5;
+  /* graceful placeholder when a book's webp doesn't exist yet */
+  .identity-photo-block.no-img .img-box img { display: none; }
+  .identity-photo-block.no-img .img-box::after {
+    content: "No image";
+    color: #4a4a5a;
+    font-size: 12px;
   }
 </style>
 
-<div class="grid-actions">
-  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
-</div>
-
-<div id="identity-sheet-container" class="identity-grid">
-  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
-  <div class="age-grid">
+<div class="identity-grid">
+  
     
-     
-      <!-- Empty state for books before character appears -->
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book5.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 5" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book5.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 5 (Age: 6.9)</div>
       </div>
@@ -310,8 +292,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book6.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 6" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book6.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 6 (Age: 13.9)</div>
       </div>
@@ -319,8 +302,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book7.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 7" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book7.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 7 (Age: 22.4)</div>
       </div>
@@ -328,8 +312,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book8.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 8" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book8.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 8 (Age: 29.4)</div>
       </div>
@@ -337,70 +322,26 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book9.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 9" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book9.webp" alt="Kalea Melody Keahi-Calder Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 9 (Age: 36.4)</div>
       </div>
     
   
-  </div>
-
-  <!-- Identity Anchors -->
-  <div class="anchors">
-    <div>
-      <strong>Hair Styles</strong>
-      <ul>
-        
-        <li>Default: dark wavy, tied up with whatever paintbrush is closest</li>
-        
-        <li>Alternate: loose and gallery-presentable for openings</li>
-        
-        <li>Color: dark brown (lightness 8/10)</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Color Swatches</strong>
-      <ul>
-        
-        <li>Skin tone: 4.5 / 10, warm — warm medium mix of Maya and Sam</li>
-        
-        <li>Hair tone: dark brown, faint copper in strong light</li>
-        
-        <li>Clothing: working clothes layered with colour smudges; gallery formalwear in deep tones</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Outfit Silhouettes</strong>
-      <ul>
-        
-        <li>Everyday: paint-smeared work clothes, sleeves rolled, apron over all</li>
-        
-        <li>Formal: gallery opening attire — structured, quiet, one bold colour</li>
-        
-        <li>Cultural: Samaya Gallery curator layers, cross-species exhibition wear</li>
-        
-
-        
-        <li class="insignia-item">
-          <div class="insignia-box">
-            <img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/cult-rel.webp" alt="Cult rel Insignia" class="insignia-badge" onerror="this.style.display='none';" />
-          </div>
-        </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  <!-- Context & Symbols -->
-  <div class="context">
-    <div><strong>Props:</strong> Sketchbook and mixed-media tools • Gallery exhibition plans and layout drafts • Paint-stained hands, usually holding a brush</div>
-    <div><strong>Scene:</strong> Home: Keahi-Calder shared home — her studio corner and the children's mural room • Workplace: Samaya Gallery &amp; Museum of Integration • Cultural: exhibition openings, cross-species installations, virtual galleries</div>
-    <div><strong>Expressions:</strong> Neutral: calm, penetrating observation • Happy: soft, private smile • Angry: silent, then devastatingly precise • Afraid: retreats into making • Determined: steady hands, total focus</div>
-  </div>
 </div>
+
+<p>Hair Styles
+Default: dark wavy, tied up with whatever paintbrush is closestAlternate: loose and gallery-presentable for openingsColor: dark brown (lightness 8/10)
+Color Swatches
+Skin tone: 4.5 / 10, warm — warm medium mix of Maya and SamHair tone: dark brown, faint copper in strong lightClothing: working clothes layered with colour smudges; gallery formalwear in deep tones
+Outfit Silhouettes
+Everyday: paint-smeared work clothes, sleeves rolled, apron over allFormal: gallery opening attire — structured, quiet, one bold colourCultural: Samaya Gallery curator layers, cross-species exhibition wear</p>
+
+<p>Props: Sketchbook and mixed-media tools • Gallery exhibition plans and layout drafts • Paint-stained hands, usually holding a brush
+Scene: Home: Keahi-Calder shared home — her studio corner and the children’s mural room • Workplace: Samaya Gallery &amp; Museum of Integration • Cultural: exhibition openings, cross-species installations, virtual galleries
+Expressions: Neutral: calm, penetrating observation • Happy: soft, private smile • Angry: silent, then devastatingly precise • Afraid: retreats into making • Determined: steady hands, total focus</p>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

@@ -215,94 +215,76 @@ body.theme-holo .page-title {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
-  /* Self-contained layout styling for the identity sheet */
-  #identity-sheet-container.identity-grid {
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
+    gap: 14px;
+    max-width: 1100px;          /* caps the saved webp width */
+  }
+  .identity-photo-block {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    background-color: #0f0a1c;
-    padding: 24px;
-    color: #fff;
-    font-family: inherit;
-    box-sizing: border-box;
-    width: fit-content;
-    margin: 0 auto;
-  }
-
-/* 3x3 Grid for Books 1 through 9 */
-  .age-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    width: 100%;
-    max-width: 600px; /* Adjust overall grid width as needed */
-  }
-
-  .age, .age.empty-slot {
-    width: 100%;
-    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
-    aspect-ratio: 2 / 3; 
-    object-fit: cover;
+    background: #0d0d14;
+    border: 1px solid #2a2a3a;
     border-radius: 8px;
+    overflow: hidden;
   }
-
-  .age.empty-slot {
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px dashed rgba(255, 255, 255, 0.15);
+  .identity-photo-block .img-box {
+    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-
-  .grid-actions {
-    margin-bottom: 12px;
+  .identity-photo-block .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* no cropping -> face always visible */
+    object-position: center top;
+    display: block;
+  }
+  .photo-label {
+    padding: 6px 8px;
+    font-size: 13px;
     text-align: center;
+    color: #cfd2e0;
   }
-
-  .export-btn {
-    padding: 10px 18px;
-    background: #6366f1;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  .export-btn:hover {
-    background: #4f46e5;
+  /* graceful placeholder when a book's webp doesn't exist yet */
+  .identity-photo-block.no-img .img-box img { display: none; }
+  .identity-photo-block.no-img .img-box::after {
+    content: "No image";
+    color: #4a4a5a;
+    font-size: 12px;
   }
 </style>
 
-<div class="grid-actions">
-  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
-</div>
-
-<div id="identity-sheet-container" class="identity-grid">
-  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
-  <div class="age-grid">
+<div class="identity-grid">
+  
     
-     
-      <!-- Empty state for books before character appears -->
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
-     
-      <!-- Empty state for books before character appears -->
+    
+      <!-- before character exists: render nothing -->
     
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book6.webp" alt="Jasper Aoki-Carisco Identity Sheet - Book 6" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book6.webp" alt="Jasper Aoki-Carisco Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 6 (Age: Unborn)</div>
       </div>
@@ -310,8 +292,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book7.webp" alt="Jasper Aoki-Carisco Identity Sheet - Book 7" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book7.webp" alt="Jasper Aoki-Carisco Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 7 (Age: 7.6)</div>
       </div>
@@ -319,8 +302,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book8.webp" alt="Jasper Aoki-Carisco Identity Sheet - Book 8" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book8.webp" alt="Jasper Aoki-Carisco Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 8 (Age: 14.6)</div>
       </div>
@@ -328,70 +312,26 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book9.webp" alt="Jasper Aoki-Carisco Identity Sheet - Book 9" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book9.webp" alt="Jasper Aoki-Carisco Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 9 (Age: 21.6)</div>
       </div>
     
   
-  </div>
-
-  <!-- Identity Anchors -->
-  <div class="anchors">
-    <div>
-      <strong>Hair Styles</strong>
-      <ul>
-        
-        <li>Default: very dark brown, soft defined curls (looser than Xara's, tighter than Kael's)</li>
-        
-        <li>Alternate: chin-length and unruly (child), short practical tail (teen)</li>
-        
-        <li>Color: very dark brown</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Color Swatches</strong>
-      <ul>
-        
-        <li>Skin tone: medium-tan, warm undertone</li>
-        
-        <li>Hair tone: very dark brown</li>
-        
-        <li>Clothing: Youth Stewardship cadet gear, music-practical layers</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Outfit Silhouettes</strong>
-      <ul>
-        
-        <li>Toddler (Book 6-7): soft cryo-silk play clothes, always barefoot indoors</li>
-        
-        <li>Child/Teen (Book 8-9): layered expedition gear, custom bismuth-thread wristband</li>
-        
-        <li>Formal: Youth composer attire for gallery premieres</li>
-        
-
-        
-        <li class="insignia-item">
-          <div class="insignia-box">
-            <img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/weave.webp" alt="Weave Insignia" class="insignia-badge" onerror="this.style.display='none';" />
-          </div>
-        </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  <!-- Context & Symbols -->
-  <div class="context">
-    <div><strong>Props:</strong> Frayed bismuth-thread wristband, composite notation slate, calloused fingertips • Book 8-9: personal acoustic tuning fork, 'Bad Music' notebook</div>
-    <div><strong>Scene:</strong> Home: Shared quarters with Xara and Kael, New Eden / Wayfarer • Workplace: Wayfarer Command segment, gallery courtyard, deep-crust caves • Cultural: Resonant Echo communion spaces, youth ensemble rehearsal rooms</div>
-    <div><strong>Expressions:</strong> Neutral: evaluating stillness, head tilted as if listening to a distant beat • Happy: wry, mischievous, eyes sparkling with a new idea • Angry: frustrated, hands clenching when channels conflict • Afraid: freezing, overwhelmed by dual-channel sensory input • Determined: focused, hands moving as if conducting an invisible orchestra</div>
-  </div>
 </div>
+
+<p>Hair Styles
+Default: very dark brown, soft defined curls (looser than Xara’s, tighter than Kael’s)Alternate: chin-length and unruly (child), short practical tail (teen)Color: very dark brown
+Color Swatches
+Skin tone: medium-tan, warm undertoneHair tone: very dark brownClothing: Youth Stewardship cadet gear, music-practical layers
+Outfit Silhouettes
+Toddler (Book 6-7): soft cryo-silk play clothes, always barefoot indoorsChild/Teen (Book 8-9): layered expedition gear, custom bismuth-thread wristbandFormal: Youth composer attire for gallery premieres</p>
+
+<p>Props: Frayed bismuth-thread wristband, composite notation slate, calloused fingertips • Book 8-9: personal acoustic tuning fork, ‘Bad Music’ notebook
+Scene: Home: Shared quarters with Xara and Kael, New Eden / Wayfarer • Workplace: Wayfarer Command segment, gallery courtyard, deep-crust caves • Cultural: Resonant Echo communion spaces, youth ensemble rehearsal rooms
+Expressions: Neutral: evaluating stillness, head tilted as if listening to a distant beat • Happy: wry, mischievous, eyes sparkling with a new idea • Angry: frustrated, hands clenching when channels conflict • Afraid: freezing, overwhelmed by dual-channel sensory input • Determined: focused, hands moving as if conducting an invisible orchestra</p>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

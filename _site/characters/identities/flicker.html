@@ -219,78 +219,60 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
-  /* Self-contained layout styling for the identity sheet */
-  #identity-sheet-container.identity-grid {
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
+    gap: 14px;
+    max-width: 1100px;          /* caps the saved webp width */
+  }
+  .identity-photo-block {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    background-color: #0f0a1c;
-    padding: 24px;
-    color: #fff;
-    font-family: inherit;
-    box-sizing: border-box;
-    width: fit-content;
-    margin: 0 auto;
-  }
-
-/* 3x3 Grid for Books 1 through 9 */
-  .age-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    width: 100%;
-    max-width: 600px; /* Adjust overall grid width as needed */
-  }
-
-  .age, .age.empty-slot {
-    width: 100%;
-    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
-    aspect-ratio: 2 / 3; 
-    object-fit: cover;
+    background: #0d0d14;
+    border: 1px solid #2a2a3a;
     border-radius: 8px;
+    overflow: hidden;
   }
-
-  .age.empty-slot {
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px dashed rgba(255, 255, 255, 0.15);
+  .identity-photo-block .img-box {
+    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-
-  .grid-actions {
-    margin-bottom: 12px;
+  .identity-photo-block .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* no cropping -> face always visible */
+    object-position: center top;
+    display: block;
+  }
+  .photo-label {
+    padding: 6px 8px;
+    font-size: 13px;
     text-align: center;
+    color: #cfd2e0;
   }
-
-  .export-btn {
-    padding: 10px 18px;
-    background: #6366f1;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  .export-btn:hover {
-    background: #4f46e5;
+  /* graceful placeholder when a book's webp doesn't exist yet */
+  .identity-photo-block.no-img .img-box img { display: none; }
+  .identity-photo-block.no-img .img-box::after {
+    content: "No image";
+    color: #4a4a5a;
+    font-size: 12px;
   }
 </style>
 
-<div class="grid-actions">
-  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
-</div>
-
-<div id="identity-sheet-container" class="identity-grid">
-  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
-  <div class="age-grid">
+<div class="identity-grid">
+  
     
-     
-      <!-- Empty state for books before character appears -->
+      <!-- before character exists: render nothing -->
     
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book2.webp" alt="Flicker Identity Sheet - Book 2" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book2.webp" alt="Flicker Identity Sheet - Book 2" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 2 (Age: Unknown (adult))</div>
       </div>
@@ -298,8 +280,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book3.webp" alt="Flicker Identity Sheet - Book 3" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book3.webp" alt="Flicker Identity Sheet - Book 3" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 3 (Age: Unknown (adult))</div>
       </div>
@@ -307,8 +290,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book4.webp" alt="Flicker Identity Sheet - Book 4" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book4.webp" alt="Flicker Identity Sheet - Book 4" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 4 (Age: Unknown (adult))</div>
       </div>
@@ -316,8 +300,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book5.webp" alt="Flicker Identity Sheet - Book 5" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book5.webp" alt="Flicker Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 5 (Age: Unknown (adult))</div>
       </div>
@@ -325,8 +310,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book6.webp" alt="Flicker Identity Sheet - Book 6" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book6.webp" alt="Flicker Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 6 (Age: Unknown (adult))</div>
       </div>
@@ -334,8 +320,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book7.webp" alt="Flicker Identity Sheet - Book 7" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book7.webp" alt="Flicker Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 7 (Age: Unknown (adult))</div>
       </div>
@@ -343,8 +330,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book8.webp" alt="Flicker Identity Sheet - Book 8" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book8.webp" alt="Flicker Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 8 (Age: Unknown (elder))</div>
       </div>
@@ -352,62 +340,26 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book9.webp" alt="Flicker Identity Sheet - Book 9" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book9.webp" alt="Flicker Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 9 (Age: Unknown (elder))</div>
       </div>
     
   
-  </div>
-
-  <!-- Identity Anchors -->
-  <div class="anchors">
-    <div>
-      <strong>Hair Styles</strong>
-      <ul>
-        
-        <li>N/A — amorphous colloidal form</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Color Swatches</strong>
-      <ul>
-        
-        <li>Form: smaller, less dense, built for speed; surface catches light like flickering sunlight on water</li>
-        
-        <li>Resonance: rapid, bright, staccato pulses</li>
-        
-        <li>Human-readable surface: shifting, luminous, quick</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Outfit Silhouettes</strong>
-      <ul>
-        
-        <li>N/A — Galinstanian form</li>
-        
-
-        
-        <li class="insignia-item">
-          <div class="insignia-box">
-            <img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/bridge.webp" alt="Bridge Insignia" class="insignia-badge" onerror="this.style.display='none';" />
-          </div>
-        </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  <!-- Context & Symbols -->
-  <div class="context">
-    <div><strong>Props:</strong> Message delivery speed • Mental map of New Eden tunnels • Resonance pulses</div>
-    <div><strong>Scene:</strong> Home: Northern Territory / New Eden • Workplace: colony-wide messenger / scout • Cultural: celebration, rescue coordination, open spaces</div>
-    <div><strong>Expressions:</strong> Neutral: bright, alert • Happy: quickened luminous pulses • Angry: rare, bright sharp pulses • Afraid: trembling, contained stillness • Determined: zipping forward, hope-bearing</div>
-  </div>
 </div>
+
+<p>Hair Styles
+N/A — amorphous colloidal form
+Color Swatches
+Form: smaller, less dense, built for speed; surface catches light like flickering sunlight on waterResonance: rapid, bright, staccato pulsesHuman-readable surface: shifting, luminous, quick
+Outfit Silhouettes
+N/A — Galinstanian form</p>
+
+<p>Props: Message delivery speed • Mental map of New Eden tunnels • Resonance pulses
+Scene: Home: Northern Territory / New Eden • Workplace: colony-wide messenger / scout • Cultural: celebration, rescue coordination, open spaces
+Expressions: Neutral: bright, alert • Happy: quickened luminous pulses • Angry: rare, bright sharp pulses • Afraid: trembling, contained stillness • Determined: zipping forward, hope-bearing</p>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

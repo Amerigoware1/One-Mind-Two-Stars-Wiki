@@ -215,78 +215,60 @@ body.theme-holo .page-title {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
-  /* Self-contained layout styling for the identity sheet */
-  #identity-sheet-container.identity-grid {
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
+    gap: 14px;
+    max-width: 1100px;          /* caps the saved webp width */
+  }
+  .identity-photo-block {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    background-color: #0f0a1c;
-    padding: 24px;
-    color: #fff;
-    font-family: inherit;
-    box-sizing: border-box;
-    width: fit-content;
-    margin: 0 auto;
-  }
-
-/* 3x3 Grid for Books 1 through 9 */
-  .age-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    width: 100%;
-    max-width: 600px; /* Adjust overall grid width as needed */
-  }
-
-  .age, .age.empty-slot {
-    width: 100%;
-    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
-    aspect-ratio: 2 / 3; 
-    object-fit: cover;
+    background: #0d0d14;
+    border: 1px solid #2a2a3a;
     border-radius: 8px;
+    overflow: hidden;
   }
-
-  .age.empty-slot {
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px dashed rgba(255, 255, 255, 0.15);
+  .identity-photo-block .img-box {
+    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-
-  .grid-actions {
-    margin-bottom: 12px;
+  .identity-photo-block .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* no cropping -> face always visible */
+    object-position: center top;
+    display: block;
+  }
+  .photo-label {
+    padding: 6px 8px;
+    font-size: 13px;
     text-align: center;
+    color: #cfd2e0;
   }
-
-  .export-btn {
-    padding: 10px 18px;
-    background: #6366f1;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  .export-btn:hover {
-    background: #4f46e5;
+  /* graceful placeholder when a book's webp doesn't exist yet */
+  .identity-photo-block.no-img .img-box img { display: none; }
+  .identity-photo-block.no-img .img-box::after {
+    content: "No image";
+    color: #4a4a5a;
+    font-size: 12px;
   }
 </style>
 
-<div class="grid-actions">
-  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
-</div>
-
-<div id="identity-sheet-container" class="identity-grid">
-  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
-  <div class="age-grid">
+<div class="identity-grid">
+  
     
-     
-      <!-- Empty state for books before character appears -->
+      <!-- before character exists: render nothing -->
     
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book2.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 2" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book2.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 2" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 2 (Age: 3.3)</div>
       </div>
@@ -294,8 +276,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book3.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 3" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book3.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 3" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 3 (Age: 10.2)</div>
       </div>
@@ -303,8 +286,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book4.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 4" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book4.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 4" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 4 (Age: 18.5)</div>
       </div>
@@ -312,8 +296,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book5.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 5" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book5.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 5 (Age: 25.5)</div>
       </div>
@@ -321,8 +306,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book6.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 6" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book6.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 6 (Age: 32.5)</div>
       </div>
@@ -330,8 +316,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book7.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 7" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book7.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 7 (Age: 41.0)</div>
       </div>
@@ -339,8 +326,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book8.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 8" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book8.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 8 (Age: 48.0)</div>
       </div>
@@ -348,70 +336,26 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book9.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 9" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandiin-book9.webp" alt="Shandiin 'Shandi' Ajei Yazzie Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 9 (Age: 55.0)</div>
       </div>
     
   
-  </div>
-
-  <!-- Identity Anchors -->
-  <div class="anchors">
-    <div>
-      <strong>Hair Styles</strong>
-      <ul>
-        
-        <li>Default: long, voluminous dark curls — wild, bouncy, and full of kinetic energy</li>
-        
-        <li>Alternate: tied back in a high, secure bun or thick braid for teaching and acrobatics</li>
-        
-        <li>Color: dark brown (lightness 8/10) in youth, developing prominent, beautiful silver streaks by her fifties</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Color Swatches</strong>
-      <ul>
-        
-        <li>Skin tone: 4.5 / 10, warm — a rich, glowing medium brown reflecting her Diné and European heritage</li>
-        
-        <li>Hair tone: dark brown in youth, transitioning to a striking salt-and-pepper with silver streaks in adulthood</li>
-        
-        <li>Clothing: high-energy, vibrant metallics (teals, magentas, pinks) for acrobatics; rich velvets (purples) for home</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Outfit Silhouettes</strong>
-      <ul>
-        
-        <li>Everyday: bright, flexible athletic wear — metallic crop tops, skorts, and magenta tees</li>
-        
-        <li>Acrobatics: shiny, metallic gymnastics leotards and cheer skirts (teal, pink) for teaching and performing</li>
-        
-        <li>Home/Loungewear: rich, comfortable velvet sets in deep purples and blues, perfect for relaxing after a long day at the guild</li>
-        
-
-        
-        <li class="insignia-item">
-          <div class="insignia-box">
-            <img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/spark.webp" alt="Spark Insignia" class="insignia-badge" onerror="this.style.display='none';" />
-          </div>
-        </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  <!-- Context & Symbols -->
-  <div class="context">
-    <div><strong>Props:</strong> Spray bottle and microfiber cloth (always ready to clean the gym or the kitchen) • Futuristic holographic tablet for tracking student progress and guild schedules • Gymnastics mat and 'Reach Higher' motivational poster</div>
-    <div><strong>Scene:</strong> Home: Yazzie-Johnson-Vogel dwelling, New Eden — usually in the kitchen or living room, often multitasking • Play: The New Eden Acrobatics Guild mats — spotting students, demonstrating flips, or cheering on Andy • Cultural: Family gatherings, where she is usually the one initiating a game or organizing the next big event</div>
-    <div><strong>Expressions:</strong> Neutral: bright, ready-for-action smile with crinkling eyes • Happy: wide, infectious grin that takes over her whole face • Angry: rare — usually just a frustrated, hands-on-hips look when someone isn't trying their best • Afraid: immediate protective stance, physically shielding her children or niblings • Determined: focused, intense gaze while spotting a complex flip or teaching a new routine</div>
-  </div>
 </div>
+
+<p>Hair Styles
+Default: long, voluminous dark curls — wild, bouncy, and full of kinetic energyAlternate: tied back in a high, secure bun or thick braid for teaching and acrobaticsColor: dark brown (lightness 8/10) in youth, developing prominent, beautiful silver streaks by her fifties
+Color Swatches
+Skin tone: 4.5 / 10, warm — a rich, glowing medium brown reflecting her Diné and European heritageHair tone: dark brown in youth, transitioning to a striking salt-and-pepper with silver streaks in adulthoodClothing: high-energy, vibrant metallics (teals, magentas, pinks) for acrobatics; rich velvets (purples) for home
+Outfit Silhouettes
+Everyday: bright, flexible athletic wear — metallic crop tops, skorts, and magenta teesAcrobatics: shiny, metallic gymnastics leotards and cheer skirts (teal, pink) for teaching and performingHome/Loungewear: rich, comfortable velvet sets in deep purples and blues, perfect for relaxing after a long day at the guild</p>
+
+<p>Props: Spray bottle and microfiber cloth (always ready to clean the gym or the kitchen) • Futuristic holographic tablet for tracking student progress and guild schedules • Gymnastics mat and ‘Reach Higher’ motivational poster
+Scene: Home: Yazzie-Johnson-Vogel dwelling, New Eden — usually in the kitchen or living room, often multitasking • Play: The New Eden Acrobatics Guild mats — spotting students, demonstrating flips, or cheering on Andy • Cultural: Family gatherings, where she is usually the one initiating a game or organizing the next big event
+Expressions: Neutral: bright, ready-for-action smile with crinkling eyes • Happy: wide, infectious grin that takes over her whole face • Angry: rare — usually just a frustrated, hands-on-hips look when someone isn’t trying their best • Afraid: immediate protective stance, physically shielding her children or niblings • Determined: focused, intense gaze while spotting a complex flip or teaching a new routine</p>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

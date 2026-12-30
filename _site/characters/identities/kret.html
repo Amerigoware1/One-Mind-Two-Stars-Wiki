@@ -219,74 +219,56 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
-  /* Self-contained layout styling for the identity sheet */
-  #identity-sheet-container.identity-grid {
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
+    gap: 14px;
+    max-width: 1100px;          /* caps the saved webp width */
+  }
+  .identity-photo-block {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    background-color: #0f0a1c;
-    padding: 24px;
-    color: #fff;
-    font-family: inherit;
-    box-sizing: border-box;
-    width: fit-content;
-    margin: 0 auto;
-  }
-
-/* 3x3 Grid for Books 1 through 9 */
-  .age-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    width: 100%;
-    max-width: 600px; /* Adjust overall grid width as needed */
-  }
-
-  .age, .age.empty-slot {
-    width: 100%;
-    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
-    aspect-ratio: 2 / 3; 
-    object-fit: cover;
+    background: #0d0d14;
+    border: 1px solid #2a2a3a;
     border-radius: 8px;
+    overflow: hidden;
   }
-
-  .age.empty-slot {
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px dashed rgba(255, 255, 255, 0.15);
+  .identity-photo-block .img-box {
+    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-
-  .grid-actions {
-    margin-bottom: 12px;
+  .identity-photo-block .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;        /* no cropping -> face always visible */
+    object-position: center top;
+    display: block;
+  }
+  .photo-label {
+    padding: 6px 8px;
+    font-size: 13px;
     text-align: center;
+    color: #cfd2e0;
   }
-
-  .export-btn {
-    padding: 10px 18px;
-    background: #6366f1;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  .export-btn:hover {
-    background: #4f46e5;
+  /* graceful placeholder when a book's webp doesn't exist yet */
+  .identity-photo-block.no-img .img-box img { display: none; }
+  .identity-photo-block.no-img .img-box::after {
+    content: "No image";
+    color: #4a4a5a;
+    font-size: 12px;
   }
 </style>
 
-<div class="grid-actions">
-  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
-</div>
-
-<div id="identity-sheet-container" class="identity-grid">
-  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
-  <div class="age-grid">
-    
+<div class="identity-grid">
+  
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book1.webp" alt="Dr. Douglas Kret Identity Sheet - Book 1" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book1.webp" alt="Dr. Douglas Kret Identity Sheet - Book 1" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 1 (Age: 58.7)</div>
       </div>
@@ -294,8 +276,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book2.webp" alt="Dr. Douglas Kret Identity Sheet - Book 2" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book2.webp" alt="Dr. Douglas Kret Identity Sheet - Book 2" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 2 (Age: 65.8)</div>
       </div>
@@ -303,8 +286,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book3.webp" alt="Dr. Douglas Kret Identity Sheet - Book 3" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book3.webp" alt="Dr. Douglas Kret Identity Sheet - Book 3" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 3 (Age: 72.7)</div>
       </div>
@@ -312,8 +296,9 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book4.webp" alt="Dr. Douglas Kret Identity Sheet - Book 4" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book4.webp" alt="Dr. Douglas Kret Identity Sheet - Book 4" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 4 (Age: 81.0)</div>
       </div>
@@ -321,86 +306,42 @@ body.theme-holo .page-title {
   
     
       <div class="identity-photo-block">
-        <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book5.webp" alt="Dr. Douglas Kret Identity Sheet - Book 5" />
-        
+        <div class="img-box">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book5.webp" alt="Dr. Douglas Kret Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+        </div>
         
         <div class="photo-label">Book 5 (Age: Deceased)</div>
       </div>
     
   
     
-      <!-- Empty state for books after character's arc -->
+      <!-- after character's arc: render nothing -->
     
   
     
-      <!-- Empty state for books after character's arc -->
+      <!-- after character's arc: render nothing -->
     
   
     
-      <!-- Empty state for books after character's arc -->
+      <!-- after character's arc: render nothing -->
     
   
     
-      <!-- Empty state for books after character's arc -->
+      <!-- after character's arc: render nothing -->
     
   
-  </div>
-
-  <!-- Identity Anchors -->
-  <div class="anchors">
-    <div>
-      <strong>Hair Styles</strong>
-      <ul>
-        
-        <li>Prime: meticulously groomed</li>
-        
-        <li>Exile: gaunt, prematurely aged, unkempt</li>
-        
-        <li>Color: TBD — verify against portrait</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Color Swatches</strong>
-      <ul>
-        
-        <li>Skin tone: TBD — verify against portrait</li>
-        
-        <li>Hair tone: TBD — verify against portrait</li>
-        
-        <li>Clothing: medical/council attire in prime; exile utility wear</li>
-        
-      </ul>
-    </div>
-    <div>
-      <strong>Outfit Silhouettes</strong>
-      <ul>
-        
-        <li>Everyday: former Chief of Medicine attire</li>
-        
-        <li>Formal: New Eden Council / Medical Corps</li>
-        
-        <li>Exile: Utopis-Lab 1 utilitarian wear</li>
-        
-
-        
-        <li class="insignia-item">
-          <div class="insignia-box">
-            <img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/med.webp" alt="Med Insignia" class="insignia-badge" onerror="this.style.display='none';" />
-          </div>
-        </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  <!-- Context & Symbols -->
-  <div class="context">
-    <div><strong>Props:</strong> Medical research files • Confiscated research • Exile reports</div>
-    <div><strong>Scene:</strong> Home: Utopis-Lab 1 exile quarters • Workplace: former New Eden Medical / Utopis-Lab 1 • Cultural: ethics curriculum as negative example</div>
-    <div><strong>Expressions:</strong> Neutral: clinical, calculating • Happy: rare, smug satisfaction • Angry: paranoid, defensive • Afraid: hollowed, isolated • Determined: unethical rationalization</div>
-  </div>
 </div>
+
+<p>Hair Styles
+Prime: meticulously groomedExile: gaunt, prematurely aged, unkemptColor: TBD — verify against portrait
+Color Swatches
+Skin tone: TBD — verify against portraitHair tone: TBD — verify against portraitClothing: medical/council attire in prime; exile utility wear
+Outfit Silhouettes
+Everyday: former Chief of Medicine attireFormal: New Eden Council / Medical CorpsExile: Utopis-Lab 1 utilitarian wear</p>
+
+<p>Props: Medical research files • Confiscated research • Exile reports
+Scene: Home: Utopis-Lab 1 exile quarters • Workplace: former New Eden Medical / Utopis-Lab 1 • Cultural: ethics curriculum as negative example
+Expressions: Neutral: clinical, calculating • Happy: rare, smug satisfaction • Angry: paranoid, defensive • Afraid: hollowed, isolated • Determined: unethical rationalization</p>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {
