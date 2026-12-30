@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isabella Santos - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Isabella Santos</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Isabella Santos"
+           data-true-orientation="Heterosexual"
+           data-orientation-threshold="13"
+           data-birthday="March 18, 2085"
+           data-death-date="February 12, 2284">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/santos-book1.webp"
+               alt="Isabella Santos"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Colony Council; Colony Administrator; Founding Leadership</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Deceased</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>March 18, 2085</td></tr>
+          <tr><th>Birthplace</th><td>Earth</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book1.webp"
+                data-book-age="57.6">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book2.webp"
+                data-book-age="64.7">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book3.webp"
+                data-book-age="71.6">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book4.webp"
+                data-book-age="79.8">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book5.webp"
+                data-book-age="86.8">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book6.webp"
+                data-book-age="93.8">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book7.webp"
+                data-book-age="100.8">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book8.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/santos-book9.webp"
+                data-book-age="Deceased">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Councilor Isabella Santos was the senior administrator and a founding member of the New Eden Colony Council. With over three decades of service, she guided the colony through its most critical transitions, from early survival challenges to complex interspecies diplomacy. Known for her measured pragmatism and unwavering commitment to colony stability, Santos represented the institutional memory and procedural backbone of New Eden’s governance.
+Her leadership style balanced formality with genuine care for the community, embodying the colony’s ethos of collective survival and growth. Santos oversaw key historical moments including the formal integration of the Listener Corps, the retirement of Chief Scientist Dr. Troy, and the transition of leadership to Amerigo Carisco, eventually paving the way for Celectra Carisco-Bowers to take the helm.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>In her late fifties, Santos carried herself with the poised authority of someone accustomed to responsibility. She had dark hair streaked with Ares-silver, kept in a practical but elegant style suitable for both council chambers and colony inspections. Her face bore the lines of both concern and warmth, with observant eyes that missed little in council proceedings.
+She typically wore functional but well-maintained colonial attire, often with subtle markers of office such as a council pin or data tablet. Despite her senior position, she maintained the physical capability for regular colony inspections, reflecting the colony’s ethos that leadership remains connected to daily operations.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Santos is defined by:</p>
+    <ul>
+      <li>procedural compassion and institutional integrity</li>
+      <li>measured pragmatism balanced with genuine care</li>
+      <li>commitment to transparency and collective decision-making</li>
+      <li>crisis management under extreme pressure</li>
+      <li>evolutionary approach to interspecies relations</li>
+    </ul>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li>colony administration and long-term strategic planning</li>
+      <li>mediating between competing council factions</li>
+      <li>upholding charter principles while adapting to new challenges</li>
+      <li>maintaining stability through resource shortages and growth</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>occasional over-reliance on procedure in rapidly evolving situations</li>
+      <li>personal loss shaping risk-averse tendencies</li>
+      <li>difficulty delegating ultimate responsibility</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Amerigo Carisco</strong> — respectful professional relationship; values his scientific expertise while providing administrative guidance and institutional support.</li>
+      <li><strong>Celectra Carisco</strong> — initially skeptical of relying on a child for vital communications, now recognizes her unique contributions while pushing for sustainable systems that don’t depend on any single individual; eventually her chosen successor.</li>
+      <li><strong>Dr. Lorain Troy</strong> — worked closely for decades; oversaw her dignified retirement with genuine respect and gratitude for her foundational work.</li>
+      <li><strong>Councilor Webb</strong> — frequently debates with this infrastructure-focused colleague, but respects his practical concerns and ability to ground discussions in resource realities.</li>
+      <li><strong>Chief Evelyn Roan</strong> — close working relationship; Santos provides political leadership while Roan provides security backbone; mutual deep respect built on decades of collaboration.</li>
+      <li><strong>General Colonists</strong> — maintains approachability while respecting the boundaries of her position; known for regular colony inspections that keep her connected to daily operations.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Santos’s arc is about the weight of institutional leadership—holding a colony together when every decision carries existential stakes. She represents the voice that asks “What does this mean for our survival?” and then works to ensure that the answer serves both immediate needs and long-term values. Her evolution from cautious administrator to advocate for interspecies cooperation mirrors the colony’s own journey from survival to sustainability, culminating in her graceful passing of the torch to Celectra.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>Establishing the Listener Corps (Book 1):</strong> Formalizes Celectra’s support system as an official colony department, recognizing that unique abilities require institutional backing.</li>
+      <li><strong>The Kret Tribunal (Book 1):</strong> Balances justice with stability, establishing precedent that ethics and survival are not mutually exclusive.</li>
+      <li><strong>Mediating Council Factions (Book 2):</strong> Navigates between Webb’s “Ares-First” faction and progressive voices during agricultural expansion debates.</li>
+      <li><strong>Celectra’s Dissertation (Book 3):</strong> Presides over the defense, reflecting on generational transition: “The bridge we’ve built isn’t between species anymore. It’s between generations.”</li>
+      <li><strong>Resonance Stewardship Program (Book 4):</strong> Oversees establishment of the program, ensuring institutional support for the next generation.</li>
+      <li><strong>Passing the Torch (Book 7):</strong> Formally endorses Celectra as her successor, ensuring the colony is ready for a leader who embodies the planet’s resonance.</li>
+      <li><strong>The Journal Entry (Book 8):</strong> “Every decision we make plants seeds for forests we may never sit under” — encapsulates her leadership philosophy, read at her memorial.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="leadership-philosophy">Leadership Philosophy</h2>
+    <ul>
+      <li><strong>Procedures Protect:</strong> Rules exist to safeguard what the community builds together, not to restrict innovation.</li>
+      <li><strong>Collective Survival:</strong> “We survive together or not at all” — no faction’s interests outweigh the whole.</li>
+      <li><strong>Generational Thinking:</strong> Decisions must serve not just today’s needs, but the colony’s long-term future.</li>
+      <li><strong>Stability Enables Change:</strong> Strong foundations allow for safe adaptation and evolution.</li>
+      <li><strong>Leadership as Stewardship:</strong> Those who govern are temporary caretakers of something that should outlast them.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>The Weight of Office:</strong> Every decision carries existential stakes when leading a colony far from Earth.</li>
+      <li><strong>Institutional Memory:</strong> The importance of those who remember why procedures exist and what they cost to establish.</li>
+      <li><strong>Generational Bridge:</strong> Passing leadership to the next cohort while ensuring values persist.</li>
+      <li><strong>Compassionate Procedure:</strong> Rules that serve people, not people serving rules.</li>
+      <li><strong>Forests We Never Sit Under:</strong> The ethics of planting seeds for a future you won’t witness.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Santos has kept a detailed leadership journal since the colony’s founding, intending it as a resource for future administrators.</li>
+      <li>She personally reviewed every colony death report, carrying the weight of each loss as part of her responsibility.</li>
+      <li>The “Ares-silver” streak in her hair appeared during the first resource crisis and has become her signature feature.</li>
+      <li>She maintained a policy of eating one meal per week in the Nexus, ensuring she stayed connected to daily life.</li>
+      <li>Her relationship with Dr. Troy spanned decades; she delivered the eulogy at Troy’s memorial with genuine grief.</li>
+      <li>The phrase “procedural compassion” was coined by a junior councilor to describe Santos’s unique leadership style.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — Founding Stability</h3>
+        <div class="arc-text">
+          <p>In 2232, Santos participates in the emergency council sessions following the Kret incident and Celectra’s rescue. She balances procedural rigor with compassion, ensuring that justice is served while protecting the colony’s fragile stability. Her leadership during this crisis helps establish the precedent that ethical accountability and colony survival are not mutually exclusive. She formally establishes the Listener Corps as an official colony department, recognizing that Celectra’s unique abilities require institutional support rather than ad-hoc reliance. Her decision reflects her core philosophy: “Procedures exist not to restrict us, but to protect what we’ve built together.”</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — Expansion &amp; Integration</h3>
+        <div class="arc-text">
+          <p>By 2239, Santos oversees the expansion of human–Galinstanian agricultural agreements, navigating the delicate balance between resource needs and planetary ethics. She mediates between Councilor Webb’s “Ares-First” faction and more progressive voices, ensuring that growth doesn’t come at the cost of the relationships that make growth possible. During the northern cluster rescue, Santos authorizes the emergency mission while insisting on proper protocols. Her leadership ensures that the colony responds to crisis without abandoning its principles. After the rescue, she supports the formalization of joint security protocols, recognizing that safety and cooperation are intertwined.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Transition &amp; Legacy</h3>
+        <div class="arc-text">
+          <p>At 71, Santos presides over Celectra Carisco’s dissertation defense and the unanimous council vote appointing Amerigo Carisco as Chief Scientist. She reflects on the bridge between generations: “The bridge we’ve built isn’t between species anymore. It’s between generations.” She approves the hybrid communication protocols during Celectra’s pregnancy, balancing the urgency of technological development with the need for ethical oversight. Her leadership ensures that progress doesn’t outpace wisdom. Throughout the book, she maintains colony stability through resource challenges and political tensions, embodying her belief that “we survive together or not at all.”</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>At 79, Santos coordinates the colony’s response to the Four Rivers investigation and the Great Resonance. She ensures that emergency protocols are followed while allowing flexibility for innovation. When the twins’ discovery leads to the rescue of the Resonant Echo cluster, Santos supports the policy shifts that formalize acoustic methods alongside technological interfaces. She oversees the establishment of the Resonance Stewardship Program, ensuring that the next generation has the institutional support to continue the work. Her leadership during this period demonstrates that stability isn’t stagnation—it’s the foundation that allows change to happen safely.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — Institutional Wisdom</h3>
+        <div class="arc-text">
+          <p>At 86, Santos has transitioned into an emeritus advisory role, but her influence remains foundational. The procedural frameworks she helped establish—transparency, collective decision-making, ethical oversight—continue to guide the colony through new challenges. When the twins lead the Resonant Echo rescue and subsequent Council testimony, Santos observes with quiet pride. She recognizes in their work the same values she has always championed: accountability, adaptability, and the courage to build systems that outlast any one person. Her arc culminates not in dramatic transformation, but in the steady accumulation of wisdom: leadership isn’t about control—it’s about creating conditions where a community can thrive, even when the leaders themselves are gone. As she wrote in her journal: “Every decision we make plants seeds for forests we may never sit under.”</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Twilight of the Founder</h3>
+        <div class="arc-text">
+          <p>At ninety-three, Santos officially steps back from daily administrative duties, though she remains the Council’s moral compass. Recognizing that the colony’s future requires a leader who intimately understands the deep resonance of the planet, she begins quietly mentoring Celectra in the political nuances of the Council. She ensures the institutional frameworks are robust enough to support a leader who thinks in terms of planetary harmony rather than just human survival.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Centenarian's Torch</h3>
+        <div class="arc-text">
+          <p>At over a hundred years old, Santos’s health begins to genuinely decline. She formally endorses Celectra as her successor for the Council Administrator position, telling the colony: “We built the foundation. It is time for the bridge to lead.” She spends her final months in the colony archives, organizing her decades of leadership journals and ensuring a smooth, uncontested transition of power to the next generation.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Passing the Gavel</h3>
+        <div class="arc-text">
+          <p>Isabella Santos passes away peacefully on February 12, 2284, just months before the start of Book 8. Her death marks the end of the Founding Generation’s political era. In the wake of her passing, Celectra is unanimously elected as the new Council Administrator, fulfilling Santos’s vision of a colony led by someone who bridges both worlds. Santos’s final journal entry—”Every decision we make plants seeds for forests we may never sit under”—is read at her memorial, cementing her legacy as the architect of New Eden’s political soul.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — The Forest She Planted</h3>
+        <div class="arc-text">
+          <p>Santos’s legacy is the stable, ethical, and inclusive governance structure that allows Celectra to lead effectively during the Wayfarer and Odin eras. She is remembered not just as an administrator, but as the matriarch who taught a fledgling colony how to govern itself with compassion. Her procedural frameworks continue to guide the colony, proving that true leadership is measured by the strength of the institutions you leave behind.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/santos.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/santos-identity-sheet.webp"
+        alt="Isabella Santos Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

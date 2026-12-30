@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aulii Vongphachanh - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Aulii Vongphachanh</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Aulii Vongphachanh"
+           data-true-orientation="heterosexual "
+           data-orientation-threshold="12"
+           data-birthday="February 14, 2224"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book5.webp"
+               alt="Aulii Vongphachanh"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Youth Cohort; Martial Artist; Sundome Dojo; Resonance Stewardship Program (Physical Training & Lithic Translation)</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>February 14, 2224</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Female </td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">heterosexual </span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book1.webp"
+                data-book-age="8.9 ">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book2.webp"
+                data-book-age="15.8 ">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book3.webp"
+                data-book-age="22.7 ">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book4.webp"
+                data-book-age="30.9 ">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book5.webp"
+                data-book-age="37.9 ">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book6.webp"
+                data-book-age="44.9 ">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book7.webp"
+                data-book-age="51.9 ">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book8.webp"
+                data-book-age="58.9 ">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book9.webp"
+                data-book-age="65.9 ">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Aulii Vongphachanh is a New Eden-born martial artist, former senior dojo instructor, and the expedition’s Lead Lithic Resonance Translator. Slightly older than Celectra’s generation, she is best known for her surgical precision, strategic calm, and the profound physical stillness she cultivated over decades of sundome karate. By Book 7, she leverages this mastery of internal quiet to safely interface with the fragile Galinstanian “Memory Veins,” acting as the vital diplomatic bridge between humanity and the ancient, lithic archives of the native clusters.</p>
+  </div>
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Aulii carries herself with the quiet, unshakeable precision of a lifelong martial artist. She has light olive skin (4) with a warm undertone, and dark, straight hair of medium thickness, which she keeps in a tight, practical bun during field operations. Her dark brown, almond-shaped eyes feature a subtle epicanthic fold, holding a calm, deeply observant gaze. She stands at 175.7 cm with an athletic, perfectly aligned posture. Even in her fifties, her movements are economical and deliberate. She favors practical, layered expedition gear over traditional gi, though she still wears her black belt with understated pride.</p>
+  </div>
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Aulii is defined by her <strong>surgical precision, strategic calm, and profound receptive stillness</strong>. 
+Her strengths include:</p>
+    <ul>
+      <li><strong>Lithic Resonance Translation:</strong> Her mastery of internal quiet allows her to interface with the Memory Veins without projecting her own biological “noise,” making her the only human capable of safely reading ancient Galinstanian history.</li>
+      <li><strong>Tactical Analysis &amp; Field Safety:</strong> Unmatched ability to assess environmental hazards and keep the expedition team physically safe in unstable wilderness terrain.</li>
+      <li><strong>Mentorship:</strong> A deeply supportive, demanding, but fair teacher who pushes others to find their own physical and mental discipline.
+Her weaknesses include:</li>
+      <li>Occasional over-formality that can seem distant to the more expressive members of the crew.</li>
+      <li>A tendency to internalize stress, relying on her “stillness protocol” rather than verbally asking for help when overwhelmed.</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Elias Thorne</strong> — romantic partner and husband of European/African descent; a structural ecologist who complements Aulii’s stillness with his own deep, patient observation of Ares’ GMO flora. Their cross-cultural partnership is a quiet, deeply loving anchor for their family.</li>
+      <li><strong>Samir</strong> — Mei’s queerplatonic life partner, adoptive co-mother to Sora and Nia, and Chief Pilot/Logistics Coordinator of <em>The Wayfarer</em>. Aulii accepts and loves Samir as a son.</li>
+      <li><strong>Mei Vongphachanh</strong> — daughter; Expedition Botanist and Hydroponics Lead. An aromantic, heterosexual woman who actively chose motherhood. She engaged in consensual, transparent encounters with willing single men (Pedro and Diomid) who acted solely as genetic donors with no parental responsibility, allowing Mei and Samir to raise the children as a unified, loving parental unit.</li>
+      <li><strong>Sora &amp; Nia</strong> — grandchildren; Sora (biological father: Pedro) is Jasper’s exact age and closest wilderness cohort, while Nia (biological father: Diomid) is a playful, curious companion to Jasmine. They grow up in the back of the mag-lev rover, learning to navigate Ares alongside the Carisco-Bowers twins.</li>
+      <li><strong>Jenni &amp; Xara Carisco-Bowers</strong> — former students turned respected colleagues. Aulii is immensely proud of how the twins have grown, and she relies on their unique resonance skills to protect her while she interfaces with the deep-crust veins.</li>
+      <li><strong>Sensei Onishi Kisa</strong> — mentor and predecessor; Aulii credits Kisa for teaching her that martial arts is not about fighting, but about understanding one’s own body and respecting others.</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Aulii’s arc is about the evolution of discipline. What began as physical control in the dojo becomes, in her forties and fifties, a profound spiritual and diplomatic tool. Her ability to achieve absolute internal stillness makes her the key to unlocking the Galinstanians’ ancient history. Her journey on the Global Survey Team is not just about translating the past, but about ensuring that the next generation—represented by her grandchildren and the Carisco-Bowers twins—inherits a world where that past is respected and protected.</p>
+  </div>
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The First Stillness (Book 6):</strong> Aulii successfully quiets her own biological resonance enough to receive a coherent, non-linguistic “memory” from a shallow bismuth outcropping, proving her theory that martial stillness is the key to lithic translation.</li>
+      <li><strong>The Expedition Departure (Book 7):</strong> Aulii boards <em>The Wayfarer</em> alongside her daughter Mei, Mei’s partner Samir, and grandchildren Sora and Nia, officially taking on the role of Lead Lithic Resonance Translator for the Global Survey Team.</li>
+      <li><strong>The Ancient Accord (Book 8):</strong> Aulii interfaces with a deeply isolated, ancient Galinstanian cluster. By projecting absolute, respectful stillness, she earns their trust, allowing the team to access a hidden harmonic nexus that saves the expedition from a catastrophic resonance storm.</li>
+      <li><strong>The Dojo’s Elder (Book 9):</strong> Retiring from active field duty, Aulii returns to New Eden to formally codify the “Lithic Accords” and pass her legacy of receptive stillness to the next generation of stewards.</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <h2 id="auliis-observations">Aulii’s Observations</h2>
+    <p>“The stone does not shout. It remembers. To hear it, you must first learn to be silent.” — Aulii, teaching her first lithic translation seminar (Book 6)
+“My daughter does not need a romantic partner to be whole. She has built a family on choice, commitment, and love. That is more than enough.” — Aulii, defending Mei’s family structure to a traditionalist council member (Book 7)
+“Sora, watch your footing. The earth here is not just dirt; it is a sleeping song. Tread lightly.” — Aulii, guiding her grandson through a deep-crust canyon (Book 8)
+“I spent my life learning to stop an inch before the strike. Now, I spend it learning to stop my own mind, so the past can speak.” — Aulii, reflecting on her life’s work (Book 9)</p>
+  </div>
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Stillness as Strength:</strong> True power is not in force, but in the profound, receptive quiet required to truly listen.</li>
+      <li><strong>Chosen Family:</strong> Celebrating diverse family structures, including aromantic identity and queerplatonic co-parenting, as equally valid and deeply loving.</li>
+      <li><strong>Legacy of Respect:</strong> Protecting the past not by conquering it, but by approaching it with humility and discipline.</li>
+      <li><strong>The Multi-Generational Expedition:</strong> The idea that saving the world is not a young person’s solo mission, but a collaborative effort spanning grandparents, parents, and children.</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Aulii was the first person to suggest that the fractal patterns in the bismuth network could be “read” like a topological record, a theory she first pitched to Celectra as a teenager.</li>
+      <li>Sora’s biological father is Pedro, and Nia’s is Diomid. Both men were willing, transparent genetic donors with no parental responsibilities, reflecting Ares’ progressive, stigma-free approach to family building. Mei and Samir are the children’s only parents.</li>
+      <li>Her grandchildren, Sora and Nia, are the only ones who can successfully make her break her “stillness protocol” and laugh out loud, usually by attempting (and failing) to mimic her perfect martial stances.</li>
+      <li>She refuses to wear ANI interfaces in the deep caves, as the electronic “hum” disrupts her ability to achieve the absolute internal quiet required for lithic translation.</li>
+      <li>Mei named her firstborn, Sora, after the word for “sky” in their ancestral language, a nod to the fact that the child was born under the open, twin skies of Ares, not in a colony dome.</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — Growing (age-8) </h3>
+        <div class="arc-text">
+          <p>At age eight, Aulii doesn’t appear in Book 1, but she’s growing up in New Eden. She is Celectra’s classmate in karate and other activities with their age cohort. Aulii started karate when she was four years old and has progressed steadily. Now wearing a midori obi (green-belt), she is known among her instructors for thriving on the discipline and self-control that sundome (inch-stop) karate demands—a focus that surprises and impresses those who expect typical childhood restlessness.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Gold Medal (age-15)</h3>
+        <div class="arc-text">
+          <p>At fifteen, Aulii competes in the Sundome Karate Tournament alongside Celectra Carisco. She faces Celectra in the finals, where Celectra is competing under the “stillness protocol,” fighting with one body while the other remains motionless. Aulii wins 4–1 through precise, disciplined technique, earning the Gold Medal while Celectra takes Silver. After the match, Aulii demonstrates exceptional sportsmanship. She acknowledges the difficulty of Celectra’s constraint and offers a strategic suggestion; alternating bodies between matches to allow genuine recovery. This advice becomes a key adjustment for Celectra in future tournaments. Aulii’s victory is remembered not as an exploitation of limitation, but as a demonstration of excellence under fair conditions.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Young Instructor (age-22)</h3>
+        <div class="arc-text">
+          <p>Off-page, at twenty-two, Aulii begins assisting Sensei Kisa at the Sundome Dojo. She focuses on adapting traditional martial arts techniques for the unique physiologies of colony-born children, including those with sensory sensitivities or physical differences. She maintains a friendly rivalry with Celectra, sparring occasionally to keep her skills sharp. She also begins collaborating with the Resonance Stewardship Program, designing physical training modules that incorporate rhythm and body awareness—skills that will later prove essential for the twins’ generation. Her reputation grows as a teacher who emphasizes precision over power, and respect over dominance.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — Mentor to the Next Generation (age-30)</h3>
+        <div class="arc-text">
+          <p>At thirty, Aulii becomes Physical Training Lead for the youth cohort. She works closely with Duška Santoso Carisco (resonance-design) and Kael (acoustic rhythm) to create integrated training programs. When the twins—Jenni and Xara—begin formal physical education, Aulii becomes their primary instructor. She is also the assistant Sensei and recognizes their strengths early; Xara’s analytical precision and Jenni’s intuitive body awareness. She tailors their training accordingly, teaching Xara defensive positioning and Jenni adaptive movement. Her lessons emphasize that physical discipline is not about fighting, but about understanding one’s own body and respecting others.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Twins’ Instructor (age-37)</h3>
+        <div class="arc-text">
+          <p>At thirty-seven, Aulii is a senior instructor in the Resonance Stewardship Program. She prepares the twins (age-14) for field work, teaching them defensive tactics, situational awareness, and how to move safely in unstable environments such as caves and resonance chambers. During the Resonant Echo rescue preparation, Aulii ensures the twins are physically equipped for the mission, even though they are officially “observers.” She teaches them how to fall, how to brace, and how to trust their bodies under stress. Her training proves crucial when the twins navigate the gallery rescue site. After the rescue, Aulii helps integrate acoustic movement patterns—learned from Kael—into the standard martial arts curriculum. Her arc culminates in becoming a bridge between generations; trained by Sensei Kisa, she now trains the twins, ensuring that discipline, respect, and adaptability remain core values of New Eden’s physical culture.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Student of Stone (age-44)</h3>
+        <div class="arc-text">
+          <p>At forty-four, Aulii steps back from daily dojo instruction to pursue a lifelong project hinted at in her youth; learning to read the Galinstanian “Memory Veins.” Her decades of sundome (inch-stop) martial arts have given her a profound mastery of physical stillness and internal quiet. While others map the active resonance network, Aulii learns to quiet her own biological “noise” enough to receive the ancient, lithic history written in the bismuth fractals. She becomes the expedition’s designated Lithic Resonance Translator.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Lithic Translator (age-51)</h3>
+        <div class="arc-text">
+          <p>Aulii joins the Global Planetary Survey Team aboard <em>The Wayfarer</em>. Her role is critical; when the team encounters isolated, ancient Galinstanian clusters, Aulii is the one who interfaces with the deep-crust Memory Veins to establish trust. She proves to these ancient beings that humanity respects their ancestral archive, not as a resource to be mined, but as a history to be honored. Her daughter Mei, partner Samir, and grandchildren Sora and Nia are vital members of the expedition, making the rover a true multi-generational, chosen-family home.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Living Archive (age-58)</h3>
+        <div class="arc-text">
+          <p>Aulii achieves a major breakthrough, successfully translating a complex ancestral resonance-pattern that reveals the location of a hidden, stable harmonic nexus. She becomes the foremost human expert on Galinstanian deep history. Her quiet, grounded presence is the emotional bedrock of the expedition, especially when the wilderness pushes the crew to its limits. She helps draft the preliminary “Lithic Accords,” legally protecting the Memory Veins from future exploitation.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of Stillness (age-65)</h3>
+        <div class="arc-text">
+          <p>In her mid-sixties, Aulii is a revered elder of the colony. She no longer travels the wilderness, but her translations form the foundation of human-Galinstanian historical understanding. She spends her days at the Sundome Dojo, teaching the next generation that true strength is not about force, but about the profound, receptive stillness required to truly listen to the world.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/aulii.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/aulii-identity-sheet.webp"
+        alt="Aulii Vongphachanh Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

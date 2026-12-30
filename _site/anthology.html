@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 Extended Archive - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">📚 Extended Archive</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <style>
+  /* Passcode-specific additions */
+  .passcode-container {
+    max-width: 500px;
+    margin: 4rem auto;
+    text-align: center;
+  }
+
+  .passcode-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border-glow);
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6), 0 0 15px var(--glow-violet);
+  }
+
+  /* Leverages main file input theme but ensures centering/spacing */
+  .passcode-box input {
+    width: 80%;
+    text-align: center;
+    letter-spacing: 2px;
+    font-family: 'Orbitron', sans-serif;
+  }
+
+  /* Uses theme's button styling but adjusts spacing */
+  .passcode-box button {
+    margin-top: 1rem;
+  }
+
+  /* Cyber-alert styling using theme palette */
+  .error-message {
+    color: var(--neon-magenta);
+    text-shadow: 0 0 8px rgba(255, 42, 241, 0.4);
+    margin-top: 1rem;
+    font-weight: bold;
+  }
+
+  #archiveContent {
+    display: none;
+    /* Hidden by default until passcode is verified */
+  }
+
+  /* Grid wrapper for the locked content archive */
+  .story-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+
+  /* Story card links inherit primary text, headers inherit cyan glow */
+  .story-card p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+
+  /* Sci-fi Divider line */
+  hr {
+    border: none;
+    border-top: 1px solid var(--border-glow);
+    margin: 2rem 0;
+  }
+</style>
+
+<div class="content-wrapper">
+  <div class="page-header">
+    <h1>📚 Extended Archive</h1>
+    <p class="subtitle" style="max-width: 700px; margin: 0 auto 2rem auto;">
+      Welcome to the Extended Archive — a collection of deleted scenes, extended flashbacks, and alternate versions
+      of chapters that didn't make it into the final novel. These are not required reading, but they offer a fuller
+      view of Celectra’s world and the characters who inhabit it.
+    </p>
+  </div>
+
+  <div id="passcodeGate" class="passcode-container">
+    <div class="passcode-box">
+      <p style="margin-bottom: 1rem;">🔐 This section is for readers who have finished <em>One Mind, Two Stars: The Bridge of Ares</em>.</p>
+      <p style="margin-bottom: 1rem; font-size: 0.9rem; color: var(--text-muted);">Enter the passcode found in the back of the book:</p>
+      <input type="password" id="passcodeInput" placeholder="Enter passcode" autocomplete="off">
+      <div><button onclick="checkPasscode()">Unlock Archive</button></div>
+      <div id="errorMsg" class="error-message"></div>
+    </div>
+  </div>
+
+  <div id="archiveContent">
+    <div class="story-list">
+
+      <div class="story-card card-bg">
+        <h3>Expanded Early Signs</h3>
+        <p>Amerigo's memories of moments from Celectra’s early childhood that hinted at her true nature.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/early-signs/index.html">Read the collection →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Counseling Sessions</h3>
+        <p>The full-length holo‑chamber therapy sessions where Celectra works through her fears with Zoë.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/counseling/index.html">Read the collection →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>The Birthday Swim</h3>
+        <p>The complete river trip, with all the details that didn't fit into the novel's opening chapters.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/genesis-revelations.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Reminiscence</h3>
+        <p>The long version of Jenni’s story, from the lava tubes to the 0300 call and Amerigo's memories of Celectra's early life.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/reminiscence.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Crystalline Truths (pre-cave)</h3>
+        <p>An early version of Celectra testing her birthday bismuth.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/crystalline-truths.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>The Confirmation</h3>
+        <p>The full medical exam where Dr. Cruiz explains Celectra's unique physiology.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/the-confirmation.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>The Parisian Promise (director's-cut)</h3>
+        <p>An extended version of the party finale.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/parisian-promise-extended.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>The Bedtime Story </h3>
+        <p>A bedtime story for Celectra about the colonists' journey from Earth.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/bedtime-story.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Four Hands, One Meal</h3>
+        <p>Celectra cooks a meal for her family.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/four-hands-one-meal.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>The In-Between Part</h3>
+        <p>Celectra's 8th birthday.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/the-in-between-part.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Building Bridges</h3>
+        <p>Celectra teaches her cohorts about the Galinstanians.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/building-bridges.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Three Legs, One Mind</h3>
+        <p>Celectra learns a the difference between coordinating with herself vs. others.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/three-legs-one-mind.html">Read →</a>
+      </div>      
+
+      <div class="story-card card-bg">
+        <h3>Maya's Hero</h3>
+        <p>Extended version of Maya's Hero (Pattern Recognition)</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/mayas-hero.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Chime and Candlelight</h3>
+        <p>Extended version of Chime and Candlelight (Book 2, Chapter 25)</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/chime-and-candlelight.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Two Hearts, Finite Span: The Unopened Suitcase</h3>
+        <p>Cut chapter from Book 3 with Zoë's 50th birthday scene.</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/the_unopened_suitcase.html">Read →</a>
+      </div>
+
+      <div class="story-card card-bg">
+        <h3>Heat Wave</h3>
+        <p>Early standalone draft of the Utara interface scene (adapted into Book 3, Chapter 22).</p>
+        <a href="/One-Mind-Two-Stars-Wiki/anthology/heat-wave.html">Read →</a>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <p style="text-align: center; color: var(--text-muted); font-size: 0.85rem;">
+      Stories are presented as originally written, with minor formatting adjustments for the web.
+    </p>
+  </div>
+
+  <p style="text-align: center; margin-top: 2rem;">
+    <a href="/One-Mind-Two-Stars-Wiki/index.html">← Return to Main Wiki</a>
+  </p>
+</div>
+
+<script>
+  function checkPasscode() {
+    const input = document.getElementById('passcodeInput').value;
+    const validPasscode = 'BRIDGE';
+
+    if (input === validPasscode) {
+      document.getElementById('passcodeGate').style.display = 'none';
+      document.getElementById('archiveContent').style.display = 'block';
+      localStorage.setItem('archiveUnlocked', 'true');
+      document.getElementById('errorMsg').innerText = '';
+    } else {
+      document.getElementById('errorMsg').innerText = 'Incorrect passcode. Please check the back of the book.';
+    }
+  }
+
+  // Allow unlocking by pressing "Enter"
+  document.getElementById('passcodeInput').addEventListener('keypress', function (e) {
+    if (e.key === 'Enter') {
+      checkPasscode();
+    }
+  });
+
+  // On page load, check if already unlocked
+  window.addEventListener('DOMContentLoaded', function () {
+    if (localStorage.getItem('archiveUnlocked') === 'true') {
+      document.getElementById('passcodeGate').style.display = 'none';
+      document.getElementById('archiveContent').style.display = 'block';
+    } else {
+      document.getElementById('archiveContent').style.display = 'none';
+    }
+  });
+</script>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

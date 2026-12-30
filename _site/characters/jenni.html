@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jinan 'Jenni' Carisco - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Jinan 'Jenni' Carisco</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Jinan 'Jenni' Carisco"
+           data-true-orientation="Heterosexual"
+           data-orientation-threshold="14"
+           data-birthday="January 20, 2105"
+           data-death-date="October 11, 2225">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book1.webp"
+               alt="Jinan 'Jenni' Carisco"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Utopis-Lab 3; Exogeologist; Carisco Family</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Deceased</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>January 20, 2105</td></tr>
+          <tr><th>Birthplace</th><td>Earth</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book1.webp"
+                data-book-age="30.7 in prologue">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book2.webp"
+                data-book-age="Deceased">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Jinan “Jenni” Carisco was an exogeologist stationed on Utopis-Lab 3, orbiting the moon Oscar in the Oisín system close to Niamh. She discovered she was pregnant during a survey mission and chose to keep the news secret until she could tell her husband, Amerigo Carisco, in person. However, a coronal mass ejection from the star Niamh caused a propulsion anomaly on the station, exposing the crew—and Jenni—to high levels of radiation during the critical early stages of her twin pregnancy.
+Despite dire medical prognoses, Jenni carried the pregnancy to term, giving birth to Celectra Carisco—a unique child manifesting as one consciousness in two separate bodies due to prenatal radiation exposure that fused the twins’ neural development. Jenni’s health deteriorated after the birth, and she died on October 11, 2225, at age 30.7. Her legacy lives on through Celectra’s existence and the bridge she unintentionally helped create between humans and Galinstanians.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Jenni is remembered through photographs and Amerigo’s memories as a woman with warm eyes, practical field attire, and the confident posture of someone comfortable in both lab coats and expedition gear. She favored functional clothing with pockets for samples and datapads, and often wore her hair pulled back for safety during fieldwork. Her hands were steady from years of geological surveying, and she carried herself with the quiet determination of a pioneer.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Jenni is defined by:</p>
+    <ul>
+      <li>resilient pragmatism in the face of uncertainty</li>
+      <li>protective maternal instinct that overrides fear</li>
+      <li>analytical, data-driven approach to crisis</li>
+      <li>quiet optimism that fuels perseverance</li>
+      <li>pioneering curiosity about extraterrestrial geology</li>
+    </ul>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li>exogeological surveying and field analysis</li>
+      <li>risk assessment under extreme conditions</li>
+      <li>methodical documentation and observation</li>
+      <li>emotional steadiness during medical uncertainty</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>tendency to internalize stress rather than seek support</li>
+      <li>reluctance to share vulnerability, even with loved ones</li>
+      <li>carrying the weight of impossible choices alone</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Amerigo Carisco</strong> — husband; deep, loving partnership built on shared dreams of family and exploration.</li>
+      <li><strong>Celectra Carisco</strong> — daughter; Jenni’s protective actions during the flare directly shaped Celectra’s unique physiology and destiny.</li>
+      <li><strong>Dr. Yuki Chen</strong> — colleague and physician; provided honest medical assessments with compassion during Jenni’s pregnancy.</li>
+      <li><strong>Utopis-Lab 3 Crew</strong> — professional peers who relied on her geological expertise during survey missions.</li>
+      <li><strong>Jenni Jo Carisco-Bowers</strong> — granddaughter and namesake; carries her legacy into the deep crust aboard the Wayfarer.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Jenni’s arc is brief but foundational: a scientist who becomes a mother under impossible circumstances, choosing hope over certainty when faced with a prognosis that offered neither. Her story is not about grand heroics, but about the quiet courage of carrying forward when the odds are stacked against you. Her legacy is not in what she accomplished in life, but in what she made possible after her death—a daughter who would become a bridge between worlds, and a granddaughter who would carry her name into the unknown.</p>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — Legacy in Memory</h3>
+        <div class="arc-text">
+          <p>Jenni does not appear alive in Book 1 beyond the prologue, but her presence is felt throughout. Amerigo keeps her photograph in his bedroom, and the poem he wrote for her (discovered when the frame breaks) reveals the depth of his love and grief. Dr. Yuki Chen’s diagnosis of Jenni’s radiation-exposed twin pregnancy in 2225 sets in motion the events that lead to Celectra’s unique condition. Jenni’s mitochondrial DNA anomaly—unusual repair enzyme expression—becomes a key factor in Celectra’s survival and the development of her “Celectricity.”</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Foundation</h3>
+        <div class="arc-text">
+          <p>Jenni remains a presence in memory and legacy. When Celectra struggles with the weight of being the bridge, Zoë sometimes references Jenni’s resilience as a model: “Your birth mother faced impossible odds and chose hope. You inherited that.” The poem on the back of Jenni’s photograph—”You were a giant once…”—becomes a touchstone for the family, reminding them that legacy is not about being remembered personally, but about building things that outlast you.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Echoes of Choice</h3>
+        <div class="arc-text">
+          <p>As Celectra navigates her own pregnancy and the ethical complexities of using Dr. Kret’s research, she reflects on Jenni’s choice to continue her pregnancy despite radiation risks. “She didn’t know if we’d survive. She chose to try anyway.” This parallel helps Celectra frame her own decisions about legacy, risk, and the cost of progress. Jenni’s story becomes a quiet anchor: sometimes the most important choices are made in uncertainty, with love as the only compass.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — Names and Memory</h3>
+        <div class="arc-text">
+          <p>When Celectra and Jaxon name their twins, they choose Xara (after Zoë’s mother) and Jenni (after Celectra’s birth mother). The moment is deeply emotional: Amerigo sees his second wife holding a grandchild named after his first wife, and breaks down. Jenni’s name becomes a living tribute—not to grief, but to the love that persists across loss. Her legacy is no longer just a photograph or a poem; it’s a child who will grow up in a world Jenni helped make possible.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Bridge She Built</h3>
+        <div class="arc-text">
+          <p>By 2262, Jenni is remembered as the pioneer whose sacrifice made human–Galinstanian integration possible. When the twins lead the rescue of the Resonant Echo cluster, Celectra reflects: “Jenni chose to carry us forward when she didn’t know if we’d survive. I chose to build bridges so others wouldn’t have to carry that weight alone.” Jenni’s story is taught in colony schools as an example of maternal courage and scientific integrity. Her mitochondrial anomaly—once a medical curiosity—becomes a symbol of resilience: sometimes the smallest differences make the biggest impact.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Namesake's Burden</h3>
+        <div class="arc-text">
+          <p>Decades after her death, Jenni’s legacy rests heavily on the shoulders of her namesake, Jenni Jo Carisco-Bowers. As Jenni Jo comes of age and begins to manifest her own profound resonance abilities, Amerigo and Zoë pass down the story of the “giant” who chose hope in the face of a lethal void. Jenni Jo learns that carrying the name isn’t about replicating the sacrifice, but honoring the courage it took to make the future possible.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Wayfarer's Compass</h3>
+        <div class="arc-text">
+          <p>The Wayfarer departs into Ares’s deep-crust Memory Veins. Jenni Jo takes a physical piece of her namesake’s legacy into the dark—Amerigo’s repaired photograph frame, with the poem etched into the backing. When the crew receives the first major surface updates via the deep-crust comms relay—the off-page prep for the Odin super-Earth initiative, with Andy Vogel’s exo-suit kinematics dominating the headlines—Jenni Jo reflects on how her namesake once faced the ultimate unknown void of space and radiation. She draws ancestral strength from the woman who proved that humanity’s greatest tool for survival is its willingness to step into the dark.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Mitochondrial Echo</h3>
+        <div class="arc-text">
+          <p>As the Odin vessel launches off-page, the colony’s bio-harmonic engineers (including Elara Vance) formally study the “Jenni Anomaly” to understand how human biology adapts to extreme resonance and radiation environments. Jenni’s mitochondrial repair enzymes, once a tragic medical curiosity, are recognized as the biological key that allowed the colony to survive its infancy. Her sacrifice transitions from family memory to foundational colonial science, ensuring her cells quite literally protect the next generation of explorers.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — The Giant's Shadow</h3>
+        <div class="arc-text">
+          <p>The colony thrives, and the poem “You were a giant once…” is formally etched into the Samaya Gallery memorial wall. Jenni Jo, now a mature leader and mother, fully steps out of the shadow of the name and into her own light. She realizes that while Jenni built the bridge through sacrifice, the generations that followed built the home. Jenni’s legacy is no longer a burden to carry, but a foundation to stand on.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/jenni.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/jenni-identity-sheet.webp"
+        alt="Jinan &#39;Jenni&#39; Carisco Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

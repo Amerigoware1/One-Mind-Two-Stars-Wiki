@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ares - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Ares</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+    <table>
+		<tr>
+            <td colspan="2" class="text-center pb-2">
+            <img src="assets/images/gallery/ares.gif" alt="Ares planetary animation" class="portrait" />
+            <div class="image-caption">Ares</div>
+            </td>
+        </tr>
+        <tr>
+            <th colspan="2">Ares</th>
+        </tr>
+		<tr>
+            <th>Parent body</th>
+            <td>Chaos (super-jupiter)</td>
+        </tr>
+        <tr>
+            <th>Day length</th>
+            <td>18 hours (non-synchronous)</td>
+        </tr>
+        <tr>
+            <th>Orbital period</th>
+            <td>45 days</td>
+        </tr>
+        <tr>
+            <th>Star system</th>
+            <td>Niamh-Ciara binary system</td>
+        </tr>
+		<tr>
+			<th>Distance from Chaos</th>
+			<td>~6.2 million km (outermost orbit)</td>
+		</tr>
+        <tr>
+            <th>Orbital alignment</th>
+            <td>Coplanar with Chaos (zero axial tilt / monthly eclipses)</td>
+        </tr>
+        <tr>
+            <th>Diameter</th>
+            <td>~11,200 km (near-earth-sized)</td>
+        </tr>
+        <tr>
+            <th>Mass</th>
+            <td>~4.15 × 10²⁴ kg</td>
+        </tr>
+        <tr>
+            <th>Density</th>
+            <td>~5,648 kg/m³</td>
+        </tr>
+        <tr>
+            <th>Volume</th>
+            <td>~0.678 Earth volumes</td>
+        </tr>        
+        <tr>
+            <th>Gravity</th>
+            <td>0.9 G</td>
+        </tr>
+        <tr>
+            <th>Atmosphere</th>
+            <td>0.8 Atm (pO₂ ≈ 15 kPa; see <a href="#cold-environments">Polar and Cryogenic Environments</a>)</td>
+
+        </tr>
+        <tr>
+            <th>Human settlement</th>
+            <td><a href="new-eden.html">New Eden</a> (pison-river)</td>
+         </tr>
+    </table>
+</div>
+
+<div class="article-content"><div class="card-bg">
+
+    <h2 id="contents">Contents</h2>
+
+    <ul>
+      <li><a href="#contents">Contents</a></li>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#physical-characteristics">Physical Characteristics</a></li>
+      <li><a href="#atmosphere-and-climate">Atmosphere and Climate</a></li>
+      <li><a href="#geology-and-interior">Geology and Interior</a></li>
+      <li><a href="#orbit-and-system">Orbit and System</a></li>
+      <li><a href="#native-life">Native Life</a></li>
+      <li><a href="#human-colonization">Human Colonization</a></li>
+      <li><a href="#cultural-significance">Cultural Significance</a></li>
+    </ul>
+
+  </div> <div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+
+    <p>Ares is the outermost, near-Earth-sized moon orbiting the super-Jupiter Chaos in the Niamh-Ciara binary system 45 lightyears from Sol. Captured approximately 2–5 million years ago—a recent event in cosmic terms—Ares has not yet become tidally locked to its parent planet. It features a reddish, iron-oxide-rich surface and a breathable 0.8 Atm atmosphere. Its 18-hour day and 0.9 G gravity are driven by a large, fast-spinning core, making it a dynamic world supporting the New Eden colony.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-characteristics">Physical Characteristics</h2>
+
+    <p>Ares has a diameter of approximately 11,200 kilometers and a surface gravity of 0.9 G, yielding a total mass of <strong>~4.15 × 10²⁴ kg</strong> (roughly 0.695 Earth masses). Its mean density of <strong>~5,648 kg/m³</strong> exceeds Earth’s, driven by a large, metallic core rich in iron and nickel. Unlike older moons in the system, its 18-hour rotation is independent of its 45-day orbital period, though this rotation is gradually slowing due to tidal braking from Chaos. Its surface is marked by four small rivers—Pison, Gihon, Hiddekel, and Euphrates—fed by subsurface aquifers.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="atmosphere-and-climate">Atmosphere and Climate</h2>
+
+    <p>Ares’ atmosphere measures 0.8 atmospheres, comprising 18-20% oxygen, nitrogen as the dominant gas, and traces of carbon dioxide. This thin air is breathable with adaptation—newcomers may require oxygen support, while native-born children develop enhanced lung capacity. The climate features pale, fractured dawns refracted through Chaos’s storms, with temperatures ranging from -20°C to 26°C, moderated by stellar heat, tidal forces, and internal geothermal activity. Once every 45-day orbit, passing through Chaos’s shadow cone triggers temporary, rhythmic drops in temperature and insolation, creating brief, predictable cold cycles across the moon’s surface.</p>
+    <h3 id="polar-and-cryogenic-environments">Polar and Cryogenic Environments</h3>
+
+    <p>The −20 °C to 26 °C range quoted above describes the equatorial surface and the inhabited river valleys, not the moon as a whole. Air at 0.8 atm thins with altitude, and Ares’s zero axial tilt replaces seasons with a single constant, punctuated only by Chaos’s shadow. Once per 45-day orbit the moon crosses that shadow cone and the entire surface loses insolation at once; in the highlands and at the polar cavern mouths the cycle is enough to hold ground ice, frost-heave exposed rock and seal cavern throats. Expedition planning therefore treats the poles and the highlands as cryogenic environments reached by descent from a temperate surface, rather than as the cold season of a temperate one.</p>
+
+    <p>Oxygen is the other constraint. At 0.8 atm and 18–20% O₂ the partial pressure of oxygen is ≈15 kPa, against ≈21 kPa at Earth sea level — equivalent to roughly 2,700 m of terrestrial altitude. That is why acclimatisation and oxygen enrichment are routine at New Eden, and why children born on Ares develop larger lungs.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="geology-and-interior">Geology and Interior</h2>
+
+    <p>Ares’ geology reflects its captured origin, with a basaltic crust and iron-rich regolith. Its standout feature is a large, fast-spinning core, likely molten and metal-rich, generating a strong magnetic field to shield the atmosphere. This core drives the 18-hour day and geothermal heat, sustaining warm caverns with bismuth veins that amplify signals. The rivers originate from aquifers fed by this internal warmth, shaping the moon’s sparse but vital hydrology.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="orbit-and-system">Orbit and System</h2>
+
+    <p>Ares resides in a mildly elliptical orbit approximately 6.2 million kilometers from Chaos, serving as the outermost of its five moons: Hermes, Athena, Poseidon, Demeter, and Ares. This distance yields the 45-day orbital period around a roughly 5-Jupiter-mass parent. Chaos itself has a radius of about 1.6 Rⱼ, appearing roughly four times the width of Earth’s full Moon in Ares’s sky—large enough for visible banding and storms, and producing monthly eclipses of substantial duration. Ares’s orbital plane and rotational axis are aligned precisely with Chaos’s plane of orbit around the Niamh-Ciara binary stars, meaning the moon experiences zero axial tilt and no traditional seasonal cycles. Because of this direct alignment, Ares passes directly through Chaos’s shadow cone once every 45-day orbit, resulting in predictable monthly eclipses. Because Ares orbits further out than its siblings, the inner moons often appear clustered near Chaos in the Aresian sky. The system follows a P-type orbit around the binary stars Niamh (g-type) and Ciara (k-type), which are separated by only ~0.15 AU. Other planets in the system include <strong>Oisín, Ra, Odin, Vishnu, Quetzalcoatl, and Amaterasu</strong>.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="native-life">Native Life</h2>
+
+    <p>Ares was initially deemed sterile, lacking native carbon-based life. However, the discovery of the Galinstanians—sentient, metal-based beings inhabiting subsurface caverns—challenged this view. These creatures, detailed in the <a href="/One-Mind-Two-Stars-Wiki/galinstanians.html">Galinstanian article</a>, communicate by guided electromagnetic resonance in the ELF band, carried through bismuth veins the species plates itself, thriving in the moon’s geothermal environment. No other native life forms have been identified.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="human-colonization">Human Colonization</h2>
+
+    <p><a href="/One-Mind-Two-Stars-Wiki/new-eden.html">New Eden</a>, a small colony of about 200 souls along the Pison River, represents humanity’s foothold on Ares. Established to study the moon and its resources, the settlement features stone, steel, and glass houses around a council hall, with old modules integrated into the layout. The 0.8 Atm atmosphere requires adaptation—children born here develop larger lungs, while adults use oxygen enrichment. Utopis, a geostationary space station, supports logistics and research.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="cultural-significance">Cultural Significance</h2>
+
+    <p>Ares derives its name from its Martian-like terrain, a testament to its reddish, iron-oxide-rich landscape. The moon’s cultural importance stems from its role as a frontier of human resilience, with genetically altered trees and plants—adapted to extreme temperature fluctuations and the lack of traditional seasons—supporting New Eden’s ecosystem. The discovery of the Galinstanians reshapes narratives of exploration, highlighting the moon’s unique geothermal caverns and rivers as symbols of adaptability.</p>
+
+  </div></div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chen Wei Chentel - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Chen Wei Chentel</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Chen Wei Chentel"
+           data-true-orientation="Pansexual"
+           data-orientation-threshold="14"
+           data-birthday="March 10, 2225"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book5.webp"
+               alt="Chen Wei Chentel"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Listener Corps Technician; Signal Processing Specialist; New Eden Colony</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>March 10, 2225</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Male</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Pansexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book1.webp"
+                data-book-age="7.6">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book2.webp"
+                data-book-age="14.7">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book3.webp"
+                data-book-age="21.6">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book4.webp"
+                data-book-age="29.8">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book5.webp"
+                data-book-age="36.8">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book6.webp"
+                data-book-age="43.8">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book7.webp"
+                data-book-age="52.4">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book8.webp"
+                data-book-age="59.4">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book9.webp"
+                data-book-age="66.4">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Chen Wei is a technically-minded Ares-born colonist who transitions from competitive karate to cross-species communication technology. After losing in the first round of a tournament to a 14-year-old Celectra Carisco when he was the same age, he shifted his focus from physical competition to technical fields where analytical thinking mattered more than physiology. He joined the Listener Corps in Book 2 and by Book 3 works as a technician assisting with the development of technology designed to eventually replace Celectra’s biological telepathic bridge. He later marries Ananya Patel and raises three children with her: Tara, Jia, and Aditi.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Chen carries himself with the posture of a former martial artist—straight-backed and precise. He has dark hair kept short for practicality, observant eyes that often focus on details others miss, and hands steady enough for fine technical work. He favors functional colony attire, often wearing technician vests with multiple pockets for tools and datapads. As he matures, he trades dojo uniforms for lab coats and interface headsets.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Chen is defined by:</p>
+    <ul>
+      <li>analytical precision</li>
+      <li>disciplined focus</li>
+      <li>adaptive career mindset</li>
+      <li>quiet determination</li>
+      <li>technical curiosity</li>
+    </ul>
+
+    <p>His strengths include:</p>
+    <ul>
+      <li>signal processing and calibration</li>
+      <li>cross-species communication tech</li>
+      <li>data analysis and noise reduction</li>
+      <li>collaborative problem-solving</li>
+    </ul>
+
+    <p>His weaknesses include:</p>
+    <ul>
+      <li>initial reluctance to accept physical limitations</li>
+      <li>tendency to prioritize systems over emotional context</li>
+      <li>occasional professional distance with former peers</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Celectra Carisco</strong> — former tournament opponent, now technical subject and colleague; respects her abilities but maintains professional distance.</li>
+      <li><strong>Sensei Onishi Kisa</strong> — former teacher; still respects their wisdom but has moved beyond martial arts.</li>
+      <li><strong>Kai Vasquez &amp; Aulii Vongphachanh</strong> — former dojo peers; paths have diverged but mutual respect remains.</li>
+      <li><strong>Listener Corps Team</strong> — works collaboratively with Ananya Patel, Maya Keahi, and other corps members.</li>
+      <li><strong>Dr. Yuki Chen</strong> — professional colleague in monitoring and tech development (no familial relation).</li>
+      <li><strong>Jaxon Bowers</strong> — engineering collaborator on interface development.</li>
+      <li><strong>Ananya Patel (later Ananya Chentel)</strong> — engineering collaborator, love interest, and eventual wife.</li>
+      <li><strong>Tara Hui Chentel</strong> — first born, daughter; born December 20, 2248.</li>
+      <li><strong>Jia Kiran Chentel</strong> — second born, daughter; born September 5, 2251.</li>
+      <li><strong>Aditi Ming Chentel</strong> — third born, son; born July 14, 2258.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Chen’s arc is about finding value beyond physical prowess. His early disappointment in the dojo becomes the catalyst for a career that helps secure the colony’s future. He represents the generation that builds the systems allowing human–Galinstanian relations to continue without dependence on a single biological bridge. His story mirrors the colony’s shift from physical survival to complex technical coexistence. In the later books, that arc expands to include courtship, marriage to Ananya, and raising their three children while maintaining the technical infrastructure that keeps New Eden’s bridges standing.</p>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — Growing (age-7.6)</h3>
+        <div class="arc-text">
+          <p>At seven years old, Chen Wei is growing up in New Eden, already showing the focus and precision that will define him. At the Activity Center, he began karate at age six and now wears a kiiro obi (yellow-belt), known among his instructors for his careful, analytical approach to technique rather than raw speed or power. He also trains in gymnastics, where his natural sense of balance and control sets him apart—he is often found on the balance beam, moving with a quiet concentration that belies his age. He is a quiet presence in Celectra’s cohort, more comfortable observing than performing.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Pivot &amp; Recruitment</h3>
+        <div class="arc-text">
+          <p>At 14, Chen faces 14-year-old Celectra in the first round of a tournament. Despite his technical skill, he loses to her superior control and coordination. The loss prompts him to question physical competition and seek fields where analytical thinking matters more than physiology. He joins the newly formed Listener Corps, fascinated by the technical challenge of cross-species communication. He assists in baseline monitoring of telepathic fields and helps develop early amplification equipment.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Technical Development &amp; Courtship</h3>
+        <div class="arc-text">
+          <p>Chen works on the urgent project to develop technology that can replace Celectra’s deteriorating biological bridge. He helps build and test prototype telepathic field amplifiers and translators, using his precision mindset to fine-tune sensitive equipment. He monitors Celectra’s field degradation patterns to inform technical requirements, working alongside Dr. Yuki Chen and other medical/technical staff. He is aware of the timeline pressure—Celectra’s field is deteriorating faster than expected. Late in the book, his close collaboration with Ananya Patel becomes courtship; by the closing chapters, Ananya is pregnant with their first child, Tara.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Resonant Echo</h3>
+        <div class="arc-text">
+          <p>Chime’s sensitivity to resonance anomalies proves invaluable as the 7-year-old twins decode the acoustic signal at Samaya Gallery. Chime helps them distinguish between natural fluctuations and harmful interference.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>During the expedition, Chime bonds with the 14-year-old Bowers twins, recognizing in them the same open curiosity that Celectra first brought to Galinstanian relations. This bond becomes foundational—Chime learns to trust humans again.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Resonance Anchor</h3>
+        <div class="arc-text">
+          <p>As the twins enter adulthood and take separate polar paths, Chime’s bond with them deepens into a permanent, symbiotic resonance anchor. Chime takes on a mentorship role for younger Galinstanians like Ripple.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Silence of the Wayfarer</h3>
+        <div class="arc-text">
+          <p>The departure of the Wayfarer creates a “phantom limb” sensation in Chime’s nervous system. They struggle with the separation but learn to maintain a faint, long-range quantum resonance link via holochat.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Guardian of the Deep Network</h3>
+        <div class="arc-text">
+          <p>As the Odin mining initiative expands, Chime’s deep understanding of resonance makes them a vital consultant for the exo-suit teams, ensuring heavy mining tech doesn’t disrupt deep-planetary resonance networks.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — The Echo Across the Stars</h3>
+        <div class="arc-text">
+          <p>Chime has fully adapted to the “long silence” of the Wayfarer. They spend their time weaving the history of the Northern Territory and the human-Galinstanian bond into the collective memory of their cluster.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/chenwei.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/chenwei-identity-sheet.webp"
+        alt="Chen Wei Chentel Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

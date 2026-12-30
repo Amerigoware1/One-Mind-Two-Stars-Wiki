@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Nathaniel Webb - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Dr. Nathaniel Webb</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Dr. Nathaniel Webb"
+           data-true-orientation="Heterosexual"
+           data-orientation-threshold="13"
+           data-birthday="Sept 29, 2085"
+           data-death-date="April 14, 2274">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/webb-book1.webp"
+               alt="Dr. Nathaniel Webb"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Founders; Agricultural Sciences Division; Council</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Deceased</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>Sept 29, 2085</td></tr>
+          <tr><th>Birthplace</th><td>Earth (pre-Ares migration)</td></tr>
+          <tr><th>Gender</th><td>Male</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book1.webp"
+                data-book-age="57.0">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book2.webp"
+                data-book-age="64.2">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book3.webp"
+                data-book-age="71.1">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book4.webp"
+                data-book-age="79.4">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book5.webp"
+                data-book-age="86.4">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book6.webp"
+                data-book-age="93.6">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book7.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book8.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/webb-book9.webp"
+                data-book-age="Deceased">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Dr. Nathaniel Webb is one of New Eden’s original agricultural scientists and a founding-generation colonist. Gruff, opinionated, and famously unimpressed by most things, Webb represents the early human mindset on Ares — pragmatic, territorial, and deeply skeptical of anything that threatened the colony’s fragile stability.
+Over the course of the series, Webb evolves from a man with a colonialist outlook to someone who quietly, stubbornly grows. He becomes an unexpected emotional anchor during Celectra and Jaxon’s wedding, which he officiates with a mixture of dry humor and genuine affection.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Webb is tall, weathered, and built like someone who has spent decades outdoors. His hair is white and perpetually wind-tossed, and his eyebrows seem to have declared independence long ago. His voice is gravelly, his posture stiff, and his expression usually hovers somewhere between “mildly annoyed” and “deeply unimpressed.”
+Despite this, his eyes soften around the Carisco family, especially the twins.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Webb is defined by:</p>
+    <ul>
+      <li>a grumpy exterior that hides a steady moral core</li>
+      <li>blunt honesty</li>
+      <li>old-world practicality</li>
+      <li>a slow but sincere capacity for change</li>
+      <li>deep loyalty to the colony’s survival</li>
+    </ul>
+
+    <p>His strengths include:</p>
+    <ul>
+      <li>agricultural systems engineering</li>
+      <li>soil chemistry</li>
+      <li>long-term settlement planning</li>
+      <li>crisis logistics</li>
+      <li>stubbornness (weaponized for good)</li>
+    </ul>
+
+    <p>His weaknesses include:</p>
+    <ul>
+      <li>outdated assumptions</li>
+      <li>difficulty admitting he’s wrong</li>
+      <li>a tendency to lecture when nervous</li>
+      <li>initial resistance to change, even when necessary</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Celectra Carisco</strong> — someone he respects deeply, even if he doesn’t always understand her; her quiet dignity eventually wins his grudging admiration.</li>
+      <li><strong>Jaxon Bowers</strong> — a young man he likes more than he admits; Webb sees in him the steadiness the colony needs.</li>
+      <li><strong>Zoë &amp; Amerigo Carisco</strong> — long-time colleagues who learned to translate his grumbling into actual concerns worth addressing.</li>
+      <li><strong>Alex Cruiz</strong> — frequent sparring partner in council debates; their arguments are loud but never personal.</li>
+      <li><strong>Jenni Jo &amp; Xara Zo</strong> — children he pretends not to spoil; he brings them soil samples to play with and tells terrible jokes they pretend not to enjoy.</li>
+      <li><strong>Stan, Chime, Ripple</strong> — Galinstanians he slowly learns to trust, though he’d never admit how far he’s come.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Webb’s arc is about humility, growth, and the slow unlearning of assumptions. He begins as a man who sees Ares as a frontier to be tamed and ends as someone who understands that coexistence — not dominance — is the colony’s future. His officiation of Celectra and Jaxon’s wedding becomes one of the most unexpectedly tender moments in the series.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Grumbling Years (Books 1-2):</strong> Webb opposes expanded Galinstanian engagement, earning a reputation as the council’s resident skeptic.</li>
+      <li><strong>Witness to Trauma (Book 2):</strong> Seeing Chime’s suffering after the northern cluster rescue begins cracking his certainty.</li>
+      <li><strong>The Wedding (Book 3):</strong> Officiates Celectra and Jaxon’s ceremony with a speech that leaves no dry eye in the house — including his own.</li>
+      <li><strong>Honorary Grandfather (Book 4):</strong> Develops an unlikely soft spot for the twins, bringing them “educational” soil samples that are really just excuses to visit.</li>
+      <li><strong>The Quiet Advisor (Book 5):</strong> Mentors younger scientists, offering historical perspective that proves invaluable during Stewardship planning.</li>
+      <li><strong>The Last Harvest (Book 6):</strong> Passes away peacefully in his garden, leaving behind a thriving colony and a legacy of stubborn love.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="the-wedding-speech-excerpt">The Wedding Speech (excerpt)</h2>
+    <p>“I’ll be honest — when I first heard about a child who could talk to beings made of metal, I thought we’d lost our minds. We were barely keeping crops alive. We didn’t have time for miracles.
+But Celectra didn’t ask for permission to be what she is. She just… was. And she kept being it, day after day, year after year, until even an old fool like me had to admit: some things matter more than survival.
+Jaxon, you’re steadier than you know. And Celectra — you’ve built something none of us could have imagined. If I’d had my way back then, we’d have missed all of it. So… thank you for not listening to me.
+Now someone get me a handkerchief. This dust is ridiculous.”</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>The Grumpy Heart:</strong> Sometimes the loudest skeptics have the deepest capacity for love — they just need time.</li>
+      <li><strong>Slow Growth:</strong> Real change doesn’t happen in moments of revelation, but in thousands of small adjustments.</li>
+      <li><strong>Honorary Grandparent:</strong> The relationships we choose can be as meaningful as the ones we’re born into.</li>
+      <li><strong>From Frontier to Home:</strong> Learning that a place isn’t something to conquer, but something to belong to.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Webb’s eyebrows have their own fan club among colony children, who find them endlessly fascinating.</li>
+      <li>He maintains a private garden where he experiments with soil amendments; the twins are the only ones allowed to help.</li>
+      <li>His wedding speech was completely unscripted; he claims he “just started talking and couldn’t stop.”</li>
+      <li>Webb was the first council member to publicly admit he was wrong about the Galinstanians — though he phrased it as “Well, I suppose I misjudged that slightly.”</li>
+      <li>He keeps a photograph of the twins on his workbench, hidden behind a soil sample container so no one will see it.</li>
+      <li>By Book 5, he has become the unofficial colony archivist for agricultural history, maintaining records dating back to the first planting.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — The Old Guard</h3>
+        <div class="arc-text">
+          <p>Webb serves as an agricultural scientist and early council member. He is wary of Galinstanians and deeply skeptical of Celectra’s communion abilities. His worldview is shaped by the early survival years, when every unknown felt like a threat.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — Cracks in Certainty</h3>
+        <div class="arc-text">
+          <p>Webb’s colonialist assumptions begin to erode as he witnesses the Northern Territory expedition’s aftermath and the trauma inflicted on Chime. He clashes with Amerigo and Alex over policy but slowly begins to accept that the colony must change.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — The Wedding</h3>
+        <div class="arc-text">
+          <p>Webb officiates Celectra and Jaxon’s wedding. His speech is gruff, heartfelt, and unexpectedly wise. He acknowledges Celectra’s role in shaping the colony’s future and expresses pride in Jaxon’s growth. This moment marks a turning point in his relationship with the Carisco family.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>Webb, now in his seventies, becomes a steady background presence during the resonance crisis. He supports the Stewardship teams with agricultural logistics and helps maintain food stability during the disruptions. His relationship with the twins deepens as he becomes a kind of honorary grandfather.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — Elder of the Colony</h3>
+        <div class="arc-text">
+          <p>Webb serves as a respected elder and advisor. He mentors younger agricultural scientists and provides historical perspective during Stewardship planning. His arc concludes with quiet dignity — a man who lived long enough to see the colony become something better than he imagined.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Last Harvest (age-93.6)</h3>
+        <div class="arc-text">
+          <p>In his mid-nineties, Webb spends his days in his private garden, teaching the next generation (including Jenni, Xara, and Kael) about the soil. As the <em>Wayfarer</em> rover is finalized for its deep-cave expeditions, Webb passes away peacefully in his sleep. He leaves behind his legendary wedding speech notes, a lifetime of agricultural logs, and a colony that finally feels like home.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Ghost in the Garden</h3>
+        <div class="arc-text">
+          <p>The <em>Wayfarer</em> departs to explore the deep caves of the Memory Veins. Webb’s garden becomes a quiet memorial. Before rolling out, the crew takes a cutting from his prize soil samples to plant in the rover’s hydro-bays—a nod to Mei’s work and a piece of home for the deep wilderness. His gruff wisdom is quoted by the younger generation as they face the unknown.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Roots in the Void</h3>
+        <div class="arc-text">
+          <p>The <em>Sleipnir</em> launches off-page toward <em>Odin</em>. Webb’s agricultural frameworks and soil adaptation theories are part of the payload, ensuring the next generation can grow food on a super-Earth. He is remembered as the man who taught the colony how to turn alien dirt into home, proving that his stubbornness was just love in disguise.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — The Harvest of Stars</h3>
+        <div class="arc-text">
+          <p>Webb’s legacy is fully realized. The colony thrives on the agricultural foundations he built. His eyebrows remain a legendary feature in colony folklore, and his wedding speech is still read at every Carisco-Bowers family gathering. He is remembered not just as a grumpy old guard, but as the man who taught a colony how to put down roots.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/webb.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/webb-identity-sheet.webp"
+        alt="Dr. Nathaniel Webb Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

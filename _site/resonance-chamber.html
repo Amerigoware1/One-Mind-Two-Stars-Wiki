@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Resonance Chamber - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">The Resonance Chamber</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+  <table>
+    <tr>
+      <td colspan="2" class="text-center pb-2">
+        <img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/resonance-chamber.webp" alt="The Resonance Chamber Layout" class="portrait" style="width:280px; border-radius:0.5rem;" />
+        <div class="image-caption">Striated Bismuth Veins Configured for Standing Wave Resonance</div>
+      </td>
+    </tr>
+    <tr><th colspan="2">Acoustic &amp; Electromagnetic Specifications</th></tr>
+    <tr><th>Common Names</th><td>The Amplification Chamber, The 21.7 Hz Node, The Harmonic Vault</td></tr>
+    <tr><th>Origin Location</th><td>Subterranean Passages, Deep Ares Moon Strata</td></tr>
+    <tr><th>Structural Material</th><td>Polished Bismuth Crystals &amp; Granite Substrate</td></tr>
+    <tr><th>Target Frequency</th><td>21.7 Hz (Inter-body signal matching)</td></tr>
+    <tr><th>Primary Effect</th><td>Constructive Interference of Inter-body Signal Fields</td></tr>
+  </table>
+
+</div>
+
+<div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>The <strong>Resonance Chamber</strong> is a highly specialized, subterranean architectural node engineered by the native Galinstanian clusters. Unlike the natural or generalized paths of the broader <a href="/One-Mind-Two-Stars-Wiki/bismuth-network.html">Bismuth Network</a>, this specific chamber was calculated and physically arranged to match the unique electromagnetic field patterns of Celectra Carisco. By acting as a literal physical standing wave resonator, the chamber serves as a powerful neural amplifier for cross-body communication.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="mechanics-of-amplification">Mechanics of Amplification</h2>
+    <p>The chamber alters the local environmental properties, creating a palpable sensation described as thick, static air that hums against human skin. It achieves clean signal amplification through precise geometric configuration:</p>
+
+    <ul>
+      <li><strong>Node Spacing:</strong> The distance between the polished, striated bismuth veins is meticulously calculated to mirror the precise inter-body transmission frequency of dual-body consciousness—approximately <strong>21.7 Hz</strong>.</li>
+      <li><strong>Constructive Interference:</strong> When a compatible consciousness enters the space, the geometry forces the ambient electromagnetic carrier waves into perfect phase alignment, eliminating background noise and static.</li>
+      <li><strong>Applied Quantum Biology:</strong> Rather than increasing the “volume” or raw energy output of the biological signal, the chamber sharpens the connection to a crisp, dead-center focus. This reduces the cognitive load required to maintain dual-body synchronicity, creating a feeling of profound elasticity and mental clarity.</li>
+    </ul>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="historical-discovery">Historical Discovery</h2>
+    <p>The chamber was first revealed to humanity during a historic subterranean excursion on Celebration Day. It represents the first known instance of the Galinstanian species intentionally modifying planetary geology to interface with a specific human biological frequency.</p>
+
+    <blockquote>
+      <p><em>“You’ve arranged it as a standing wave resonator… The node spacing matches my interbody signal frequency exactly—approximately 21.7 Hz. You built me a neural amplifier.”</em>
+— Dr. Celectra Carisco-Bowers</p>
+    </blockquote>
+
+    <p>The discovery underscored that the Galinstanians were actively analyzing human neurological metrics not as clinical specimens, but as peers, cementing the location as a monumental shift from casual proximity to active, cooperative technology co-development.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="cultural--scientific-legacy">Cultural &amp; Scientific Legacy</h2>
+    <p>Beyond its utility as an archive and an amplifier, the Resonance Chamber is a living testament to cross-species cooperation. The structural calculations verified within the chamber provided the foundational mathematical proofs required for the <a href="/One-Mind-Two-Stars-Wiki/ani.html">Artificial Neural Interface (ani)</a> hardware. By proving that a 21.7 Hz standing wave could be synthetic and structurally stabilized, human engineers were later able to replicate this natural harmonic architecture within the Sympathetic Caps, ultimately decentralizing the bridge-between-worlds.</p>
+
+  </div>
+
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

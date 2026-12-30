@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Lorain Troy - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Dr. Lorain Troy</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Dr. Lorain Troy"
+           data-true-orientation="Heterosexual"
+           data-orientation-threshold="13"
+           data-birthday="November 8, 2099"
+           data-death-date="August 23, 2253">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/troy-book1.webp"
+               alt="Dr. Lorain Troy"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Colony Science Division; Chief Scientist (retired); Senior Council Member</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Deceased</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>November 8, 2099</td></tr>
+          <tr><th>Birthplace</th><td>Cambridge, Massachusetts, Earth</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book1.webp"
+                data-book-age="42.9">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book2.webp"
+                data-book-age="50.0">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book3.webp"
+                data-book-age="56.9">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book4.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book4.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book4.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book4.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book4.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/troy-book4.webp"
+                data-book-age="Deceased">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Dr. Lorain Troy served as the Chief Scientist of New Eden Colony for 35 years, providing steady leadership through the colony’s most challenging periods of adaptation and first contact. A brilliant xenobiologist with deep ethical convictions, she was instrumental in establishing the scientific framework for human–Galinstanian relations. Her retirement in late October 2246—hastened by declining health—marked the end of an era and paved the way for Amerigo Carisco’s succession. She died on August 23, 2253, two years before the events of Book 4, after facing her illness with the same dignity she brought to her leadership.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Dr. Troy carried herself with the poised authority of someone accustomed to responsibility. She had silver-streaked dark hair kept in a practical but elegant style suitable for both council chambers and lab inspections. Her face bore the lines of both concern and warmth, with observant eyes that missed little in scientific proceedings. In her final years, those who saw her noted a quiet frailty beneath her dignity—the visible weight of the illness that would eventually take her.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Dr. Troy was defined by:</p>
+    <ul>
+      <li>ethical rigor in scientific practice</li>
+      <li>collaborative leadership style</li>
+      <li>long-term sustainability focus over rapid expansion</li>
+      <li>diplomatic firmness when principles were challenged</li>
+      <li>mentorship of next-generation scientists</li>
+    </ul>
+
+    <p>Her strengths included:</p>
+    <ul>
+      <li>xenobiology and cross-species relations expertise</li>
+      <li>establishing non-invasive study methods for indigenous life</li>
+      <li>mediating between scientific and political interests</li>
+      <li>maintaining institutional stability through crises</li>
+    </ul>
+
+    <p>Her weaknesses included:</p>
+    <ul>
+      <li>occasional reluctance to make unilateral decisions</li>
+      <li>tendency to prioritize consensus over speed</li>
+      <li>personal investment in researchers she mentored</li>
+      <li>private struggle with illness she chose not to publicize</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Amerigo Carisco</strong> — respected colleague and chosen successor; recognized his balanced approach to science and ethics; offered guidance when asked but respected his autonomy; Amerigo still asks himself “What would Troy advise?”</li>
+      <li><strong>Celectra Carisco</strong> — served as mentor and committee member for Celectra’s Ph.D. defense; admired her unique abilities while advocating for her autonomy and well-being; Celectra carries her teachings forward.</li>
+      <li><strong>Councilor Webb</strong> — often diplomatically opposed his “Ares-First” policies, advocating instead for cooperative coexistence and sustainable research.</li>
+      <li><strong>Dr. Douglas Kret</strong> — initially supported his research until ethical boundaries were crossed; became his most effective critic at tribunal, helping establish that science without ethics is violation.</li>
+      <li><strong>Chief Administrator Santos</strong> — professional ally and friend; worked closely for decades on colony governance; Santos delivered a eulogy that moved the entire Council to silence.</li>
+      <li><strong>New Eden Science Division</strong> — trained an entire generation of scientists in responsible xenobiology; her influence shaped every researcher who followed.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Dr. Troy’s arc is about the weight of scientific leadership—holding a colony’s research ethics steady when every discovery carries existential stakes. She represents the voice that asks “Should we?” not just “Can we?” Her retirement, hastened by illness, wasn’t an ending but a passing of the torch to a generation she helped shape. Her death two years before Book 4 means she never witnesses the Four Rivers crisis or the twins’ emergence—but her questions echo through every decision made in her absence. Her legacy is measured not in discoveries, but in the ethical framework that guides all future research.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Kret Tribunal (Book 1):</strong> Provides expert testimony establishing that knowledge gained through violation cannot be celebrated—only acknowledged and never repeated.</li>
+      <li><strong>First Protocols (Book 1):</strong> Develops the colony’s initial xenobiology guidelines, emphasizing non-invasive study of indigenous life.</li>
+      <li><strong>Mentoring Amerigo (Book 2):</strong> Begins preparing her successor, recognizing his balanced approach to science and ethics.</li>
+      <li><strong>The Nuanced Position (Book 3):</strong> “Science doesn’t have morality. Scientists do. We can learn from his methods while condemning his ethics.”</li>
+      <li><strong>Retirement Speech (Book 3):</strong> “The greatest measure of our science will not be what we discover, but how we choose to use that knowledge.”</li>
+      <li><strong>To Celectra (Book 3):</strong> “You are becoming what you always were meant to be—the architect, not the structure. The teacher, not the eternal student.”</li>
+      <li><strong>Private Struggle (2246-2253):</strong> Faces her illness with dignity, rarely speaking of it publicly.</li>
+      <li><strong>Death (August 23, 2253):</strong> Dies quietly, two years before Book 4 begins; mourned by a colony she helped build.</li>
+      <li><strong>Living Legacy (Book 5):</strong> Her questions still guide every ethical debate; her name still carries weight.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="scientific-philosophy">Scientific Philosophy</h2>
+    <ul>
+      <li><strong>Ethics First:</strong> The question “Should we?” must always precede “Can we?”</li>
+      <li><strong>Consent is Sacred:</strong> Study of any sentient being requires their understanding and agreement.</li>
+      <li><strong>Knowledge is Not Neutral:</strong> How we learn shapes what we learn; methods matter as much as results.</li>
+      <li><strong>Mentorship Matters:</strong> Training the next generation ethically is the highest scientific achievement.</li>
+      <li><strong>Sustainability Over Speed:</strong> Long-term understanding outlasts short-term discovery.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="notable-quotes">Notable Quotes</h2>
+    <ul>
+      <li>“Science doesn’t have morality. Scientists do.” — Book 3</li>
+      <li>“The greatest measure of our science will not be what we discover, but how we choose to use that knowledge.” — Retirement speech, Book 3</li>
+      <li>“We have built bridges between species; may we continue to build them between our ethics and our ambitions.” — Retirement speech, Book 3</li>
+      <li>“You are becoming what you always were meant to be—the architect, not the structure. The teacher, not the eternal student.” — To Celectra during Ph.D. defense, Book 3</li>
+      <li>“Knowledge gained through harm carries the harm within it. Pretending otherwise doesn’t undo what was done—but it does ensure we haven’t learned the most important lesson.” — Book 3</li>
+      <li>“Dr. Troy taught us that science without ethics is just violation with better equipment. She’s the reason we ask ‘Should we?’ before we ask ‘Can we?’” — Celectra to her daughters, Book 5</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Ethical Leadership:</strong> The courage to ask hard questions when discovery tempts us to ignore them.</li>
+      <li><strong>Passing the Torch:</strong> Mentoring the next generation to carry values forward, not just knowledge.</li>
+      <li><strong>Institutional Memory:</strong> The importance of those who remember why protocols exist and what they cost.</li>
+      <li><strong>Science with Soul:</strong> Research that honors both discovery and dignity.</li>
+      <li><strong>Legacy Beyond Death:</strong> Being remembered not for what you found, but for how you searched.</li>
+      <li><strong>Quiet Dignity:</strong> Facing mortality without spectacle, trusting that your work will outlast you.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Dr. Troy served as Chief Scientist for 35 years—longer than any other science leader in colony history.</li>
+      <li>She personally reviewed every research proposal involving Galinstanian subjects for two decades.</li>
+      <li>Her retirement gift from the Science Division was a bound collection of letters from every researcher she mentored.</li>
+      <li>The “Troy Protocols” for indigenous life study remain the gold standard for xenobiology across human space.</li>
+      <li>She maintained a small garden in retirement, finding peace in watching things grow slowly.</li>
+      <li>Her Ph.D. students include not just Amerigo Carisco, but dozens of scientists now leading research across the colony.</li>
+      <li>The phrase “Troy’s Question” entered colony lexicon as shorthand for pausing to ask “Should we?” before acting.</li>
+      <li>Her death was marked by a moment of silence across all colony communications—the first such honor ever granted.</li>
+      <li>Amerigo still visits her grave in the colony cemetery, sometimes to ask questions, sometimes just to sit.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — Chief Scientist</h3>
+        <div class="arc-text">
+          <p>In 2232, Dr. Troy serves as Chief Scientist during the aftermath of Dr. Kret’s unethical experiments on Celectra Carisco. She provides expert testimony during Kret’s tribunal, helping establish the precedent that scientific knowledge gained through violation must be acknowledged but never repeated. She develops the first xenobiology protocols for Ares, emphasizing non-invasive study methods for indigenous life. Her leadership during this crisis helps establish the colony’s scientific ethics framework.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — First Contact Framework</h3>
+        <div class="arc-text">
+          <p>By 2239, Dr. Troy oversees the expansion of human–Galinstanian scientific cooperation. She chairs the committee that reviews Celectra’s role as bridge, ensuring that her unique abilities are studied ethically rather than exploited. When the northern cluster is rescued from Kret’s torture, Dr. Troy advocates for their psychological recovery alongside physical safety. She begins mentoring Amerigo Carisco as a potential successor, recognizing his balanced approach to science and ethics.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Retirement &amp; Succession</h3>
+        <div class="arc-text">
+          <p>In late October 2246, Dr. Troy announces her retirement after 35 years of service—a decision hastened by declining health. A formal ceremony honors her contributions to xenobiology and cross-species relations. Amerigo Carisco is named her successor in a unanimous Council vote. She chairs the committee that reviews Celectra’s Ph.D. defense (“neuro-interface-design for cross-species communication”), ensuring rigorous standards while acknowledging the unprecedented nature of Celectra’s work. During the debate over using Dr. Kret’s confiscated research, Dr. Troy offers a nuanced position: “Science doesn’t have morality. Scientists do. We can learn from his methods while condemning his ethics. The knowledge exists. Pretending it doesn’t doesn’t undo the harm he caused—but we must never forget where it came from or what it cost.” Her retirement speech becomes a touchstone for colony science: “The greatest measure of our science will not be what we discover, but how we choose to use that knowledge. We have built bridges between species; may we continue to build them between our ethics and our ambitions.”</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — Passing (off-page)</h3>
+        <div class="arc-text">
+          <p>Dr. Troy dies on August 23, 2253, two years before the events of Book 4 begin. Her death is quiet and off-page, noted in the colony records and mourned privately by those who knew her. The cause is related to the undisclosed illness that prompted her early retirement—a condition she chose to face with the same dignity she brought to her leadership. Her absence is felt throughout Book 4, particularly in Council chambers and the Science Division. Amerigo Carisco carries her memory forward, often asking himself what she would advise. The ethical frameworks she established guide the response to the Four Rivers Resonance crisis, even though she is no longer present to witness it.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — Living Legacy</h3>
+        <div class="arc-text">
+          <p>By 2262, Dr. Troy has been gone for nearly a decade, but her influence permeates every aspect of colony science. The “Troy Protocols” remain the gold standard for xenobiological research. Her name is invoked during ethics debates, her questions still asked by those she trained. When the twins testify before Council about the Resonant Echo rescue, Amerigo reflects on how proud she would have been—not of the discovery, but of how it was made: with patience, respect, and attention to the vulnerable. Her legacy is not a monument, but a way of thinking that shaped generations. As Celectra tells her own daughters: “Dr. Troy taught us that science without ethics is just violation with better equipment. She’s the reason we ask ‘Should we?’ before we ask ‘Can we?’”</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Ethical Compass</h3>
+        <div class="arc-text">
+          <p>Though Dr. Troy has been gone for over a decade, her “Troy Protocols” become the absolute baseline for the newly formed Global Planetary Survey Team. As The Wayfarer prepares to explore the deep caves of the Memory Veins, Amerigo Carisco explicitly invokes her framework: “We map the caves, but we do not disturb the stone unless the stone invites us.” Her insistence that science must serve understanding, not extraction, keeps the expedition from accidentally damaging the ancient bismuth networks.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Cave of Questions</h3>
+        <div class="arc-text">
+          <p>When The Wayfarer crew discovers a massive, undisturbed Galinstanian archive deep within a cave system, the temptation to extract samples for study is high. It is Dr. Troy’s ghost that stays their hands. Jenni Jo and Elara cite Troy’s core philosophy—”Consent is sacred, even from the silent”—to halt the extraction. Instead, they develop non-invasive resonance scanning. Troy’s legacy directly prevents a catastrophic cultural violation, proving that her ethics were not just idealistic, but practically essential for survival.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Sleipnir Mandate</h3>
+        <div class="arc-text">
+          <p>As the colony prepares to launch The Sleipnir toward Odin, the Council debates the scientific payload. Dr. Troy’s foundational xenobiology texts are mandated reading for the entire crew. Her voice echoes through the decades: “We do not go to Odin to conquer its biology; we go to ask it permission to learn.” The Sleipnir’s strict non-invasive sampling protocols are officially named the “Troy Mandate,” ensuring her cautious, respectful approach to alien life guides humanity’s first interplanetary leap.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — The First Question</h3>
+        <div class="arc-text">
+          <p>Decades after her death, Dr. Lorain Troy remains the moral center of New Eden science. Every child in the colony’s science academies learns “Troy’s Question” before they are allowed to touch a microscope or a resonance scanner: “Should we?” Her quiet dignity, her fierce protection of the vulnerable, and her insistence that ethics precede ambition have shaped a civilization that explores the stars without losing its soul. She is remembered not for what she discovered, but for the wisdom she instilled in those who did.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/troy.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/troy-identity-sheet.webp"
+        alt="Dr. Lorain Troy Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

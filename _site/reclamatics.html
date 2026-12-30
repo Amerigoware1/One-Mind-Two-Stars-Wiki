@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reclamatics - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Reclamatics</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+    <table>
+      <tr>
+        <td colspan="2" class="text-center pb-2">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/reclamatic.png" alt="Reclamatic Drone" class="portrait" />
+          <div class="image-caption">Standard Reclamatics Unit</div>
+        </td>
+      </tr>
+      <tr><th colspan="2">Reclamatics Unit</th></tr>
+      <tr><th>Type</th><td>Automated Maintenance Unit</td></tr>
+      <tr><th>Common Name</th><td>Reclamatic / Cleaning Drone</td></tr>
+      <tr><th>Technology</th><td>Molecular Disintegration &amp; Reclamation</td></tr>
+      <tr><th>Form Factor</th><td>Palm-sized, Disk or Hexagonal</td></tr>
+      <tr><th>Locomotion</th><td>Micro-thrusters / Agile Treads</td></tr>
+      <tr><th>Primary Function</th><td>Sterilization &amp; Waste Recovery</td></tr>
+      <tr><th>Status</th><td>Ubiquitous (ares-&amp; orbital)</td></tr>
+    </table>
+  </div>
+<div class="card-bg">
+
+  <h2 id="contents">Contents</h2>
+
+  <ul>
+    <li><a href="#contents">Contents</a></li>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#description">Description</a></li>
+    <li><a href="#operational-principles">Operational Principles</a></li>
+    <li><a href="#variants">Variants</a></li>
+    <li><a href="#usage-in-the-niamh-ciara-system">Usage in the Niamh-Ciara System</a></li>
+  </ul>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="overview">Overview</h2>
+
+  <p>Reclamatics are automated maintenance units commonly deployed in colonial habitats, research facilities, and spacecraft. They utilize targeted molecular disintegration and reclamation technology—similar in principle to the Mining Disintegrator and the Molecular Reconfiguration Engine (mre)—to break down dust, debris, organic residues, and microbial contaminants at the molecular level. Their operation leaves surfaces sterile and intact, with waste materials sorted for recycling or safe disposal.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="description">Description</h2>
+
+  <p>Typically palm-sized or smaller, Reclamatics are disk-shaped or hexagonal units equipped with multi-spectrum sensors and low-intensity disintegration emitters. They move on micro-thrusters or agile treads, capable of navigating complex environments such as ventilation shafts, laboratory benches, and living quarters. Their emitters generate a fine, controlled field that breaks down contaminants without damaging underlying surfaces, making them ideal for delicate equipment and habitation areas.</p>
+
+  <p>Most models operate autonomously, following pre-programmed routes or responding to real-time sensor data. They can be remotely monitored or directed via a central maintenance console. Advanced models include swarm coordination protocols, allowing groups of bots to work in concert for large-scale cleaning tasks.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="operational-principles">Operational Principles</h2>
+
+  <p>Like the Mining Disintegrator in reclamation mode, Reclamatics employ modulated energy fields to weaken and dissolve molecular bonds in contaminants. Organic matter, dust particles, and microbial films are atomized and separated into base components. Recoverable materials are stored in internal reservoirs for later recycling, while non-useful residues are compacted into inert pellets for disposal.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Feature</th>
+        <th>Specification</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Acoustic Output</td>
+        <td>Silent to faint hum</td>
+      </tr>
+      <tr>
+        <td>Residue</td>
+        <td>None (zero-chemical footprint)</td>
+      </tr>
+      <tr>
+        <td>Navigation</td>
+        <td>Multi-spectrum sensor array</td>
+      </tr>
+      <tr>
+        <td>Waste Management</td>
+        <td>Internal reservoirs / inert pellet compaction</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="variants">Variants</h2>
+
+  <ul>
+    <li><strong>Standard Habitat Model:</strong> The most common variant, used in living and working spaces. Equipped with basic sorting and storage for common dust and organic waste.</li>
+    <li><strong>Medical/Sterilization Bot:</strong> Enhanced with UV-C and higher-intensity disintegrator fields for use in medical bays and labs. Capable of neutralizing pathogens and hazardous biological residues.</li>
+    <li><strong>Industrial Decontamination Unit:</strong> A larger, more robust model used in mining or manufacturing areas to clear chemical spills, fine particulate, and radioactive dust. Often tows external waste containers.</li>
+    <li><strong>Swarm Node:</strong> A minimalistic bot designed to operate in coordinated groups, covering large areas quickly. Often deployed after construction or excavation projects.</li>
+  </ul>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="usage-in-the-niamh-ciara-system">Usage in the Niamh-Ciara System</h2>
+
+  <p>Reclamatics are ubiquitous throughout colonial settlements on Ares and orbital stations. They maintain air quality by filtering and breaking down particulate in ventilation systems, and they are routinely used in hydroponics bays to control algae and mold. In the Pison River base, they are credited with reducing illness rates by consistently sterilizing living modules and lab spaces.</p>
+
+  <p>Their reliability and low maintenance make them a foundational element of long-term habitat sustainability, though technicians note that improper calibration can occasionally lead to overly aggressive cleaning—sometimes damaging labels or delicate surface coatings.</p>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

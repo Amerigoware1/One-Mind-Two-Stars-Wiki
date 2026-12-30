@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title"></span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Series Timeline | Chaos System Chronicles</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="wikistyle.css">
+    <style>
+        .era-divider {
+            text-align: center;
+            margin: 3rem 0;
+            position: relative;
+        }
+        .era-divider::after {
+            content: "— ⬡ — ⬡ — ⬡ —";
+            display: block;
+            color: var(-neon-violet);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 0.3em;
+            margin-top: 0.5rem;
+            text-shadow: 0 0 10px var(-glow-violet);
+        }
+    </style>
+</head>
+<body>
+<main class="page-body">
+        <div class="content-wrapper">
+            <header class="page-header">
+                <h1>🜂 SERIES TIMELINE</h1>
+                <p class="subtitle">Chronological Record of the Chaos System Colony</p>
+            </header>
+
+            <div class="timeline-wrapper">
+                <!--PRE-ARRIVAL ERA-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">Earth Origins • Pre-2215</h2>
+                    
+                    <div class="timeline-flow">
+                        <div class="timeline-row">
+                            <div class="timeline-left">
+                                <div class="timeline-date">
+                                    <span class="main">January 15, 2084</span>
+                                    <span class="sub">Earth Standard</span>
+                                </div>
+                                <h3 class="timeline-title">Douglas Kret Born</h3>
+                                <p class="timeline-summary">Exiled former Chief of Medicine and primary antagonist of Book 1 and 2. Age 41 at colony arrival.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Antagonist</span>
+                                </div>
+                            </div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right"></div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left"></div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right">
+                                <div class="timeline-date">
+                                    <span class="main">May 12, 2103</span>
+                                    <span class="sub">Earth Standard</span>
+                                </div>
+                                <h3 class="timeline-title">Amerigo Carisco Born</h3>
+                                <p class="timeline-summary">Chief Scientist of the Chaos System colony (as-of book 3). Father of Celectra. Age 22 at expedition departure.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Family</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left">
+                                <div class="timeline-date">
+                                    <span class="main">January 20, 2105</span>
+                                    <span class="sub">Earth Standard</span>
+                                </div>
+                                <h3 class="timeline-title">Jinan "Jenni" Carisco Born</h3>
+                                <p class="timeline-summary">Amerigo's wife and Celectra's biological mother. Deceased 2225 during childbirth at age 30.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Family</span>
+                                </div>
+                            </div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right"></div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left"></div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right">
+                                <div class="timeline-date">
+                                    <span class="main">January 3, 2107</span>
+                                    <span class="sub">Earth Standard</span>
+                                </div>
+                                <h3 class="timeline-title">Dr. Zoë Carisco Born</h3>
+                                <p class="timeline-summary">Head of psychology, later Amerigo's second wife and Celectra's stepmother. Age 18 at colony arrival.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Family</span>
+                                    <span class="chip">Scientific</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!--ARRIVAL & EARLY COLONY-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">The Great Voyage • 2215</h2>
+                    
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main">2215 CE</span>
+                            <span class="sub">Colony Arrival</span>
+                        </div>
+                        <h3 class="timeline-title">Expedition Reaches Chaos System</h3>
+                        <p class="timeline-summary">The colony ship arrives at the Chaos System. Construction begins on moon Ares and the main section becomes the orbital station, Utopis. Amerigo (22) is young scientist; Zoë (18) studying to become a psychologist.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Colony Foundation</span>
+                            <span class="chip">Political</span>
+                            <span class="chip">Scientific</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!--CELECTRA'S BIRTH & TRAGEDY-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">New Generation • 2222–2227</h2>
+                    
+                    <div class="timeline-flow">
+                        <div class="timeline-row">
+                            <div class="timeline-left">
+                                <div class="timeline-date">
+                                    <span class="main">October 31, 2222</span>
+                                    <span class="sub">Ares Colony</span>
+                                </div>
+                                <h3 class="timeline-title">Jaxon Bowers Born</h3>
+                                <p class="timeline-summary">Son of colony leadership. Future husband of Celectra. Age 10 during first contact (book-1).</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Peer Group</span>
+                                </div>
+                            </div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right"></div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left"></div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right">
+                                <div class="timeline-date">
+                                    <span class="main">March 5, 2223</span>
+                                    <span class="sub">Ares Colony</span>
+                                </div>
+                                <h3 class="timeline-title">Shawanna Born</h3>
+                                <p class="timeline-summary">Member of Celectra's peer group and future Listener Corps.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Peer Group</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left">
+                                <div class="timeline-date">
+                                    <span class="main">August 14, 2224</span>
+                                    <span class="sub">Ares Colony</span>
+                                </div>
+                                <h3 class="timeline-title">Ananya Patel Born</h3>
+                                <p class="timeline-summary">Daughter of engineering staff. Best friend and peer to Celectra.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Peer Group</span>
+                                </div>
+                            </div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right"></div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left"></div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right">
+                                <div class="timeline-date">
+                                    <span class="main">April 19, 2217</span>
+                                    <span class="sub">New Eden, Ares</span>
+                                </div>
+                                <h3 class="timeline-title">Lira Keahi Born</h3>
+                                <p class="timeline-summary">Older peer and mentor figure to Celectra's generation. Born 2 years after colony arrival.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Peer Group</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left">
+                                <div class="timeline-date">
+                                    <span class="main">June 22, 2225</span>
+                                    <span class="sub">Utopis</span>
+                                </div>
+                                <h3 class="timeline-title">Zara Born</h3>
+                                <p class="timeline-summary">Colony child born months before Celectra.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                </div>
+                            </div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right"></div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left"></div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right">
+                                <div class="timeline-date">
+                                    <span class="main glow-cyan">October 11, 2225</span>
+                                    <span class="sub">Utopis Medical Bay</span>
+                                </div>
+                                <h3 class="timeline-title glow-violet">Celectra Ambar Carisco Born</h3>
+                                <p class="timeline-summary"><strong>Major Event:</strong> Born with "mononous disomas" (one mind spanning two bodies). Mother Jinan dies during childbirth at age 30. Amerigo believes he is raising twins—Electra and Celeste—unaware they are one being.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Protagonist</span>
+                                    <span class="chip">Family</span>
+                                    <span class="chip">Galinstanian Contact</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!--BOOK 1 ERA-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">First Contact • Book 1 (2232)</h2>
+                    
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main glow-cyan">November 5–9, 2232</span>
+                            <span class="sub">Age 7</span>
+                        </div>
+                        <h3 class="timeline-title glow-violet">The Abduction & First Contact</h3>
+                        <p class="timeline-summary"><strong>Book 1 Climax:</strong> Dr. Douglas Kret (age-49) abducts Celectra to study her condition. She escapes into the subterranean caves and establishes first telepathic contact with the Galinstanian consciousness. This event exposes Kret's unethical experiments and establishes Celectra as the colony's bridge to the native species.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Book 1</span>
+                            <span class="chip">Galinstanian Contact</span>
+                            <span class="chip">Political</span>
+                            <span class="chip">Scientific</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!--FAMILY DEVELOPMENT-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">Family Bonds • 2234</h2>
+                    
+                    <div class="timeline-flow">
+                        <div class="timeline-row">
+                            <div class="timeline-left">
+                                <div class="timeline-date">
+                                    <span class="main">March 8, 2234</span>
+                                    <span class="sub">Age 9</span>
+                                </div>
+                                <h3 class="timeline-title">Xan Carisco Born</h3>
+                                <p class="timeline-summary">Celectra's younger brother. Develops unique "tap code" communication method, high EM sensitivity.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Family</span>
+                                    <span class="chip">Character Development</span>
+                                </div>
+                            </div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right"></div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left"></div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right">
+                                <div class="timeline-date">
+                                    <span class="main">September 12, 2234</span>
+                                    <span class="sub">New Eden, Ares</span>
+                                </div>
+                                <h3 class="timeline-title">Amerigo & Zoë Wedding</h3>
+                                <p class="timeline-summary">Following Xan's birth, Amerigo (age-41.3) and Dr. Zoë Carisco (age-37.7) marry, creating the stable family unit Celectra knows as "Daddy and Mommy."</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Family</span>
+                                    <span class="chip">Character Development</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!--ADOLESCENCE & BOOK 2-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">The Listener • Book 2 (2239)</h2>
+                    
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main">Age 14 (2239)</span>
+                            <span class="sub">Academic & Diplomatic Peak</span>
+                        </div>
+                        <h3 class="timeline-title">Dual Path: Ph.D. Track & Diplomacy</h3>
+                        <p class="timeline-summary">Celectra begins balancing advanced academic studies with her role as the colony's primary diplomat to the Galinstanians. The Listener Corps is formed under her guidance to monitor and interpret alien communications.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Character Development</span>
+                            <span class="chip">Scientific</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                                    <span class="main glow-cyan">December 2239</span>
+                                    <span class="sub">Age 14</span>
+                                </div>
+                        <h3 class="timeline-title glow-violet">Environmental Victory</h3>
+                        <p class="timeline-summary"><strong>Book 2 Climax:</strong> Celectra proves that industrial chemical runoff are harming the Galinstanian consciousness. New protocols are established, and the Listener Corps becomes an official colony department.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Book 2</span>
+                            <span class="chip">Environmental</span>
+                            <span class="chip">Political</span>
+                            <span class="chip">Galinstanian Contact</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!--YOUNGER GENERATION-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">Next Generation • 2226–2227</h2>
+                    
+                    <div class="timeline-flow">
+                        <div class="timeline-row">
+                            <div class="timeline-left">
+                                <div class="timeline-date">
+                                    <span class="main">September 22, 2226</span>
+                                    <span class="sub">New Eden, Ares</span>
+                                </div>
+                                <h3 class="timeline-title">Maya Keahi Born</h3>
+                                <p class="timeline-summary">Younger member of the peer group, artist, later involved in Listener Corps operations.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Peer Group</span>
+                                </div>
+                            </div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right"></div>
+                        </div>
+
+                        <div class="timeline-row">
+                            <div class="timeline-left"></div>
+                            <div class="timeline-spine"></div>
+                            <div class="timeline-right">
+                                <div class="timeline-date">
+                                    <span class="main">December 30, 2227</span>
+                                    <span class="sub">Utopis</span>
+                                </div>
+                                <h3 class="timeline-title">Sam Calder Born</h3>
+                                <p class="timeline-summary">Youngest of the core peer group.</p>
+                                <div class="timeline-meta">
+                                    <span class="chip">Character Origin</span>
+                                    <span class="chip">Peer Group</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!--BOOK 3 & TECHNOLOGY-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">The Bridge • Book 3 (2246–2247)</h2>
+                    
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main">March 2247</span>
+                            <span class="sub">Age 21</span>
+                        </div>
+                        <h3 class="timeline-title">ANI Prototype Success</h3>
+                        <p class="timeline-summary"><strong>Book 3 Achievement:</strong> Celectra successfully tests the Artificial Neural Interface (ani), allowing humans to communicate with Galinstanians without her direct EM mediation. This marks a major technological leap for interspecies relations.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Book 3</span>
+                            <span class="chip">Scientific</span>
+                            <span class="chip">Technological</span>
+                            <span class="chip">Galinstanian Contact</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main glow-cyan">November 2247</span>
+                            <span class="sub">Age 22</span>
+                        </div>
+                        <h3 class="timeline-title glow-violet">Twin Daughters Born</h3>
+                        <p class="timeline-summary">Celectra and Jaxon welcome twin daughters: <strong>Xara</strong> and <strong>Jenni</strong> (named-after zoë and celectra's late mothers). This event deepens Celectra's understanding of motherhood and sacrifice.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Family</span>
+                            <span class="chip">Character Development</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!--MARRIAGE & MILESTONES-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">Legacy • 2248–2255</h2>
+                    
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main">September 20, 2248</span>
+                            <span class="sub">Age 23</span>
+                        </div>
+                        <h3 class="timeline-title">Celectra & Jaxon Wedding</h3>
+                        <p class="timeline-summary">Dual-body ceremony held at the Activity Center, uniting the colony's bridge-builder with its future leadership.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Family</span>
+                            <span class="chip">Political</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main">2255</span>
+                            <span class="sub">Age 29–30</span>
+                        </div>
+                        <h3 class="timeline-title">Amerigo Named Chief Scientist</h3>
+                        <p class="timeline-summary">At age 53, Amerigo Carisco receives formal recognition as Chief Scientist of the Chaos System Colony, cementing the Carisco family's legacy.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Political</span>
+                            <span class="chip">Family</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!--BOOK 4 & RETIREMENT-->
+                <section class="timeline-era">
+                    <h2 class="era-divider">Passing the Torch • Book 4 (2255–2259)</h2>
+                    
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main">Age 30–32 (2255–2257)</span>
+                            <span class="sub">The Young Investigators</span>
+                        </div>
+                        <h3 class="timeline-title">The Twins' Discovery</h3>
+                        <p class="timeline-summary">Daughters Xara and Jenni (age-7–8) discover a "help" code embedded in the colony museum archives, signaling the beginning of the Resonant Echo mission—a new chapter in human-Galinstanian relations led by the next generation.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Book 4</span>
+                            <span class="chip">Next Generation</span>
+                            <span class="chip">Galinstanian Contact</span>
+                        </div>
+                    </div>
+
+                    <div class="timeline-event">
+                        <div class="timeline-date">
+                            <span class="main glow-cyan">2259 CE</span>
+                            <span class="sub">Age 34</span>
+                        </div>
+                        <h3 class="timeline-title glow-violet">Final Retirement: "The Bridge"</h3>
+                        <p class="timeline-summary"><strong>Book 4 Conclusion:</strong> Celectra officially retires from her role as primary interspecies mediator. Her children, students, and the established Listener Corps network now manage ongoing communications with the Galinstanian consciousness. The bridge has become a permanent structure.</p>
+                        <div class="timeline-meta">
+                            <span class="chip">Book 4</span>
+                            <span class="chip">Legacy</span>
+                            <span class="chip">Galinstanian Contact</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <footer class="page-footer">
+                <p>Timeline compiled from colony records • Last updated 2259</p>
+                <p>Characters tracked: 25+ • Timespan: 175 years</p>
+            </footer>
+        </div>
+    </main>
+
+    </body>
+</html>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

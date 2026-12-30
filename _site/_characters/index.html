@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Characters - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Characters</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character-list";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div><input type="text" id="character-search" placeholder="Search characters…" autocomplete="off" /></div>
+<div class="character-list" id="character-list">
+  
+    
+      <div class="character-card" data-name="joaquim abrahamson">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/abrahamson.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/abrahamson-book1.webp" alt="Joaquim Abrahamson" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Joaquim Abrahamson</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="aditi ming chentel">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/aditi.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book8.webp" alt="Aditi Ming Chentel" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Aditi Ming Chentel</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="aiden ayen johnson">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/aiden.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book7.webp" alt="Aiden Ayen Johnson" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Aiden Ayen Johnson</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. alexander 'alex' cruiz">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/alex.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/alex-book1.webp" alt="Dr. Alexander 'Alex' Cruiz" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Alexander 'Alex' Cruiz</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="amerigo giorgio carisco">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/amerigo.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/amerigo-book1.webp" alt="Amerigo Giorgio Carisco" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Amerigo Giorgio Carisco</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="ananya chentel, née patel">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/ananya.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book5.webp" alt="Ananya Chentel, née Patel" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Ananya Chentel, née Patel</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="andy vogel">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/andy.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/andy-book8.webp" alt="Andy Vogel" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Andy Vogel</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="aulii vongphachanh">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/aulii.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aulii-book5.webp" alt="Aulii Vongphachanh" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Aulii Vongphachanh</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="rhea babić">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/babic.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/babic-book1.webp" alt="Rhea Babić" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Rhea Babić</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="celectra ambar carisco">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/celectra.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/celectra-book5.webp" alt="Celectra Ambar Carisco" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Celectra Ambar Carisco</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. yuki chen">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/chen.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/chen-book1.webp" alt="Dr. Yuki Chen" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Yuki Chen</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="chen wei chentel">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/chenwei.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/chenwei-book5.webp" alt="Chen Wei Chentel" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Chen Wei Chentel</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="chime (northern-territory)">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/chime.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/chime-book4.webp" alt="Chime (northern-territory)" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Chime (northern-territory)</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dee cruiz">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/dee_cruiz.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/dee-book1.webp" alt="Dee Cruiz" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dee Cruiz</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="duška santoso carisco">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/duska.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/duska-book5.webp" alt="Duška Santoso Carisco" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Duška Santoso Carisco</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. elara vance">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/elara.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/elara-book6.webp" alt="Dr. Elara Vance" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Elara Vance</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="emma johnson">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/emma.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/emma-book5.webp" alt="Emma Johnson" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Emma Johnson</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="ethan johnson">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/ethan.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ethan-book5.webp" alt="Ethan Johnson" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Ethan Johnson</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="terry fairchild">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/fairchild.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/fairchild-book1.webp" alt="Terry Fairchild" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Terry Fairchild</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="flicker (northern-territory)">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/flicker.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/flicker-book2.webp" alt="Flicker (northern-territory)" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Flicker (northern-territory)</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="guardian (northern-territory)">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/guardian.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book2.webp" alt="Guardian (northern-territory)" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Guardian (northern-territory)</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="harbor (northern-territory)">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/harbor.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book2.webp" alt="Harbor (northern-territory)" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Harbor (northern-territory)</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="hiro vongphachanh">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/hiro.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/hiro-book5.webp" alt="Hiro Vongphachanh" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Hiro Vongphachanh</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      <div class="character-card" data-name="indigo nova keahi-calder">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/indigo.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/indigo-book7-alt.webp" alt="Indigo Nova Keahi-Calder" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Indigo Nova Keahi-Calder</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="jasmine carisco-vance">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/jasmine.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasmine-book9.webp" alt="Jasmine Carisco-Vance" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Jasmine Carisco-Vance</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="jasper aoki-carisco">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/jasper.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jasper-book9.webp" alt="Jasper Aoki-Carisco" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Jasper Aoki-Carisco</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="jaxon bowers">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/jaxon.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jaxon-book5.webp" alt="Jaxon Bowers" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Jaxon Bowers</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="jinan 'jenni' carisco">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/jenni.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jenni-book1.webp" alt="Jinan 'Jenni' Carisco" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Jinan 'Jenni' Carisco</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="jenni jo carisco-bowers">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/jennijo.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book6.webp" alt="Jenni Jo Carisco-Bowers" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Jenni Jo Carisco-Bowers</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="jia kiran chentel">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/jia.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/jia-book6.webp" alt="Jia Kiran Chentel" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Jia Kiran Chentel</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="kael aoki">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/kael.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kael-book6.webp" alt="Kael Aoki" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Kael Aoki</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="kai vasquez">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/kai.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kai-book5.webp" alt="Kai Vasquez" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Kai Vasquez</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="kalea melody keahi-calder">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/kalea.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kalea-book7-alt.webp" alt="Kalea Melody Keahi-Calder" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Kalea Melody Keahi-Calder</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="kiri">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/kiri.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kiri-book2.webp" alt="Kiri" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Kiri</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="sensei onishi kisa">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/kisa.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kisa-book1.webp" alt="Sensei Onishi Kisa" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Sensei Onishi Kisa</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="kowan elian">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/kowan.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kowan-book5.webp" alt="Kowan Elian" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Kowan Elian</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. douglas kret">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/kret.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/kret-book1.webp" alt="Dr. Douglas Kret" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Douglas Kret</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="leila al-farsi">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/leila.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/leila-book5.webp" alt="Leila Al-Farsi" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Leila Al-Farsi</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="lian chen">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/lianchen.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/lian-book1.webp" alt="Lian Chen" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Lian Chen</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="lira keahi">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/lira.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/lira-book5.webp" alt="Lira Keahi" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Lira Keahi</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="logic (northern-territory)">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/logic.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/logic-book2.webp" alt="Logic (northern-territory)" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Logic (northern-territory)</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="lumi hózhó yazzie">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/lumi.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/lumi-book7.webp" alt="Lumi Hózhó Yazzie" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Lumi Hózhó Yazzie</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="maya keahi">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/maya.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/maya-book5.webp" alt="Maya Keahi" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Maya Keahi</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="mei vongphachanh">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/mei.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/mei-book5.webp" alt="Mei Vongphachanh" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Mei Vongphachanh</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="nhial dok">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/nhial.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nhial-book5.webp" alt="Nhial Dok" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Nhial Dok</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="nia vongphachanh">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/nia.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nia-book9.webp" alt="Nia Vongphachanh" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Nia Vongphachanh</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="nyanhial dok">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/nyanhial.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nyanhial-book5.webp" alt="Nyanhial Dok" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Nyanhial Dok</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="chibuike okafor">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/okafor.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/okafor-book1.webp" alt="Chibuike Okafor" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Chibuike Okafor</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="orren">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/orren.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/orren-book1.webp" alt="Orren" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Orren</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="oxion 'oxi' carisco">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/oxion.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/oxion-book6.webp" alt="Oxion 'Oxi' Carisco" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Oxion 'Oxi' Carisco</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. padma sharma">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/padma.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/padma-book1.webp" alt="Dr. Padma Sharma" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Padma Sharma</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="ripple">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/ripple.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ripple-book4.webp" alt="Ripple" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Ripple</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="chief evelyn roan">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/roan.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/roan-book1.webp" alt="Chief Evelyn Roan" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Chief Evelyn Roan</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="sam calder">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/sam.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book5.webp" alt="Sam Calder" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Sam Calder</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="samir reyes">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/samir.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book7.webp" alt="Samir Reyes" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Samir Reyes</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="isabella santos">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/santos.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/santos-book1.webp" alt="Isabella Santos" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Isabella Santos</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="saoirse echo keahi-calder">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/saoirse.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book7-alt.webp" alt="Saoirse Echo Keahi-Calder" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Saoirse Echo Keahi-Calder</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="lidia sebastiani">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/sebastiani.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sebastiani-book1.webp" alt="Lidia Sebastiani" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Lidia Sebastiani</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="shandiin 'shandi' ajei yazzie">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/shandiin.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shandi-book5.webp" alt="Shandiin 'Shandi' Ajei Yazzie" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Shandiin 'Shandi' Ajei Yazzie</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="shawanna morris">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/shawanna.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/shawanna-book3.webp" alt="Shawanna Morris" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Shawanna Morris</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="sofia patel">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/sofia.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sofia-book5.webp" alt="Sofia Patel" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Sofia Patel</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="sol nizhóní yazzie">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/sol.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book7.webp" alt="Sol Nizhóní Yazzie" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Sol Nizhóní Yazzie</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="sora vongphachanh">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/sora.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sora-book8.webp" alt="Sora Vongphachanh" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Sora Vongphachanh</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="spark (northern-territory)">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/spark.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/spark-book2.webp" alt="Spark (northern-territory)" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Spark (northern-territory)</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="stan (northern-cluster)">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/stan.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/stan-book1.webp" alt="Stan (northern-cluster)" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Stan (northern-cluster)</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="tara hui chentel">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/tara.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/tara-book6.webp" alt="Tara Hui Chentel" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Tara Hui Chentel</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="nazia thälmann">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/thalmann.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/thalmann-book1.webp" alt="Nazia Thälmann" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Nazia Thälmann</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. lorain troy">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/troy.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/troy-book1.webp" alt="Dr. Lorain Troy" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Lorain Troy</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="utara">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/utara.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/utara-symbol.webp" alt="Utara" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Utara</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. nathaniel webb">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/webb.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/webb-book1.webp" alt="Dr. Nathaniel Webb" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Nathaniel Webb</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="alexander (xan) carisco">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/xan.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xan-book5.webp" alt="Alexander (Xan) Carisco" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Alexander (Xan) Carisco</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="xara kret">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/xara.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xara-book1.webp" alt="Xara Kret" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Xara Kret</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Deceased</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="xara zo carisco">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/xarazo.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book6.webp" alt="Xara Zo Carisco" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Xara Zo Carisco</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. kenji yamoto">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/yamoto.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/yamoto-book1.webp" alt="Dr. Kenji Yamoto" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Kenji Yamoto</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="zahara solari">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/zahara.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/zahara-book3.webp" alt="Zahara Solari" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Zahara Solari</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="dr. zoë carisco psyd">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/zoe.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/zoe-book1.webp" alt="Dr. Zoë Carisco PsyD" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Dr. Zoë Carisco PsyD</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+    
+      <div class="character-card" data-name="zuri yazzie">
+        <a href="/One-Mind-Two-Stars-Wiki/characters/zuri.html">
+          
+          
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/zuri-book4.webp" alt="Zuri Yazzie" class="character-thumb" onerror="this.onerror=null;this.src='/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png';" />
+          <h2>Zuri Yazzie</h2>
+        </a>
+        
+          <p><strong>Status:</strong> Alive</p>
+        
+      </div>
+    
+  
+</div>
+<p id="no-results" style="display:none;">No characters match your search.</p>
+<script>
+  const search = document.getElementById('character-search');
+  const cards  = document.querySelectorAll('.character-card');
+  const none   = document.getElementById('no-results');
+  search.addEventListener('input', function () {
+    const query = this.value.toLowerCase().trim();
+    let visible = 0;
+    cards.forEach(card => {
+      const match = card.dataset.name.includes(query);
+      card.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    none.style.display = visible === 0 ? '' : 'none';
+  });
+</script>
+
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

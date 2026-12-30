@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saoirse Echo Keahi-Calder - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Saoirse Echo Keahi-Calder</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Saoirse Echo Keahi-Calder"
+           data-true-orientation="Aromantic/Heterosexual"
+           data-orientation-threshold="9"
+           data-birthday="February 22, 2255"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book7-alt.webp"
+               alt="Saoirse Echo Keahi-Calder"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Colony; Acoustic Ecologist & Sonic Experience Designer</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>February 22, 2255</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Aromantic/Heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images=""
+                data-book-age="Unborn">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book5.webp"
+                data-book-age="6.9">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book6.webp"
+                data-book-age="13.9">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book7.webp,/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book7-alt.webp"
+                data-book-age="22.4">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book8.webp"
+                data-book-age="29.4">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/saoirse-book9.webp"
+                data-book-age="36.4">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Saoirse Echo Keahi-Calder (pronounced SEER-sha) is the firstborn of the fraternal triplets carried by Maya and co-parented by Sam. Named for freedom (Saoirse) and sound (Echo), she inherits her parent Sam’s deep love for audio engineering and artistic expression. She grows up running through the Samaya Gallery, becoming a bold, creative force whose fascination with sound eventually develops into a career exploring acoustics, sensory experience, and cross-species artistic expression.</p>
+
+    <p>Alongside her two sisters, she chooses to build a communal household in which they raise their children together. Saoirse brings energy, music, and an almost irresistible enthusiasm to their family, even as she learns that not every moment needs a soundtrack.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Saoirse has Maya’s warm Hawaiian complexion and Sam’s striking, expressive eyes. Naturally blonde, she often dyes her hair wild colors (blues and purples) to match her vibrant personality. She dresses in eclectic, layered clothing, often adorned with audio equipment or sonic jewelry.</p>
+
+    <p>Her style is expressive rather than coordinated: unusual textures, bold accessories, and the occasional piece of wearable technology that doubles as an experimental instrument. Even when dressed professionally, she rarely looks entirely conventional.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Saoirse is defined by:</p>
+    <ul>
+      <li>expressive, chaotic energy</li>
+      <li>musical intuition</li>
+      <li>fierce protectiveness</li>
+      <li>unapologetic individuality</li>
+      <li>an instinctive awareness of rhythm and atmosphere</li>
+    </ul>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li>audio engineering, sound design, and composition</li>
+      <li>acoustic analysis and environmental sound mapping</li>
+      <li>emotional communication through sound</li>
+      <li>designing immersive and interactive sensory experiences</li>
+      <li>translating abstract scientific ideas into engaging artistic experiences</li>
+      <li>creative collaboration and unconventional problem-solving</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>impatience</li>
+      <li>occasional sensory overload</li>
+      <li>struggling to sit still in quiet environments</li>
+      <li>becoming so absorbed in a project that she forgets practical responsibilities</li>
+      <li>sometimes assuming that everyone enjoys the same level of noise and stimulation she does</li>
+    </ul>
+
+    <p>Saoirse’s greatest artistic strength is her ability to make sound feel alive. She understands that an acoustic environment is more than a collection of frequencies: it can influence mood, attention, memory, and the way people relate to one another.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="career--artistic-research">Career &amp; Artistic Research</h2>
+    <p>Saoirse develops her early enthusiasm for music production into a career as an Acoustic Ecologist and Sonic Experience Designer. Her work combines audio engineering, environmental acoustics, artistic composition, and the study of how different forms of life perceive vibration and sound.</p>
+
+    <p>Her interests include:</p>
+    <ul>
+      <li><strong>Acoustic ecology:</strong> Studying how sound behaves within natural and artificial environments, including geothermal caves, colony habitats, public spaces, and research facilities.</li>
+      <li><strong>Environmental sound design:</strong> Creating soundscapes that improve the atmosphere and usability of shared spaces without overwhelming their occupants.</li>
+      <li><strong>Sensory accessibility:</strong> Designing audio and multisensory experiences that accommodate different hearing abilities, sensory preferences, and perceptual systems.</li>
+      <li><strong>Cross-species resonance:</strong> Investigating how Galinstanians detect and interpret mechanical vibrations, resonant patterns, and other forms of physical signaling.</li>
+      <li><strong>Interactive installations:</strong> Combining sound, light, vibration, and responsive technology to create experiences that can be explored by humans and Galinstanians alike.</li>
+    </ul>
+
+    <p>Saoirse is particularly interested in the distinction between hearing a sound and perceiving a pattern. Human listeners may experience a composition as melody, rhythm, and harmony, while a Galinstanian might respond to its mechanical vibrations or structural resonance in an entirely different way. Rather than assuming that the two species experience the same thing, she works with Galinstanian collaborators to discover which patterns are meaningful to them.</p>
+
+    <p>Her collaborations with Indigo bring together acoustic design and established ANI technology. Indigo works on the communication systems themselves; Saoirse explores how sound, vibration, and other sensory elements can enrich the experiences those systems make possible. Their installations can combine live performance, interactive visual elements, vibration-sensitive surfaces, and ANI-mediated participation.</p>
+
+    <p>By Book 9, Saoirse has become a recognized figure in New Eden’s acoustic arts community. Her projects occupy an unusual space between scientific research, public art, and cross-species cultural exchange. She continues to compose music independently, but increasingly sees her work as a way to help different forms of life experience and appreciate one another’s worlds.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="family--co-parenting">Family &amp; Co-Parenting</h2>
+    <p>Saoirse, Kalea, and Indigo make their childhood promise a permanent part of their adult lives. They establish a shared home and raise their children collectively, treating all three as parents rather than assigning rigid divisions of responsibility.</p>
+
+    <p>The sisters organize their professional schedules around a rotating home-anchor arrangement, ensuring that at least one of them is consistently available for the children. Saoirse’s work is particularly adaptable: much of her composition, acoustic modeling, and installation design can be done from her home studio. Field research, performances, and collaborative installations are scheduled around the family’s needs.</p>
+
+    <p>Saoirse’s contribution to the household is impossible to miss. She fills it with music, experiments with interactive sound features, and is always finding new ways to make ordinary family activities more entertaining. Her sisters occasionally have to remind her that a quiet afternoon is not an invitation to test a new subwoofer.</p>
+
+    <p>She also learns to appreciate the value of silence. Raising children with two very different sisters teaches her that a supportive home needs room for exuberance, creativity, quiet reflection, and everything in between.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Maya Keahi</strong> — mother; Saoirse admires Maya’s visual art, often collaborating with her on mixed-media projects.</li>
+      <li><strong>Sam Calder</strong> — parent; Saoirse shares Sam’s love of sound, audio engineering, and fashion. They frequently bond over music and technical experimentation.</li>
+      <li><strong>Kalea Lyric Keahi-Calder</strong> — sister; Saoirse is the “loud” triplet, but she is fiercely protective of Kalea and increasingly values the calm perspective her sister brings.</li>
+      <li><strong>Indigo Nova Keahi-Calder</strong> — sister; they share an unspoken understanding, often communicating through rhythms and beats. Their adult professional collaboration combines Indigo’s interface engineering with Saoirse’s acoustic and sensory design.</li>
+      <li><strong>The Trio’s Children</strong> — Saoirse raises her children collectively with Kalea and Indigo in their shared home.</li>
+      <li><strong>Celectra Carisco-Bowers and Jaxon Bowers</strong> — foundational figures in the development of human–Galinstanian communication. Saoirse’s work builds on the communication technologies and cross-species understanding established by their generation.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Saoirse’s story is one of exuberant self-expression, artistic discovery, and chosen family. Growing up as one of three in a highly creative household, she learns to carve out her own space through sound. What begins as a child’s fascination with music grows into a sophisticated exploration of acoustics, sensory perception, and the ways different forms of life experience their surroundings.</p>
+
+    <p>As an adult, she subverts traditional relationship expectations by choosing to build a permanent, co-mothering household with her sisters. Her career brings science and art together, extending the possibilities of cross-species interaction without losing sight of the emotional power of music.</p>
+
+    <p>She represents the joyful, noisy, interconnected future of New Eden—and discovers that sometimes the most meaningful sound is the one another person chooses to share with you.</p>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The First Note (unborn)</h3>
+        <div class="arc-text">
+          <p>Saoirse is not yet born during the main events of Book 4. She is born on March 18, 2256, in the epilogue, alongside her sisters Kalea and Indigo. Her first cry is said by her parents to have perfectly harmonized with the acoustic resonance of the newly opened Samaya Gallery, marking her as a child of the new era. [Production note: No individual portrait in Book 4. Saoirse is represented in the Keahi-Calder family group portrait placeholder, portrait-book4-family.webp.]</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Gallery Rat (age-6.9)</h3>
+        <div class="arc-text">
+          <p>At seven, Saoirse, the eldest of the triplets by a few minutes, is a whirlwind of energy. She practically grows up inside the Samaya Gallery, treating the exhibits as her personal playground. She inherits Sam’s fascination with sound, often trying to integrate her own loud, enthusiastic music into her mother Maya’s quiet visual exhibits. Her parents constantly have to remind her not to touch the art.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Teenage Frequencies (age-13.9)</h3>
+        <div class="arc-text">
+          <p>At fourteen, Saoirse is experimenting with music production and sound design, following closely in Sam’s footsteps. She is bold, expressive, and fiercely protective of her sisters. She uses audio as an emotional outlet, creating complex, layered soundscapes that capture the overwhelming experience of growing up in New Eden.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — Young Adulthood &amp; The Deep-Crust Relay (age-22.4)</h3>
+        <div class="arc-text">
+          <p>At twenty-two, Saoirse is a rising star in the colony’s acoustic art scene. Alongside her sisters, she formalizes the pact they made as children: they will build a life and a home together, raising any future children as a collective unit. She designs the acoustic layout for their shared home, ensuring it accommodates all their needs. As the Wayfarer departs into the deep crust, Saoirse’s work takes on a new emotional weight. She collaborates with Indigo to design acoustic dampening and comfort layouts for the families left behind, helping the colony process the profound silence of the departure. Simultaneously, she begins prototyping cross-species sensory interfaces for the heavy-duty Odin exo-suits, ensuring the miners can safely interpret the acoustic feedback of a super-Earth environment.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Co-Mothering Pod &amp; The Odin Horizon (age-29.4)</h3>
+        <div class="arc-text">
+          <p>At twenty-nine, Saoirse is raising her children alongside her sisters in their shared home. The house is loud, chaotic, and constantly vibrating with music. She balances her career as an acoustic ecologist and sonic experience designer with shared parenting duties, creating sound environments for both human and cross-species audiences. When the Odin vessel launches off-page, Saoirse creates an immersive, colony-wide installation called “Two Horizons.” It translates the telemetry of the Odin launch and the Wayfarer’s deep-crust journey into a shared sensory experience, allowing the people of New Eden to physically feel the dual nature of their era—reaching outward to the stars while diving inward to the planet’s soul.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of Sound (age-36.4)</h3>
+        <div class="arc-text">
+          <p>At thirty-six, Saoirse is an established acoustic ecologist and sonic experience designer, pushing the boundaries of acoustic art and cross-species sensory design. She collaborates with Indigo on interactive installations that explore how humans and Galinstanians perceive and interpret patterns of vibration. Her children are growing up surrounded by art, music, and the unwavering love of their three mothers. The Odin mission and Wayfarer journey remain the steady backdrop news of her days, and she dedicates herself to preserving the acoustic memory of the Founding and the two expeditions for a generation that never saw Earth.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/saoirse.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/saoirse-identity-sheet.webp"
+        alt="Saoirse Echo Keahi-Calder Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

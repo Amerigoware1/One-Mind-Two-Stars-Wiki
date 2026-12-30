@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title"></span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niamh-Ciara System Orbit Simulator</title>
+	<link rel="icon" type="image/png" href="assets/images/favicon.png">
+	<link rel="stylesheet" href="wikistyle.css?v=10">
+    <style>
+        /* Ensure canvas behaves nicely with the overlay controls */
+        body, html {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            background-color: #000;
+        }
+        #canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        /* Top Banner & Control Interface Layout */
+        .top-banner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(15, 15, 25, 0.9);
+            backdrop-filter: blur(5px);
+            border-bottom: 1px solid #333;
+            z-index: 1000;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-sizing: border-box;
+        }
+        .nav-group {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .home-button {
+            color: #00ced1;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .home-button:hover {
+            text-decoration: underline;
+        }
+        #timedisplay {
+            color: #fff;
+            font-size: 13px;
+            font-family: monospace;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 4px 8px;
+            border-radius: 4px;
+            border: 1px solid #444;
+        }
+        .controls {
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            background: #222;
+            color: #fff;
+            border: 1px solid #555;
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            transition: all 0.2s ease;
+        }
+        .btn:hover {
+            background: #333;
+            border-color: #777;
+        }
+        .btn:active {
+            background: #111;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-banner">
+        <div class="nav-group">
+            <a href="index.html" class="home-button">⌂ Home</a>
+            <div id="timedisplay">Loading Time Coordinates...</div>
+        </div>
+        <div class="controls">
+            <button id="realtimebtn" class="btn">Real-Time Mode</button>
+            <button id="fastforwardbtn" class="btn">Toggle Fast-Forward (x1)</button>
+            <button id="randomtimebtn" class="btn">🎲 Random Time</button>
+        </div>
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const canvas = document.getElementById('canvas');
+            const ctx = canvas.getContext('2d');
+            let time = { day: 82, orbit: 15, earthDate: new Date('2025-08-31T19:29:00-05:00') };
+            let fastForward = false;
+
+            const BARYCENTER = { x: 0, y: 0 };
+            const NUM_STARS = 2000;
+            const STAR_FIELD_SIZE = 4000;
+            const stars = [];
+			
+            let zoom = 1.0;
+            let offsetX = 0;
+            let offsetY = 0;
+            let isDragging = false;
+            let dragStart = { x: 0, y: 0 };
+
+            for (let i = 0; i < NUM_STARS; i++) {
+                stars.push({
+                    x: (Math.random() - 0.5) * STAR_FIELD_SIZE,
+                    y: (Math.random() - 0.5) * STAR_FIELD_SIZE,
+                    size: Math.random() * 2 + 0.5,
+                    brightness: Math.random() * 0.8 + 0.2,
+                    twinkleSpeed: Math.random() * 0.02 + 0.01,
+                    twinklePhase: Math.random() * Math.PI * 2
+                });
+            }
+			
+            const bodies = {
+                // Stars (Widened slightly to give Oisín breathing room)
+                Niamh: { a: 50, b: 40, period: 25, parent: 'barycenter', radius: 15, color: '#ffd700', phase: 0, isStar: true, type: 'star' },
+                Ciara: { a: 70, b: 56, period: 25, parent: 'barycenter', radius: 10, color: '#ff8c00', phase: Math.PI, isStar: true, type: 'star' },
+
+                // Oisín system (True S-type tight orbit around Niamh)
+                Oisin: { a: 14, b: 11, period: 4.5, parent: 'Niamh', phase: 0, radius: 4, color: '#8B4513', type: 'rocky', moons: ['Oscar'] },
+                Oscar: { a: 5, b: 4, period: 0.8, parent: 'Oisin', phase: 0, radius: 1.5, color: '#808080', type: 'moon' },
+
+                // Chaos system (p-type circumbinary)
+                Chaos: {
+                    a: 200,
+                    b: 160,
+                    period: 400,
+                    parent: 'barycenter',
+                    phase: 0,
+                    radius: 12,
+                    color: '#DAA520',
+                    type: 'gas',
+                    moons: ['Ares', 'Hermes', 'Athena', 'Poseidon', 'Demeter']
+                },
+                Hermes: { a: 20, b: 15, period: 7, parent: 'Chaos', phase: 0, radius: 4, color: '#FF4500', type: 'moon' },
+                Poseidon: { a: 25, b: 20, period: 9, parent: 'Chaos', phase: Math.PI / 4, radius: 4.5, color: '#ADD8E6', type: 'moon' },
+                Athena: { a: 30, b: 25, period: 11, parent: 'Chaos', phase: Math.PI / 2, radius: 4, color: '#696969', type: 'moon' },
+                Demeter: { a: 15, b: 12, period: 5, parent: 'Chaos', phase: 3 * Math.PI / 4, radius: 3, color: '#D3D3D3', type: 'moon' },
+
+                // Ra system
+                Ra: { a: 540, b: 460, period: 2200, parent: 'barycenter', phase: Math.PI, radius: 13, color: '#FFD700', type: 'gas', moons: ['Anubis', 'Isis', 'Osiris'] },
+                Anubis: { a: 20, b: 15, period: 9, parent: 'Ra', phase: 0, radius: 3, color: '#2F4F4F', type: 'moon' },
+                Isis: { a: 25, b: 20, period: 11, parent: 'Ra', phase: 2 * Math.PI / 3, radius: 4, color: '#DEB887', type: 'moon' },
+                Osiris: { a: 30, b: 25, period: 13, parent: 'Ra', phase: 4 * Math.PI / 3, radius: 4, color: '#556B2F', type: 'moon' },
+
+                // Odin system
+                Odin: { a: 700, b: 600, period: 4100, parent: 'barycenter', phase: 3 * Math.PI / 2, radius: 13, color: '#483D8B', type: 'gas', moons: ['Thor', 'Loki', 'Freyja', 'Baldr'] },
+                Thor: { a: 20, b: 15, period: 10, parent: 'Odin', phase: 0, radius: 4, color: '#8B4513', type: 'moon' },
+                Loki: { a: 25, b: 20, period: 12, parent: 'Odin', phase: Math.PI / 2, radius: 3.5, color: '#228B22', type: 'moon' },
+                Freyja: { a: 30, b: 25, period: 14, parent: 'Odin', phase: Math.PI, radius: 4, color: '#DAA520', type: 'moon' },
+                Baldr: { a: 22, b: 18, period: 11, parent: 'Odin', phase: Math.PI * 1.5, radius: 3.5, color: '#F5F5DC', type: 'moon' },
+
+                // Vishnu system
+                Vishnu: { a: 840, b: 720, period: 5800, parent: 'barycenter', phase: Math.PI / 4, radius: 12, color: '#4169E1', type: 'gas', moons: ['Lakshmi', 'Shiva', 'Krishna'] },
+                Lakshmi: { a: 20, b: 15, period: 9, parent: 'Vishnu', phase: 0, radius: 4, color: '#FFD700', type: 'moon' },
+                Shiva: { a: 25, b: 20, period: 11, parent: 'Vishnu', phase: 2 * Math.PI / 3, radius: 4, color: '#DC143C', type: 'moon' },
+                Krishna: { a: 30, b: 25, period: 13, parent: 'Vishnu', phase: 4 * Math.PI / 3, radius: 4, color: '#191970', type: 'moon' },
+
+                // Quetzalcoatl system
+                Quetzalcoatl: { a: 1020, b: 880, period: 8100, parent: 'barycenter', phase: Math.PI * 0.7, radius: 13, color: '#00CED1', type: 'gas', moons: ['Huitzilopochtli', 'Tezcatlipoca', 'XipeTotec', 'Tlaloc'] },
+                Huitzilopochtli: { a: 20, b: 15, period: 10, parent: 'Quetzalcoatl', phase: 0, radius: 3.5, color: '#DC143C', type: 'moon' },
+                Tezcatlipoca: { a: 25, b: 20, period: 12, parent: 'Quetzalcoatl', phase: Math.PI / 2, radius: 4, color: '#2F4F4F', type: 'moon' },
+                XipeTotec: { a: 30, b: 25, period: 14, parent: 'Quetzalcoatl', phase: Math.PI, radius: 3.5, color: '#CD853F', type: 'moon' },
+                Tlaloc: { a: 22, b: 18, period: 11, parent: 'Quetzalcoatl', phase: Math.PI * 1.5, radius: 4, color: '#4682B4', type: 'moon' },
+
+                // Amaterasu system (ice-giant)
+                Amaterasu: { a: 1180, b: 1020, period: 11200, parent: 'barycenter', phase: Math.PI * 1.2, radius: 11, color: '#B0E0E6', type: 'ice', moons: ['Susanoo', 'Tsukuyomi', 'Inari'] },
+                Susanoo: { a: 20, b: 15, period: 9, parent: 'Amaterasu', phase: 0, radius: 3.5, color: '#708090', type: 'moon' },
+                Tsukuyomi: { a: 25, b: 20, period: 11, parent: 'Amaterasu', phase: 2 * Math.PI / 3, radius: 4, color: '#C0C0C0', type: 'moon' },
+                Inari: { a: 30, b: 25, period: 13, parent: 'Amaterasu', phase: 4 * Math.PI / 3, radius: 3.5, color: '#FFA500', type: 'moon' }
+            };
+
+            function resizeCanvas() {
+                canvas.width = window.innerWidth;
+                const topBanner = document.querySelector('.top-banner');
+                const bannerHeight = topBanner ? topBanner.offsetHeight : 0;
+                canvas.height = window.innerHeight - bannerHeight;
+
+                BARYCENTER.x = canvas.width / 2;
+                BARYCENTER.y = canvas.height / 2 + (bannerHeight / 2);
+                draw();
+            }
+
+            window.addEventListener('resize', resizeCanvas);
+            resizeCanvas();
+
+            function getPosition(bodyKey, timeDay) {
+                if (bodyKey === 'barycenter') return { x: 0, y: 0 };
+                const body = bodies[bodyKey];
+                if (!body) return { x: 0, y: 0 };
+                const angle = ((2 * Math.PI * timeDay / body.period) + (body.phase || 0)) % (2 * Math.PI);
+                const parentPos = getPosition(body.parent, timeDay);
+                return {
+                    x: parentPos.x + body.a * Math.cos(angle),
+                    y: parentPos.y + body.b * Math.sin(angle)
+                };
+            }
+
+            function draw() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                ctx.save();
+                ctx.translate(BARYCENTER.x + offsetX, BARYCENTER.y + offsetY);
+                ctx.scale(zoom, zoom);
+
+                ctx.fillStyle = '#ffffff';
+                for (let star of stars) {
+                    star.twinklePhase += star.twinkleSpeed;
+                    const twinkleBrightness = star.brightness * (0.7 + 0.3 * Math.sin(star.twinklePhase));
+                    ctx.globalAlpha = twinkleBrightness;
+                    ctx.beginPath();
+                    ctx.arc(star.x, star.y, star.size, 0, 2 * Math.PI);
+                    ctx.fill();
+                }
+                ctx.globalAlpha = 1.0;
+
+                ctx.font = '12px Arial';
+                ctx.textAlign = 'center';
+
+                for (let bodyKey in bodies) {
+                    const body = bodies[bodyKey];
+                    if (body.a && !body.isStar) {
+                        const parentPos = getPosition(body.parent, time.day);
+                        ctx.beginPath();
+                        ctx.ellipse(parentPos.x, parentPos.y, body.a, body.b, 0, 0, 2 * Math.PI);
+                        ctx.strokeStyle = '#444';
+                        ctx.stroke();
+                    }
+                }
+
+                for (let bodyKey in bodies) {
+                    const body = bodies[bodyKey];
+                    const pos = getPosition(bodyKey, time.day);
+                    
+                    ctx.beginPath();
+                    ctx.arc(pos.x, pos.y, body.radius || 5, 0, 2 * Math.PI);
+                    ctx.fillStyle = body.color || '#808080';
+                    ctx.fill();
+                    
+                    if (!body.isStar) {
+                        const baryPos = { x: 0, y: 0 };
+                        const lightAngle = Math.atan2(pos.y - baryPos.y, pos.x - baryPos.x);
+                        
+                        ctx.save();
+                        ctx.translate(pos.x, pos.y);
+                        ctx.rotate(lightAngle + Math.PI);
+                        
+                        ctx.beginPath();
+                        ctx.arc(0, 0, body.radius || 5, Math.PI * 0.5, Math.PI * 1.5);
+                        ctx.fillStyle = 'rgba(0, 0, 0, 0.4)';
+                        ctx.fill();
+                        
+                        ctx.restore();
+                    }
+                    
+                    const showLabel = body.isStar || body.type === 'rocky' || body.type === 'gas' || body.type === 'ice' || zoom > 1.5;
+                    
+                    if (showLabel) {
+                        ctx.fillStyle = '#fff';
+                        ctx.fillText(bodyKey, pos.x, pos.y + (body.radius || 5) + 10);
+                    }
+                    
+                    if (bodyKey === 'Ares' && body.colony) {
+                        const colony = body.colony;
+                        const rotationAngle = (2 * Math.PI * time.day / body.rotationPeriod) % (2 * Math.PI);
+                        const colonyX = pos.x + (body.radius * Math.cos(rotationAngle));
+                        const colonyY = pos.y + (body.radius * Math.sin(rotationAngle));
+
+                        ctx.beginPath();
+                        ctx.arc(colonyX, colonyY, colony.radius, 0, 2 * Math.PI);
+                        ctx.fillStyle = colony.color;
+                        ctx.fill();
+
+                        if (zoom > 2.5) {
+                            ctx.fillStyle = '#fff';
+                            ctx.fillText(colony.name, colonyX, colonyY + colony.radius + 10);
+                        }
+                    }
+                }
+
+                ctx.restore();
+
+                const timeDisplayEl = document.getElementById('timedisplay');
+                if (timeDisplayEl) {
+                    timeDisplayEl.innerText = `Time: Day ${time.day.toFixed(2)}, Orbit ${time.orbit} (${time.earthDate.toLocaleString()} CDT)`;
+                }
+            }
+
+            function updateTime() {
+                const increment = fastForward ? 0.5 : 0.05;
+                time.day += increment;
+                time.earthDate.setSeconds(time.earthDate.getSeconds() + 1);
+                if (time.day > 11200) { time.day = 1; time.orbit = (time.orbit % 25) + 1; }
+                draw();
+            }
+
+            function randomTime() {
+                time.day = Math.floor(Math.random() * 11200) + 1;
+                time.orbit = Math.floor(Math.random() * 25) + 1;
+                time.earthDate = new Date('2025-08-31T19:29:00-05:00');
+                time.earthDate.setDate(time.earthDate.getDate() + Math.floor(Math.random() * 365));
+                draw();
+            }
+
+            function startRealTime() {
+                if (!document.realTimeInterval) {
+                    document.realTimeInterval = setInterval(updateTime, 50); // Sped up frame rendering step slightly
+                    const realTimeBtn = document.getElementById('realtimebtn');
+                    if (realTimeBtn) realTimeBtn.textContent = 'Stop Real-Time';
+                } else {
+                    clearInterval(document.realTimeInterval);
+                    document.realTimeInterval = null;
+                    const realTimeBtn = document.getElementById('realtimebtn');
+                    if (realTimeBtn) realTimeBtn.textContent = 'Real-Time Mode';
+                }
+            }
+
+            function toggleFastForward() {
+                const fastForwardBtn = document.getElementById('fastforwardbtn');
+                if (fastForwardBtn) {
+                    fastForward = !fastForward;
+                    fastForwardBtn.textContent = `Toggle Fast-Forward (x${fastForward ? 10 : 1})`;
+                }
+            }
+
+            canvas.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                const scaleAmount = 1.1;
+                
+                const rect = canvas.getBoundingClientRect();
+                const mouseX = e.clientX - rect.left;
+                const mouseY = e.clientY - rect.top;
+                
+                const worldX = (mouseX - BARYCENTER.x - offsetX) / zoom;
+                const worldY = (mouseY - BARYCENTER.y - offsetY) / zoom;
+                
+                if (e.deltaY < 0) {
+                    zoom *= scaleAmount;
+                } else {
+                    zoom /= scaleAmount;
+                }
+                
+                offsetX = mouseX - BARYCENTER.x - worldX * zoom;
+                offsetY = mouseY - BARYCENTER.y - worldY * zoom;
+                
+                draw();
+            });
+
+            canvas.addEventListener('mousedown', (e) => {
+                isDragging = true;
+                dragStart.x = e.clientX - offsetX;
+                dragStart.y = e.clientY - offsetY;
+                canvas.style.cursor = 'grabbing';
+            });
+
+            canvas.addEventListener('mousemove', (e) => {
+                if (isDragging) {
+                    offsetX = e.clientX - dragStart.x;
+                    offsetY = e.clientY - dragStart.y;
+                    draw();
+                }
+            });
+
+            canvas.addEventListener('mouseup', () => {
+                isDragging = false;
+                canvas.style.cursor = 'grab';
+            });
+
+            canvas.addEventListener('mouseleave', () => {
+                isDragging = false;
+                canvas.style.cursor = 'grab';
+            });
+
+            const randomTimeBtn = document.getElementById('randomtimebtn');
+            if (randomTimeBtn) randomTimeBtn.addEventListener('click', randomTime);
+
+            const realTimeBtn = document.getElementById('realtimebtn');
+            if (realTimeBtn) realTimeBtn.addEventListener('click', startRealTime);
+
+            const fastForwardBtn = document.getElementById('fastforwardbtn');
+            if (fastForwardBtn) fastForwardBtn.addEventListener('click', toggleFastForward);
+
+            draw();
+        });
+    </script>
+</body>
+</html>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

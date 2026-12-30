@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chief Evelyn Roan - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Chief Evelyn Roan</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Chief Evelyn Roan"
+           data-true-orientation="Aromantic"
+           data-orientation-threshold="15"
+           data-birthday="June 26, 2104"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/roan-book1.webp"
+               alt="Chief Evelyn Roan"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Colony Security; Colony Council; Justice & Safety Advocate</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>June 26, 2104</td></tr>
+          <tr><th>Birthplace</th><td>Earth</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Aromantic</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book1.webp"
+                data-book-age="38.3">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book2.webp"
+                data-book-age="45.4">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book3.webp"
+                data-book-age="52.3">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book4.webp"
+                data-book-age="60.5">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book5.webp"
+                data-book-age="67.5">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book6.webp"
+                data-book-age="74.5">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book7.webp"
+                data-book-age="81.5">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book8.webp"
+                data-book-age="90.1">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/roan-book9.webp"
+                data-book-age="97.1">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Chief Evelyn Roan is the Chief of Security for New Eden Colony and a respected member of the colony council. Professional, methodical, and deeply committed to both safety and justice, she represents the operational backbone of colony governance—where Chief Administrator Santos provides political leadership, Roan provides the practical security that enables the colony to function. Her career has been defined by two major investigations: Dr. Douglas Kret’s abuse of Celectra Carisco, and Kret’s subsequent torture of Galinstanian beings.
+Initially skeptical of the Galinstanians and the risks of cross-species contact, Roan evolved into one of their strongest advocates after witnessing their trauma firsthand during the northern cluster rescue operation.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Roan carries herself with the quiet competence of someone who has managed crises for decades. She has short, practical hair (streaked with grey by book 5), sharp observant eyes that miss little, and a posture that is always alert but not tense. She favors functional New Eden security attire—durable fabrics, comms gear, utility belts—deliberately non-militaristic in design. Her voice is clear and measured, carrying authority without shouting.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Roan is defined by:</p>
+    <ul>
+      <li>professional integrity and methodical investigation</li>
+      <li>prevention-focused security philosophy</li>
+      <li>evidence-based decision-making</li>
+      <li>evolution from skeptic to advocate (Galinstanian relations)</li>
+      <li>community-based security over authoritarian control</li>
+    </ul>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li>crisis management and emergency response</li>
+      <li>investigative rigor and documentation</li>
+      <li>coalition-building across council factions</li>
+      <li>adapting protocols to new challenges</li>
+      <li>mentoring next-generation security personnel</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>initial skepticism toward unknown intelligence</li>
+      <li>tendency to prioritize safety over exploration</li>
+      <li>deliberate separation of personal and professional life</li>
+      <li>carrying the weight of failed protections (Kret cases)</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Chief Administrator Santos</strong> — close working relationship; Roan provides security backbone to Santos’s political leadership; mutual deep respect.</li>
+      <li><strong>Dr. Lorain Troy</strong> — initially clashed over risk assessment, developed respect through collaboration.</li>
+      <li><strong>Marcus Webb</strong> — frequent ally on practical matters, sometimes at odds on Galinstanian relations.</li>
+      <li><strong>Celectra Carisco</strong> — professional relationship that became protective; Roan sees her as both unique asset and someone who suffered under inadequate protection.</li>
+      <li><strong>Dr. Douglas Kret</strong> — subject of two major investigations; Roan’s thoroughness helped secure both convictions.</li>
+      <li><strong>Galinstanian Collective</strong> — evolved from security concern to security partners; particularly values their geological monitoring and rescue assistance.</li>
+      <li><strong>New Eden Security Team</strong> — trains and mentors; emphasizes ethics alongside competence.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Roan’s arc is about the evolution of security—from control to protection, from skepticism to partnership. She represents the pragmatic voice that asks “Is this safe?” and then listens when the answer requires rethinking what safety means. Her transformation from Galinstanian skeptic to advocate is particularly meaningful because it comes from a security professional, not a scientist or idealist. When Roan speaks, the council listens.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The First Arrest (Book 1):</strong> Roan arrests Dr. Kret in the cave systems while he searches for Celectra, delivering him to his first tribunal.</li>
+      <li><strong>18 Hours Trapped (Book 2):</strong> Survives Kret’s sabotage alongside 14 others; Galinstanian assistance proves crucial to their rescue.</li>
+      <li><strong>The Testimony (Book 2):</strong> “Only luck and the assistance of the Galinstanian collective prevented multiple casualties.” — her words help secure Kret’s final conviction.</li>
+      <li><strong>First Contact Protocols Revised (Book 3):</strong> Establishes new cross-species security frameworks emphasizing non-harm.</li>
+      <li><strong>Joint Rescue (Book 4):</strong> Leads integrated human–Galinstanian emergency response during the Four Rivers crisis.</li>
+      <li><strong>Mentor’s Pride (Book 5):</strong> Observes the twins’ Resonant Echo rescue, recognizing the values she championed in action.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="security-philosophy">Security Philosophy</h2>
+    <ul>
+      <li><strong>Prevention over Reaction:</strong> Anticipate threats before they require response.</li>
+      <li><strong>Community Integration:</strong> Security works best when embedded in, not imposed on, community.</li>
+      <li><strong>Proportional Response:</strong> Force is a last resort, not a first tool.</li>
+      <li><strong>Transparency:</strong> Protocols should be known and understood by those they protect.</li>
+      <li><strong>Cross-Species Partnership:</strong> Different beings offer different forms of safety.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>The Evolution of Safety:</strong> Learning that protection sometimes requires partnership with those you once feared.</li>
+      <li><strong>Witness as Transformation:</strong> Seeing trauma firsthand changes what you know—and who you become.</li>
+      <li><strong>Practical Ethics:</strong> Morality that earns its place through demonstrated results, not abstract ideals.</li>
+      <li><strong>The Weight of Failure:</strong> Carrying the memory of those you couldn’t protect, and letting it shape better protocols.</li>
+      <li><strong>Legacy Beyond Position:</strong> Building systems that outlast you, training those who will carry the work forward.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Roan was the first colony official to formally apologize to the Galinstanian collective for human harm.</li>
+      <li>She maintains a private journal documenting every security incident she’s overseen, for future reference.</li>
+      <li>The 18 hours trapped underground with her team forged bonds that remain strong decades later.</li>
+      <li>She insisted on non-militaristic security uniforms to distinguish colony safety from authoritarian control.</li>
+      <li>By Book 5, she has trained three generations of security personnel, many of whom now hold leadership roles.</li>
+      <li>Her relationship with Celectra evolved from “asset to protect” to “colleague to respect” to “friend to trust”.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — The First Investigation</h3>
+        <div class="arc-text">
+          <p>In 2232, Roan leads the investigation into Dr. Kret’s unauthorized experiments on 7-year-old Celectra Carisco. She documents the Omni-tomography incident and subsequent isolation testing, coordinating the search when Celectra flees into the caves. Roan arrests Kret while he is searching for Celectra in the cave systems and presents evidence at Kret’s first tribunal, which leads to his exile to the survey team. Initially skeptical of the Galinstanian discovery, Roan maintains professional neutrality throughout the investigation. Her security-first mentality views unknown intelligence as potential threat, and she advocates for caution and containment protocols. However, her investigative rigor ensures accountability, and her work establishes the foundation for colony justice systems.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Northern Cluster Rescue</h3>
+        <div class="arc-text">
+          <p>In 2239, Roan leads the rescue operation for the northern Galinstanian cluster after Kret’s experiments. She personally witnesses the trauma inflicted on the young Galinstanian, and her perspective begins to shift. When Kret sabotages the rescue operation—overloading equipment to cause structural collapse—Roan and 14 others (including two minors) are trapped underground for 18 hours. Galinstanian assistance proves crucial to their survival and rescue. This experience transforms Roan from skeptic to advocate. She testifies at Kret’s second tribunal: “During extraction, Dr. Kret deliberately sabotaged our rescue operation… Only luck and the assistance of the Galinstanian collective prevented multiple casualties.” Her testimony helps secure Kret’s final conviction. After this incident, Roan begins developing joint security protocols with Galinstanian input, viewing them as partners in colony safety rather than threats to be contained.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Security &amp; Integration</h3>
+        <div class="arc-text">
+          <p>By 2246, Roan is a strong advocate for Galinstanian protection and rights. She incorporates their unique abilities into security planning, balancing human security needs with cross-species ethics. She supports the Listener Corps expansion as a security enhancement and works with Dr. Yuki Chen and Chen Wei on monitoring protocols for the Communion Interface testing. Roan’s security philosophy emphasizes prevention over reaction, community integration, proportional response, and transparency. She establishes notable protocols including revised First Contact Protocols (emphasizing non-harm), Cross-Species Security patrols, and Scientific Ethics Oversight for high-risk research. Her relationship with Celectra has matured into mutual respect. Roan no longer sees her as an exception to be managed, but as a colleague whose unique perspective strengthens colony security.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>At 60, Roan coordinates security during the Four Rivers investigation and the Samaya Gallery opening. She works with Amerigo Carisco and Alex Cruiz on subsurface construction security, ensuring that infrastructure projects don’t destabilize Galinstanian networks. When resonance anchors are discovered, she helps calibrate human security systems to avoid destructive interference in the bismuth network. During the northern disturbance, Roan leads the emergency response team, integrating Galinstanian assistance into rescue operations. Her earlier advocacy for joint protocols proves invaluable—human and Galinstanian responders work together seamlessly, a testament to years of relationship-building. She supports the Resonance Stewardship Program’s youth curriculum, recognizing that teaching children to “listen” to Ares requires security oversight that protects without controlling.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — Legacy of Protection</h3>
+        <div class="arc-text">
+          <p>At 67, Roan has transitioned into an advisory role, mentoring the next generation of security personnel. The protocols she helped shape—cross-species cooperation, evidence-based investigation, community-based security—are now standard practice across New Eden. When the twins lead the Resonant Echo rescue and subsequent Council testimony, Roan observes with quiet pride. She recognizes in their work the same values she has always championed: protection of the vulnerable, accountability for harm, and the courage to adapt when circumstances demand it. Her arc culminates not in dramatic transformation, but in the steady accumulation of wisdom: security isn’t about control—it’s about creating conditions where people (human or otherwise) can live without fear. Her legacy is a colony where safety and compassion are not opposites, but partners.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Polar Opposites &amp; The Security Perimeter</h3>
+        <div class="arc-text">
+          <p>At seventy-four, Roan’s security protocols are adapted for the extreme environments as the adult twins take separate polar paths with Chime and Ripple. She ensures the surface-side logistics and family support networks remain stable while the deep-crust and polar expeditions launch. Her calm, methodical presence becomes a vital anchor for the colony’s anxiety, proving that true security is about holding the space for others to explore safely.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Wayfarer's Wake &amp; The Odin Horizon</h3>
+        <div class="arc-text">
+          <p>The Wayfarer departs into Ares’s deep-crust Memory Veins. Roan helps establish the surface-side security and support protocols for the families left behind, ensuring no one has to face the silence alone. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, she consults on the physical security and emergency response frameworks for the heavy-duty exo-suit testing and mining crew deployments, ensuring the next generation is protected before they even leave the ground.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Two Ships, One Home</h3>
+        <div class="arc-text">
+          <p>At ninety, Roan is a living legend of New Eden Security. The Odin vessel launches off-page, and she watches her former students lead the physical security for both expeditions. She transitions into a full emeritus advisory role, teaching the next generation of security personnel that true safety isn’t about control, but about creating a community resilient enough to weather any storm—whether it’s a cave-in or a super-Earth launch. Her dojo of the shield remains a pillar of the community.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Shield</h3>
+        <div class="arc-text">
+          <p>At nearly a century old, Roan reflects on her journey from a skeptical security chief to the architect of New Eden’s cross-species safety. The Wayfarer and Odin missions are the steady backdrop of her days. She spends her time mentoring the youngest generation, teaching them that discipline isn’t just about restriction, but about finding the freedom to live safely in any world. Her legacy is secure: she taught a colony born in the stars how to protect itself without losing its soul.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/roan.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/roan-identity-sheet.webp"
+        alt="Chief Evelyn Roan Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

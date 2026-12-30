@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harbor (northern-territory) - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Harbor (northern-territory)</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Harbor (northern-territory)"
+           data-true-orientation="Asexual"
+           data-orientation-threshold="13"
+           data-birthday="~1953"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book2.webp"
+               alt="Harbor (northern-territory)"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Northern Territory; New Eden; Bonded to Sofia</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>~1953</td></tr>
+          <tr><th>Birthplace</th><td>Northern Territory, Ares</td></tr>
+          <tr><th>Gender</th><td>Agender</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Asexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book2.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book3.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book4.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book5.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book6.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book7.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book8.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/harbor-book9.webp"
+                data-book-age="Unknown (elder)">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Harbor is a member of the Northern Territory Galinstanian cluster, named by seven-year-old Sofia during the rescue celebration. Sofia chose “Harbor” because Harbor’s presence felt like “a hug that’s a person”—steady, patient, safe. The name captured exactly who Harbor is: the anchor of their cluster, the one others turn to when the resonance becomes chaotic.
+During Chime’s torture at the hands of Dr. Kret, Harbor experienced the helplessness of hiding while a family member suffered. That guilt lingers, but Harbor has transformed it into purpose: to be the steady presence for others that they could not be for Chime in that moment. Their patience is not passive—it is active, chosen, hard-won.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Harbor’s form is solid and grounded—more dense than younger Galinstanians, with a surface that feels smooth but slightly grippy to human touch (Sofia once described it as “like warm river stone”). Their pulses are slow, measured, rhythmic—the Galinstanian equivalent of a deep, steady breath.
+When Harbor moves, it is with deliberate grace, never hurried. Their presence in any space immediately communicates safety. Young Galinstanians (including Ripple) gravitate toward Harbor when distressed, finding their resonance calming. Even humans who cannot perceive Galinstanian resonance directly report feeling “settled” when Harbor is nearby.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Harbor is defined by:</p>
+    <ul>
+      <li>profound patience that never feels like waiting</li>
+      <li>steady presence that anchors chaotic situations</li>
+      <li>deep guilt transformed into protective purpose</li>
+      <li>quiet humor that emerges only with trusted companions</li>
+      <li>ability to absorb distress without becoming distressed</li>
+    </ul>
+
+    <p>Their strengths include:</p>
+    <ul>
+      <li>emotional anchoring (calming distressed beings of both species)</li>
+      <li>remembering patterns over long periods (centuries of patience)</li>
+      <li>physical density that makes them excellent at structural support</li>
+      <li>mediating conflicts without taking sides</li>
+      <li>waiting—truly waiting, without impatience or anxiety</li>
+    </ul>
+
+    <p>Their weaknesses include:</p>
+    <ul>
+      <li>guilt about hiding during Chime’s torture (never fully resolved)</li>
+      <li>tendency to absorb others’ distress, leading to resonance fatigue</li>
+      <li>difficulty with rapid change or urgent deadlines</li>
+      <li>sometimes too passive when action is needed</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Sofia</strong> — bonded human who named them “Harbor” as a child; their connection has matured into adult mutual respect.</li>
+      <li><strong>The Northern Territory Cluster (Chime, Flicker, Logic, Spark, Guardian, Lyric)</strong> — family; Harbor is the anchor they all turn to.</li>
+      <li><strong>Chime</strong> — Harbor carries guilt for hiding during Chime’s torture; Chime has forgiven them, but Harbor struggles to forgive themselves.</li>
+      <li><strong>Celectra Carisco</strong> — rescuer and continued ally; Harbor trusts her completely.</li>
+      <li><strong>Stan</strong> — elder who helped Harbor process the guilt of hiding.</li>
+      <li><strong>Ripple</strong> — younger Galinstanian who seeks Harbor’s calming presence during stress.</li>
+      <li><strong>Resonant Echo (the Four)</strong> — Harbor helps them transition, offering the same steady safety Sofia once named.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Harbor’s arc is about the weight of helplessness—and what comes after. For three days, Harbor hid while Chime suffered, unable to help. That experience could have broken them. Instead, it shaped them into the anchor of their cluster: the steady one, the safe one, the presence that makes others feel held.
+When Sofia named them “Harbor,” she saw something Harbor was still becoming. Their story is about growing into that name—learning that patience is not passivity, that steadiness is strength, and that being safe for others is a form of rescue all its own.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Hiding (pre-book 2):</strong> Harbor listens helplessly as Kret tortures Chime; the guilt begins.</li>
+      <li><strong>The Cave-In (book 2):</strong> Harbor works with the other Galinstanians to dissolve stone, helping everyone escape.</li>
+      <li><strong>The Naming (book 2):</strong> Seven-year-old Sofia names them “Harbor”—”because that’s where boats go to be safe.”</li>
+      <li><strong>The Integration (book 3):</strong> Harbor steps back from central narrative, focusing on healing and grounding the cluster.</li>
+      <li><strong>The Anchor (book 4):</strong> During the Resonant Echo crisis, Harbor’s steady presence helps calm the colony.</li>
+      <li><strong>The Safe Place (book 5):</strong> Harbor helps Resonant Echo transition to freedom, finally becoming the harbor they were named to be.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="galinstanian-wisdom">Galinstanian Wisdom</h2>
+    <ul>
+      <li><strong>On Helplessness:</strong> “I could not save Chime then. So I will be the one who holds others now.”</li>
+      <li><strong>On Patience:</strong> “Waiting is not emptiness. It is preparation.”</li>
+      <li><strong>On Names:</strong> “She called me Harbor. I did not know I was becoming that. But she saw it first.”</li>
+      <li><strong>On Safety:</strong> “To be safe is not to be untouched. It is to be held while you tremble.”</li>
+      <li><strong>On Guilt:</strong> “Forgiveness from others is a gift. Forgiveness of self is a practice.”</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Helplessness Transformed:</strong> The guilt of being unable to help becomes the drive to be helpful.</li>
+      <li><strong>Patience as Strength:</strong> Waiting is not weakness; it is active, chosen stillness.</li>
+      <li><strong>Being Seen:</strong> A child saw Harbor’s essence before Harbor fully understood it themselves.</li>
+      <li><strong>The Quiet Ones:</strong> Not every hero acts loudly; some simply hold the space.</li>
+      <li><strong>Safety as Rescue:</strong> Sometimes the most important thing is to be a place others can land.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Harbor’s name came from a seven-year-old’s instinct for safety; Sofia had recently learned about Earth’s harbors in school.</li>
+      <li>Harbor can maintain perfect stillness for days—a skill the other Northern Cluster members find mildly unsettling.</li>
+      <li>They have never once hurried, even during the cave-in escape.</li>
+      <li>Harbor’s presence is so calming that humans who cannot perceive Galinstanians directly still report feeling “settled” when Harbor is in the same building.</li>
+      <li>They maintain a private resonance log of “safe sounds”—frequencies that calm distressed beings of both species.</li>
+      <li>Sofia still visits Harbor whenever she returns to New Eden, though their conversations now are between adults.</li>
+      <li>Harbor was the last of the Northern Cluster to accept their name, needing the most time to understand what “Harbor” meant.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Northern Territory</h3>
+        <div class="arc-text">
+          <p>Harbor is part of the Northern Territory cluster—seven Galinstanians living in isolation. When Dr. Kret captures Chime and subjects them to three days of torture, Harbor hides with the others, listening helplessly to Chime’s pain through the bismuth network. The helplessness marks Harbor deeply: a being defined by patience and steadiness, forced into inaction while a family member suffered. The rescue changes everything. Celectra’s team captures Kret, but he triggers a cave-in that traps everyone. Harbor works alongside the other Galinstanians to dissolve stone from within while humans dig from without. In the aftermath, Harbor emerges as the emotional anchor of the cluster—the one others turn to for steadiness. During the celebration following the rescue, Harbor meets Sofia, one of the human children who came with the expedition. Sofia, feeling Harbor’s patient, steady presence, names them “Harbor”—”because that’s where boats on Earth go to be safe from storms.” Harbor accepts the name with quiet wonder. The bond between Harbor and Sofia becomes one of the seven new bridges between species. Harbor’s steady presence helps Sofia process the intensity of first contact, while Sofia’s gentle curiosity helps Harbor move past the guilt of having hidden during Chime’s torture.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — The Communion Interface</h3>
+        <div class="arc-text">
+          <p>Harbor and the Northern Territory cluster are mentioned as being in a period of integration and healing. With their bonded humans now adolescents focused on school and growing up, direct contact is less frequent. Harbor remains a steady presence in the background of New Eden life, occasionally consulted for their patience and grounding energy.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Resonant Echo</h3>
+        <div class="arc-text">
+          <p>When the seven-year-old Bowers twins decode the acoustic signal at the Samaya Gallery, Harbor’s steady resonance provides a vital grounding anchor for the younger Galinstanians and humans involved. While they do not take a central role in the crisis resolution, their calm presence helps maintain stability in the colony as the new acoustic methods are tested.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>During the Four Rivers crisis, when the fourteen-year-old twins uncover harmonic fractures beneath the river settlements, Harbor helps maintain safety perimeters and calms the colony. Their steady resonance provides a grounding anchor for younger Galinstanians like Ripple. Later, Harbor helps integrate the newly rescued Resonant Echo collective, offering the same patient safety that Sofia once named in them. When the twins lead the rescue, Harbor pulses with quiet satisfaction: the steady ones are needed most when everything else shakes.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Polar Opposites &amp; The Steady Anchor</h3>
+        <div class="arc-text">
+          <p>As the adult twins take separate polar paths with Chime and Ripple, Harbor remains a grounding force for their bonded human, Sofia, who supports the polar expeditions from the surface. Harbor becomes a vital, calming presence for the colony’s children left behind, teaching them that love and connection remain constant even when their guardians are far away.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Wayfarer's Wake</h3>
+        <div class="arc-text">
+          <p>The Wayfarer departs into Ares’s deep-crust Memory Veins. Harbor feels the profound silence of the departure acutely. They step into a crucial emotional role, anchoring the younger Galinstanians and human children who are struggling with the absence of the crew. Harbor teaches the next generation that protection and love extend across any distance, even into the deep crust.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Two Ships, One Home</h3>
+        <div class="arc-text">
+          <p>The Odin vessel launches off-page, but Harbor helps the colony process this second major departure. Working closely with Sofia, Harbor ensures the deep-crust comms relays transmit comforting, protective resonance frequencies to the children at night. They become the undisputed emotional harbor of New Eden’s youth, a living shield against the anxieties of the expansion era.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Harbor</h3>
+        <div class="arc-text">
+          <p>An elder of the Northern Territory cluster, Harbor has fully embraced their role as the guardian of the colony’s collective memory and emotional safety. They watch the next generation thrive, knowing their fierce patience helped build a world where no one has to weather the storm alone. Their legacy is one of presence: the promise that when the waves crash, there will always be a safe place to land.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/harbor.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/harbor-identity-sheet.webp"
+        alt="Harbor (northern-territory) Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

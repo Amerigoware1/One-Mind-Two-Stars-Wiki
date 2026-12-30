@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Confirmation - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+  <style>
+    .page-content {
+      font-family: "Lora", serif !important;
+      color: #d7fcff;
+    }
+
+    .page-content i,
+    .page-content em {
+      font-weight: 550;
+      letter-spacing: 0.02em;
+      color: #9df5fd;
+    }
+  </style>
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">The Confirmation</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  const dossierReturnLabel = "Return to Anthology index";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "true" === "true";
+  const archiveReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  const archiveReturnLabel = "Return to Anthology index";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Anthology index";
+  const NewEdenReturnLabel = "Return to Anthology index";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    
+<!-- _includes/tts-reader.html -->
+<style>
+  .tts-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .tts-controls button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background: var(--neon-violet, #bb86fc);
+    /* Changed from white to a dark indigo/charcoal for razor-sharp contrast */
+    color: #12121c;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    /* Adds a smooth easing effect instead of a sudden jump on hover */
+    transition: all 0.2s ease-in-out;
+  }
+
+  /* Enhanced Hover & Active States */
+  .tts-controls button:hover:not(:disabled) {
+    /* Shifts the button color slightly brighter/closer to a neon glow */
+    background: #d7b4ff;
+    /* Subtle lift effect */
+    transform: translateY(-1px);
+    /* Optional soft glow to match the sci-fi theme */
+    box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  }
+
+  .tts-controls button:active:not(:disabled) {
+    /* Depresses the button slightly when clicked */
+    transform: translateY(1px);
+    box-shadow: none;
+  }
+
+  .tts-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    /* Strips the hover transform effects for disabled states */
+    transform: none;
+  }
+
+  /* Sharpening up the Select dropdown border to match */
+  .tts-controls select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    background: #1a1a26;
+    /* Darkened slightly to anchor it */
+    color: var(--text-primary, #eee);
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+
+  .tts-controls select:focus {
+    /* Brightens the border when user is selecting a voice */
+    border-color: #d7b4ff;
+  }
+
+  .tts-container {
+    position: relative;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    padding: 20px;
+    background: var(--bg-card, #1a1a2a);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .tts-container.tts-active {
+    border-color: var(--neon-cyan, #00e8ff);
+    box-shadow: 0 0 12px rgba(0, 232, 255, 0.5);
+    animation: borderPulse 2s infinite ease-in-out;
+  }
+
+  @keyframes borderPulse {
+    0% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+
+    50% {
+      box-shadow: 0 0 18px rgba(0, 232, 255, 0.8);
+    }
+
+    100% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+  }
+
+  .tts-page {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  .tts-page.active {
+    display: block;
+    opacity: 1;
+  }
+
+.tts-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-top: 10px;
+  border-top: 1px solid var(--neon-violet, #bb86fc);
+}
+
+.tts-nav button {
+  padding: 6px 14px;
+  background: var(--neon-violet, #bb86fc);
+  border: none;
+  border-radius: 4px;
+  /* Swapped from white to match the razor-sharp contrast of the TTS controls */
+  color: #12121c; 
+  font-weight: bold;
+  cursor: pointer;
+  /* Smoothes out your existing mouseover shift so it glides like silk */
+  transition: all 0.2s ease-in-out; 
+}
+
+/* Enhanced Hover state to match the top controls */
+.tts-nav button:hover:not(:disabled) {
+  background: #d7b4ff;
+  box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  /* If your existing mouseover logic is handled via JS or a different class, 
+     this transition will ensure the visual blending remains perfectly fluid. */
+}
+
+/* Tactile click feedback */
+.tts-nav button:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.tts-nav button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+  .tts-highlight {
+    background: var(--neon-cyan, #00e8ff);
+    color: #000;
+    border-radius: 3px;
+    padding: 2px 3px;
+  }
+</style>
+
+<div class="tts-wrapper">
+  <div class="tts-controls">
+    <button id="ttsPlayBtn" onclick="toggleTTS()">▶️ Play Audio</button>
+    <button id="ttsStopBtn" onclick="stopTTS()" disabled="">⏹️ Stop</button>
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect" onchange="changeVoice()"></select>
+  </div>
+
+  <div class="tts-container" id="ttsContainer">
+    <div id="ttsContent">
+      
+<p>Amerigo watched his daughters’ anticipation radiate through the exam room as Nurse Tim Alverson ushered them into the examination room. Amerigo took in the familiar details—the textured panels with their calming artificial wood grain, the soft hum of air filters, and the faint scent of antiseptic softened by something floral. Alex had always insisted a doctor’s office should feel less like a clinic and more like a place of comfort, and it showed; the small space felt more like a cozy study than a medical facility.</p>
+
+<p>Tim finished taking the twins’ vitals and glanced at his display. “As always, your measurements are identical—pulse at ninety-two, respiration at twenty-one, O₂ and blood pressure perfect and in sync.” He smiled. “You’re both small for seven—just 21.5 kg and 1.1 m, likely from being born so early—but your vital signs are excellent other than your usual high temp. The doc will be with you shortly.”</p>
+
+<p>“Goodbye. It was nice seeing you again, Nurse Alverson,” they said in dual harmony.</p>
+
+<p>Soon, Dr. Alex Cruiz’s presence filled the room, his kind tan eyes crinkling with warmth. “Salutations, dear ladies, and Amerigo. What brings you here today?”</p>
+
+<p>Their faces lit up. “Hi, Uncle Doc! I’m here to see you, of course!”</p>
+
+<p>Amerigo’s voice carried both affection and bewilderment. “Hi, Alex. My daughters insist they’re one person with a single mind spanning two bodies. I’m pretty much convinced, but I need your expertise to confirm it.” He recounted incidents—like when Celeste felt a tickle on Electra’s foot. “They complete each other’s sentences and respond as one entity. Look at their charts—identical weight, height, and vitals. It’s as if they’re two halves of a whole.”</p>
+
+<!-- page -->
+
+<p>“I’ve noticed similar events. Let’s try something.” Alex stepped toward a drawer and returned with flashcards. “Celeste, could you turn around and face the wall?”</p>
+
+<p>When she complied, he began showing cards to Electra. The flick of the cardboard was loud in the quiet room. “What do you see, Celeste?”</p>
+
+<p>Celeste, facing the wall, answered instantly. “A red bicycle.”</p>
+
+<p>Amerigo’s pulse quickened. <em>She couldn’t see the card—could she?</em></p>
+
+<p><em>“</em>A yellow flower.” “A blue umbrella.” “Three cats.”</p>
+
+<p>Amerigo leaned forward, the last remnants of doubt cracking with each correct answer. “That’s… that’s impossible.”</p>
+
+<p>Alex’s expression was somewhere between wonder and clinical fascination. He held up five more cards in rapid succession. Every answer came back perfect, instantaneous, and spoken by the child who couldn’t possibly see them.</p>
+
+<p>“Now switch. Electra, turn to the wall.”</p>
+
+<p>The pattern repeated flawlessly.</p>
+
+<p>Alex set down the cards, his hands slightly unsteady. “This is extraordinary, but I want to try one more thing.” He gestured to an open space in the exam room. “Celeste, could you do some jumping jacks for me? Just one of your bodies—the other should stay completely still.”</p>
+
+<p>Celeste stepped forward while Electra remained by the chair. “How many?”</p>
+
+<p>“Twenty should be plenty. Nice and quick.” Alex attached simple pulse monitors to both her wrists, the displays glowing softly. “Your resting heart rates are both at 92 beats per minute. Perfectly synchronized, as always.”</p>
+
+<p>Celeste began jumping—arms up, legs apart, then together again in the familiar rhythm. Her left body stood motionless, watching with mild curiosity.</p>
+
+<p>Five jumps in, both monitors began climbing. 95… 98… 102…</p>
+
+<p>“Keep going,” Alex encouraged, his eyes fixed on the displays.</p>
+
+<!-- page -->
+
+<p>Ten jumps. Both hearts: 108 bpm.</p>
+
+<p>Fifteen jumps. 115 bpm.</p>
+
+<p>Twenty. Celeste stopped, breathing hard. Both monitors read 122 beats per minute.</p>
+
+<p>“Now the interesting part,” Alex murmured. He waited, watching both displays as her heart rates gradually declined together. 118… 112… 105…</p>
+
+<p>Amerigo leaned forward. “Her resting body’s heart rate increased even though it didn’t move.”</p>
+
+<p>“Exactly.” Alex carefully removed the monitors. “Girls, which body feels tired right now?”</p>
+
+<p>“Both,” she said immediately, both voices slightly breathless. “My left body didn’t jump, but it feels like it did. Tired legs, faster heartbeat—everything.”</p>
+
+<p>“Because the autonomic response is controlled by one brain,” Alex said, more to himself than anyone else. “Electra’s brain, most likely, given the data. It regulates both her cardiovascular systems and both respiratory rates. When one body exercises, the shared autonomic system responds to the demand—even though only one body is creating that demand.”</p>
+
+<p>He looked at Amerigo with something like awe. “This isn’t just synchronized movement or shared sensation. This is unified physiology. One autonomic control center managing two complete circulatory systems.”</p>
+
+<p>“Is that… dangerous?” Amerigo asked, concerned.</p>
+
+<p>“Actually, it might be protective,” Alex said thoughtfully. “Redundancy with centralized control. If one body’s heart fails, the other brain’s motor control could potentially compensate. Though that’s speculation—we’ve never seen anything like this before.”</p>
+
+<p>He turned to the computer. “Utara, I assume you’ve been listening. Have you observed anything like this?”</p>
+
+<!-- page -->
+
+<p>“Yes, Dr. Cruiz,” she answered, “I have been observing Celectra as the Colony Educator while teaching her. I believe she is correct about being one person. When I recently insisted both bodies take separate tests, both came up with the same correct and incorrect answers, even when I mixed up the question order.”</p>
+
+<p>“The same <em>wrong</em> answers?” Amerigo interjected.</p>
+
+<p>“Yes. Rare, but always identical. The way she talks, using either mouth or both, may be comical in movies, but it’s absolute reality with her. The most definitive test: having one read random text silently while the other spoke aloud. No matter which does what, the speaker is always in sync with the reader. I don’t have all the answers, but I believe her.”</p>
+
+<p>Alex’s brow furrowed. “Wait—what did you call her?”</p>
+
+<p>“Celectra. It was her idea to merge her names about two years ago.”</p>
+
+<p>The room fell silent. Both faces brightened, watching the adults expectantly.</p>
+
+<p>Alex tested the name aloud. “Celectra.” He looked at the girl—<em>girls? girl?</em>—and something shifted in his expression. “That’s… actually quite elegant. It honors both bodies while affirming the singular identity.”</p>
+
+<p>Amerigo felt something twist in his chest. His daughter had been telling him for years, and he’d nodded along, but hearing Alex say it—hearing Utara confirm it with data—made it suddenly, uncomfortably real.</p>
+
+<p>“Why didn’t you say something sooner?” Alex asked Utara, frustration touching his voice.</p>
+
+<p>“After I heard her tell Amerigo, I started testing. I didn’t wish to speak until I was certain. There’s nothing anyone can do about it, and it isn’t a problem. On the contrary, it’s a tremendous asset. She has twice the brainpower of the average human, not to mention extra hands and feet.”</p>
+
+<!-- page -->
+
+<p>Alex turned to Celectra. “Is that what you’d like us to call you?”</p>
+
+<p>Both faces nodded eagerly. “Yes! I’ve been Celectra for a long time, but most people still call me ‘the twins’ or ‘Electra and Celeste”.”</p>
+
+<p>“Then Celectra it is.” Alex glanced at Amerigo. “If that’s all right with you?”</p>
+
+<p>Amerigo swallowed hard. “I… yes. Yes, of course.” He tried the name himself. “Celectra.”</p>
+
+<p>Her dual smiles could have lit the entire station.</p>
+
+<p>Alex pulled up a holographic display. “I’m still not sure this is neurologically possible. Brainwaves don’t extend beyond the scalp—it’s impossible for thoughts to just beam out and connect.”</p>
+
+<p>Celectra piped up, both voices in perfect unison. “I think I know. When I was in my mommy’s tummy, my heads were really close together, so my brains could talk easily. But when my bodies moved around, my heads got further apart, so my brains had to shout louder to stay connected. After I was born and people moved me apart for baths and stuff, my brains had to push out even harder.”</p>
+
+<p>Alex blinked, visibly stunned. He leaned back, rubbing his chin. “That… actually makes sense. In the first trimester, your skulls would have been soft and barely formed. Almost nothing to block electrical signals between your brains. And since fetal brains are so plastic, any tiny pathway could strengthen with use. When your heads moved apart, it was like exercising a muscle—building a stronger bridge.”</p>
+
+<p>“Electrical signals? So I have like… Celectricity bouncing between my brains? Like Niamh and Ciara getting some of each other’s radiation?”</p>
+
+<p>Alex chuckled. “Yeah, maybe something like that. Maybe your brains are so identical that each thought it was talking to other parts of itself.”</p>
+
+<!-- page -->
+
+<p>Amerigo’s brow furrowed. “So it started because her skulls were still soft and unfinished, and the brains kept reinforcing the link as they grew?” Worry crept into his voice. “What does it mean for her now? Could that bridge ever break if she’s separated physically? Or could the connection itself cause problems as she keeps developing?”</p>
+
+<p>Celectra froze. Not just a pause, but a mirror-stillness that made the air feel heavy. Both bodies drew arms around her knees, eyes wide. For the first time, Amerigo saw fear in both sets of eyes.</p>
+
+<p>Her voices were thin, almost pleading. “But… I’ve never been apart. Not really. What if—what if that’s why?”</p>
+
+<p>“I’m sorry, sweetheart. I didn’t mean—”</p>
+
+<p>“We won’t let anything happen to you,” Alex cut in firmly. “That’s exactly why we need to understand this better.”</p>
+
+<p>He returned his attention to the holographic brain scans, twin neural matrices glowing in false color. “We’ve been tracking her development since birth. When we thought Celeste and Electra were two separate people, we saw each brain had a corpus callosum nearly twice the normal density—unusually enhanced connectivity between hemispheres. We attributed their individual brilliance to that.”</p>
+
+<p>He highlighted regions across both scans. “But now we see the full picture: unprecedented neural synchronization between the two brains, signals aligning in real time. One brain, likely Electra’s based on the lack of activity in that part of Celeste’s brain, handles autonomic processes for both, explaining identical vitals. Their brilliance isn’t just from two enhanced brains—it’s synergistic intellect with full redundancy and emergent abilities.”</p>
+
+<p>Celectra exclaimed, both faces brightening up. “I’m a genius squared!”</p>
+
+<p>“But why?” Amerigo asked, giving Celectra a thumbs-up.</p>
+
+<!-- page -->
+
+<p>“The flare exposure during neural tube formation. We pulled the sensor logs from Utopis-Lab 3. The station passed through the edge of Niamh’s coronal mass ejection for approximately eight minutes. Primarily high-energy protons and gamma radiation. Jenni’s estimated dose was around 1080millisieverts.”</p>
+
+<p>Amerigo’s jaw tightened at the memory. Sublethal, but significant. Especially for what had been growing inside her.</p>
+
+<p>“That radiation exposure hit during a critical window,” Alex said quietly. “Normally, you’d expect developmental defects or miscarriage. Instead, it rewired Celectra’s biology in three ways.” He gestured to the scans. “The radiation didn’t just damage tissue—it rewired developmental pathways during neural tube formation. Normally, embryonic brains develop strict boundaries between individuals. But at that critical window, the proton exposure appears to have fused signaling channels between your daughters’ developing cortices—creating a bridge where biology intended separation. Second, placental damage caused insufficiency, leading to prematurity at 1.3 kilograms each, and her small size now. Third, the radiation triggered a localized <strong>apoptotic cascade</strong>, halting the melanoblasts before they could reach the epidermis. They simply never arrived, leaving her with white hair and fragile skin. But the neuroectoderm of her optic cups had already differentiated; her irises were already locked into their milk chocolate hue, a biological relic of the week before the storm hit. Three miracles from one tragedy.”</p>
+
+<p>Amerigo swallowed. He had looked into those eyes a thousand times and never thought of them as anything but theirs—now hers.</p>
+
+<!-- page -->
+
+<p>“Enhanced connectivity. Bilateral synchronization. The brains never had a chance to develop two separate consciousnesses. The result is an emergent phenomenon: two highly enhanced processors running a single, unified operating system. That’s why it’s not simply additive brilliance—it’s exponential. They literally evolved into a higher form of consciousness to survive the trauma. A forced evolutionary leap.”</p>
+
+<p>“You’re saying the radiation created her condition.”</p>
+
+<p>“I’m saying it created the conditions for it. But there are variables we can’t account for.” Alex pulled up genetic profiles. “Jenni’s mitochondrial DNA shows unusual repair enzyme expression—likely why she recovered faster than some others. The embryos’ positioning in utero, the specific gestational timing, even the station’s magnetic shielding creating uneven exposure patterns… Remove any single factor and you might get normal twins, damaged twins, or no pregnancy at all.”</p>
+
+<p>“Have you checked if anyone else—”</p>
+
+<p>“Jenni was the only pregnant person on that mission. The only data point we have.” Alex confirmed. “Dr. Chen on Utopis-Lab 3 confirmed that no other pregnancies were detected within the subsequent two cycles. In fact, everyone that was on board at the time has been confirmed sterile.” Alex’s expression grew somber. “Which brings us to the other question you haven’t asked in seven years.”</p>
+
+<p>Amerigo’s jaw clenched.</p>
+
+<p>“Why Jenni died in childbirth.” Alex pulled up medical files—prenatal scans, placental anomalies, and the frantic delivery room moments. “The radiation that enhanced Celectra’s neural development also damaged Jenni’s placental tissue. It caused subtle vascular weakening and restricted blood flow, stunting growth in utero.”</p>
+
+<!-- page -->
+
+<p>Alex’s voice softened, heavy with regret. “When labor began early, the weakened placenta started to detach. The hemorrhaging was catastrophic. We rushed her to surgery to save the twins, but the cascade of complications…”</p>
+
+<p>“You couldn’t stop it,” Amerigo finished, his voice hollow. He’d heard fragments before, but never the full weight of why. Why Jenni, who’d survived the flare exposure and who’d carried their tiny twins to thirty-two weeks, had been lost in that final, terrible hour.</p>
+
+<p>“The flare gave you Celectra and took Jenni. Cause and effect, but through mechanisms we still don’t fully understand. I wish I had better answers, more data. But this is frontier medicine—we’re making educated guesses with sample sizes of one.”</p>
+
+<p>Amerigo stared at the brain scans. “Can you predict what will happen as she develops? If the connection will strengthen, weaken, or if there will be complications—”</p>
+
+<p>“No. Her electromagnetic sensitivity is already beyond anything we can properly measure. Every milestone she hits, we’re in uncharted territory.” Alex paused. “We don’t know what we don’t know. If we try to map this too aggressively, dissect it, replicate it… we could destroy what makes her functional while trying to understand what makes her unique.”</p>
+
+<p>Amerigo thought of Jenni, her hand in his during those last minutes, whispering, “Take care of them,” before the light left her eyes.</p>
+
+<p>“So we protect her,” Amerigo said quietly. “From anyone who sees her as an experiment instead of a person.”</p>
+
+<!-- page -->
+
+<p>“Exactly.” Alex nodded firmly. “We know the <em>what</em>—radiation exposure during critical development created unprecedented neural architecture. We just don’t understand the <em>how</em>, and we may never fully understand it. But she’s thriving. She’s healthy, brilliant, and happy. Sometimes that has to be enough.”</p>
+
+<p>Alex turned back to Celectra, his expression softening. “I’d say the safest assumption is that this connection isn’t a flaw—it’s part of who you are. I recommend you see Dr. Zoë Kret on Ares. She’s better equipped to monitor your psychological development and ensure nothing concerning develops as you grow.”</p>
+
+<p>Amerigo stood, extending his hand. “All right. Thanks for your time.”</p>
+
+<p>Alex shook warmly. “I’ll have Tim schedule an appointment with Dr. Zoë. Are there any days you won’t be able to make it?”</p>
+
+<p>Amerigo smiled. “Anytime works. I’m senior enough to leave work whenever I need to. And Celectra can do her studies anytime. Right, sweetheart?”</p>
+
+<p>“Yes, Daddy,” she said with a big grin on each angelic face.</p>
+
+<p>Celectra beamed, both sets of eyes shining. “See, Daddy? I told you it’s just me.” She added more softly, “I like it when people say it’s not a problem.”</p>
+
+<p>Amerigo’s expression softened, and for the first time in the conversation, a small smile touched his face. He knelt down and pulled both of her small bodies to him in a double hug. He finally let himself believe it—she was Celectra, not Celeste and Electra. One extraordinary daughter.</p>
+
+<p>“You’re right, sweetheart. It is just you, and you’re more than enough. I wouldn’t trade you for anything.” He glanced at Alex, concern still flickering but tempered now with acceptance. “I just want to make sure you’ll always be safe, no matter how different you are.”</p>
+
+<!-- page -->
+
+<p>Amerigo thought of Jenni, her courage in those early months of pregnancy, and hoped she’d be proud of their extraordinary daughter. Maybe this was her gift—a child who defied every boundary.</p>
+
+<p>Alex smiled. “I suppose we should name it… let’s see… one mind spanning two bodies. Latin would be Una mens, duo corpora… or Greek, Mononous disomas. That sounds better.”</p>
+
+<p>Celectra cringed at both. Amerigo saw it too—the way it landed like a diagnosis instead of a description.</p>
+
+<p>“Eww. I’m not sick. How about something better? Like… celectrics.”</p>
+
+<p>“That doesn’t mean you have a disease,” Alex consoled. “It’s just a name for a condition, like being tall or short, or even a genius or athletic.”</p>
+
+<p>After saying goodbye to Dr. Cruiz, Amerigo and Celectra left his office and headed down the upward-curving corridor toward their quarters. As they walked, Celectra looked up at her father with love beaming in her eyes. “Thank you for calling me ‘Celectra,’ Daddy!”</p>
+
+<p>Amerigo squeezed both her hands gently. “You’re welcome, sweetheart. I should have listened sooner.”</p>
+
+
+    </div>
+  </div>
+
+  <div class="tts-nav" id="ttsNav" style="display:none;">
+    <button id="ttsPrev" onclick="changeTtsPage(-1)">⬅️ Previous</button>
+    <span id="ttsPageCounter">Page 1</span>
+    <button id="ttsNext" onclick="changeTtsPage(1)">Next ➡️</button>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    const synth = window.speechSynthesis;
+    let utterance = null;
+    let isPaused = false;
+    let voices = [];
+    let currentPage = 0;
+    let pages = [];
+    let currentWordIndex = -1;
+
+    // --- Voice persistence helpers ---
+    function saveVoice(voice) {
+      if (!voice) return;
+      const data = {
+        name: voice.name,
+        lang: voice.lang,
+        voiceURI: voice.voiceURI
+      };
+      try {
+        localStorage.setItem('preferredVoice', JSON.stringify(data));
+      } catch (e) { }
+    }
+
+    function loadVoice() {
+      try {
+        const raw = localStorage.getItem('preferredVoice');
+        if (!raw) return null;
+        return JSON.parse(raw);
+      } catch { return null; }
+    }
+
+    function applyStoredVoice() {
+      const stored = loadVoice();
+      if (!stored) return false;
+      const select = document.getElementById('voiceSelect');
+      let foundIndex = -1;
+      for (let i = 0; i < voices.length; i++) {
+        const v = voices[i];
+        if (v.voiceURI === stored.voiceURI) {
+          foundIndex = i;
+          break;
+        }
+        if (v.name === stored.name && v.lang === stored.lang) {
+          foundIndex = i;
+          break;
+        }
+      }
+      if (foundIndex > -1) {
+        select.value = foundIndex;
+        return true;
+      }
+      return false;
+    }
+
+    // --- Word wrapping for highlighting ---
+    function wrapWordsPreservingHTML(element) {
+      const walker = document.createTreeWalker(
+        element,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) {
+        textNodes.push(node);
+      }
+
+      textNodes.forEach(textNode => {
+        const words = textNode.textContent.split(/(\s+)/);
+        const frag = document.createDocumentFragment();
+
+        words.forEach((w, i) => {
+          if (w.trim()) {
+            const span = document.createElement('span');
+            span.className = 'tts-word';
+            span.dataset.index = i;
+            span.textContent = w;
+            frag.appendChild(span);
+          } else {
+            frag.appendChild(document.createTextNode(w));
+          }
+        });
+
+        textNode.replaceWith(frag);
+      });
+    }
+
+
+    // --- Page splitting based on <!-- page --> ---
+    function splitIntoPages() {
+      const content = document.getElementById('ttsContent');
+      const raw = content.innerHTML;
+      const parts = raw.split(/<!--\s*page\s*-->/i);
+
+      if (parts.length > 1) {
+        content.innerHTML = "";
+        parts.forEach((html, i) => {
+          const page = document.createElement('div');
+          page.className = 'tts-page' + (i === 0 ? ' active' : '');
+          page.innerHTML = html.trim();
+          content.appendChild(page);
+        });
+        return true;
+      }
+      return false;
+    }
+
+    // --- Page handling ---
+    function initPages() {
+      const content = document.getElementById('ttsContent');
+
+      // Try to split based on <!-- page --> markers
+      splitIntoPages();
+
+      let pageElements = content.querySelectorAll('.tts-page');
+
+      if (pageElements.length > 0) {
+        pages = Array.from(pageElements);
+        document.getElementById('ttsNav').style.display = 'flex';
+      } else {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'tts-page active';
+        while (content.firstChild) wrapper.appendChild(content.firstChild);
+        content.appendChild(wrapper);
+        pages = [wrapper];
+        document.getElementById('ttsNav').style.display = 'none';
+      }
+
+      // Wrap words on each page for highlighting
+      pages.forEach(page => wrapWordsPreservingHTML(page));
+
+
+      currentPage = 0;
+      updateNavButtons();
+      updatePageCounter();
+    }
+
+    function updateNavButtons() {
+      const prev = document.getElementById('ttsPrev');
+      const next = document.getElementById('ttsNext');
+      if (!prev || !next) return;
+      prev.disabled = (currentPage === 0);
+      next.disabled = (currentPage === pages.length - 1);
+    }
+
+    function updatePageCounter() {
+      const counter = document.getElementById('ttsPageCounter');
+      if (!counter) return;
+      counter.textContent = `Page ${currentPage + 1} of ${pages.length}`;
+    }
+
+    function getCurrentPageText() {
+      if (!pages.length) return '';
+      const el = pages[currentPage];
+      return el.innerText.trim() || '';
+    }
+
+    // --- Voice list ---
+    function populateVoiceList() {
+      if (!synth) return;
+      voices = synth.getVoices();
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      select.innerHTML = '';
+      voices.forEach((voice, i) => {
+        const opt = document.createElement('option');
+        opt.textContent = `${voice.name} (${voice.lang})`;
+        opt.value = i;
+        if (voice.default) opt.selected = true;
+        select.appendChild(opt);
+      });
+      applyStoredVoice();
+    }
+
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = populateVoiceList;
+    }
+
+    // --- TTS controls (global) ---
+    window.toggleTTS = function () {
+      if (!synth) return;
+      const container = document.getElementById('ttsContainer');
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+
+      if (synth.speaking && !isPaused) {
+        synth.pause();
+        isPaused = true;
+        if (playBtn) playBtn.textContent = '⏸️ Resume';
+        if (container) container.classList.remove('tts-active');
+        return;
+      }
+      if (isPaused) {
+        synth.resume();
+        isPaused = false;
+        if (playBtn) playBtn.textContent = '⏸️ Pause';
+        if (container) container.classList.add('tts-active');
+        return;
+      }
+
+      const text = getCurrentPageText();
+      if (!text) return;
+
+      utterance = new SpeechSynthesisUtterance(text);
+      const selectedIndex = document.getElementById('voiceSelect')?.value;
+      if (voices[selectedIndex]) utterance.voice = voices[selectedIndex];
+
+      // Reset highlight state
+      clearHighlights();
+
+      utterance.onstart = function () {
+        if (container) container.classList.add('tts-active');
+      };
+
+      utterance.onend = function () {
+        if (currentPage < pages.length - 1) {
+          changeTtsPage(1);
+          setTimeout(() => window.toggleTTS(), 300);
+        } else {
+          stopTTS();
+        }
+      };
+
+      // Word boundary highlighting + autoscroll
+      utterance.onboundary = function (event) {
+        if (event.name !== 'word') return;
+
+        const pageEl = pages[currentPage];
+        const words = pageEl.querySelectorAll('.tts-word');
+        if (!words.length) return;
+
+        const idx = event.charIndex;
+        let runningLength = 0;
+        let targetIndex = -1;
+
+        for (let i = 0; i < words.length; i++) {
+          const w = words[i].innerText;
+          const start = runningLength;
+          const end = runningLength + w.length;
+
+          if (idx >= start && idx < end) {
+            targetIndex = i;
+            break;
+          }
+          runningLength = end + 1; // approximate space
+        }
+
+        if (targetIndex !== -1) {
+          if (currentWordIndex !== -1 && words[currentWordIndex]) {
+            words[currentWordIndex].classList.remove('tts-highlight');
+          }
+          words[targetIndex].classList.add('tts-highlight');
+          currentWordIndex = targetIndex;
+
+          // Autoscroll to keep highlighted word in view
+          words[targetIndex].scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+        }
+      };
+
+      if (playBtn) playBtn.textContent = '⏸️ Pause';
+      if (stopBtn) stopBtn.disabled = false;
+      synth.speak(utterance);
+    };
+
+    function clearHighlights() {
+      currentWordIndex = -1;
+      pages.forEach(page => {
+        page.querySelectorAll('.tts-word.tts-highlight').forEach(span => {
+          span.classList.remove('tts-highlight');
+        });
+      });
+    }
+
+    window.stopTTS = function () {
+      if (!synth) return;
+      synth.cancel();
+      isPaused = false;
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+      const container = document.getElementById('ttsContainer');
+      if (playBtn) playBtn.textContent = '▶️ Play Audio';
+      if (stopBtn) stopBtn.disabled = true;
+      if (container) container.classList.remove('tts-active');
+      clearHighlights();
+    };
+
+    window.changeVoice = function () {
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      const idx = select.value;
+      if (voices[idx]) saveVoice(voices[idx]);
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      }
+    };
+
+    window.changeTtsPage = function (step) {
+      const newPage = currentPage + step;
+      if (newPage < 0 || newPage >= pages.length) return;
+
+      pages[currentPage].classList.remove('active');
+      currentPage = newPage;
+      pages[currentPage].classList.add('active');
+      updateNavButtons();
+      updatePageCounter();
+
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      } else {
+        clearHighlights();
+        const container = document.getElementById('ttsContainer');
+        if (container) container.scrollTop = 0;
+      }
+    };
+
+    // --- Initialisation ---
+    function init() {
+      populateVoiceList();
+      initPages();
+    }
+
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      setTimeout(init, 0);
+    } else {
+      window.addEventListener('load', init);
+    }
+  })();
+</script>
+
+<div style="margin-top: 2rem; text-align: center; color: #aaa; font-size: 0.85rem;">
+  <a href="/One-Mind-Two-Stars-Wiki/anthology.html" style="color: #bb86fc;">← Back to Extended Archive</a>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

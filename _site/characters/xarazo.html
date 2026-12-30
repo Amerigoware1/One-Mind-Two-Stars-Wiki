@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xara Zo Carisco - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Xara Zo Carisco</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Xara Zo Carisco"
+           data-true-orientation="Heterosexual"
+           data-orientation-threshold="13"
+           data-birthday="November 15, 2247"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book6.webp"
+               alt="Xara Zo Carisco"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Carisco-Bowers Extended Family; Resonance Stewardship Program (Senior Planetary Harmonic Geologist)</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>November 15, 2247</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="Not yet born">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images=""
+                data-book-age="Not yet born">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book3.webp"
+                data-book-age="Infant">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book4.webp"
+                data-book-age="7.2">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book5.webp"
+                data-book-age="14.2">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book6.webp"
+                data-book-age="21.1">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book7.webp"
+                data-book-age="28.1">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book8.webp"
+                data-book-age="35.1">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book9.webp"
+                data-book-age="42.1">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Dr. Xara Zo Carisco-Aoki (née Carisco) is the younger of Celectra’s twin daughters and Ares’ foremost Planetary Harmonic Geologist. At seven years old in Book 4, she experiences resonance as structure — patterns, geometry, timing, flow. By twenty-one, her arc shifts from rigid analysis to profound integration.</p>
+
+    <p>During the “Polar Opposites” crisis, she learns that structure and feeling are not opposites, but partners. As the romantic partner of Kael Aoki and mother to Jasper, Xara evolves into a leader who builds frameworks not to control the world, but to give its wild, beautiful rhythms a safe place to flourish. She is the “mind” to Jenni’s “heart,” forming the structural bedrock of the colony’s next generation.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Xara stands at 164.7 cm with a slender, poised build. She has medium brown skin (6) with a warm undertone, and dark brown (8), thick, voluminous curly hair that she often pulls back or styles with bismuth-thread beads. Her dark brown, almond-shaped eyes carry a sharp, observant intelligence, though by her twenties, they have lost their teenage guardedness, replacing it with a warm, grounded stillness.</p>
+
+    <p>She favors Listener Corps practical attire with bismuth-thread accents, and like many in her family, she rarely wears shoes indoors, preferring to feel the subtle vibrations of the colony’s architecture through the soles of her feet. She moves with deliberate grace, her posture reflecting a mind that is always mapping the space around her.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Xara is defined by her evolved analytical clarity, quiet intensity, and hard-won intuitive trust. She has transitioned from a rigid “think first” analyst to a balanced “pattern weaver” who understands that data is only half the truth.</p>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li><strong>Planetary Harmonic Geology:</strong> Unparalleled ability to visualize and map the structural flow of the bismuth network across entire planetary scales.</li>
+      <li><strong>Intuitive Bridging:</strong> Having learned from Kael, she can now translate raw acoustic emotion into testable, structural hypotheses.</li>
+      <li><strong>Collaborative Problem-Solving:</strong> She no longer tries to solve everything alone; she knows how to lean on her twin, her partner, and her team.</li>
+      <li><strong>Protective Grounding:</strong> She creates safe, structured environments for her son and her team to take creative risks.</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>Occasional lingering perfectionism; she can still become frustrated when others don’t see the patterns as clearly as she does.</li>
+      <li>“Channel conflict”: When her visual maps and acoustic feelings disagree, she can momentarily freeze, though she has learned to use Kael’s grounding rhythms to break the loop.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Kael Aoki</strong> — romantic partner and husband; the “tempo” to her “geometry.” Kael pulls her out of her analytical spirals, teaching her to feel the music rather than just map it.</li>
+      <li><strong>Jasper Aoki-Carisco</strong> — son; a beautiful blend of Xara’s analytical mind and Kael’s acoustic soul. He is her greatest challenge and her greatest joy.</li>
+      <li><strong>Jenni Jo Carisco-Bowers</strong> — twin sister; their dynamic has matured from childhood codependency to profound interdependence. Where Jenni feels, Xara analyzes; together, they are the complete picture.</li>
+      <li><strong>Dr. Elara Vance</strong> — sister-in-law; they share a brilliant intellectual rapport. Elara analyzes micro-biological patterns, while Xara analyzes macro-harmonic geometry.</li>
+      <li><strong>Ripple</strong> — intellectual partner and Galinstanian bond; their collaboration remains the backbone of the Stewardship Program’s deepest discoveries.</li>
+      <li><strong>Celectra &amp; Jaxon</strong> — parents; Celectra nurtured her analytical gifts, while Jaxon provided the steady, engineering-grounded love that makes Xara feel safe enough to let go of control.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Xara’s journey is about the evolution of control. As a child and teenager, she believed that if she could just map the pattern perfectly, she could prevent any harmonic disaster. But the “Polar Opposites” crisis at the Southern Pole teaches her that some patterns are meant to be felt, not just measured. By marrying Kael and raising Jasper, Xara learns that true stewardship isn’t about rigidly enforcing order; it’s about building a strong enough foundation that the wild, beautiful chaos of life can safely dance upon it.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>First Maps (Book 4):</strong> At age seven, begins mapping Ripple’s harmonic fluctuations using stones, toys, and water ripples.</li>
+      <li><strong>Pattern Weaver (Book 5):</strong> Joins the Resonance Stewardship Program, specializing in harmonic geometry during the Four Rivers crisis.</li>
+      <li><strong>The Polar Crisis (Book 6):</strong> At the Southern Pole, her holopad maps fail. She shuts them off, trusts Kael’s acoustic guidance, and maps the “syncopated downbeat” of the anomaly, saving the colony.</li>
+      <li><strong>The Conception of Jasper (Book 6):</strong> She and Kael conceive their son organically, symbolizing her ultimate trust in the natural, un-mapped rhythm of life.</li>
+      <li><strong>The Planetary Survey (Book 7):</strong> Joins the Global Survey Team as Lead Planetary Harmonic Geologist, mapping the deep-cave resonance highways of Ares for The Wayfarer.</li>
+      <li><strong>The Refusal (Book 8):</strong> She lets Jasper quit formal Stewardship training to play in a youth ensemble, choosing his happiness over her need to optimize his gift.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="xaras-observations">Xara’s Observations</h2>
+    <ul>
+      <li>“Ripple likes them? Or recognizes their resonance pattern? … Same thing.” — Xara, age 8 (Book 4)</li>
+      <li>“Jenni feels what’s wrong. I figure out why. Together we’re not missing anything.” — Xara, age 14 (Book 5)</li>
+      <li>“Stop looking at the wobble, Xara. Feel the downbeat.” — Kael, reminding her during the Polar Crisis (Book 6)</li>
+      <li>“I used to think the map was the territory. Kael taught me that the map is just the shadow of the song. You have to stand in the music to really know it.” — Xara, age 21 (Book 6)</li>
+      <li>“I don’t need to fix his rhythm, Jaxon. I just need to make sure the floor is solid when he plays.” — Xara, on raising Jasper (Book 7)</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Structure and Song:</strong> Learning that analysis and intuition are complementary, not competitive.</li>
+      <li><strong>Letting Go of Control:</strong> Moving from a need to optimize and predict, to a willingness to trust the unknown.</li>
+      <li><strong>The Mirrored Partnership:</strong> How her relationship with Kael perfectly balances Jenni’s relationship with Elara, creating a unified family dynamic.</li>
+      <li><strong>Legacy of Names:</strong> Carrying forward the names of Xara Kret and Zoë Carisco, making them her own through a legacy of both wisdom and warmth.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Her middle name “Zo” honors her grandmother Zoë, while her first name honors her adoptive great-grandmother Xara.</li>
+      <li>She began mapping patterns before she could read — her first “charts” were arrangements of colored stones.</li>
+      <li>Logic, the Galinstanian elder, once called her “the one who sees the numbers in the music.”</li>
+      <li>She and Kael have a private dynamic where he will physically tap a steady, slow rhythm on her back or desk to ground her when she enters an analytical spiral.</li>
+      <li>She keeps a detailed journal of every harmonic anomaly she’s observed, dating back to age seven, but she now leaves the last page of each entry blank, writing: “For the part I couldn’t map.”</li>
+      <li>She rarely wears shoes indoors, a habit she picked up from her mother, allowing her to feel the subsonic vibrations of the colony’s architecture.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Birth and Early Bonding</h3>
+        <div class="arc-text">
+          <p>Xara is born during the events of Book 3. She is named after her adoptive grandmother’s mother (Xara) and her adoptive grandmother (Zoë). Even as an infant, she shows unusual focus and sensitivity to harmonic patterns.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Resonant Echo (age-7.2)</h3>
+        <div class="arc-text">
+          <p>At seven, Xara has known Ripple for five years. She is fascinated by Ripple’s harmonic fluctuations and begins mapping them with stones, toys, and water ripples. When the twins decode the acoustic signal at the Samaya Gallery, Xara’s early observations help Celectra interpret the resonance anomalies. Her analytical clarity becomes essential during the Great Resonance, proving that structure and intuition can work hand-in-hand from a very young age.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Four Rivers Resonance (age-14.2)</h3>
+        <div class="arc-text">
+          <p>At fourteen, Xara becomes a junior member of the Resonance Stewardship Program. When the twins uncover harmonic fractures beneath the river settlements, Xara specializes in harmonic geometry and anomaly detection. Working with Ripple and Jenni, she helps map the long-term stability of the planetary network. Her arc centers on becoming a “pattern weaver” — someone who sees the structure beneath the song and helps guide the rescue through the chaos.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Polar Opposites &amp; The Syncopated Map (age-21.1)</h3>
+        <div class="arc-text">
+          <p>At twenty-one, Xara travels to the Southern Pole of Ares during the “Polar Opposites” crisis. Separated from her twin, her analytical maps fail to predict a chaotic, fractal harmonic shift. Her partner, Kael, guides her through long-range acoustic relay, teaching her to stop analyzing the data and feel the “syncopated downbeat.” By trusting intuition over pure structure, she maps the crisis and saves the colony. Following the crisis, she and Kael conceive their son, Jasper, organically—a testament to her learning to let go of absolute control and trust the natural rhythm of life.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Planetary Harmonic Geologist (age-28.1)</h3>
+        <div class="arc-text">
+          <p>As the Global Planetary Survey Team departs New Eden aboard The Wayfarer to explore the deep caves, Xara’s role becomes critical. She is no longer just mapping the bismuth network under the colony; she is mapping the entire planet’s deep-cave resonance highways. She looks for planetary tectonic fault lines, harmonic “dead zones,” and the deep structural connections between the four settlements. She provides the “weather forecast” for planetary resonance, telling the team where it is safe to travel and where the subterranean rivers flow. She balances this demanding career with motherhood to toddler Jasper, learning to let him experience the world without forcing his gifts into a rigid framework.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Architect of Echoes &amp; The Sleipnir Horizon (age-35.1)</h3>
+        <div class="arc-text">
+          <p>Xara leads a major initiative to integrate acoustic and EM mapping into a unified Stewardship protocol. As the colony prepares to launch The Sleipnir toward Odin, Xara’s harmonic models are adapted to help the next-gen crew understand the acoustic risks of interplanetary travel. When Jasper (age 13) quits formal training to play in a youth ensemble, Xara must confront her deepest perfectionism. She learns the hardest lesson of her life: love is not optimization. She supports his choice, and when a colony-wide crisis hits, she trusts his unconventional “composite score” to save the day. She and Kael establish a beautiful, chaotic, and deeply loving domestic rhythm, proving that structure and spontaneity can coexist.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Pattern Weaver (age-42.1)</h3>
+        <div class="arc-text">
+          <p>In her early forties, Xara is a revered elder stateswoman of harmonic geometry on Ares. She has fully stepped out of Jenni’s shadow, recognized not just as a twin, but as the architect of the colony’s modern resonance frameworks. Jasper (age 20) premieres his first human-Galinstanian composition, and Xara watches from the front row, finally understanding that the most beautiful patterns are the ones you cannot predict. The Wayfarer and Sleipnir journeys are the steady backdrop news of her days, and her work ensures that as humanity reaches for the stars, they carry the harmonic wisdom learned from the deep caves of Ares.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/xarazo.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/xarazo-identity-sheet.webp"
+        alt="Xara Zo Carisco Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

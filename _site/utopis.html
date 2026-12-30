@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utopis - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Utopis</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+<table class="infobox">
+    <tr>
+      <td colspan="2" class="text-center pb-2">
+        <img src="/One-Mind-Two-Stars-Wiki/assets/images/utopis.png" alt="Utopis Space Station" class="portrait" />
+        <div class="image-caption">Utopis Space Station</div>
+      </td>
+    </tr>
+    <tr><th>Type</th><td>Interstellar spaceship / Orbital space station</td></tr>
+    <tr><th>Operator</th><td>New Eden Colony, overseen by AI Utara</td></tr>
+    <tr><th>Launched</th><td>October 9, 2125, 02:40 PM CDT (fictional launch)</td></tr>
+    <tr><th>Destination</th><td>Ares, moon of Chaos, 45 light-years from Earth</td></tr>
+    <tr><th>Journey Duration</th><td>~79 years proper time, ~90 years objective time</td></tr>
+    <tr><th>Maximum Speed</th><td>0.5c</td></tr>
+    <tr><th>Diameter</th><td>~403 meters</td></tr>
+    <tr><th>Rotation Rate</th><td>2 RPM (post-arrival, as station)</td></tr>
+    <tr><th>Artificial Gravity</th><td>0.9 g centrifugal (post-arrival); 0.9 g propulsion during journey</td></tr>
+    <tr><th>Habitat Levels</th><td>3 stories</td></tr>
+    <tr><th>Colonists Transported</th><td>300 adults (no children aboard)</td></tr>
+    <tr><th>Population after rehabilitation, lab separation, and surface move</th><td>~100 adults remaining aboard Utopis station</td></tr>
+    <tr><th>Book 1 Station Population</th><td>~195 residents aboard Utopis, including 95 children born after arrival</td></tr>
+    <tr><th>Orbit</th><td>Geostationary at an altitude of 25,265 km above the New Eden equator, Ares</td></tr>
+    <tr><th>Detached Components</th><td>Utopis-Labs 1–3 (mobile research platforms)</td></tr>
+    <tr><th>AI System</th><td><a href="/One-Mind-Two-Stars-Wiki/characters/utara.html">Utara</a> (sentient central computer)</td></tr>
+</table>
+</div>
+<div class="article-content">
+<div class="card-bg">
+
+    <p><strong>Utopis</strong> is an interstellar spaceship and subsequent orbital space station. Launched on October 9, 2125, at 02:40 PM CDT, it transported 300 adult colonists 45 light-years to the moon Ares, establishing the colony town of New Eden near the equator. All passengers were adults; no children made the journey or were subjected to cryosleep. Controlled by the sentient AI Utara, the ship completed its journey under continuous 0.9 g propulsion, with colonists in cryosleep for ~78.53 years proper time or ~90 years objective time, awakening post-arrival in 2215. After a one-year rehabilitation period in orbit, the three habitat rings separated as Utopis-Labs 1–3, and most colonists moved down to Ares as construction made surface habitation possible. About 100 adults remained aboard the core cylinder, which now operates as the Utopis space station in geostationary orbit 25,265 km above New Eden. With fewer residents aboard, the station’s modular quarters could be combined—two or more original quarters converted into multiroom family units—allowing families to start comfortably. By Book 1, the station houses ~195 residents, including 95 children born after arrival. Seventeen years post-arrival, the colony’s population is distributed across Utopis, three mobile research labs, and New Eden, with a total population of ~800, including offspring like Celectra.</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+
+    <p>The Utopis was designed for a ~78.53-year journey (proper time) to Ares, accelerating to 0.5c over 216 days, maintaining constant velocity for ~77.345 years, and decelerating over 216 days, all under 0.9 g propulsion. Colonists relied on cryosleep within gyroscopic hammock-suspended pods to endure the trip, awakening in orbit for a 1-year rehabilitation period. The station now supports a growing population, oversees the surface colony, and facilitates research, with a fully equipped hydroponics bay for immediate use.</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="design-and-structure">Design and Structure</h2>
+
+    <p>The Utopis features a cylindrical habitat module with an external shell diameter of approximately 400 meters. It rotates at 2 RPM post-arrival to generate ~0.9 g centrifugal gravity, though during the journey, 0.9 g propulsion provided gravity, negating the need for rotation.</p>
+    <div class="text-center">
+<a href="/One-Mind-Two-Stars-Wiki/assets/images/gallery/utopis.svg" target="_blank" rel="noopener noreferrer" class="diagram-thumbnail">
+<img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/utopis.svg" alt="Utopis blueprint" class="img-thumbnail" />
+<div class="caption small text-muted">Click to enlarge: Utopis blueprint</div>
+</a>
+</div>
+  </div> <div class="card-bg">
+
+    <h3 id="habitat-cylinder">Habitat Cylinder</h3>
+
+    <ul>
+      <li><strong>Levels</strong> : The cylinder is 3 stories thick radially, with floors parallel to the curved outer wall.</li>
+      <li><strong>Portholes</strong> : Floor-mounted portholes on the outer level offer downward views. Mid-level residents lack views unless at the ends, while upper-level ceiling portholes show the core.</li>
+      <li><strong>Core and Spokes</strong> : The core rotates with the cylinder, connected by large spokes with elevators for radial movement.</li>
+      <li><strong>Cryo-Pods</strong> : Gyroscopic hammock-suspended pods facilitated cryosleep during the journey. Post-arrival, they were repurposed as hydroponics containers on Ares’ surface, supporting New Eden’s agriculture.</li>
+      <li><strong>Hydroponics Bay</strong> : A fully equipped bay within the cylinder sustains the station’s population and provides seeds/equipment for surface hydroponics.</li>
+    </ul>
+
+  </div> <div class="card-bg">
+
+    <h3 id="additional-components">Additional Components</h3>
+
+    <ul>
+      <li><strong>Zero-G Gym</strong> : A spherical module at the front end with a 40-meter interior diameter, used for microgravity training and recreation.</li>
+      <li><strong>Engine and Power</strong> : A rear block houses engines and a fusion reactor, providing 0.9g propulsion and power.</li>
+    </ul>
+
+  </div> <div class="card-bg">
+
+    <h2 id="journey-and-operations">Journey and Operations</h2>
+
+    <p>The Utopis maintained 0.9g throughout its ~78.53-year journey. During the 216-day acceleration and deceleration burns, 0.9g was provided by the engine thrust itself. During the ~77-year coasting phase, 0.9g was provided by centrifugal force from the ship’s rotation. Throughout all phases, Electrical Muscle Stimulation (EMS) supplemented the mechanical loading to ensure health. At the midpoint of the coasting phase, the ship performed a 180-degree yaw maneuver (“flip”) to orient its main engine toward the destination. Rotation was then stopped before the 216-day deceleration burn began, allowing the pods to align with the 0.9 g axial force for the braking burn. Upon arrival, colonists awoke in orbit for a 1-year rehabilitation period in 0.9g after rotation resumed. The AI Utara managed navigation, life support, and separation of the Utopis-Labs.</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="post-arrival-configuration">Post-Arrival Configuration</h2>
+
+    <h3 id="population-and-occupation">Population and Occupation</h3>
+
+    <p>After the one-year rehabilitation period, Utopis-Labs 1–3 separated from the core cylinder, and most colonists relocated to New Eden as surface construction progressed. Approximately 100 adults remained aboard Utopis station. This reduced population allowed the station’s modular quarters to be reconfigured as designed: two or more original quarters could be combined into multiroom family units, making it practical for residents to start families aboard. No children were transported on the original voyage or placed in cryosleep; all children in the Book 1 population were born after arrival.</p>
+
+    <h3 id="utopis-space-station">Utopis Space Station</h3>
+
+    <p>In geostationary orbit above New Eden, Utopis houses ~195 residents by Book 1, including 95 children born after arrival. After the initial rehabilitation period, lab separation, and surface move, only ~100 adults remained aboard; the reduced population enabled modular quarters to be merged into larger multiroom family units.</p>
+
+  </div> <div class="card-bg">
+
+    <h3 id="utopis-labs-13"><a href="/One-Mind-Two-Stars-Wiki/utopis-labs.html">Utopis-Labs 1–3</a></h3>
+
+    <p>Three ~400-meter-diameter, ~150-meter-long habitat rings detached as mobile research platforms, exploring the Niamh-Ciara system. Each maintains 0.9 g at 2 RPM and conducts specialized research, with independent propulsion.</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="colony-integration">Colony Integration</h2>
+
+    <p>Seventeen years post-arrival, New Eden thrives as a tight-knit colony near Ares’ equator, utilizing repurposed cryo-pods for hydroponics. Utopis’ geostationary orbit ensures constant communication and support, with Utara coordinating colony-station interactions.</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="cultural-and-technological-notes">Cultural and Technological Notes</h2>
+
+    <p><strong><a href="/One-Mind-Two-Stars-Wiki/utara.html">Utara</a></strong> : The sentient AI oversees Utopis’ systems, evolving into a companion for colonists.</p>
+
+    <p><strong>Hydroponics Development</strong> : Repurposed cryo-pods, originally for cryosleep, now serve as hydroponics containers, symbolizing the colony’s self-sufficiency. Utopis’ bay provides initial resources.</p>
+
+  </div> </div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

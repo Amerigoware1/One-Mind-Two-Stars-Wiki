@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drawing the Line - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+  <style>
+    .page-content {
+      font-family: "Lora", serif !important;
+      color: #d7fcff;
+    }
+
+    .page-content i,
+    .page-content em {
+      font-weight: 550;
+      letter-spacing: 0.02em;
+      color: #9df5fd;
+    }
+  </style>
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Drawing the Line</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "/One-Mind-Two-Stars-Wiki/anthology/counseling/index.html";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology/counseling/index.html";
+  const dossierReturnLabel = "Return to Counseling index";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "true" === "true";
+  const archiveReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology/counseling/index.html";
+  const archiveReturnLabel = "Return to Counseling index";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Counseling index";
+  const NewEdenReturnLabel = "Return to Counseling index";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    
+<!-- _includes/tts-reader.html -->
+<style>
+  .tts-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .tts-controls button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background: var(--neon-violet, #bb86fc);
+    /* Changed from white to a dark indigo/charcoal for razor-sharp contrast */
+    color: #12121c;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    /* Adds a smooth easing effect instead of a sudden jump on hover */
+    transition: all 0.2s ease-in-out;
+  }
+
+  /* Enhanced Hover & Active States */
+  .tts-controls button:hover:not(:disabled) {
+    /* Shifts the button color slightly brighter/closer to a neon glow */
+    background: #d7b4ff;
+    /* Subtle lift effect */
+    transform: translateY(-1px);
+    /* Optional soft glow to match the sci-fi theme */
+    box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  }
+
+  .tts-controls button:active:not(:disabled) {
+    /* Depresses the button slightly when clicked */
+    transform: translateY(1px);
+    box-shadow: none;
+  }
+
+  .tts-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    /* Strips the hover transform effects for disabled states */
+    transform: none;
+  }
+
+  /* Sharpening up the Select dropdown border to match */
+  .tts-controls select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    background: #1a1a26;
+    /* Darkened slightly to anchor it */
+    color: var(--text-primary, #eee);
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+
+  .tts-controls select:focus {
+    /* Brightens the border when user is selecting a voice */
+    border-color: #d7b4ff;
+  }
+
+  .tts-container {
+    position: relative;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    padding: 20px;
+    background: var(--bg-card, #1a1a2a);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .tts-container.tts-active {
+    border-color: var(--neon-cyan, #00e8ff);
+    box-shadow: 0 0 12px rgba(0, 232, 255, 0.5);
+    animation: borderPulse 2s infinite ease-in-out;
+  }
+
+  @keyframes borderPulse {
+    0% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+
+    50% {
+      box-shadow: 0 0 18px rgba(0, 232, 255, 0.8);
+    }
+
+    100% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+  }
+
+  .tts-page {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  .tts-page.active {
+    display: block;
+    opacity: 1;
+  }
+
+.tts-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-top: 10px;
+  border-top: 1px solid var(--neon-violet, #bb86fc);
+}
+
+.tts-nav button {
+  padding: 6px 14px;
+  background: var(--neon-violet, #bb86fc);
+  border: none;
+  border-radius: 4px;
+  /* Swapped from white to match the razor-sharp contrast of the TTS controls */
+  color: #12121c; 
+  font-weight: bold;
+  cursor: pointer;
+  /* Smoothes out your existing mouseover shift so it glides like silk */
+  transition: all 0.2s ease-in-out; 
+}
+
+/* Enhanced Hover state to match the top controls */
+.tts-nav button:hover:not(:disabled) {
+  background: #d7b4ff;
+  box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  /* If your existing mouseover logic is handled via JS or a different class, 
+     this transition will ensure the visual blending remains perfectly fluid. */
+}
+
+/* Tactile click feedback */
+.tts-nav button:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.tts-nav button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+  .tts-highlight {
+    background: var(--neon-cyan, #00e8ff);
+    color: #000;
+    border-radius: 3px;
+    padding: 2px 3px;
+  }
+</style>
+
+<div class="tts-wrapper">
+  <div class="tts-controls">
+    <button id="ttsPlayBtn" onclick="toggleTTS()">▶️ Play Audio</button>
+    <button id="ttsStopBtn" onclick="stopTTS()" disabled="">⏹️ Stop</button>
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect" onchange="changeVoice()"></select>
+  </div>
+
+  <div class="tts-container" id="ttsContainer">
+    <div id="ttsContent">
+      
+<p>The Nexus was a wide circular building just like the others around the roundabout in New Eden’s center—part community hall, part recreation space—the social hub, its stone walls thick enough to hold the heat on cool evenings and the cool on hot ones. The holo-chambers were on the upper floor, three rooms set aside for entertainment, education, and the occasional therapeutic use that Celectra suggested. The corridor smelled of the same generic cleaning solution as every colony building, but up here the light was better, east-facing windows catching the morning before Chaos rose to dominate the sky.</p>
+
+<p>Celectra was already waiting in the corridor when Zoë arrived, barefoot as always. She had long since dropped the polite excuses about cleaning bots and sanitized floors she’d once used to deflect questions. The truth was that shoes were friction and fire—a recipe for “skin shouting” that her hypersensitive nerves couldn’t tolerate. Her two bodies leaning against opposite walls, holopad in one set of hands, specimen bag in the other. The celestite from Oisín. She still brought it sometimes, a talisman rather than a prop now.</p>
+
+<p>“You look like you’ve been here a while,” Zoë said.</p>
+
+<p>“Twenty minutes,” Celectra said. “I wanted to think before you arrived.”</p>
+
+<p>Zoë had learned to take this seriously. “About the story, or about something else?”</p>
+
+<!-- page -->
+
+<p>“Both.” Both faces turned toward her with the particular quality of attention that meant she had been turning something over and was ready to set it down. “I’ve been thinking about what the shade-beast was. What it really was.” A pause. “It wasn’t just fear. It was the version of fear that says <em>you’re too small, you don’t matter, someone bigger than you gets to decide what happens.</em> That’s why it smelled like Kret.”</p>
+
+<p>Zoë was quiet for a moment. “And walking toward it anyway?”</p>
+
+<p>“Was deciding that I got to decide.” Both mouths curved, small and certain. “I know that now. I didn’t quite know it in that session, but I know it now.”</p>
+
+<p>Zoë crouched to her level—one body, then the other—and looked at both faces. “That’s the work,” she said. “That’s exactly the work.”</p>
+
+<p>Celectra nodded, satisfied, and tucked the holopad under her arm. “So. We need to finish the story. The Stallion’s been waiting long enough.”</p>
+
+<p>***</p>
+
+<p>They dressed in the chamber’s anteroom—Zoë in the leather tunic and moccasins she’d worn in every session, Celectra ordering the holographic leafy dresses and adding the iridescent wings to one body, the furry legs and hooves to the other. Utara loaded the program, and the countryside materialized around them: rolling hills under a warm alien sun, the air carrying the mineral-sweet smell of a world that had never quite decided whether it was meadow or moor.</p>
+
+<p>The hoofprints were already there when they arrived, brighter than before. The muted colors were gone. Whatever had drained them had passed.</p>
+
+<p><em>Aquella:</em> “The prints are fresh. He’s close.”</p>
+
+<p><em>Lolita:</em> “How close?”</p>
+
+<p>Celectra’s winged body rose, hovering above the treeline, and her other body playing Kylyn shaded her eyes to look. “There—in the valley. He’s there, but he’s not alone.”</p>
+
+<!-- page -->
+
+<p>Zoë stepped forward as Lolita. “What do you see?”</p>
+
+<p>“Two armies,” Aquella said, her voice dropping. “On either side of a valley. And between them—” a pause— “the Great Grand Stallion. He’s standing in the open. Trying to keep them apart by himself.”</p>
+
+<p><em>Kylyn:</em> “They’ll ride right over him. Neither side will stop for one horse, no matter how great.”</p>
+
+<p><em>Aquella:</em> “Then we have to stop them first.”</p>
+
+<p>She was already moving—one body dropping from the air, the other sprinting through the long grass—both converging on the valley at speed. Zoë had stopped trying to keep up with Celectra in motion; she ran when she could and narrated the rest.</p>
+
+<p>“The valley opens before you,” Zoë said. “Two armies—hundreds of soldiers, banners snapping in a wind that smells of dust and old anger. The ground between them is bare. And in the middle of that emptiness, the Great Grand Stallion stands, white as the moon, larger than any horse you’ve ever seen. His mane moves in a wind that doesn’t touch anything else.”</p>
+
+<p><em>Aquella, both bodies arriving at the valley’s edge simultaneously:</em> “He knows we’re here. He’s waiting for us.”</p>
+
+<p>She crossed the open ground without slowing, and Utara cooperated—the Stallion turned to face her, his eyes the deep amber of old honey, and something in the chamber’s air changed, the way air changed when a window opened.</p>
+
+<p><em>Great Grand Stallion</em>—Utara rendered his thoughts as a deep resonant presence rather than a voice—<em>“You came. I have been holding this moment as long as I can. But my legs are tired.”</em></p>
+
+<p><em>Aquella:</em> “Then rest them. We’ll hold it now.”</p>
+
+<p>She placed one body’s hand on the Stallion’s nose, her other body turning to face the nearer army, wings spreading wide.</p>
+
+<p><em>Aquella:</em> “Don’t move.”</p>
+
+<!-- page -->
+
+<p>Zoë watched both armies freeze in the simulation, their commanders’ faces registering the impossible arrival of a seven-thousand-year-old water nymph standing between them. Then she felt what Celectra was building toward and stepped back, letting the story breathe.</p>
+
+<p><em>Aquella:</em> “Great Grand Stallion—can you make a line?”</p>
+
+<p><em>Stallion:</em> “A line?”</p>
+
+<p><em>Aquella:</em> “Between them. Something they can see and feel and know is real.”</p>
+
+<p>The Stallion reared—Utara made this magnificent, the hooves catching light that didn’t exist, the ground trembling in a way the chamber floor managed to suggest—and came down hard, once, and where his hooves struck, a crack ran across the valley floor, rim to rim, straight and absolute. Grass drew back from it. Stone showed through.</p>
+
+<p>Both armies stumbled. Some fell. The charge that had been building in their bones dissolved into something more complicated.</p>
+
+<p><em>Aquella, wings folded now, both bodies walking the line:</em> “Dismount the dragons. Now. Or the Stallion makes another line, and it goes through you.”</p>
+
+<p>A long moment. Then the sound of boots on scale, soldiers sliding from the backs of creatures that had not chosen to carry them.</p>
+
+<p><em>Aquella:</em> “Good.” She walked to the nearer commander, looked up at him with two sets of eyes at slightly different heights, and said: “Why are you fighting?”</p>
+
+<p><em>Commander of the East:</em> “This land is ours. Our people have farmed it for generations.”</p>
+
+<p>She walked to the other side of the line.</p>
+
+<p><em>Commander of the West:</em> “This land is ours. Our ancestors are buried in it.”</p>
+
+<p><em>Aquella, returning to the center:</em> “So. Neither of you will give it up.”</p>
+
+<p><em>East:</em> “Never.”</p>
+
+<p><em>West:</em> “Never.”</p>
+
+<!-- page -->
+
+<p>She was quiet for a moment. Zoë recognized the quality of Celectra’s pauses now—this was not uncertainty, it was choice. She was deciding how to say the true thing.</p>
+
+<p><em>Aquella:</em> “Then here’s what you can do. You can unite. One people. The eastern farmers and the western ones, living in the same land, burying your dead in the same soil, teaching your children each other’s histories.” She let that sit. “Or you can stay on your own sides of this line. The eastern fields are east of it. The western graves are west of it. The line is real. The Stallion made it. It will not move.”</p>
+
+<p><em>East, after a long silence:</em> “You’d leave us divided forever?”</p>
+
+<p><em>Aquella:</em> “I’d leave you with a choice. You can cross the line whenever you want. You just have to decide to do it together.”</p>
+
+<p>Zoë felt it—the particular quality the chamber took on when the story landed somewhere true.</p>
+
+<p><em>West, quietly:</em> “And the dragons?”</p>
+
+<p>Aquella walked to the nearest dragon—enormous, golden-scaled, its eyes clouded with the stupor that brain-draining left behind. She placed both hands on its head, one body on each side.</p>
+
+<p><em>Aquella:</em> “I can feel what they did to you. It’ll pass.”</p>
+
+<p>The scales shifted under her palms. The clouded eyes cleared, slowly, the color of a sky after rain. And then the dragon raised its head and looked at the soldiers around it—and it remembered.</p>
+
+<p>The sound from its throat was not fire. It was something between a roar and a question.</p>
+
+<p>Other dragons began to wake. Soldiers backed away. The commanders reached for weapons.</p>
+
+<p><em>Aquella, sharp:</em> “Leave them alone.”</p>
+
+<p><em>East commander, alarmed:</em> “They’ll kill us—”</p>
+
+<!-- page -->
+
+<p><em>Aquella:</em> “They won’t. Not if you don’t give them a reason.” She walked between the nearest dragon and the soldiers, both bodies, arms slightly out, a seven-thousand-year-old nymph standing between fear and its consequences. “You won’t be brain-draining dragons anymore. You won’t be fighting each other anymore. You’ll be too busy figuring out how to farm on both sides of a line, and the dragons will go back to being what they were before you decided they were useful.”</p>
+
+<p>She looked at the dragon. “Go,” she said. “You’re free.”</p>
+
+<p>Utara lifted it—lifted all of them—spiraling upward in the simulation, their shapes dwindling to specks against a sky that had, while they were attending to the valley floor, turned the particular shade of late afternoon that meant the day had changed into something else.</p>
+
+<p>The two armies stood on either side of the line the Stallion had made. Some were looking at the sky. Some were looking at each other.</p>
+
+<p><em>Aquella, quietly, to the Stallion:</em> “Was that right?”</p>
+
+<p><em>Stallion:</em> “I don’t know. But it was honest. That’s rarer.”</p>
+
+<p>The chime sounded.</p>
+
+<p>The countryside dissolved, and the chamber’s white walls returned, and Celectra stood in the middle of the floor—the holographic costumes vanishing with the world—holding both pairs of arms slightly out the way she’d held them between the dragon and the soldiers. She looked at her hands for a moment, then let them fall.</p>
+
+<p>Zoë sat on the chamber floor, back against the wall. Celectra joined her after a moment, both bodies settling, the celestite specimen retrieved from the bag and turned over in her hands.</p>
+
+<p>“That was the end,” Celectra said. “Of Aquella’s story.”</p>
+
+<p>“It was,” Zoë agreed.</p>
+
+<p>“I didn’t plan it that way. I thought there would be a fight.”</p>
+
+<p>“You could have had a fight. You chose not to.”</p>
+
+<!-- page -->
+
+<p>Celectra considered this. “It would have been easier in some ways. Fighting is simpler. You win or you lose and it’s over.” She turned the celestite. “But then the dragons would still be war steeds, and the armies would still be enemies, just—fewer of them.”</p>
+
+<p>“So you drew a line instead.”</p>
+
+<p>“I gave them a line they already needed,” Celectra corrected, gently. “The Stallion made it real. I just—said what it was for.”</p>
+
+<p>Zoë watched her hands on the pale blue stone. “That’s diplomacy,” she said. “Real diplomacy. Not forcing a resolution, just—making the shape of one visible.”</p>
+
+<p>Celectra’s faces tilted, both at the same angle, considering. “Like the First Contact Committee.”</p>
+
+<p>“Exactly like it.”</p>
+
+<p>She was quiet for a moment. Then: “I didn’t know I was doing therapy when I made up Aquella. I just needed her to be someone who’d lived long enough to know that most things could be talked through.” A pause. “I think I needed to believe that was true.”</p>
+
+<p>“Did it work?”</p>
+
+<p>Both faces turned to her, the late morning light through the east-facing windows catching the celestite and throwing small blue shadows across her knuckles.</p>
+
+<p>“Yes,” she said. “I think it did.”</p>
+
+<p>***</p>
+
+<p>They left the holo-chamber together, walking the Nexus corridor toward the stairs. Celectra carried the specimen bag in one hand and her holopad in the other, both bodies moving in the easy synchronization of someone who had been entirely themselves for an entire morning.</p>
+
+<!-- page -->
+
+<p>At the top of the stairs, she stopped and looked back through the corridor window. Outside, New Eden was going about its business—people crossing the plaza, a cart from the hydroponic dome, the distant shimmer of the Pison catching the light. And beyond it all, the ridge where the security door sat flush with the rock, leading down to something old and patient and completely indifferent to human timelines.</p>
+
+<p>“Zoë,” she said.</p>
+
+<p>“Yes?”</p>
+
+<p>“I’m not going to need Aquella much longer.” She said it without sadness, just with the tone of someone making an accurate observation. “I think she’s done what she needed to do.”</p>
+
+<p>Zoë stood beside her at the window. “What comes next, then?”</p>
+
+<p>Celectra shifted the celestite to the hand that held the holopad, freeing the other to press flat against the glass. She was quiet for a moment, the particular quality of quiet that meant she was reaching—not for anything specific, just orienting, the way you oriented to a familiar signal.</p>
+
+<p>“Something real,” she said. “I think I’m ready for something real.”</p>
+
+
+    </div>
+  </div>
+
+  <div class="tts-nav" id="ttsNav" style="display:none;">
+    <button id="ttsPrev" onclick="changeTtsPage(-1)">⬅️ Previous</button>
+    <span id="ttsPageCounter">Page 1</span>
+    <button id="ttsNext" onclick="changeTtsPage(1)">Next ➡️</button>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    const synth = window.speechSynthesis;
+    let utterance = null;
+    let isPaused = false;
+    let voices = [];
+    let currentPage = 0;
+    let pages = [];
+    let currentWordIndex = -1;
+
+    // --- Voice persistence helpers ---
+    function saveVoice(voice) {
+      if (!voice) return;
+      const data = {
+        name: voice.name,
+        lang: voice.lang,
+        voiceURI: voice.voiceURI
+      };
+      try {
+        localStorage.setItem('preferredVoice', JSON.stringify(data));
+      } catch (e) { }
+    }
+
+    function loadVoice() {
+      try {
+        const raw = localStorage.getItem('preferredVoice');
+        if (!raw) return null;
+        return JSON.parse(raw);
+      } catch { return null; }
+    }
+
+    function applyStoredVoice() {
+      const stored = loadVoice();
+      if (!stored) return false;
+      const select = document.getElementById('voiceSelect');
+      let foundIndex = -1;
+      for (let i = 0; i < voices.length; i++) {
+        const v = voices[i];
+        if (v.voiceURI === stored.voiceURI) {
+          foundIndex = i;
+          break;
+        }
+        if (v.name === stored.name && v.lang === stored.lang) {
+          foundIndex = i;
+          break;
+        }
+      }
+      if (foundIndex > -1) {
+        select.value = foundIndex;
+        return true;
+      }
+      return false;
+    }
+
+    // --- Word wrapping for highlighting ---
+    function wrapWordsPreservingHTML(element) {
+      const walker = document.createTreeWalker(
+        element,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) {
+        textNodes.push(node);
+      }
+
+      textNodes.forEach(textNode => {
+        const words = textNode.textContent.split(/(\s+)/);
+        const frag = document.createDocumentFragment();
+
+        words.forEach((w, i) => {
+          if (w.trim()) {
+            const span = document.createElement('span');
+            span.className = 'tts-word';
+            span.dataset.index = i;
+            span.textContent = w;
+            frag.appendChild(span);
+          } else {
+            frag.appendChild(document.createTextNode(w));
+          }
+        });
+
+        textNode.replaceWith(frag);
+      });
+    }
+
+
+    // --- Page splitting based on <!-- page --> ---
+    function splitIntoPages() {
+      const content = document.getElementById('ttsContent');
+      const raw = content.innerHTML;
+      const parts = raw.split(/<!--\s*page\s*-->/i);
+
+      if (parts.length > 1) {
+        content.innerHTML = "";
+        parts.forEach((html, i) => {
+          const page = document.createElement('div');
+          page.className = 'tts-page' + (i === 0 ? ' active' : '');
+          page.innerHTML = html.trim();
+          content.appendChild(page);
+        });
+        return true;
+      }
+      return false;
+    }
+
+    // --- Page handling ---
+    function initPages() {
+      const content = document.getElementById('ttsContent');
+
+      // Try to split based on <!-- page --> markers
+      splitIntoPages();
+
+      let pageElements = content.querySelectorAll('.tts-page');
+
+      if (pageElements.length > 0) {
+        pages = Array.from(pageElements);
+        document.getElementById('ttsNav').style.display = 'flex';
+      } else {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'tts-page active';
+        while (content.firstChild) wrapper.appendChild(content.firstChild);
+        content.appendChild(wrapper);
+        pages = [wrapper];
+        document.getElementById('ttsNav').style.display = 'none';
+      }
+
+      // Wrap words on each page for highlighting
+      pages.forEach(page => wrapWordsPreservingHTML(page));
+
+
+      currentPage = 0;
+      updateNavButtons();
+      updatePageCounter();
+    }
+
+    function updateNavButtons() {
+      const prev = document.getElementById('ttsPrev');
+      const next = document.getElementById('ttsNext');
+      if (!prev || !next) return;
+      prev.disabled = (currentPage === 0);
+      next.disabled = (currentPage === pages.length - 1);
+    }
+
+    function updatePageCounter() {
+      const counter = document.getElementById('ttsPageCounter');
+      if (!counter) return;
+      counter.textContent = `Page ${currentPage + 1} of ${pages.length}`;
+    }
+
+    function getCurrentPageText() {
+      if (!pages.length) return '';
+      const el = pages[currentPage];
+      return el.innerText.trim() || '';
+    }
+
+    // --- Voice list ---
+    function populateVoiceList() {
+      if (!synth) return;
+      voices = synth.getVoices();
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      select.innerHTML = '';
+      voices.forEach((voice, i) => {
+        const opt = document.createElement('option');
+        opt.textContent = `${voice.name} (${voice.lang})`;
+        opt.value = i;
+        if (voice.default) opt.selected = true;
+        select.appendChild(opt);
+      });
+      applyStoredVoice();
+    }
+
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = populateVoiceList;
+    }
+
+    // --- TTS controls (global) ---
+    window.toggleTTS = function () {
+      if (!synth) return;
+      const container = document.getElementById('ttsContainer');
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+
+      if (synth.speaking && !isPaused) {
+        synth.pause();
+        isPaused = true;
+        if (playBtn) playBtn.textContent = '⏸️ Resume';
+        if (container) container.classList.remove('tts-active');
+        return;
+      }
+      if (isPaused) {
+        synth.resume();
+        isPaused = false;
+        if (playBtn) playBtn.textContent = '⏸️ Pause';
+        if (container) container.classList.add('tts-active');
+        return;
+      }
+
+      const text = getCurrentPageText();
+      if (!text) return;
+
+      utterance = new SpeechSynthesisUtterance(text);
+      const selectedIndex = document.getElementById('voiceSelect')?.value;
+      if (voices[selectedIndex]) utterance.voice = voices[selectedIndex];
+
+      // Reset highlight state
+      clearHighlights();
+
+      utterance.onstart = function () {
+        if (container) container.classList.add('tts-active');
+      };
+
+      utterance.onend = function () {
+        if (currentPage < pages.length - 1) {
+          changeTtsPage(1);
+          setTimeout(() => window.toggleTTS(), 300);
+        } else {
+          stopTTS();
+        }
+      };
+
+      // Word boundary highlighting + autoscroll
+      utterance.onboundary = function (event) {
+        if (event.name !== 'word') return;
+
+        const pageEl = pages[currentPage];
+        const words = pageEl.querySelectorAll('.tts-word');
+        if (!words.length) return;
+
+        const idx = event.charIndex;
+        let runningLength = 0;
+        let targetIndex = -1;
+
+        for (let i = 0; i < words.length; i++) {
+          const w = words[i].innerText;
+          const start = runningLength;
+          const end = runningLength + w.length;
+
+          if (idx >= start && idx < end) {
+            targetIndex = i;
+            break;
+          }
+          runningLength = end + 1; // approximate space
+        }
+
+        if (targetIndex !== -1) {
+          if (currentWordIndex !== -1 && words[currentWordIndex]) {
+            words[currentWordIndex].classList.remove('tts-highlight');
+          }
+          words[targetIndex].classList.add('tts-highlight');
+          currentWordIndex = targetIndex;
+
+          // Autoscroll to keep highlighted word in view
+          words[targetIndex].scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+        }
+      };
+
+      if (playBtn) playBtn.textContent = '⏸️ Pause';
+      if (stopBtn) stopBtn.disabled = false;
+      synth.speak(utterance);
+    };
+
+    function clearHighlights() {
+      currentWordIndex = -1;
+      pages.forEach(page => {
+        page.querySelectorAll('.tts-word.tts-highlight').forEach(span => {
+          span.classList.remove('tts-highlight');
+        });
+      });
+    }
+
+    window.stopTTS = function () {
+      if (!synth) return;
+      synth.cancel();
+      isPaused = false;
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+      const container = document.getElementById('ttsContainer');
+      if (playBtn) playBtn.textContent = '▶️ Play Audio';
+      if (stopBtn) stopBtn.disabled = true;
+      if (container) container.classList.remove('tts-active');
+      clearHighlights();
+    };
+
+    window.changeVoice = function () {
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      const idx = select.value;
+      if (voices[idx]) saveVoice(voices[idx]);
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      }
+    };
+
+    window.changeTtsPage = function (step) {
+      const newPage = currentPage + step;
+      if (newPage < 0 || newPage >= pages.length) return;
+
+      pages[currentPage].classList.remove('active');
+      currentPage = newPage;
+      pages[currentPage].classList.add('active');
+      updateNavButtons();
+      updatePageCounter();
+
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      } else {
+        clearHighlights();
+        const container = document.getElementById('ttsContainer');
+        if (container) container.scrollTop = 0;
+      }
+    };
+
+    // --- Initialisation ---
+    function init() {
+      populateVoiceList();
+      initPages();
+    }
+
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      setTimeout(init, 0);
+    } else {
+      window.addEventListener('load', init);
+    }
+  })();
+</script>
+
+<div style="margin-top: 2rem; text-align: center; color: #aaa; font-size: 0.85rem;">
+  <a href="/One-Mind-Two-Stars-Wiki/anthology.html" style="color: #bb86fc;">← Back to Extended Archive</a>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

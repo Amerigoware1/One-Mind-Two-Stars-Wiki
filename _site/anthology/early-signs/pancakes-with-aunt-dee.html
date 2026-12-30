@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pancakes With Aunt Dee - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+  <style>
+    .page-content {
+      font-family: "Lora", serif !important;
+      color: #d7fcff;
+    }
+
+    .page-content i,
+    .page-content em {
+      font-weight: 550;
+      letter-spacing: 0.02em;
+      color: #9df5fd;
+    }
+  </style>
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Pancakes With Aunt Dee</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "/One-Mind-Two-Stars-Wiki/anthology/early-signs/index.html";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology/early-signs/index.html";
+  const dossierReturnLabel = "Return to Early Signs index";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "true" === "true";
+  const archiveReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology/early-signs/index.html";
+  const archiveReturnLabel = "Return to Early Signs index";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Early Signs index";
+  const NewEdenReturnLabel = "Return to Early Signs index";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    
+<!-- _includes/tts-reader.html -->
+<style>
+  .tts-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .tts-controls button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background: var(--neon-violet, #bb86fc);
+    /* Changed from white to a dark indigo/charcoal for razor-sharp contrast */
+    color: #12121c;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    /* Adds a smooth easing effect instead of a sudden jump on hover */
+    transition: all 0.2s ease-in-out;
+  }
+
+  /* Enhanced Hover & Active States */
+  .tts-controls button:hover:not(:disabled) {
+    /* Shifts the button color slightly brighter/closer to a neon glow */
+    background: #d7b4ff;
+    /* Subtle lift effect */
+    transform: translateY(-1px);
+    /* Optional soft glow to match the sci-fi theme */
+    box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  }
+
+  .tts-controls button:active:not(:disabled) {
+    /* Depresses the button slightly when clicked */
+    transform: translateY(1px);
+    box-shadow: none;
+  }
+
+  .tts-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    /* Strips the hover transform effects for disabled states */
+    transform: none;
+  }
+
+  /* Sharpening up the Select dropdown border to match */
+  .tts-controls select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    background: #1a1a26;
+    /* Darkened slightly to anchor it */
+    color: var(--text-primary, #eee);
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+
+  .tts-controls select:focus {
+    /* Brightens the border when user is selecting a voice */
+    border-color: #d7b4ff;
+  }
+
+  .tts-container {
+    position: relative;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    padding: 20px;
+    background: var(--bg-card, #1a1a2a);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .tts-container.tts-active {
+    border-color: var(--neon-cyan, #00e8ff);
+    box-shadow: 0 0 12px rgba(0, 232, 255, 0.5);
+    animation: borderPulse 2s infinite ease-in-out;
+  }
+
+  @keyframes borderPulse {
+    0% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+
+    50% {
+      box-shadow: 0 0 18px rgba(0, 232, 255, 0.8);
+    }
+
+    100% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+  }
+
+  .tts-page {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  .tts-page.active {
+    display: block;
+    opacity: 1;
+  }
+
+.tts-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-top: 10px;
+  border-top: 1px solid var(--neon-violet, #bb86fc);
+}
+
+.tts-nav button {
+  padding: 6px 14px;
+  background: var(--neon-violet, #bb86fc);
+  border: none;
+  border-radius: 4px;
+  /* Swapped from white to match the razor-sharp contrast of the TTS controls */
+  color: #12121c; 
+  font-weight: bold;
+  cursor: pointer;
+  /* Smoothes out your existing mouseover shift so it glides like silk */
+  transition: all 0.2s ease-in-out; 
+}
+
+/* Enhanced Hover state to match the top controls */
+.tts-nav button:hover:not(:disabled) {
+  background: #d7b4ff;
+  box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  /* If your existing mouseover logic is handled via JS or a different class, 
+     this transition will ensure the visual blending remains perfectly fluid. */
+}
+
+/* Tactile click feedback */
+.tts-nav button:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.tts-nav button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+  .tts-highlight {
+    background: var(--neon-cyan, #00e8ff);
+    color: #000;
+    border-radius: 3px;
+    padding: 2px 3px;
+  }
+</style>
+
+<div class="tts-wrapper">
+  <div class="tts-controls">
+    <button id="ttsPlayBtn" onclick="toggleTTS()">▶️ Play Audio</button>
+    <button id="ttsStopBtn" onclick="stopTTS()" disabled="">⏹️ Stop</button>
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect" onchange="changeVoice()"></select>
+  </div>
+
+  <div class="tts-container" id="ttsContainer">
+    <div id="ttsContent">
+      
+<p>Amerigo paused in the doorway of the Cruiz kitchen, the scent of vanilla and warm flour wrapping around him like a familiar blanket. He watched, heart softening, as his four-year-old daughters worked.</p>
+
+<p>Celeste—always the steadier hand—stood at the island, her wrist moving in a smooth, practiced arc as she whisked the batter. The rhythm was hypnotic, a soft shush-shush against the ceramic bowl. At the counter’s edge, Electra was all delicate precision, tilting a small ramekin to pour a ribbon of melted butter into the mix, her other hand already folding the spatula through the thickening batter to incorporate it without deflating the air Celeste had worked in. They didn’t speak. They didn’t need to. It was a dance Amerigo had witnessed a thousand times, and it never ceased to amaze him—their seamless, wordless collaboration.</p>
+
+<p>It was also, he noted with a fond smile, gloriously messy.</p>
+
+<p>A dusting of flour powdered the dark quartz countertop like fresh snow. A few stray drops of batter speckled the floor.</p>
+
+<p>Aunt Dee leaned against the sink, arms crossed, a soft smile on her face. She watched them with the proud, patient gaze of a teacher. “Remember, Electra, sweetie,” she said, her voice a warm contralto, “the butter’s gotta be cool enough not to cook the eggs, but warm enough to blend. It’s a feel thing.”</p>
+
+<p>Electra nodded, her white hair—threaded today with tiny, shimmering fibers for some reason Amerigo couldn’t recall—catching the morning light. “Like finding the right resonance,” she murmured, more to herself than anyone.</p>
+
+<!-- page -->
+
+<p>“Exactly like that,” Dee agreed, her eyes crinkling. She pushed off the sink and moved to adjust the heat on the griddle. “You know, when I was a kid—back when folks called me by a different name, saw a different kid in the mirror—I learned to make pancakes from my grandma. Same rule. It ain’t just about the recipe. It’s about listening to the batter. Feeling when it’s ready.”</p>
+
+<p>Amerigo felt a familiar, gentle ache at her words. He knew fragments of Dee’s story, the journey she’d taken to become the vibrant, grounded woman she was today. Her boyhood memories, shared in quiet moments, were gifts of trust. He saw how her past informed her present: the patience she had for his daughters’ unique way of being in the world, the understanding that sometimes, the body you’re given and the self you know can feel like two different recipes trying to become one perfect pancake.</p>
+
+<p>Celeste lifted the whisk, letting the batter drip off in a thick, consistent ribbon. “Consistency achieved,” she announced, her voice a mirror of Electra’s but with a slightly different cadence—Celeste’s tones a touch more measured, Electra’s a hair more melodic. To Amerigo, they were as distinct as any twins’ voices. To the world, perhaps, they were a marvel. To him, they were just his girls.</p>
+
+<p>“Perfect,” Dee declared. She handed Electra the ladle. “Alright, scientists. Let’s see those portioning skills.”</p>
+
+<!-- page -->
+
+<p>What followed was a study in coordinated chaos. Celeste managed the griddle, testing the heat with a flick of water, sliding the ladled batter into perfect circles. Electra stood ready with the blueberries, dropping them onto the cooking pancakes with surgeon-like care. They moved around each other without collision, a fluid exchange of tools and tasks. Amerigo noted the slight sheen of sweat on their foreheads—their shared metabolism, Dr. Alex had explained once, ran hot, a constant engine. He saw the way Electra’s bare feet, pale and dusted with flour, flexed slightly against the cool floor—a detail Alex had mentioned helped with something called “thermal regulation.” Amerigo didn’t need the technical terms. He just knew his girls were more comfortable without shoes, and that was enough.</p>
+
+<p>He leaned against the doorframe, content to be an observer in this pocket of warmth. The anxiety that sometimes nibbled at him—the fear that the world wouldn’t understand his daughters, that their beautiful, complex reality would be reduced to a spectacle—melted away here, in Alex and Dee’s kitchen. Here, they were just kids making pancakes with their aunt. Here, the miracle was in the ordinary: the sizzle of batter, the shared laugh when a blueberry rolled off the counter, the way Dee gently wiped a smear of flour from Electra’s cheek with a thumb.</p>
+
+<p>“Daddy!” Electra’s voice, bright with triumph, pulled him from his thoughts. She held up a plate with a stack of golden-brown pancakes, dotted with bursting blueberries. “First batch is yours.”</p>
+
+<p>Celeste was already pouring syrup, her movements economical. “Optimal serving temperature,” she stated, but her eyes held a playful glint.</p>
+
+<!-- page -->
+
+<p>Amerigo took the plate, the warmth seeping into his hands. “Looks perfect,” he said, his voice thick with an emotion too big for words. He looked at Dee, who gave him a small, knowing nod. She saw it too—the miracle in the mundane. The love that didn’t need to understand every scientific nuance to be real. And there, leading away from the epicenter of culinary creation, were two sets of small, flour-dusted footprints. Tiny arches and toes imprinted in the pale powder, tracing a path toward the living room. The crime scene, he thought affectionately. Evidence of his girls’ enthusiastic approach to breakfast.</p>
+
+<p>As he took his first bite, the sweetness of maple and tartness of berry exploding on his tongue, Amerigo Carisco felt a profound gratitude. For Dee, who taught his daughters more than recipes. For Alex, who kept them healthy. For the quiet, flour-dusted morning where his twin daughters, Celeste and Electra, were just kids, and he was just their dad, and that was more than enough. The footprints on the floor weren’t evidence of a crime, he decided. They were a map. A map leading right back to this: home.</p>
+
+
+    </div>
+  </div>
+
+  <div class="tts-nav" id="ttsNav" style="display:none;">
+    <button id="ttsPrev" onclick="changeTtsPage(-1)">⬅️ Previous</button>
+    <span id="ttsPageCounter">Page 1</span>
+    <button id="ttsNext" onclick="changeTtsPage(1)">Next ➡️</button>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    const synth = window.speechSynthesis;
+    let utterance = null;
+    let isPaused = false;
+    let voices = [];
+    let currentPage = 0;
+    let pages = [];
+    let currentWordIndex = -1;
+
+    // --- Voice persistence helpers ---
+    function saveVoice(voice) {
+      if (!voice) return;
+      const data = {
+        name: voice.name,
+        lang: voice.lang,
+        voiceURI: voice.voiceURI
+      };
+      try {
+        localStorage.setItem('preferredVoice', JSON.stringify(data));
+      } catch (e) { }
+    }
+
+    function loadVoice() {
+      try {
+        const raw = localStorage.getItem('preferredVoice');
+        if (!raw) return null;
+        return JSON.parse(raw);
+      } catch { return null; }
+    }
+
+    function applyStoredVoice() {
+      const stored = loadVoice();
+      if (!stored) return false;
+      const select = document.getElementById('voiceSelect');
+      let foundIndex = -1;
+      for (let i = 0; i < voices.length; i++) {
+        const v = voices[i];
+        if (v.voiceURI === stored.voiceURI) {
+          foundIndex = i;
+          break;
+        }
+        if (v.name === stored.name && v.lang === stored.lang) {
+          foundIndex = i;
+          break;
+        }
+      }
+      if (foundIndex > -1) {
+        select.value = foundIndex;
+        return true;
+      }
+      return false;
+    }
+
+    // --- Word wrapping for highlighting ---
+    function wrapWordsPreservingHTML(element) {
+      const walker = document.createTreeWalker(
+        element,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) {
+        textNodes.push(node);
+      }
+
+      textNodes.forEach(textNode => {
+        const words = textNode.textContent.split(/(\s+)/);
+        const frag = document.createDocumentFragment();
+
+        words.forEach((w, i) => {
+          if (w.trim()) {
+            const span = document.createElement('span');
+            span.className = 'tts-word';
+            span.dataset.index = i;
+            span.textContent = w;
+            frag.appendChild(span);
+          } else {
+            frag.appendChild(document.createTextNode(w));
+          }
+        });
+
+        textNode.replaceWith(frag);
+      });
+    }
+
+
+    // --- Page splitting based on <!-- page --> ---
+    function splitIntoPages() {
+      const content = document.getElementById('ttsContent');
+      const raw = content.innerHTML;
+      const parts = raw.split(/<!--\s*page\s*-->/i);
+
+      if (parts.length > 1) {
+        content.innerHTML = "";
+        parts.forEach((html, i) => {
+          const page = document.createElement('div');
+          page.className = 'tts-page' + (i === 0 ? ' active' : '');
+          page.innerHTML = html.trim();
+          content.appendChild(page);
+        });
+        return true;
+      }
+      return false;
+    }
+
+    // --- Page handling ---
+    function initPages() {
+      const content = document.getElementById('ttsContent');
+
+      // Try to split based on <!-- page --> markers
+      splitIntoPages();
+
+      let pageElements = content.querySelectorAll('.tts-page');
+
+      if (pageElements.length > 0) {
+        pages = Array.from(pageElements);
+        document.getElementById('ttsNav').style.display = 'flex';
+      } else {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'tts-page active';
+        while (content.firstChild) wrapper.appendChild(content.firstChild);
+        content.appendChild(wrapper);
+        pages = [wrapper];
+        document.getElementById('ttsNav').style.display = 'none';
+      }
+
+      // Wrap words on each page for highlighting
+      pages.forEach(page => wrapWordsPreservingHTML(page));
+
+
+      currentPage = 0;
+      updateNavButtons();
+      updatePageCounter();
+    }
+
+    function updateNavButtons() {
+      const prev = document.getElementById('ttsPrev');
+      const next = document.getElementById('ttsNext');
+      if (!prev || !next) return;
+      prev.disabled = (currentPage === 0);
+      next.disabled = (currentPage === pages.length - 1);
+    }
+
+    function updatePageCounter() {
+      const counter = document.getElementById('ttsPageCounter');
+      if (!counter) return;
+      counter.textContent = `Page ${currentPage + 1} of ${pages.length}`;
+    }
+
+    function getCurrentPageText() {
+      if (!pages.length) return '';
+      const el = pages[currentPage];
+      return el.innerText.trim() || '';
+    }
+
+    // --- Voice list ---
+    function populateVoiceList() {
+      if (!synth) return;
+      voices = synth.getVoices();
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      select.innerHTML = '';
+      voices.forEach((voice, i) => {
+        const opt = document.createElement('option');
+        opt.textContent = `${voice.name} (${voice.lang})`;
+        opt.value = i;
+        if (voice.default) opt.selected = true;
+        select.appendChild(opt);
+      });
+      applyStoredVoice();
+    }
+
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = populateVoiceList;
+    }
+
+    // --- TTS controls (global) ---
+    window.toggleTTS = function () {
+      if (!synth) return;
+      const container = document.getElementById('ttsContainer');
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+
+      if (synth.speaking && !isPaused) {
+        synth.pause();
+        isPaused = true;
+        if (playBtn) playBtn.textContent = '⏸️ Resume';
+        if (container) container.classList.remove('tts-active');
+        return;
+      }
+      if (isPaused) {
+        synth.resume();
+        isPaused = false;
+        if (playBtn) playBtn.textContent = '⏸️ Pause';
+        if (container) container.classList.add('tts-active');
+        return;
+      }
+
+      const text = getCurrentPageText();
+      if (!text) return;
+
+      utterance = new SpeechSynthesisUtterance(text);
+      const selectedIndex = document.getElementById('voiceSelect')?.value;
+      if (voices[selectedIndex]) utterance.voice = voices[selectedIndex];
+
+      // Reset highlight state
+      clearHighlights();
+
+      utterance.onstart = function () {
+        if (container) container.classList.add('tts-active');
+      };
+
+      utterance.onend = function () {
+        if (currentPage < pages.length - 1) {
+          changeTtsPage(1);
+          setTimeout(() => window.toggleTTS(), 300);
+        } else {
+          stopTTS();
+        }
+      };
+
+      // Word boundary highlighting + autoscroll
+      utterance.onboundary = function (event) {
+        if (event.name !== 'word') return;
+
+        const pageEl = pages[currentPage];
+        const words = pageEl.querySelectorAll('.tts-word');
+        if (!words.length) return;
+
+        const idx = event.charIndex;
+        let runningLength = 0;
+        let targetIndex = -1;
+
+        for (let i = 0; i < words.length; i++) {
+          const w = words[i].innerText;
+          const start = runningLength;
+          const end = runningLength + w.length;
+
+          if (idx >= start && idx < end) {
+            targetIndex = i;
+            break;
+          }
+          runningLength = end + 1; // approximate space
+        }
+
+        if (targetIndex !== -1) {
+          if (currentWordIndex !== -1 && words[currentWordIndex]) {
+            words[currentWordIndex].classList.remove('tts-highlight');
+          }
+          words[targetIndex].classList.add('tts-highlight');
+          currentWordIndex = targetIndex;
+
+          // Autoscroll to keep highlighted word in view
+          words[targetIndex].scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+        }
+      };
+
+      if (playBtn) playBtn.textContent = '⏸️ Pause';
+      if (stopBtn) stopBtn.disabled = false;
+      synth.speak(utterance);
+    };
+
+    function clearHighlights() {
+      currentWordIndex = -1;
+      pages.forEach(page => {
+        page.querySelectorAll('.tts-word.tts-highlight').forEach(span => {
+          span.classList.remove('tts-highlight');
+        });
+      });
+    }
+
+    window.stopTTS = function () {
+      if (!synth) return;
+      synth.cancel();
+      isPaused = false;
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+      const container = document.getElementById('ttsContainer');
+      if (playBtn) playBtn.textContent = '▶️ Play Audio';
+      if (stopBtn) stopBtn.disabled = true;
+      if (container) container.classList.remove('tts-active');
+      clearHighlights();
+    };
+
+    window.changeVoice = function () {
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      const idx = select.value;
+      if (voices[idx]) saveVoice(voices[idx]);
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      }
+    };
+
+    window.changeTtsPage = function (step) {
+      const newPage = currentPage + step;
+      if (newPage < 0 || newPage >= pages.length) return;
+
+      pages[currentPage].classList.remove('active');
+      currentPage = newPage;
+      pages[currentPage].classList.add('active');
+      updateNavButtons();
+      updatePageCounter();
+
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      } else {
+        clearHighlights();
+        const container = document.getElementById('ttsContainer');
+        if (container) container.scrollTop = 0;
+      }
+    };
+
+    // --- Initialisation ---
+    function init() {
+      populateVoiceList();
+      initPages();
+    }
+
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      setTimeout(init, 0);
+    } else {
+      window.addEventListener('load', init);
+    }
+  })();
+</script>
+
+<div style="margin-top: 2rem; text-align: center; color: #aaa; font-size: 0.85rem;">
+  <a href="/One-Mind-Two-Stars-Wiki/anthology.html" style="color: #bb86fc;">← Back to Extended Archive</a>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

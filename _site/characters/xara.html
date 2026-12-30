@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xara Kret - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Xara Kret</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Xara Kret"
+           data-true-orientation="Heterosexual"
+           data-orientation-threshold="13"
+           data-birthday="July 22, 2087"
+           data-death-date="March 20, 2122">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/xara-book1.webp"
+               alt="Xara Kret"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Earth; Pre-Colony Era; Kret Family</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Deceased</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>July 22, 2087</td></tr>
+          <tr><th>Birthplace</th><td>Earth</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book1.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book2.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/xara-book2.webp"
+                data-book-age="Deceased">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Xara Kret (July 22, 2087 – March 20, 2122) was the wife of Dr. Douglas Kret and mother of Zoë Kret (later Zoë Carisco). Little is documented about her early life or professional background, as records from the pre-colonization era are limited. She is primarily remembered through her familial connections and the impact her life and death had on her immediate family.
+Xara died in a shuttle accident on March 20, 2122, at age 34—three years before the Utopis colony ship departed the Sol System. She never traveled to the Niamh-Ciara system, but her legacy endures through her daughter Zoë, who became a key figure in the Ares colony as a psychologist and matriarch of the Carisco family.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Xara is remembered through photographs and Zoë’s memories as a woman with warm eyes, a gentle smile, and a calming presence. She favored practical, comfortable clothing and often wore her hair in soft waves. Her hands were expressive when she spoke, and she carried herself with the quiet confidence of someone who knew her worth without needing to announce it.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Xara is defined by:</p>
+    <ul>
+      <li>emotional warmth and stability</li>
+      <li>supportive partnership without losing her own identity</li>
+      <li>intuitive understanding of people and relationships</li>
+      <li>quiet strength in the face of uncertainty</li>
+      <li>nurturing presence that grounded those around her</li>
+    </ul>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li>fostering healthy family dynamics</li>
+      <li>providing emotional resilience to loved ones</li>
+      <li>balancing ambition with compassion</li>
+      <li>maintaining perspective during stressful periods</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>limited historical documentation of her own achievements</li>
+      <li>tendency to prioritize family over personal recognition</li>
+      <li>vulnerability to the risks of early space travel</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Dr. Douglas Kret</strong> — husband; their marriage was a significant influence on his motivations; her death may have contributed to his later obsessive research tendencies, though Zoë maintains that “he chose the wrong lessons from her loss.”</li>
+      <li><strong>Zoë Carisco (née Kret)</strong> — daughter; close, loving relationship characterized by warmth, patience, and emotional honesty; Zoë recalls her mother fondly as a source of stability and comfort.</li>
+      <li><strong>Extended Family</strong> — sparse records; Xara’s pre-colony life remains largely private, a reminder of how much personal history is lost in the gaps between eras.</li>
+      <li><strong>The Carisco Legacy</strong> — though she never met them, her values shaped Amerigo’s wife, Celectra’s mother, and the generations that followed.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Xara’s arc is brief but foundational: a life cut short, yet one that shaped the emotional landscape of those who carried her memory forward. She represents the human cost of expansion—the loved ones left behind, or lost before the journey even began. Her legacy is not in what she accomplished personally, but in the resilience she instilled in her daughter, and the quiet love that persisted beyond her death.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>Life (2087-2122):</strong> Thirty-four years of a life documented mostly through the memories of those who loved her.</li>
+      <li><strong>The Accident (March 20, 2122):</strong> Dies in a shuttle accident, three years before the Utopis departs; her absence shapes everything that follows.</li>
+      <li><strong>Zoë’s Inheritance:</strong> Her values—patience, presence, compassion—become the foundation of Zoë’s psychological practice.</li>
+      <li><strong>The Naming (Book 4):</strong> Xara Zoë Bowers is named in her honor, reclaiming her name from the shadow of Douglas Kret’s crimes.</li>
+      <li><strong>The Reflection (Book 5):</strong> Xara Zoë articulates her legacy: “My namesake taught my grandmother that people matter more than data. I’m trying to live by that.”</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="zos-memory">Zoë’s Memory</h2>
+    <ul>
+      <li>“My mother believed people mattered more than data. He forgot that.” — Zoë, reflecting on Douglas Kret.</li>
+      <li>“My mother taught me that love isn’t about fixing—it’s about staying.” — Zoë, Book 2.</li>
+      <li>“We can learn from methods while condemning their origins. But we must never forget the people behind the data.” — Zoë, drawing on her mother’s values, Book 3.</li>
+      <li>“She would have loved you all. Not because of what you do—because of who you are.” — Zoë to Celectra and Jaxon, after the twins are named.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>The Weight of Absence:</strong> How those we lose continue to shape us through memory and values.</li>
+      <li><strong>Reclaiming Legacy:</strong> Rescuing a name from association with harm and restoring it to its true meaning.</li>
+      <li><strong>Quiet Influence:</strong> The profound impact of a life that sought no recognition but shaped those who would.</li>
+      <li><strong>Values Across Generations:</strong> Compassion, patience, and presence—passed from grandmother to mother to granddaughter.</li>
+      <li><strong>The Human Cost of Expansion:</strong> The loved ones left behind, or lost, in humanity’s reach for the stars.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Xara’s photograph is one of the few pre-colony artifacts Zoë brought to Ares; it sits on her desk to this day.</li>
+      <li>The shuttle accident that killed her was caused by a mechanical failure—random, meaningless, and devastating.</li>
+      <li>Zoë named her daughter Celectra partly because the name means “heavenly” in Greek—a quiet tribute to the mother who never saw the stars up close.</li>
+      <li>Xara Zoë Bowers shares not just her grandmother’s name, but her warmth and intuitive understanding of people.</li>
+      <li>The colony’s historical archives contain only three brief references to Xara: a marriage record, a birth record, and a death notice.</li>
+      <li>Despite the sparse documentation, her values permeate the Carisco family’s approach to psychology, parenting, and cross-species ethics.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — Memory and Motivation</h3>
+        <div class="arc-text">
+          <p>Xara does not appear alive in Book 1. She died in 2122, over a century before the events of the first book. However, her presence is felt indirectly through her husband Douglas Kret’s motivations. Zoë sometimes references her mother’s warmth when contrasting with Douglas’s cold ambition: “My mother believed people mattered more than data. He forgot that.” Xara’s name is occasionally mentioned in historical archives as part of the pre-colony era, but her true impact is measured in the generations she influenced indirectly: a daughter who became a healer, a grandson who became a bridge-builder, and a great-granddaughter who would redefine communication itself.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — Echoes of Loss</h3>
+        <div class="arc-text">
+          <p>Xara remains a presence in memory. When Zoë supports Celectra through the aftermath of Kret’s experiments, she draws on the emotional stability her mother modeled: “My mother taught me that love isn’t about fixing—it’s about staying.” This philosophy informs Zoë’s approach to psychology and family care. Xara’s influence continues to shape how the Carisco family navigates trauma, grounding them in the values of presence and patience.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Legacy in Practice</h3>
+        <div class="arc-text">
+          <p>By 2246, Xara’s influence is felt in the colony’s approach to mental health and ethical research. Zoë’s work in psychology—emphasizing consent, autonomy, and emotional safety—reflects the values Xara embodied. When debates arise about using Dr. Kret’s confiscated research, Zoë offers a perspective rooted in her mother’s memory: “We can learn from methods while condemning their origins. But we must never forget the people behind the data.” Xara’s story becomes a quiet reminder that progress without compassion is not progress at all.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — Names and Memory</h3>
+        <div class="arc-text">
+          <p>When Celectra and Jaxon name their twins, they choose Xara as one of the names (for their daughter, Xara Zoë Bowers). The moment is deeply emotional: Zoë sees her mother’s name carried forward, not as grief, but as hope. Xara’s legacy is no longer just a photograph or a memory; it’s a child who will grow up in a world her grandmother helped make possible through the values she instilled. The naming also serves as reconciliation: Zoë reclaims her mother’s name from the shadow of Douglas Kret’s crimes, ensuring that Xara is remembered for her warmth, not her husband’s ambition.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Bridge She Built</h3>
+        <div class="arc-text">
+          <p>By 2262, Xara is remembered as part of the foundational generation whose love and loss shaped the colony’s ethical framework. When the twins (Xara Zoë and Jenni) lead the Resonant Echo rescue, Xara Zoë reflects: “My namesake taught my grandmother that people matter more than data. I’m trying to live by that.” Xara’s arc culminates not in dramatic action, but in the quiet persistence of values: compassion, stability, and the courage to love deeply even when the future is uncertain. Her legacy is measured in the emotional resilience of those who carry her name—and in the colony’s commitment to ensuring that progress never again comes at the cost of humanity.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Echo in the Stone</h3>
+        <div class="arc-text">
+          <p>Though Xara has been gone for over a century and a half, her influence remains woven into the psychological foundations of New Eden. As The Wayfarer prepares to dive into the deep caves, the crew’s psychological resilience protocols—designed by Jenni Jo and Elara—draw directly from the “Xara Principles” of presence and emotional safety established by Zoë. Xara’s legacy is the quiet bedrock upon which the colony’s mental health is built.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Wayfarer's Wake &amp; The Sleipnir Horizon</h3>
+        <div class="arc-text">
+          <p>The Wayfarer departs to explore the deep caves, and The Sleipnir prepares to launch toward Odin. As the next generation (like the Yazzie and Chentel kids) prepares to crew The Sleipnir, they carry forward the ethical frameworks Xara instilled in her daughter. Her belief that “people matter more than data” becomes a guiding star for the interplanetary mission, ensuring that the crew’s humanity remains intact in the void.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Two Ships, One Home</h3>
+        <div class="arc-text">
+          <p>The Sleipnir launches off-page toward Odin. Xara’s name is invoked during the pre-departure ethics briefings, a reminder that the greatest risk in exploration is not physical danger, but the loss of compassion. Her legacy lives on in the hearts of those who carry her name—both Xara Zoë Bowers on the surface and the countless lives shaped by the psychological safety she inspired.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Heart</h3>
+        <div class="arc-text">
+          <p>Decades after her death, Xara Kret is remembered not for the tragedy of her loss, but for the warmth of her life. She is the quiet heartbeat of the Carisco family, the foundational empathy of New Eden’s psychological care, and the ethical compass that guides humanity as it reaches for the stars. Her legacy is secure: she taught her daughter how to heal, and through her, she taught a colony how to care.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/xara.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/xara-identity-sheet.webp"
+        alt="Xara Kret Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

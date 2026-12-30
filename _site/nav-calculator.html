@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title"></span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARES NAV :: New Eden Coordinate Calculator</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--bg-space);
+            font-family: 'Courier New', monospace;
+            min-height: 100%;
+            padding: 10px 15px;
+            color: var(--text-primary);
+        }
+
+        .terminal {
+            background: var(--bg-space);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 50px 40px;
+            max-width: 780px;
+            width: 100%;
+            margin: 0 auto;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+        }
+
+        .header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 18px;
+            margin-bottom: 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .header h1 {
+            color: var(--text-primary);
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .header .origin {
+            color: var(--text-muted);
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .header .origin span {
+            color: var(--text-primary);
+        }
+
+        .input-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px 12px;
+            margin-bottom: 24px;
+        }
+
+        .field {
+            flex: 1 0 180px;
+        }
+
+        .field label {
+            display: block;
+            color: var(--text-muted);
+            font-size: 10px;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .field select,
+        .field input {
+            width: 100%;
+            background: #2B1E36;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 12px 14px;
+            color: var(--text-primary);
+            font-family: 'Courier New', monospace;
+            font-size: 15px;
+            outline: none;
+            transition: border 0.2s, box-shadow 0.2s;
+        }
+
+        .field select:focus,
+        .field input:focus {
+            border-color: var(--focus-color);
+            box-shadow: 0 0 0 3px var(--focus-shadow);
+        }
+
+        .field input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .field .hint {
+            color: var(--text-muted);
+            font-size: 10px;
+            margin-top: 6px;
+        }
+
+        .actions {
+            display: flex;
+            gap: 12px;
+            margin: 18px 0 28px 0;
+            flex-wrap: wrap;
+        }
+
+        .actions button {
+            flex: 1;
+            background: #2563eb;
+            border: 1px solid #2563eb;
+            border-radius: 8px;
+            padding: 12px 0;
+            color: #ffffff;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .actions button:hover {
+            background: #1d4ed8;
+            border-color: #1d4ed8;
+            box-shadow: 0 10px 24px rgba(37, 99, 235, 0.16);
+        }
+
+        .actions button.secondary {
+            background: transparent;
+            border-color: #9ca3af;
+            color: #374151;
+            flex: 0.4;
+        }
+
+        .actions button.secondary:hover {
+            background: #f3f4f6;
+            border-color: #6b7280;
+            color: #111827;
+        }
+
+        .result-box {
+            background: var(--bg-space);
+            border-left: 3px solid #2563eb;
+            padding: 20px 22px;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+
+        .result-box .label {
+            color: var(--text-muted);
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .result-box .coords {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 30px;
+            margin-top: 10px;
+        }
+
+        .result-box .coords .item {
+            color: var(--text-primary);
+            font-size: 18px;
+            letter-spacing: 0.5px;
+        }
+
+        .result-box .coords .item small {
+            color: var(--text-muted);
+            font-size: 11px;
+            margin-left: 6px;
+            font-weight: 400;
+        }
+
+        .result-box .summary {
+            color: var(--text-muted);
+            font-size: 13px;
+            margin-top: 14px;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 12px;
+        }
+
+        .result-box .summary em {
+            color: var(--text-primary);
+            font-style: normal;
+        }
+
+        .footer {
+            margin-top: 20px;
+            color: var(--text-muted);
+            font-size: 11px;
+            text-align: right;
+            letter-spacing: 0.5px;
+        }
+
+        .error {
+            color: #b91c1c;
+            font-size: 12px;
+            margin-top: 6px;
+            display: none;
+        }
+
+        @media (max-width: 640px) {
+            .terminal { padding: 24px 20px; }
+            .header { flex-direction: column; align-items: flex-start; gap: 10px; }
+            .result-box .coords .item { font-size: 15px; }
+            .actions { flex-direction: column; }
+            .actions button.secondary { flex: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="terminal">
+    <div class="header">
+        <h1>⛭ ARES · NAV CALC</h1>
+        <div class="origin">ORIGIN: <span>NEW EDEN</span> &nbsp; 00°25'24.0"S / 000°00'00.0"E</div>
+    </div>
+
+    <div class="input-group">
+        <div class="field">
+            <label for="bearingSelect">BEARING</label>
+            <select id="bearingSelect">
+                <option value="0">N (000°)</option>
+                <option value="22.5" selected>NNE (022.5°)</option>
+                <option value="45">NE (045°)</option>
+                <option value="67.5">ENE (067.5°)</option>
+                <option value="90">E (090°)</option>
+                <option value="112.5">ESE (112.5°)</option>
+                <option value="135">SE (135°)</option>
+                <option value="157.5">SSE (157.5°)</option>
+                <option value="180">S (180°)</option>
+                <option value="202.5">SSW (202.5°)</option>
+                <option value="225">SW (225°)</option>
+                <option value="247.5">WSW (247.5°)</option>
+                <option value="270">W (270°)</option>
+                <option value="292.5">WNW (292.5°)</option>
+                <option value="315">NW (315°)</option>
+                <option value="337.5">NNW (337.5°)</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="distanceInput">DISTANCE (KM)</label>
+            <input type="number" id="distanceInput" value="2000" step="0.1" min="0">
+            <div class="hint">max 20,000 km (half circumference)</div>
+        </div>
+    </div>
+
+    <div class="field" style="margin-bottom: 12px;">
+        <label for="customBearing">OR ENTER CUSTOM BEARING (DEGREES)</label>
+        <input type="number" id="customBearing" placeholder="e.g. 37.2" step="0.1" min="0" max="360">
+    </div>
+
+    <div class="actions">
+        <button id="calcBtn">▷ CALCULATE</button>
+        <button id="resetBtn" class="secondary">⟲ RESET</button>
+    </div>
+
+    <div id="errorMsg" class="error"></div>
+
+    <div id="resultArea" class="result-box" style="display: none;">
+        <div class="label">▼ DESTINATION GEODETIC</div>
+        <div class="coords">
+            <div class="item" id="latDMS">—</div>
+            <div class="item" id="lonDMS">—</div>
+        </div>
+        <div style="margin-top: 4px; color: #3f5f6f; font-size: 13px;">
+            <span id="latDec">—</span> &nbsp;·&nbsp; <span id="lonDec">—</span>
+        </div>
+        <div class="summary" id="summaryLine">—</div>
+    </div>
+
+    <div class="footer">LUNAR RADIUS: 6371 KM · SPHERICAL MODEL</div>
+</div>
+
+<script>
+    (function() {
+        // ---- CONSTANTS ----
+        const R = 5600; // near Earth-sized moon radius in km
+        const ORIGIN_LAT_DEC = -0.423333; // 00°25'24.0"S
+        const ORIGIN_LON_DEC = 0.0;
+
+        // ---- DOM refs ----
+        const bearingSelect = document.getElementById('bearingSelect');
+        const customBearing = document.getElementById('customBearing');
+        const distanceInput = document.getElementById('distanceInput');
+        const calcBtn = document.getElementById('calcBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const resultArea = document.getElementById('resultArea');
+        const latDMS = document.getElementById('latDMS');
+        const lonDMS = document.getElementById('lonDMS');
+        const latDec = document.getElementById('latDec');
+        const lonDec = document.getElementById('lonDec');
+        const summaryLine = document.getElementById('summaryLine');
+        const errorMsg = document.getElementById('errorMsg');
+
+        // ---- Helper: decimal → DMS string ----
+        function decToDMS(dec, isLat) {
+            const abs = Math.abs(dec);
+            const deg = Math.floor(abs);
+            const minFloat = (abs - deg) * 60;
+            const min = Math.floor(minFloat);
+            const sec = ((minFloat - min) * 60);
+            const roundedSec = Math.round(sec * 10) / 10; // one decimal
+
+            let dir = '';
+            if (isLat) {
+                dir = (dec >= 0) ? 'N' : 'S';
+            } else {
+                dir = (dec >= 0) ? 'E' : 'W';
+            }
+            // Pad degrees/minutes with leading zeros
+            const degStr = String(deg).padStart(2, '0');
+            const minStr = String(min).padStart(2, '0');
+            const secStr = roundedSec.toFixed(1).padStart(4, '0');
+            return `${degStr}°${minStr}'${secStr}"${dir}`;
+        }
+
+        // ---- Core navigation: destination from start + bearing + distance ----
+        function calculateDestination(lat1Deg, lon1Deg, bearingDeg, distKm) {
+            const lat1 = lat1Deg * Math.PI / 180;
+            const lon1 = lon1Deg * Math.PI / 180;
+            const theta = bearingDeg * Math.PI / 180;
+            const delta = distKm / R; // angular distance
+
+            const lat2 = Math.asin(
+                Math.sin(lat1) * Math.cos(delta) +
+                Math.cos(lat1) * Math.sin(delta) * Math.cos(theta)
+            );
+
+            const lon2 = lon1 + Math.atan2(
+                Math.sin(theta) * Math.sin(delta) * Math.cos(lat1),
+                Math.cos(delta) - Math.sin(lat1) * Math.sin(lat2)
+            );
+
+            return {
+                lat: lat2 * 180 / Math.PI,
+                lon: lon2 * 180 / Math.PI
+            };
+        }
+
+        // ---- render result ----
+        function renderResult(bearingDeg, distKm, dest) {
+            const lat = dest.lat;
+            const lon = dest.lon;
+
+            // DMS
+            latDMS.textContent = decToDMS(lat, true);
+            lonDMS.textContent = decToDMS(lon, false);
+
+            // Decimal
+            latDec.textContent = lat.toFixed(6) + '°';
+            lonDec.textContent = lon.toFixed(6) + '°';
+
+            // Summary
+            const dirMap = {
+                '0': 'due North', '22.5': 'NNE', '45': 'NE', '67.5': 'ENE',
+                '90': 'due East', '112.5': 'ESE', '135': 'SE', '157.5': 'SSE',
+                '180': 'due South', '202.5': 'SSW', '225': 'SW', '247.5': 'WSW',
+                '270': 'due West', '292.5': 'WNW', '315': 'NW', '337.5': 'NNW'
+            };
+            const dirName = dirMap[String(bearingDeg)] || bearingDeg.toFixed(1) + '°';
+
+            // Determine if destination is N/S/E/W of New Eden
+            const latDiff = lat - ORIGIN_LAT_DEC;
+            const lonDiff = lon - ORIGIN_LON_DEC;
+            const northSouth = (latDiff > 0.001) ? 'north' : (latDiff < -0.001) ? 'south' : '';
+            const eastWest = (lonDiff > 0.001) ? 'east' : (lonDiff < -0.001) ? 'west' : '';
+
+            let directionPhrase = '';
+            if (northSouth && eastWest) directionPhrase = `${northSouth} and ${eastWest}`;
+            else if (northSouth) directionPhrase = northSouth;
+            else if (eastWest) directionPhrase = eastWest;
+            else directionPhrase = 'the same location';
+
+            summaryLine.innerHTML = `
+                <em>${distKm.toFixed(1)} km</em> ${dirName} from New Eden places you 
+                <em>${directionPhrase}</em> of the capital.
+                ${Math.abs(latDiff) > 1 ? ' (Crossed the equator!)' : ''}
+            `;
+
+            resultArea.style.display = 'block';
+        }
+
+        // ---- main calculate ----
+        function calculate() {
+            errorMsg.style.display = 'none';
+            errorMsg.textContent = '';
+
+            // Get distance
+            const dist = parseFloat(distanceInput.value);
+            if (isNaN(dist) || dist < 0) {
+                errorMsg.textContent = '⚠ Invalid distance. Enter a positive number.';
+                errorMsg.style.display = 'block';
+                return;
+            }
+            if (dist > R * Math.PI) {
+                errorMsg.textContent = `⚠ Distance exceeds half-circumference (${(R * Math.PI).toFixed(0)} km). Use a shorter range.`;
+                errorMsg.style.display = 'block';
+                return;
+            }
+
+            // Get bearing: prefer custom if filled, else dropdown
+            let bearingDeg;
+            const customVal = customBearing.value.trim();
+            if (customVal !== '') {
+                bearingDeg = parseFloat(customVal);
+                if (isNaN(bearingDeg) || bearingDeg < 0 || bearingDeg >= 360) {
+                    errorMsg.textContent = '⚠ Custom bearing must be between 0 and 360.';
+                    errorMsg.style.display = 'block';
+                    return;
+                }
+            } else {
+                bearingDeg = parseFloat(bearingSelect.value);
+            }
+
+            // Calculate
+            const dest = calculateDestination(ORIGIN_LAT_DEC, ORIGIN_LON_DEC, bearingDeg, dist);
+            renderResult(bearingDeg, dist, dest);
+        }
+
+        // ---- reset ----
+        function resetForm() {
+            bearingSelect.value = '22.5';
+            customBearing.value = '';
+            distanceInput.value = '2000';
+            resultArea.style.display = 'none';
+            errorMsg.style.display = 'none';
+            errorMsg.textContent = '';
+        }
+
+        // ---- sync: clear custom when dropdown changes ----
+        bearingSelect.addEventListener('change', function() {
+            if (this.value !== '') {
+                customBearing.value = '';
+            }
+        });
+
+        customBearing.addEventListener('input', function() {
+            if (this.value.trim() !== '') {
+                bearingSelect.value = '';
+            }
+        });
+
+        // ---- events ----
+        calcBtn.addEventListener('click', calculate);
+        resetBtn.addEventListener('click', resetForm);
+
+        // Enter key on distance or custom bearing triggers calc
+        distanceInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') calculate(); });
+        customBearing.addEventListener('keydown', (e) => { if (e.key === 'Enter') calculate(); });
+
+        // ---- auto-run on load with default (2000km NNE) ----
+        window.addEventListener('load', function() {
+            // ensure defaults
+            bearingSelect.value = '22.5';
+            distanceInput.value = '2000';
+            calculate();
+        });
+
+    })();
+</script>
+
+</body>
+</html>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

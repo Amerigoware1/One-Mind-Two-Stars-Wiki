@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guardian (northern-territory) - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Guardian (northern-territory)</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Guardian (northern-territory)"
+           data-true-orientation="Asexual"
+           data-orientation-threshold="13"
+           data-birthday="~1732"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book2.webp"
+               alt="Guardian (northern-territory)"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Northern Territory; New Eden; Bonded to Hiro</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>~1732</td></tr>
+          <tr><th>Birthplace</th><td>Northern Territory, Ares</td></tr>
+          <tr><th>Gender</th><td>Agender</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Asexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book2.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book3.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book4.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book5.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book6.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book7.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book8.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/guardian-book9.webp"
+                data-book-age="Unknown (elder)">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Guardian is a member of the Northern Territory Galinstanian cluster and the parent of Chime. Named by Hiro during the rescue celebration in Book 2, Guardian embodies protection, warmth, and the particular ferocity of parental love. Hiro, a child who approached Guardian “with the particular reverence children showed to other people’s parents,” perceived their essence and chose the name “Guardian” because “that’s what they do.”
+During Chime’s three days of torture at Kret’s hands, Guardian endured the unique horror of hearing their child’s pain through the bismuth network while being unable to help. That experience transformed Guardian’s protective instincts into something sharper: a vow that no child of any species would ever suffer that way again.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Guardian’s form is substantial—larger than most Galinstanians, with a density that suggests strength and stability. Their surface is warm to human touch, and their pulses are deep, steady, and encompassing—like a heartbeat felt through a hug. When Guardian wraps pseudopods around someone (usually a child), the embrace feels complete, safe, and utterly reliable.
+When distressed, Guardian’s form tightens, becoming smaller and more compact—a defensive posture learned during the hiding. When protective instincts activate, they expand, flowing between the threat and those they guard.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Guardian is defined by:</p>
+    <ul>
+      <li>fierce protective love for all children (Galinstanian and human)</li>
+      <li>deep well of parental guilt about hiding during Chime’s torture</li>
+      <li>quiet warmth that makes children feel safe</li>
+      <li>patience that seems infinite (centuries of parenting)</li>
+      <li>ability to be terrifying when threats approach</li>
+    </ul>
+
+    <p>Their strengths include:</p>
+    <ul>
+      <li>protecting vulnerable beings (physical and emotional shielding)</li>
+      <li>sensing distress in young beings of both species</li>
+      <li>remaining calm during crises (parental composure)</li>
+      <li>creating safe spaces for healing</li>
+      <li>mediating between adults and children</li>
+    </ul>
+
+    <p>Their weaknesses include:</p>
+    <ul>
+      <li>unresolved guilt about Chime’s torture (a wound that will never fully close)</li>
+      <li>tendency to be overprotective, especially with Chime</li>
+      <li>difficulty trusting humans who remind them of Kret</li>
+      <li>can be intimidating to adults while being gentle with children</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Chime</strong> — Guardian’s child; the bond is deep, complicated by the trauma of hiding while Chime suffered.</li>
+      <li><strong>Hiro</strong> — bonded human who named them “Guardian”; Hiro’s reverence for parents touched Guardian deeply.</li>
+      <li><strong>The Northern Territory Cluster (Chime, Harbor, Flicker, Logic, Spark, Lyric)</strong> — family; Guardian is the protective elder among them.</li>
+      <li><strong>Celectra Carisco</strong> — rescuer; Guardian trusts her with their child’s safety, which is the highest trust they can give.</li>
+      <li><strong>Stan</strong> — elder who helped Guardian process parental guilt.</li>
+      <li><strong>All children of New Eden</strong> — Guardian watches over them all, human and Galinstanian alike.</li>
+      <li><strong>Resonant Echo (the Four)</strong> — Guardian helps them feel safe, offering the protective embrace they once could not give to Chime.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Guardian’s arc is about the limits of protection—and what comes after. For three days, Guardian heard their child’s pain and could do nothing. The guilt of that helplessness is the deepest wound Guardian carries. But the rescue taught Guardian something crucial: protection is not only about preventing harm. It is also about being present after harm has occurred.
+When Hiro named them “Guardian,” Hiro saw the truth: Guardian protects. Not perfectly—no one can. But fiercely, consistently, and without condition. Guardian’s story is about learning that hiding was not failure—it was survival. And that being there when the hiding ends is its own form of protection.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Helpless Parent (Book 2, pre-rescue):</strong> Guardian hides, listening to Chime’s torture—the worst days of their life.</li>
+      <li><strong>The Cave-In (Book 2):</strong> Guardian dissolves stone with desperate precision, channeling parental fury into escape.</li>
+      <li><strong>The Reunion (Book 2):</strong> Guardian flows to Chime, wrapping around them in protective stillness.</li>
+      <li><strong>The Naming (Book 2):</strong> Hiro names them “Guardian”—”because that’s what they do.”</li>
+      <li><strong>The Watch (Books 3 &amp; 4):</strong> Guardian maintains safety perimeters, protecting from the background.</li>
+      <li><strong>The Peace (Book 5):</strong> Chime pulses a private thank-you: for hiding, for surviving, for being there when the hiding ended.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="galinstanian-wisdom">Galinstanian Wisdom</h2>
+    <ul>
+      <li><strong>On Helplessness:</strong> “I could not save my child. I can only be here now, every moment, for every child.”</li>
+      <li><strong>On Protection:</strong> “Protection is not about preventing all harm. It is about never leaving someone alone in the harm.”</li>
+      <li><strong>On Guilt:</strong> “The guilt does not fade. But it becomes something else—a reminder to act when I can.”</li>
+      <li><strong>On Children:</strong> “All children are mine to guard. This is not a burden. It is who I am.”</li>
+      <li><strong>On Hiding:</strong> “Hiding kept us alive. Survival is not failure. It is the prerequisite for everything that follows.”</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Parental Guilt:</strong> The agony of being unable to protect one’s child.</li>
+      <li><strong>Protection as Presence:</strong> Being there after harm is as important as preventing harm.</li>
+      <li><strong>Survival Is Not Failure:</strong> Hiding kept everyone alive; that matters.</li>
+      <li><strong>Expanded Family:</strong> Guardian’s protective love extends to all children of both species.</li>
+      <li><strong>Healing Together:</strong> Parent and child heal side by side, not separately.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Guardian’s name came from Hiro’s childhood reverence for parents; Hiro had recently learned the word “guardian” in school.</li>
+      <li>Guardian still pulses a “goodnight” rhythm to Chime every evening—a habit from before the capture that they resumed after the rescue.</li>
+      <li>They can sense when a child (of either species) is afraid, even from a distance.</li>
+      <li>Guardian has never fully forgiven themselves for hiding, though Chime has long since forgiven them.</li>
+      <li>Hiro, now grown, still visits Guardian whenever he needs to feel safe.</li>
+      <li>Guardian maintains a mental map of every child in New Eden and their general well-being.</li>
+      <li>The other Northern Cluster members say Guardian “adopted the whole colony.”</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Northern Territory</h3>
+        <div class="arc-text">
+          <p>Guardian is a member of the Northern Territory cluster and the parent of Chime. When Dr. Kret captures Chime and tortures them for three days, Guardian endures the worst agony of their long existence: hiding helplessly while their child suffers, unable to intervene without endangering the entire cluster. The rescue comes: Celectra’s team captures Kret, but he triggers a cave-in. Guardian works alongside the other Galinstanians to dissolve stone, channeling parental fury into precise, desperate dissolution. After the escape, Guardian’s first act is to flow to Chime, wrapping around them in protective stillness. During the celebration, Hiro—a child with particular reverence for other people’s parents—approaches Guardian. Perceiving their warm, protective presence, Hiro names them “Guardian.” The name resonates deeply: Guardian has always been protective, but now that protection extends to all the children of both species.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — The Communion Interface</h3>
+        <div class="arc-text">
+          <p>Guardian is mentioned as being part of the Northern Territory cluster during integration. Their protective nature extends to monitoring the ethical boundaries of the Communion Interface, ensuring no Galinstanian is ever again subjected to non-consensual access.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>During the Four Rivers crisis, Guardian helps maintain safety perimeters, their protective instincts making them invaluable for keeping young Galinstanians and human children away from unstable resonance zones.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Protector</h3>
+        <div class="arc-text">
+          <p>By Book 5, Guardian has become a quiet sentinel of New Eden’s cross-species community. Their bond with Hiro has matured—Hiro is now a young adult, and Guardian watches with quiet pride as he becomes protective of others. When the Resonant Echo rescue unfolds, Guardian helps secure the perimeter, ensuring that no one else will ever be trapped as Chime was. Their arc culminates in a moment of profound peace: Chime, fully healed, pulses a private thank-you to their parent—for hiding, for surviving, for being there when the hiding ended.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Polar Opposites &amp; The Steady Anchor</h3>
+        <div class="arc-text">
+          <p>As the adult twins take separate polar paths, Guardian’s protective instincts are tested by the physical separation of their bonded human, Hiro, who supports the polar expeditions from the surface. Guardian becomes a vital, grounding presence for the colony’s children left behind, teaching them that love and protection remain constant even when their guardians are far away.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Wayfarer's Wake</h3>
+        <div class="arc-text">
+          <p>The Wayfarer departs into Ares’s deep-crust Memory Veins. Guardian feels the profound silence of the departure acutely. They step into a crucial emotional role, anchoring the younger Galinstanians and human children who are struggling with the absence of the crew. Guardian teaches the next generation that protection extends across any distance, even into the deep crust.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Two Ships, One Home</h3>
+        <div class="arc-text">
+          <p>The Odin vessel launches off-page, but Guardian helps the colony process this second major departure. Working closely with Hiro, Guardian ensures the deep-crust comms relays transmit comforting, protective resonance frequencies to the children at night. They become the undisputed emotional guardian of New Eden’s youth, a living shield against the anxieties of the expansion era.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Protector</h3>
+        <div class="arc-text">
+          <p>An elder of the Northern Territory cluster, Guardian has fully embraced their role as the guardian of the colony’s collective memory and emotional safety. They watch the next generation thrive, knowing their fierce love helped build a world where no child has to hide in the dark. Their legacy is one of presence: the promise that when the hiding ends, someone will always be there to wrap around you and hold you safe.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/guardian.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/guardian-identity-sheet.webp"
+        alt="Guardian (northern-territory) Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

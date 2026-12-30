@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Elara Vance - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Dr. Elara Vance</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Dr. Elara Vance"
+           data-true-orientation="Homosexual"
+           data-orientation-threshold="12"
+           data-birthday="March 4, 2247"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/elara-book6.webp"
+               alt="Dr. Elara Vance"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Carisco-Bowers Extended Family; Resonance Stewardship Program (Bio-Harmonic Engineering Division)</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>March 4, 2247</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Homosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/elara-book3.webp"
+                data-book-age="0.6">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/elara-book4.webp"
+                data-book-age="8.9">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/elara-book5.webp"
+                data-book-age="15.9">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/elara-book6.webp"
+                data-book-age="22.8">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/elara-book7.webp"
+                data-book-age="29.8">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/elara-book8.webp"
+                data-book-age="36.8">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/elara-book9.webp"
+                data-book-age="43.8">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Dr. Elara Vance is a New Eden-born Bio-Harmonic Engineer, geneticist, and the life partner of Jenni Jo Carisco-Bowers. Where Jenni experiences resonance as an intuitive, emotional flow, Elara is the grounded, analytical container that gives that flow structure and safety. She is defined by her analytical empathy, steadfast patience, and protective nature. By translating abstract emotional-harmonic data into actionable science, Elara ensures that the intuitive leaps of the Stewardship Program are grounded in biological reality. She is the co-mother of Jasmine Carisco-Vance, conceived via her breakthrough In Vitro Gametogenesis (IVG) protocol.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Elara contrasts beautifully with Jenni’s soft, vivid expressiveness. She stands at 165 cm with a slender but strong, poised build. She has light olive skin with a warm undertone, reflecting her Greek and Mediterranean heritage. Her hair is very dark brown, almost black, thick, and falls in deep, heavy waves; she typically keeps it secured in a neat, practical single braid or a low bun to keep it out of her face while working in the lab. Her most striking and defining feature is her eyes: a luminous, warm amber. Rare in the colony, her amber eyes catch the light like polished topaz, conveying a sharp, observant intelligence that softens into profound warmth when she looks at Jenni or Jasmine. Her posture is always perfectly aligned, reflecting her disciplined mind.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Elara is defined by her analytical empathy, steadfast patience, and protective grounding. She is a “think first, feel deeply” counterpart to Jenni’s “feel first, think second” nature.</p>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li><strong>Bio-Harmonic Engineering:</strong> Master of translating abstract emotional-harmonic data into biological models and structural algorithms.</li>
+      <li><strong>Analytical Empathy:</strong> Reads the emotional and physical needs of her partners and team with precise, quiet observation.</li>
+      <li><strong>Protective Grounding:</strong> Creates safe, structured environments; physically and emotionally pulls Jenni out of resonance burnout.</li>
+      <li><strong>Genetic Innovation:</strong> Pioneered the Harmonic IVG Protocol, using low-level resonance fields to ensure cellular stability during genetic blending.</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>Can be overly rigid or cautious when faced with unpredictable variables.</li>
+      <li>Sometimes struggles to express her own emotional needs, preferring to focus on fixing practical problems.</li>
+      <li>Can appear cold or unapproachable to outsiders who don’t know her well.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Jenni Jo Carisco-Bowers</strong> — romantic partner and wife; the “flow” to her “container.” Elara provides the grounded stability Jenni needs, while Jenni brings color, warmth, and spontaneous joy into Elara’s highly structured life.</li>
+      <li><strong>Jasmine Carisco-Vance</strong> — her daughter; conceived via IVG, Jasmine inherited Elara’s striking amber eyes and her capacity for deep, calm observation.</li>
+      <li><strong>Xara Zo Carisco-Bowers</strong> — sister-in-law; they share a brilliant intellectual rapport. Xara analyzes macro-patterns of resonance, while Elara analyzes micro-biological patterns.</li>
+      <li><strong>Kael Aoki</strong> — brother-in-law; they share a profound, unspoken mutual respect as the “anchors” of the twin dynamic.</li>
+      <li><strong>Ripple</strong> — Jenni’s Galinstanian bond; Elara has a deeply respectful relationship with Ripple, being one of the few humans who can accurately map Ripple’s complex EM field. Ripple trusts Elara implicitly to keep Jenni safe.</li>
+      <li><strong>Celectra &amp; Jaxon</strong> — parents-in-law; Jaxon loves Elara’s steadiness, while Celectra appreciates her deep respect for the Galinstanian connection.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Elara’s arc centers on the intersection of science, emotion, and family. As a brilliant mind in the Bio-Harmonic Engineering Division, she initially believes that every harmonic truth can be measured and mapped. However, her journey with Jenni teaches her that some truths can only be felt. By learning to trust intuition alongside data, Elara not only saves her colony during the Polar Crisis but also pioneers a new era of biological integration. Her story is about learning that structure and feeling are not opposites, but partners in the architecture of love and survival.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Harmonic IVG Protocol (Book 6):</strong> Elara develops a breakthrough in in vitro gametogenesis, using ambient resonance to guide cellular differentiation, resulting in the birth of her daughter, Jasmine.</li>
+      <li><strong>The Polar Crisis Synthesis (Book 6):</strong> When Jenni’s instincts clash with conventional data, Elara bridges the gap, validating Jenni’s feelings and engineering a solution that saves the colony’s harmonic balance.</li>
+      <li><strong>The Amber Gaze (Book 7):</strong> Elara realizes that Jasmine’s inherited amber eyes are not just a physical trait, but a biological marker of her unique “Harmonic Anchor” resonance capabilities.</li>
+      <li><strong>The Master’s Lecture (Book 8):</strong> Elara officially transitions from a brilliant researcher to a senior mentor, teaching the next generation that empathy is a measurable metric in stewardship.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="elaras-observations">Elara’s Observations</h2>
+    <ul>
+      <li>“You feel the shift, Jenni. I can see it in your posture. Now let me build the framework so the Council can see it too.” — Elara to Jenni during the Polar Crisis (Book 6)</li>
+      <li>“Data is just the shadow of the truth. The resonance itself… that’s what we’re actually measuring.” — Elara, teaching a bio-harmonic cadet (Book 8)</li>
+      <li>“I don’t need to feel the music to know it’s beautiful, Xara. I just need to understand the math that keeps it from falling apart.” — Elara to Xara (Book 6)</li>
+      <li>“She has my eyes, but she has Jenni’s heart. That is the perfect balance.” — Elara, looking at toddler Jasmine (Book 7)</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Mind and Heart:</strong> Learning that analysis and intuition are complementary, not competitive.</li>
+      <li><strong>The Anchor:</strong> Providing emotional and physical grounding for those who carry the weight of the world.</li>
+      <li><strong>Science as Love:</strong> Using rigorous scientific methodology not for cold detachment, but to protect and nurture life.</li>
+      <li><strong>The Architecture of Empathy:</strong> Building structures (both biological and relational) that allow vulnerability to thrive safely.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Elara has striking amber eyes, a rare trait in the colony. She often jokes that she looks like the colony’s AI, Utara, or a cat when she’s focusing intently on a holoscreen.</li>
+      <li>Her hair is naturally very thick and wavy, but she keeps it in a tight, practical braid or bun while working. She only lets it down when she is completely off-duty at home with Jenni and Jasmine.</li>
+      <li>She and Kael have a silent, humorous dynamic where they exchange knowing looks across a room whenever Jenni and Xara start a stubborn, highly analytical Carisco-twin debate.</li>
+      <li>She refuses to use standard IVG methods, insisting on developing the “Harmonic IVG Protocol” to ensure the embryo was stabilized by Ares’ ambient resonance from the very first cell division.</li>
+      <li>Her Greek heritage is a point of quiet pride; she often cooks traditional Mediterranean-inspired dishes using Ares-adapted hydroponic ingredients for family gatherings.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Infancy</h3>
+        <div class="arc-text">
+          <p>Baby Elara is growing in New Eden off page.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — Growing up</h3>
+        <div class="arc-text">
+          <p>Young Elara is still growing and learning in New Eden off page.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — Study, study, study</h3>
+        <div class="arc-text">
+          <p>Still off page, young Elara has a fascination with the human body and its workings. She has come to realize that she has no interest in boys, but is attracted to girls — particularly one named Jenni.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Harmonic Anchor</h3>
+        <div class="arc-text">
+          <p>At twenty-two, Elara is a brilliant Bio-Harmonic Engineer and geneticist. While her partner, Jenni, experiences resonance as an intuitive, emotional feeling, Elara translates those feelings into hard data, biological models, and structural algorithms. During the “Polar Opposites” crisis, when Jenni instinctively knows how to fix a harmonic anomaly but lacks the scientific framework to prove it, Elara bridges the gap. She trusts Jenni’s “feel first” instincts over her own “think first” data, synthesizing Jenni’s intuition with her own engineering to save the colony. Following the crisis, Elara utilizes her expertise in bio-harmonics to pioneer the “Harmonic IVG Protocol,” allowing them to conceive their daughter, Jasmine, a perfect genetic blend of both mothers.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — Roots, Resonance &amp; The Odin Horizon</h3>
+        <div class="arc-text">
+          <p>At twenty-nine, Elara balances her demanding role as a senior Bio-Harmonic Engineer with motherhood to toddler Jasmine aboard the Wayfarer. She establishes a specialized lab focused on the biological impacts of resonance on human development in the deep crust. Through the colony’s deep-crust comms relay, the crew receives the first major updates from the surface: the Odin super-Earth initiative is in full prep, with Andy Vogel’s exo-suit kinematics dominating the headlines. Elara is fascinated by the bio-harmonic data of adapting humans to a super-Earth’s gravity, while Jenni feels the emotional pull of the colony’s expanding footprint.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Architecture of Empathy &amp; The Launch</h3>
+        <div class="arc-text">
+          <p>Elara is now a leading authority in bio-harmonic integration. Jasmine (age 7) begins showing advanced harmonic anchoring traits, naturally calming chaotic EM fields just by being near them. The Wayfarer receives the confirmation that the Odin vessel has launched. Elara uses this milestone to teach Jasmine about the dual nature of their era—while the colony reaches outward to the stars, their family is diving inward to map the soul of Ares. She mentors a new wave of Stewardship bio-engineers, teaching them that data isn’t the only truth and that empathy is a measurable, vital metric in planetary stewardship.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Anchor &amp; The Long Reach</h3>
+        <div class="arc-text">
+          <p>In her early forties, Elara is a revered elder stateswoman of bio-harmonic science on Ares. Jasmine is a young teen, confidently navigating her unique resonance and acting as a living stabilizer for the colony. The Odin mission remains the steady background news of her days, a testament to the colony’s reach. Elara’s life’s work culminates in a new evolutionary step in human-Galinstanian biological harmony, proving that the “anchor” didn’t just hold the ship steady—she helped it evolve.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/elara.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/elara-identity-sheet.webp"
+        alt="Dr. Elara Vance Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sam Calder - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Sam Calder</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Sam Calder"
+           data-true-orientation="Femsexual"
+           data-orientation-threshold="15"
+           data-birthday="December 30, 2227"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book5.webp"
+               alt="Sam Calder"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Colony; Audio Engineer; Co-Founder of Samaya Gallery & Museum of Integration</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>December 30, 2227</td></tr>
+          <tr><th>Birthplace</th><td>Utopis Space Station</td></tr>
+          <tr><th>Gender</th><td>Gender Fluid</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Femsexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-book1.webp"
+                data-book-age="4.8">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-book2.webp"
+                data-book-age="11.9">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-masc-book3.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-femme-book3.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book3.webp"
+                data-book-age="18.8">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-masc-book4.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-femme-book4.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book4.webp"
+                data-book-age="27.0">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-masc-book5.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-femme-book5.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book5.webp"
+                data-book-age="34.0">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-masc-book6.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-femme-book6.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book6.webp"
+                data-book-age="41.0">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-masc-book7.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-femme-book7.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book7.webp"
+                data-book-age="49.0">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-masc-book8.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-femme-book8.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book8.webp"
+                data-book-age="56.0">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/sam-masc-book9.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-femme-book9.webp,/One-Mind-Two-Stars-Wiki/assets/images/sam-andro-book9.webp"
+                data-book-age="62.0">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Sam Calder is a genderfluid audio engineer and soundscape artist who relocated from Utopis Space Station to New Eden in search of independence and self-discovery. Born with <a href="/One-Mind-Two-Stars-Wiki/atrichia-dossier.html">congenital atrichia universalis</a> (complete hairlessness), Sam has embraced their unique appearance as part of their fluid identity, using fashion and headwear to express mood and presentation. Known for warmth, curiosity, and exceptional emotional intelligence, Sam forms deep connections easily and serves as a bridge between diverse cultural backgrounds.</p>
+
+    <p>While Sam is highly capable and emotionally resilient, their genderfluidity comes with profound psychological stakes. Sudden, unanticipated gender shifts can trigger severe dysphoria and acute panic attacks if they are caught without their coping mechanisms—such as their backup wardrobe. This vulnerability makes their deep reliance on their support network, including Dr. Zoë Carisco and the colony’s AI, Utara, a vital part of their daily life and character arc. In Book 3, Sam arrives in New Eden and begins a collaborative relationship with Maya Keahi, providing sound design for her art exhibitions. By Book 4, they co-found the <strong>Samaya Gallery &amp; Museum of Integration</strong>. Sam’s expertise in audio engineering later contributes to standardized frequency libraries for human-Galinstanian communication interfaces. In later books, Sam and Maya become parents to triplet daughters via IVG, expanding their chosen family.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Sam has congenital atrichia universalis, meaning they have no body hair, eyebrows, or eyelashes from birth. Their smooth, reflective scalp is often accentuated with oils, shimmer, or elaborate headwear. They possess a slender, wiry build adapted to low-gravity station life, granting them notable agility. Sam’s eyes are strikingly expressive, conveying emotions through subtle micro-expressions that others quickly learn to read.</p>
+
+    <p>Their presentation shifts fluidly: feminine days feature flowing skirts, pastel wigs, and layered jewelry; masculine days emphasize sharp lines, structured clothing, and a bare, polished scalp; neutral days favor oversized utility wear or jumpsuits with minimal adornment. A signature collection of scarves, wraps, circlets, and metallic bands serves as a visual indicator of their current mood.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Sam is defined by:</p>
+    <ul>
+      <li>deep curiosity about identity and consciousness</li>
+      <li>warm, non-judgmental demeanor</li>
+      <li>restless search for meaning and genuine connection</li>
+      <li>emotional resilience balanced with vulnerability</li>
+      <li>high empathy and conflict mediation skills</li>
+    </ul>
+
+    <p>Their strengths include:</p>
+    <ul>
+      <li>audio engineering and soundscape design</li>
+      <li>improvisational fashion and styling</li>
+      <li>cultural fluency from Utopis’ diverse population</li>
+      <li>exceptional communication and mediation</li>
+      <li>agility and reflexes adapted to low-gravity environments</li>
+    </ul>
+
+    <p>Their weaknesses include:</p>
+    <ul>
+      <li>susceptibility to sudden dysphoria-induced panic attacks when their external presentation doesn’t match their internal state</li>
+      <li>tendency to prioritize others’ comfort over their own needs</li>
+      <li>occasional restlessness when feeling confined by expectations</li>
+      <li>fear of misunderstanding or fetishization due to appearance</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Maya Keahi</strong> — partner; relationship begins in Book 3 through artistic collaboration; mutual healing and growth; Maya finds freedom in Sam’s fluidity, Sam finds grounding in Maya’s steadiness.</li>
+      <li><strong>Saoirse Echo Keahi-Calder</strong> — first born (of triplets), daughter; born February 22, 2255.</li>
+      <li><strong>Kalea Melody Keahi-Calder</strong> — second born (of triplets), daughter; born February 22, 2255.</li>
+      <li><strong>Indigo Nova Keahi-Calder</strong> — third born (of triplets), daughter; born February 22, 2255.</li>
+      <li><strong>Dr. Zoë Carisco</strong> — trusted confidante and grounding anchor; Zoë is often the first responder during Sam’s dysphoria-induced panic attacks, providing steady, non-judgmental care.</li>
+      <li><strong>Utara (AI)</strong> — environmental guardian; Utara’s automated protocols (lighting, temperature, privacy screens) are specifically calibrated to Sam’s biomarkers to de-escalate acute distress.</li>
+      <li><strong>Celectra Carisco-Bowers</strong> — colleague and friend; Sam respects her role as bridge while focusing on cultural integration through art and sound.</li>
+      <li><strong>Jenni &amp; Xara Bowers</strong> — mentor figures; Sam helps integrate audio protocols into their education and resonance work.</li>
+      <li><strong>Galinstanian Collective (Stan, Chime, etc.)</strong> — collaborators; Sam works on acoustic frequency libraries for communication interfaces, learning to translate EM patterns into soundscapes.</li>
+      <li><strong>Lira Keahi</strong> — sister-in-law through Maya; develops a warm, respectful relationship built on quiet observation and mutual understanding.</li>
+      <li><strong>Utopis Family</strong> — loving but protective; Sam moved to Ares to establish independence from being “the atrichia kid”.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Sam’s arc is about finding home not in a place, but in a community that accepts fluidity—of identity, of art, and of connection. They move from station technician to cultural architect, using sound and design to make New Eden feel accessible to both humans and Galinstanians. Their partnership with Maya grounds them, while their work ensures that the colony’s communication systems honor not just data, but tone, rhythm, and emotion.</p>
+
+    <p>As a parent to triplets, Sam’s arc culminates in the creation of a vibrant, unconventional family that perfectly embodies the harmonious blending of different identities, proving that the future of the colony is built on acceptance and love. Their journey also highlights the importance of robust support systems—both technological (Utara) and human (Zoë, Maya)—in navigating the psychological complexities of a fluid existence.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>“Seven Years of Stone” (Book 3):</strong> Sam meets Maya at her exhibition, beginning their artistic and personal partnership.</li>
+      <li><strong>The Question (Book 3):</strong> “Your work is actually part of why I came here. Saw your Galinstanian pieces in Utopis exhibition. Wanted to experience what you were documenting.”</li>
+      <li><strong>Samaya Gallery Opening (March 18, 2256):</strong> Co-founds the cultural cornerstone with Maya; handles acoustic design for cross-species accessibility.</li>
+      <li><strong>The Calibration Shift (Book 4):</strong> While working at their audio station, Sam experiences a sudden, unanticipated gender shift. Caught in a feminine presentation while feeling masculine, they suffer a severe dysphoria-induced panic attack. The moment highlights the colony’s support systems: Utara’s automated environmental intervention (lighting, temperature, privacy) and Dr. Zoë Carisco’s immediate, grounding emotional response.</li>
+      <li><strong>Frequency Libraries (Books 4-5):</strong> Creates standardized audio protocols making synthetic communion more intuitive and musical.</li>
+      <li><strong>Resonant Echo Validation (Book 5):</strong> Sam’s acoustic protocols help validate rhythm and vibration as legitimate communication tools.</li>
+      <li><strong>The Triplets (Books 4/5):</strong> Welcomes three daughters via IVG, carried by Maya.</li>
+      <li><strong>Mentor’s Role (Book 5 onward):</strong> Teaches younger artists that technology should honor emotion, not just transmit data.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="acoustic-philosophy">Acoustic Philosophy</h2>
+    <ul>
+      <li><strong>Sound Shapes Space:</strong> Environments can be designed to feel welcoming through careful acoustic attention.</li>
+      <li><strong>Emotion in Data:</strong> Communication systems should convey tone, not just transmit information.</li>
+      <li><strong>Translation, Not Transcription:</strong> EM patterns become soundscapes—not direct translations, but artistic interpretations.</li>
+      <li><strong>Accessibility as Core:</strong> Spaces and tools must serve both human and Galinstanian sensory needs.</li>
+      <li><strong>Rhythm as Bridge:</strong> Vibration and pattern transcend language barriers.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Finding Home:</strong> Belonging isn’t about where you’re from, but where you’re seen.</li>
+      <li><strong>Fluid Identity:</strong> The freedom to shift between presentations without explanation or apology, and the real-world friction that sometimes accompanies it.</li>
+      <li><strong>Art as Integration:</strong> Creative expression as a form of cross-species communication.</li>
+      <li><strong>The Body as Canvas:</strong> Embracing unique physicality as part of self-expression, not limitation.</li>
+      <li><strong>Environmental Safety vs. Internal Chaos:</strong> How technology (Utara) and community (Zoë) can create a physical safe harbor for psychological storms.</li>
+      <li><strong>Building Bridges Differently:</strong> Not all bridges are biological—some are built with sound, art, and care.</li>
+      <li><strong>Chosen Family:</strong> Defying traditional norms to build a loving household on your own terms.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li><strong>The Backup Bag Rule:</strong> After “The Calibration Shift” incident, Sam never leaves their home or station without a “Shift Bag” containing a full wardrobe for all three presentations (masc, femme, neutral), a spare ANI unit, and grounding sensory tools.</li>
+      <li>Sam’s signature headwear collection includes over 50 pieces, each associated with a different mood or presentation.</li>
+      <li>They learned basic engineering on Utopis by helping maintenance crews as a child.</li>
+      <li>The frequency libraries Sam developed are sometimes called “Sam’s Scales” by younger engineers.</li>
+      <li>They have a fondness for Ripple, finding the young Galinstanian’s harmonic sensitivity fascinating.</li>
+      <li>Sam was the first person to suggest that Galinstanian EM patterns could be “heard” through careful sound design.</li>
+      <li>Their relationship with Maya is often cited as an example of how partnership can be both grounding and freeing.</li>
+      <li>Utara’s environmental intervention protocols for Sam’s station are considered the gold standard for neurodivergent and dysphoria accommodations in the colony’s medical guidelines.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1" data-image="/One-Mind-Two-Stars-Wiki/assets/images/sam-book1.webp">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2" data-image="/One-Mind-Two-Stars-Wiki/assets/images/sam-book2.webp">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — Life on Utopis</h3>
+        <div class="arc-text">
+          <p>Sam does not appear in Book 1. At age 4.8, they are living on Utopis Space Station with their family. They grow up in a tight-knit, diverse community surrounded by maintenance crews, learning basic engineering skills from an early age. While loved, Sam feels constantly “known” in the small station environment and begins to dream of a place where they can define themselves without preconceptions.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — Growing Up Station-Side</h3>
+        <div class="arc-text">
+          <p>Sam does not appear in Book 2. At age 11.9, they are still on Utopis, navigating adolescence with congenital atrichia. They experience protective but loving family dynamics, yet feel limited by station expectations. During this period, Sam begins experimenting with headwear and fashion as a way to control how others perceive them, laying the groundwork for their later genderfluid presentation. They develop an interest in audio engineering, fascinated by how sound shapes environment and mood.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Arrival &amp; Collaboration</h3>
+        <div class="arc-text">
+          <p>In Early May 2247, Sam arrives in New Eden from Utopis Station at age 18. They seek independence, professional opportunities, and freedom to explore identity without being defined as “the atrichia kid.” They move into a small unit near the Activity Center/arts district. Sam meets Maya Keahi at her “Seven Years of Stone” gallery opening. Sam is there as a potential sound design collaborator for multimedia installations. They connect immediately over art, creativity, and non-traditional presentation. Sam mentions, “Your work is actually part of why I came here. Saw your Galinstanian pieces in Utopis exhibition. Wanted to experience what you were documenting.” Their relationship develops naturally throughout the rest of Book 3 as a B-plot romance. Sam also begins contributing audio engineering expertise to the communication interface project, creating standardized frequency libraries for common concepts that make synthetic communion more intuitive for humans.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — Samaya Gallery Opening &amp; Prospective Parent</h3>
+        <div class="arc-text">
+          <p>At 27, Sam and Maya co-found the Samaya Gallery &amp; Museum of Integration. The gallery officially opens in the Book 4 Epilogue (March 18, 2256), becoming a cultural hub for human–Galinstanian collaboration. Sam handles the acoustic design of the space, ensuring that resonance-inspired art and cross-species installations are accessible to both human and Galinstanian sensory needs. Their partnership with Maya deepens into a committed relationship. Sam finds grounding in Maya’s steadiness, while Maya finds freedom in Sam’s fluidity. They become a visible example of integration—not just between species, but between different ways of being human. Sam’s audio protocols are adopted for use in the Gallery’s interactive displays, allowing visitors to “hear” EM field patterns through soundscapes. Seven years into their relationship, they decide to expand their family. Using IVG to combine their genetics, Maya successfully becomes pregnant with triplets, and Sam supports her through the pregnancy while they prepare for the gallery’s grand opening.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — Cultural Architect &amp; Fatherhood</h3>
+        <div class="arc-text">
+          <p>At 34, Sam is an established audio engineer and co-director of the Samaya Gallery. They work closely with the Resonance Stewardship Program to integrate acoustic methods into school curriculum, helping children learn to “listen” to Ares through rhythm and frequency. Sam’s frequency libraries become standard across New Eden’s communication interfaces, making synthetic communion more musical and intuitive. They mentor younger artists and engineers, emphasizing that technology should honor emotion, not just transmit data. When the twins lead the Resonant Echo rescue, Sam’s acoustic protocols help validate the use of rhythm and vibration as legitimate communication tools. At home, Sam is a devoted parent to their seven-year-old triplet daughters. They create a household filled with music, rhythm, and constant motion, often bringing the girls to the gallery and letting them explore the interactive sound installations.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Acoustic Play &amp; Teenage Harmonies</h3>
+        <div class="arc-text">
+          <p>At forty-one, Sam navigates the turbulent teenage years of their daughters. Sam uses their deep empathy and mediation skills to help the girls find their individual voices. Their art grows more introspective, exploring themes of legacy, time, and the shifting dynamics of family. They collaborate with Maya on a massive, multi-sensory installation that captures the chaotic, beautiful noise of raising a family in New Eden.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — Raising Teens &amp; Harmonizing Differences</h3>
+        <div class="arc-text">
+          <p>At forty-nine, Sam watches their daughters step into young adulthood. They are proud to see the girls choosing to forge their own path, prioritizing their bond with one another above traditional relationship structures. Sam helps them design their shared home, creating a custom acoustic environment that suits all three of their distinct personalities.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Legacy Projects &amp; The Empty Nest</h3>
+        <div class="arc-text">
+          <p>At fifty-six, Sam watches their daughters head out into the world. They find new freedom in the “empty nest,” traveling briefly back to Utopis to document the acoustic changes the station has undergone over the decades. They return to New Eden to launch a new educational program at the gallery, focusing entirely on teaching children how to “hear” the universe around them.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Grandparent &amp; Master Engineer</h3>
+        <div class="arc-text">
+          <p>At sixty-two, Sam is a legendary figure in New Eden’s cultural landscape. Their daughters have created a communal family pod, raising their children together. Sam is a frequent and beloved visitor to the trio’s home, spoiling their grandchildren with elaborate, homemade musical instruments. They continue to tinker with sound and light, serving as an elder and mentor to anyone curious enough to listen to the rhythms of the colony.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/sam.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/sam-identity-sheet.webp"
+        alt="Sam Calder Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samir Reyes - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Samir Reyes</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Samir Reyes"
+           data-true-orientation="Aromantic"
+           data-orientation-threshold="15"
+           data-birthday="August 22, 2242"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/samir-book7.webp"
+               alt="Samir Reyes"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Carisco-Bowers Extended Family; Global Planetary Survey Team (Chief Pilot & Logistics Coordinator)</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>August 22, 2242</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Male</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Aromantic</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/samir-book3.webp"
+                data-book-age="4.1">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/samir-book4.webp"
+                data-book-age="12.4">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/samir-book5.webp"
+                data-book-age="19.4">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/samir-book6.webp"
+                data-book-age="26.4">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/samir-book7.webp"
+                data-book-age="34.9">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/samir-book8.webp"
+                data-book-age="41.9">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/samir-book9.webp"
+                data-book-age="48.9">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Samir Reyes is the Chief Pilot and Logistics Coordinator of The Wayfarer, and the queerplatonic life partner and co-parent to Mei Vongphachanh’s children, Sora and Nia. A trans man, Samir represents the progressive, stigma-free ethos of the Ares colony, where identity and family are defined by choice, consent, and fierce commitment rather than outdated Earth paradigms. He is a master of his craft, navigating the treacherous wilderness of Ares with calm precision, while providing a warm, grounded, and deeply loving paternal presence for his family.</p>
+
+    <ul>
+      <li><strong>Career:</strong> Chief Pilot &amp; Logistics Coordinator</li>
+      <li><strong>Education:</strong> Self-paced education under Utara’s satellite curriculum. Focus areas:
+        <ul>
+          <li>Advanced aviation and mag-lev navigation</li>
+          <li>Deep-crust logistics and supply chain routing</li>
+          <li>“Butterfly” drone swarm coordination</li>
+          <li>Wilderness survival and situational awareness</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Samir has a warm, capable presence, with a medium-tan skin tone (5) and a lean, athletic build (172 cm) shaped by years of manual labor and zero-G flight training. His hair is dark brown (8), kept in a neat, low fade that requires minimal maintenance in the field. His dark brown, almond-shaped eyes are constantly scanning, reflecting a mind that is always calculating trajectories and weather patterns. He has a faint, silvery scar on his left forearm from an early expedition mishap, which he wears with quiet pride. He favors practical, well-worn flight jackets and utility pants with countless pockets for tools and datapads.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Samir is defined by his pragmatic warmth, unwavering reliability, and quiet competence. He is the steady hand on the controls, both literally and metaphorically.</p>
+
+    <p>His strengths include:</p>
+    <ul>
+      <li><strong>Master Pilot:</strong> Unmatched skill in navigating The Wayfarer through treacherous, resonance-unstable terrain, utilizing both mag-lev systems and manual overrides.</li>
+      <li><strong>“Butterfly” Drone Coordination:</strong> Expert in deploying and managing the swarm of micro-scout drones to map safe paths and locate cave entrances.</li>
+      <li><strong>Logistical Genius:</strong> Can keep a massive, multi-generational expedition fed, fueled, and functioning with minimal waste.</li>
+      <li><strong>Quiet Paternal Warmth:</strong> A deeply loving, patient, and protective adoptive father to Sora and Nia, teaching them resilience and curiosity.</li>
+    </ul>
+
+    <p>His weaknesses include:</p>
+    <ul>
+      <li>Tends to internalize stress, focusing on fixing the next mechanical problem rather than addressing his own emotional fatigue.</li>
+      <li>Can be overly cautious, occasionally clashing with more impulsive crew members who want to push the rover’s limits.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Mei Vongphachanh</strong> — queerplatonic life partner and co-parent. Their relationship is the bedrock of the expedition, built on radical honesty, mutual respect, and a shared devotion to their children.</li>
+      <li><strong>Sora &amp; Nia</strong> — adoptive children. He is “Papa Samir” to them, teaching them the mechanics of the rover, the ethics of exploration, and the value of chosen family.</li>
+      <li><strong>Aulii Vongphachanh</strong> — mother-in-law and respected elder. They share a deep, unspoken mutual respect. Aulii appreciates Samir’s quiet discipline, and Samir reveres Aulii’s mastery of stillness.</li>
+      <li><strong>Jenni, Xara, Kael, &amp; Elara</strong> — expedition colleagues. Samir acts as the logistical anchor for the entire team, ensuring the scientists and stewards have the stable platform they need to do their work.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Samir’s arc is about the quiet, profound power of holding space for others. As the pilot of The Wayfarer, his job is to provide a safe, stable vessel for the groundbreaking work of the Stewardship team. As a father and partner, his job is to provide a safe, stable home for his family in the middle of a barren wilderness. His journey is about proving that true strength isn’t about being the loudest voice in the room, but about being the most reliable presence when the storm hits.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Retrofit (Book 6):</strong> Samir spends months personally overseeing the acoustic and structural retrofitting of The Wayfarer, ensuring it is ready for the deep wilderness.</li>
+      <li><strong>The Narrow Gorge (Book 8):</strong> Samir executes a near-impossible, millimeter-perfect navigation of The Wayfarer through a resonance-unstable canyon, providing the stable platform Mei and Aulii need to save the ancient archive.</li>
+      <li><strong>The Lesson (Book 8):</strong> Samir teaches Sora and Nia how to manually calibrate the “Butterfly” drones, passing on his legacy of precision and care to the next generation.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="samirs-observations">Samir’s Observations</h2>
+    <ul>
+      <li>“The rover doesn’t care about the storm outside. It only cares about the balance we maintain inside. Same goes for this family.” — Samir, to Sora and Nia during a resonance storm (Book 7)</li>
+      <li>“I don’t need to understand the deep math of the bismuth network. I just need to make sure the people who do can get there in one piece.” — Samir, on his role in the expedition (Book 8)</li>
+      <li>“Mei gave them life. I get to give them the sky. That’s a fair division of labor.” — Samir, reflecting on his partnership with Mei (Book 8)</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Chosen Family:</strong> Celebrating queerplatonic partnerships and adoptive parenthood as profound, legitimate, and deeply loving family structures.</li>
+      <li><strong>The Quiet Anchor:</strong> True strength is found in reliability, precision, and the willingness to hold space for others to shine.</li>
+      <li><strong>Progressive Identity:</strong> A matter-of-fact, joyful representation of a trans man thriving in a post-scarcity, stigma-free society, where his history is respected but does not define his present capability or worth.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Sora and Nia call him “Papa Samir,” a title he earned the day he successfully landed the massive, jointed rover on a narrow canyon ledge without spilling a single drop of the hydro-bay’s water.</li>
+      <li>He has a faint, silvery scar on his left forearm from an early expedition mishap, which he refuses to cover up with synthetic skin.</li>
+      <li>He is the only person on the expedition who can get Mei to sit completely still in the rover’s hydro-bay, just watching the seedlings grow without checking a flight manifest.</li>
+      <li>He keeps a meticulously organized log of every “Butterfly” drone deployment, treating the small machines with the same respect a pilot treats their aircraft.</li>
+      <li>His transition and family-building are treated with the same matter-of-fact, joyful normalcy as every other aspect of life on Ares, reflecting the colony’s complete departure from Earth’s outdated stigmas.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — The Toddler Pilot (age-4.1)</h3>
+        <div class="arc-text">
+          <p>At four years old, Samir is a bright, energetic toddler in New Eden. Even at this early age, he is fascinated by the colony’s VTOLs and supply shuttles, often watching them land with wide-eyed wonder. He spends his afternoons building blocky, imprecise models of the colony’s transport fleet, much to the amusement of the actual pilots.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Apprentice (age-12.4)</h3>
+        <div class="arc-text">
+          <p>At twelve, Samir begins his formal education in aviation and logistics. He spends his free time at the landing pads, learning the mechanics of flight and the intricacies of supply chain routing from the colony’s veteran pilots. His natural aptitude for spatial awareness and his calm demeanor under pressure mark him as a future leader in the field.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — Junior Pilot (age-19.4)</h3>
+        <div class="arc-text">
+          <p>At nineteen, Samir is a junior pilot and logistics coordinator. He has already completed several successful supply runs to the outer settlements, earning a reputation for his precise navigation in Ares’ unpredictable weather. He begins working closely with the mining corps, mapping safe routes through the deep-crust approach zones.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Navigator (age-26.4)</h3>
+        <div class="arc-text">
+          <p>At twenty-six, Samir is already a veteran of New Eden’s most difficult supply runs. When the Global Planetary Survey Team is formed, he is the natural choice for Chief Pilot of The Wayfarer. Off-page, he and Mei finalize their queerplatonic life partnership and the transparent, consensual agreements for their future children, Sora and Nia. Samir spends Book 6 retrofitting the massive mag-lev rover, ensuring its acoustic dampeners and navigation systems are flawless for the deep wilderness.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Captain of the Wayfarer (age-34.9)</h3>
+        <div class="arc-text">
+          <p>Aboard The Wayfarer, Samir is the pragmatic, dynamic drive that keeps the expedition moving. While Mei cultivates the internal ecosystem and Aulii prepares for lithic translation, Samir navigates the treacherous, unmapped terrain of the Gihon and Hiddekel river basins. He is a fiercely devoted adoptive father to Sora and Nia, teaching them the mechanics of the rover and the importance of situational awareness. His calm, steady presence is the perfect counterweight to the high-stress environment of planetary exploration.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Deep Canyon Pilot (age-41.9)</h3>
+        <div class="arc-text">
+          <p>When the expedition reaches the deep, treacherous canyons near the Euphrates headwaters, Samir’s skills are pushed to their absolute limit. He must navigate The Wayfarer through narrow, resonance-unstable gorges while coordinating the deployment of the “Butterfly” scout drones. During the aquifer crisis, it is Samir who holds the rover perfectly still, providing the stable platform Mei and Aulii need to save the ancient archive. He proves that true strength lies not in force, but in unwavering, precise control.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Sky (age-48.9)</h3>
+        <div class="arc-text">
+          <p>In his late forties, Samir is a legendary figure in Ares aviation and logistics. He has successfully mapped and navigated routes that were previously thought impassable. As Sora and Nia step into their own roles as wilderness scouts, Samir reflects on the family he helped build—not through traditional romance, but through radical honesty, chosen commitment, and a shared love for the frontier. He remains the steady hand on the controls, ready for whatever horizon lies next.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/samir.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/samir-identity-sheet.webp"
+        alt="Samir Reyes Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

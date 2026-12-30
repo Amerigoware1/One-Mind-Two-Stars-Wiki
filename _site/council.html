@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Plenum and the Council Chamber - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">The Plenum and the Council Chamber</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "true" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <p><!--Infobox--></p>
+<div class="infobox">
+    <table class="infobox">
+      <tr>
+        <td colspan="2" class="text-center pb-2">
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/plenum.webp" alt="The circular Plenum housing the Council Chamber" class="portrait" />
+          <div class="image-caption">Exterior View of the Plenum</div>
+        </td>
+      </tr>
+      <tr>
+        <th>Type</th>
+        <td>Government / Civic Building</td>
+      </tr>
+      <tr>
+        <th>Location</th>
+        <td>New Eden Town Center (original-five)</td>
+      </tr>
+      <tr>
+        <th>Construction</th>
+        <td>Pre-series (colony-founding)</td>
+      </tr>
+      <tr>
+        <th>Council Seats</th>
+        <td>12 voting + 1 non-voting (ambassador)</td>
+      </tr>
+      <tr>
+        <th>Presiding Officer</th>
+        <td>Administrator Isabella Santos</td>
+      </tr>
+      <tr>
+        <th>Security Chief</th>
+        <td>Evelyn Roan (office-in dome)</td>
+      </tr>
+      <tr>
+        <th>Key Role</th>
+        <td>Galinstanian ambassadorial interface</td>
+      </tr>
+      <tr>
+        <th>Notable Feature</th>
+        <td>Circular design — curved bench, no head of table</td>
+      </tr>
+    </table>
+  </div>
+
+<div class="article-content"><div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+
+    <p>The <strong>Council Chamber</strong> on the ground floor is New Eden’s seat of governance — though “governance” here means facilitation rather than rule. As one of the original five buildings encircling the central roundabout, its exterior is identical to its neighbors: graceful curved facades, sustainable local stone composites, and integrated Utara interface panels. But inside, it is unique: a perfect circular hall where 12 council members sit among the citizens they serve, with no elevated podium, no head of the table, and no physical distinction between governing and governed.</p>
+
+    <p>The Chamber hosts weekly open sessions, resource allocation debates, dispute mediation, ceremonial events, and — most critically — the tribunals that have shaped colony leadership. It is also the formal interface between human governance and the Galinstanian species, a role made possible by one extraordinary individual.</p>
+
+    <p>⚙️ Technocratic Governance: New Eden is a democratic technocracy. Daily administration, resource allocation, and judicial tribunals are facilitated by a Council of 12 department experts whose authority derives from proven competence. However, ultimate sovereignty remains with the citizens. The Council operates within a strict framework of laws written and revised by direct popular vote. Furthermore, while field heads automatically assume Council seats via merit, the public retains an absolute democratic veto—allowing a citizen referendum to recall any councilor who violates the colony’s trust or misaligns with Utara’s long path projections.</p>
+
+    <p>⚖️ 12 Seats 🌀 Circular Design ⚡ Galinstanian Interface 🔍 Tribunal Venue 👮 Security Office 📊 Technocracy</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="architecture--symbolism">Architecture &amp; Symbolism</h2>
+
+    <h3 id="the-circle">The Circle</h3>
+
+    <p>The Chamber is designed as a <strong>perfect circular room</strong> , with a <strong>curved bench</strong> along one side where the 12 council members sit — similar to the U.S. Supreme Court chamber. There is no elevated podium, no throne, and no head of the table. Council members sit among the citizens who attend sessions. When a citizen addresses the council, they stand at the exact center of the circle, equidistant from all who listen.</p>
+
+    <h3 id="utaras-presence">Utara’s Presence</h3>
+
+    <p>Unlike in other buildings where Utara’s interface is peripheral, in the Chamber she is <strong>central</strong>. A holographic projection ring floats at head height around the room’s circumference, displaying data, previous decisions, and — when requested — the projected outcomes of proposed choices. Before any vote, the presiding officer asks: <em>“Utara, show us the long path.”</em> The AI then projects the potential outcomes of each choice across 10, 50, and 100 years — not to dictate the decision, but to ensure it’s made with full awareness.</p>
+
+    <h3 id="the-public-gallery">The Public Gallery</h3>
+
+    <p>A raised walkway along the outer wall allows additional citizens to observe sessions. From this vantage, the curved bench below resembles a living organism — constantly shifting as council members move to sit among constituents or as citizens step into the center to speak.</p>
+
+    <h3 id="security-office">Security Office</h3>
+
+    <p>On the top floor is the office of the <strong>Chief of Security</strong>. Currently occupied by Councilwoman Evelyn Roan, this space functions as both her administrative center and the holding area for those awaiting tribunals. Its proximity to the Chamber reflects the colony’s belief that security is not separate from governance but integral to it.</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="the-twelve-seats">The Twelve Seats</h2>
+
+    <p>The council comprises 12 voting members, each representing a vital sector of colony life. Seats are held by the heads of major departments, with appointments subject to council confirmation. The roster evolves across the series as leadership changes.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Portrait</th>
+          <th>Seat</th>
+          <th>Portfolio</th>
+          <th>Book 1 Incumbent</th>
+          <th>Book 3+ Incumbent</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/admin.webp" alt="Isabella Santos" width="60" height="60" /></td>
+          <td>1</td>
+          <td>Administrator</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/santos.html">Isabella Santos</a></td>
+          <td>Presiding officer; colony-wide coordination</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/security.webp" alt="Evelyn Roan" width="60" height="60" /></td>
+          <td>2</td>
+          <td>Security</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/roan.html">Evelyn Roan</a></td>
+          <td>Leads investigations, tribunals; office in Chamber</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/med.webp" alt="Douglas Kret" width="60" height="60" /></td>
+          <td>3</td>
+          <td>Medicine</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/kret.html">Douglas Kret</a></td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/alex.html">Dr. Alex Cruiz</a></td>
+          <td>Kret removed by tribunal (book-1); Cruiz appointed</td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/sci-tech.webp" alt="Lorain Troy" width="60" height="60" /></td>
+          <td>4</td>
+          <td>Science &amp; Technology</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/troy.html">Lorain Troy</a></td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/amerigo.html">Amerigo Carisco</a></td>
+          <td>Troy retires early Book 3 (illness); Carisco appointed</td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/agri.webp" alt="Nathaniel Webb" width="60" height="60" /></td>
+          <td>5</td>
+          <td>Agriculture</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/webb.html">Dr. Nathaniel Webb</a></td>
+          <td>Food systems, terraforming support</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/environ.webp" alt="Kenji Yamoto" width="60" height="60" /></td>
+          <td>6</td>
+          <td>Environmental Systems</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/yamoto.html">Dr. Kenji Yamoto</a></td>
+          <td>Water management, resource recycling</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/athletic.webp" alt="Chibuike Okafor" width="60" height="60" /></td>
+          <td>7</td>
+          <td>Athletics &amp; Recreation</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/okafor.html">Chibuike Okafor</a></td>
+          <td>Activity Center, youth sports, colony games</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/log-trans.webp" alt="Nazia Thälmann" width="60" height="60" /></td>
+          <td>8</td>
+          <td>Logistics &amp; Transportation</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/thalmann.html">Nazia Thälmann</a></td>
+          <td>Materials and personnel transportation</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/engi-infra.webp" alt="Joaquim Abrahamson" width="60" height="60" /></td>
+          <td>9</td>
+          <td>Engineering &amp; Infrastructure</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/abrahamson.html">Joaquim Abrahamson</a></td>
+          <td>Buildings, power grid, transport</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/energy.webp" alt="Lidia Sebastiani" width="60" height="60" /></td>
+          <td>10</td>
+          <td>Energy Systems</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/sebastiani.html">Lidia Sebastiani</a></td>
+          <td>Power generation, distribution, long-term policy</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/orb-sys.webp" alt="Rhea Babić" width="60" height="60" /></td>
+          <td>11</td>
+          <td>Orbital &amp; System Coordination</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/babic.html">Rhea Babić</a></td>
+          <td>Cartography, mineral sampling, exploration/scouting</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/cult-rel.webp" alt="Claudia Belrose" width="60" height="60" /></td>
+          <td>12</td>
+          <td>Cultural Affairs</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/belrose.html">Claudia Belrose</a></td>
+          <td>The arts, Samaya Gallery oversight</td>
+          <td> </td>
+        </tr>
+        <tr>
+          <td><img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/bridge.webp" alt="Celectra Carisco-Bowers" width="60" height="60" /></td>
+          <td>13</td>
+          <td>Galinstanian Relations</td>
+          <td><a href="/One-Mind-Two-Stars-Wiki/_characters/celectra.html">Celectra Carisco-Bowers</a></td>
+          <td><strong>Non-voting ambassador</strong> ; liaison, bridge, ANI project lead (book-3+)</td>
+          <td> </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div> <div class="card-bg">
+
+    <h2 id="directorate-leadership-non-voting">Directorate Leadership (non-voting)</h2>
+
+    <p>While the Council sets policy, the Directorate executes it. Key Department Heads report to the Council but do not hold voting seats. These leaders attend sessions to defend budgets, present feasibility assessments, and implement council decisions.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Department</th>
+          <th>Book 1</th>
+          <th>Book 3+</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong><a href="/One-Mind-Two-Stars-Wiki/_characters/lianchen.html">Lian Chen</a></strong></td>
+          <td>Director of Agricultural Systems</td>
+          <td>Engineering Directorate</td>
+          <td>Hydrological engineering baseline</td>
+          <td>Pipeline route optimization, resonance calibration</td>
+          <td>Reports to Councilors Webb &amp; Yamoto; “Chen Collective” with Yuki Chen</td>
+        </tr>
+        <tr>
+          <td><strong><a href="/One-Mind-Two-Stars-Wiki/_characters/chen.html">Dr. Yuki Chen</a></strong></td>
+          <td>Chief Medical Officer</td>
+          <td>Utopis Station Medical Bay</td>
+          <td>Station medical operations</td>
+          <td>Remote consultation for Ares colony</td>
+          <td>Reports to Councilor Cruiz; former spouse of Lian Chen</td>
+        </tr>
+        <tr>
+          <td><strong><a href="/One-Mind-Two-Stars-Wiki/_characters/celectra.html">Dr. Celectra Carisco-Bowers</a></strong></td>
+          <td>Ambassador / Liaison</td>
+          <td>Galinstanian Relations</td>
+          <td>Species bridge, Listener training</td>
+          <td>ANI project lead (science-&amp; technology)</td>
+          <td>Non-voting Seat 13; works under Councilor Amerigo Carisco (book-3+)</td>
+        </tr>
+        <tr>
+          <td><strong><a href="/One-Mind-Two-Stars-Wiki/_characters/maya.html">Maya Keahi</a></strong></td>
+          <td>Curator</td>
+          <td>Samaya Gallery</td>
+          <td>Gallery planning</td>
+          <td>Gallery operations</td>
+          <td>Reports to Councilor Belrose (cultural-affairs)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <ul>
+      <li>Some Directorate leaders (e.g.,-cruiz) may also hold Council seats. Others operate exclusively within the Directorate structure.</li>
+    </ul>
+
+    <h3 id="the-ambassador-celectra-carisco-bowers">⚡ The Ambassador: Celectra Carisco-Bowers</h3>
+
+    <p>From the age of <strong>seven</strong> , Celectra Carisco-Bowers has been a fixture of the Council Chamber — as an indispensable bridge between species. Her unique physiology allows her to communicate with the Galinstanians via electromagnetic transmission in ways no other human can replicate until she leads development of replacement technology (ani).</p>
+
+    <p><em>“Anyone can receive their transmissions — Dr. Webb hears them as rustling leaves, Dr. Yamoto as harmonic resonance. But only Celectra can<strong>answer</strong>. She is not a translator; she is a conversation.”</em> — Administrator Isabella Santos</p>
+
+    <h4 id="two-paths-of-communication">Two Paths of Communication</h4>
+
+    <ul>
+      <li><strong>Remote (bismuth-network):</strong> The Galistanians’ natural bismuth-based neural network allows Celectra to commune with them from anywhere in the colony. This is efficient for routine updates.</li>
+      <li><strong>Personal (the-cave system):</strong> Celectra <em>prefers</em> to carry council questions and concerns directly to the Galistanians in their cave system, then return in person with their answers. She believes physical presence maintains trust — that the Galistanians read her body language, her heartbeat, her <em>self</em> in ways EM transmission cannot convey.</li>
+    </ul>
+
+    <h4 id="the-listeners-age-14">The Listeners (age-14+)</h4>
+
+    <p>At age 14, Celectra began recruiting and training <strong>Listeners</strong> — individuals with natural sensitivity to Galinstanian transmissions. These assistants now accompany her both into the caves and to Council Chamber sessions:</p>
+
+    <ul>
+      <li><strong>In the caves:</strong> Listeners help document Galinstanian responses, provide multiple human perspectives on the encounters, and serve as witnesses to the discussions.</li>
+      <li><strong>In the Chamber:</strong> During council sessions involving Galinstanian affairs, Listeners sit among the council rings, offering their interpretations and helping Celectra convey nuances the council might otherwise miss.</li>
+    </ul>
+
+    <p>Celectra holds <strong>Seat 13</strong> as a non-voting ambassador — she does not make law, but no law concerning Galinstanian relations is made without her counsel. Her unique position means she spends more time in the Council Chamber than almost any voting member, often curled in one of the rings reading while debates swirl around her, waiting for the moment when Galinstanian insight is needed.</p>
+
+    <div class="card-bg">
+
+      <h2 id="notable-tribunals">Notable Tribunals</h2>
+
+      <p>The Council Chamber serves as the venue for colony tribunals — formal investigations into conduct that threatens community trust. Two such tribunals in Books 1 and 2 fundamentally reshaped the council’s composition.</p>
+
+      <p>⚖️ Book 1: First Kret Tribunal</p>
+
+      <p><strong>Subject:</strong> Dr. Douglas Kret, then Chief of Medicine and council member</p>
+
+      <p><strong>Presiding Investigator:</strong> Councilwoman Evelyn Roan, Chief of Security</p>
+
+      <p><strong>Charges:</strong> Medical ethics violations, unauthorized experimentation, endangering patients</p>
+
+      <p><strong>Outcome:</strong> Kret was removed from both his medical leadership and his council seat. His removal created the vacancy that Dr. Alex Cruiz — Celectra’s “uncle” — would fill, becoming the new Chief of Medicine and taking Seat 3.</p>
+
+      <p>Guilty — Removed from office</p>
+
+      <p>⚖️ Book 2: Second Kret Tribunal</p>
+
+      <p><strong>Subject:</strong> Dr. Douglas Kret (former-council member)</p>
+
+      <p><strong>Presiding Investigator:</strong> Councilwoman Evelyn Roan</p>
+
+      <p><strong>Charges:</strong> Subsequent violations committed after his removal</p>
+
+      <p><strong>Outcome:</strong> This second tribunal resulted in Kret’s complete exile from medical practice and restriction to non-critical colony roles. The proceedings further solidified Evelyn Roan’s reputation as a thorough and impartial investigator.</p>
+
+      <p>Guilty — Restricted status</p>
+
+      <p>Both tribunals were held in open session, with citizens filling the public gallery. The transparent process — every word recorded, every witness heard — established the Chamber’s reputation as a place of accountability rather than punishment.</p>
+
+    </div>
+    <div class="card-bg">
+
+      <h2 id="a-day-in-the-chamber">A Day in the Chamber</h2>
+
+      <p>Celectra’s relationship with the Council Chamber is so intimate that she essentially grew up there. A typical day in her ambassadorial life:</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Activity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Morning</strong></td>
+            <td>Receive council questions from Administrator Santos. Review them with her Listeners in the Chamber’s small library alcove.</td>
+          </tr>
+          <tr>
+            <td><strong>Midday</strong></td>
+            <td>Travel to the cave system (alone-or with listeners) to meet with Galistanians. Carry council concerns, receive responses, observe Galinstanian reactions.</td>
+          </tr>
+          <tr>
+            <td><strong>Afternoon</strong></td>
+            <td>Return to Chamber. Debrief with Listeners. Present findings to relevant council members.</td>
+          </tr>
+          <tr>
+            <td><strong>Evening</strong></td>
+            <td>Remain in Chamber during sessions where Galinstanian matters are discussed, seated among the rings, ready to interpret or advise.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>Between these duties, she can often be found in one of the Chamber’s gallery seats, doing schoolwork or reading, while council business proceeds around her. She is as much a fixture of the building as the circular walls themselves.</p>
+
+    </div>
+    <div class="card-bg">
+
+      <h2 id="chamber-timeline">Chamber Timeline</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Period</th>
+            <th>Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Age 7+</strong></td>
+            <td>Celectra begins spending time in Chamber, first as observer, then as informal Galinstanian interface</td>
+          </tr>
+          <tr>
+            <td><strong>Book 1</strong></td>
+            <td>First Kret tribunal: Douglas Kret removed as Chief of Medicine; Dr. Alex Cruiz appointed to Seat 3</td>
+          </tr>
+          <tr>
+            <td><strong>Book 2</strong></td>
+            <td>Second Kret tribunal: Kret’s complete restriction from medical practice</td>
+          </tr>
+          <tr>
+            <td><strong>Age 14</strong></td>
+            <td>Celectra begins recruiting Listeners; they accompany her in caves and Chamber</td>
+          </tr>
+          <tr>
+            <td><strong>Early Book 3</strong></td>
+            <td>Dr. Lorain Troy retires (illness); Amerigo Carisco appointed Chief of Science &amp; Technology, takes Seat 4</td>
+          </tr>
+          <tr>
+            <td><strong>Book 3+</strong></td>
+            <td>Celectra begins leading ANI project under Councilor Amerigo Carisco</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+    <div class="card-bg">
+
+      <h2 id="cultural-significance">Cultural Significance</h2>
+
+      <p>The Council Chamber embodies New Eden’s philosophy of transparent, accessible governance. Its circular design, open sessions, and Utara’s “long path” projections ensure that decisions are made with collective wisdom rather than individual authority. For citizens, attending a council session is neither intimidating nor ceremonial — it is simply how the colony manages itself.</p>
+
+      <h3 id="in-the-novels">In the Novels</h3>
+
+      <ul>
+        <li><strong>Books 1-2:</strong> The Kret tribunals dominate Chamber scenes, establishing Evelyn Roan’s character and the council’s commitment to accountability.</li>
+        <li><strong>Throughout:</strong> Celectra’s presence — reading, waiting, speaking — reminds readers that governance includes the voices of the young and the non-human.</li>
+        <li><strong>Book 3:</strong> Lorain Troy’s emotional farewell and Amerigo Carisco’s quiet appointment mark a changing of the guard.</li>
+        <li><strong>Book 3+:</strong> Celectra’s ANI project work adds a scientific dimension to her ambassadorial role.</li>
+      </ul>
+
+      <h3 id="quotable">Quotable</h3>
+
+      <p><em>“In the Chamber, there is no ‘they.’ There is only ‘we.’ When you stand at the center, you face yourself.”</em> — Administrator Isabella Santos</p>
+
+    </div>
+    <div class="card-bg">
+
+      <h2 id="at-a-glance">At a Glance</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Aspect</th>
+            <th>Detail</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Building Type</strong></td>
+            <td>Original five (identical-exterior)</td>
+          </tr>
+          <tr>
+            <td><strong>Council Seats</strong></td>
+            <td>12 voting + 1 non-voting (ambassador)</td>
+          </tr>
+          <tr>
+            <td><strong>Key Incumbents</strong></td>
+            <td>Santos, Roan, Cruiz, Carisco, Webb, Yamoto, Okafor</td>
+          </tr>
+          <tr>
+            <td><strong>Former Members</strong></td>
+            <td>Kret (removed), Troy (retired)</td>
+          </tr>
+          <tr>
+            <td><strong>Security Office</strong></td>
+            <td>Evelyn Roan, inside Plenum complex</td>
+          </tr>
+          <tr>
+            <td><strong>Ambassador</strong></td>
+            <td>Celectra Carisco-Bowers (seat-13, non-voting)</td>
+          </tr>
+          <tr>
+            <td><strong>Unique Feature</strong></td>
+            <td>“Show us the long path” — Utara’s projection</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

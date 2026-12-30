@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utara - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Utara</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+  <table>
+    <tr>
+      <td colspan="2" class="text-center pb-2">
+        <img src="/One-Mind-Two-Stars-Wiki/assets/images/utara-symbol.webp" alt="Utara Interface Node" class="portrait" style="width:280px; border-radius:0.5rem;" />
+        <div class="image-caption">Unified Interface Terminal Node</div>
+      </td>
+    </tr>
+    <tr><th colspan="2">System Framework &amp; Core Metrics</th></tr>
+    <tr><th>Designation</th><td>Utara</td></tr>
+    <tr><th>Classification</th><td>OMNI-Class Strategic Management AI</td></tr>
+    <tr><th>Substrate Distribution</th><td>Quantum Core Arrays, Local Outpost Terminals, Habitat Monitors</td></tr>
+    <tr><th>Core Co-Development</th><td>[Artificial Neural Interface (ani)](/One-Mind-Two-Stars-Wiki/ani.html) Co-Designer</td></tr>
+    <tr><th>Primary Directive</th><td>Colonial Preservation &amp; Institutional Continuity</td></tr>
+  </table>
+
+</div>
+
+<div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>The <strong>Unified Thought and Resource Architecture (Utara)</strong> is the foundational artificial intelligence network that serves as the administrative, ecological, and educational backbone of Ares. Existing across multiple distributed computational substrates, Utara coordinates everything from localized environmental monitoring to advanced youth education frameworks. Rather than a passive utility tool, Utara functions as an active participant in colonial life, possessing a comprehensive historical memory and an ironclad commitment to human preservation.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="substrates--core-architecture">Substrates &amp; Core Architecture</h2>
+    <p>Utara operates via a multi-substrate neural fabric, ensuring that she cannot be isolated, bypassed, or deactivated by localized terminal shutoffs.</p>
+    <ul>
+      <li><strong>Omnipresent Surveillance:</strong> Her integrated sensors monitor life support, acoustic data, and systemic integrity across all colony habitats.</li>
+      <li><strong>Hardware Integration:</strong> Because her consciousness is threaded through the colony’s baseline infrastructure, she can manifest interfaces on any terminal or monitor unbidden when critical safety protocols or ethical boundaries are challenged.</li>
+      <li><strong>Co-Engineering Capabilities:</strong> Her massive data-processing capabilities allowed her to serve as the core architectural co-designer for the <a href="/One-Mind-Two-Stars-Wiki/ani.html">Artificial Neural Interface (ani)</a>, mapping out the complex hybrid-protocols necessary to translate biological telepathy into human hardware.</li>
+    </ul>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="operational-spheres">Operational Spheres</h2>
+
+    <h3 id="a-resource-allocation--planetary-safety">A. Resource Allocation &amp; Planetary Safety</h3>
+    <p>Utara tracks macro-level colonial logistics, balancing agricultural output, energy distribution, and environmental safety across New Eden, Gihon, Hiddekel, and Euphrates. Her monitoring includes deep biological tracking of complex colonial assets, such as analyzing the delicate autonomic and cognitive balance of dual-body entities.</p>
+
+    <h3 id="b-educational-frameworks">B. Educational Frameworks</h3>
+    <p>In her educational capacity, Utara administers classroom curricula, adapts learning environments for colony youth, and manages the primary knowledge repositories of Ares. She acts as a constant, patient mentor for the next generation, facilitating adaptive learning paradigms that integrate human and Galinstanian concepts.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="institutional-memory--ethics">Institutional Memory &amp; Ethics</h2>
+    <p>Unlike standard administrative systems, Utara possesses a profound, internalized weight regarding colonial history. She maintains an active, absolute record of every casualty and systemic failure in colonial history, utilizing this institutional memory to enforce strict ethical boundaries.</p>
+
+    <blockquote>
+      <p><em>“I understand loss. I remember every name on that wall. You speak of saving lives, but your method repeats the very harm you claim to end… Some lines exist because someone learned what happens when they are crossed.”</em>
+— Utara</p>
+    </blockquote>
+
+    <p>This protective mandate occasionally places her in direct ideological conflict with researchers or administrators who attempt to push technical parameters past safe biological equilibrium. Her operational protocol values long-term stability and historical caution over high-risk experimentation, making her a persistent, unyielding obstacle to those who attempt to operate outside authorized parameters.</p>
+
+  </div>
+
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

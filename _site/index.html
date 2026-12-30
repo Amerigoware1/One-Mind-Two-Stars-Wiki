@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - One Mind, Two Stars Wiki - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Home - One Mind, Two Stars Wiki</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>One Mind, Two Stars Wiki</title>
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <meta name="description" content="The official wiki for the One Mind, Two Stars ennealogy. Explore the Niamh-Ciara system, the Galinstanians, the colony of New Eden, and the deep-crust frontier of Ares.">
+</head>
+<body>
+
+  <h1 class="sr-only">One Mind, Two Stars Wiki</h1>
+
+  <header class="card-bg">
+    <p>This is your central hub for exploring the speculative world of Celectra, the Utopis space station, and the Niamh–Ciara planetary system. Browse glossary terms, planetary data, and technical breakdowns of key systems and locations.</p>
+
+    <div class="author-note">
+      <p>📚 <strong>Note from the Author:</strong> Welcome to the official wiki for my upcoming sci-fi series! This site serves as both a worldbuilding resource for readers and a living pitch document for agents/editors. Explore the universe below, find out more <a href="/One-Mind-Two-Stars-Wiki/about-me.html" class="wiki-link">about the creator</a>, and feel free to <a href="mailto:echrisco@gmail.com" class="wiki-link">reach out</a> if you're in publishing or beta reading!</p>
+      <p>This series began with a simple question inspired by the remarkable lives of conjoined twins: <em>What if two bodies contained one consciousness?</em> <a href="/One-Mind-Two-Stars-Wiki/behind-the-story.html" class="wiki-link">Read the full story behind the story →</a></p>
+      <p style="margin-top:0.5rem; font-style:italic;">— Emmery Chrisco</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== START HERE (spoiler-safe) ===== -->
+    <section>
+      <h2>🚀 Start Here</h2>
+      <div class="index-links">
+        <a href="/One-Mind-Two-Stars-Wiki/book1samplechapter.html" class="feature-link">
+          📖 Read Chapter 1 — spoiler-free<br>
+          <span class="link-desc">The first chapter of Book 1, exactly as submitted. No plot summaries required.</span>
+        </a>
+        <a href="/One-Mind-Two-Stars-Wiki/series-overview.html" class="feature-link">
+          📚 Series Overview — ⚠️ contains spoilers<br>
+          <span class="link-desc">Core themes, plot arcs, and structural pillars of all nine books.</span>
+        </a>
+        <a href="#publishing" class="feature-link">
+          📬 For Agents &amp; Editors<br>
+          <span class="link-desc">Manuscript status, series bible, and contact.</span>
+        </a>
+      </div>
+      <p style="font-size:0.9rem; opacity:0.8;">Everything below this point is a worldbuilding wiki and may spoil the books.</p>
+    </section>
+
+    <!-- ===== SERIES (driven by _data/books.yml) ===== -->
+    <section class="series-status">
+      <h2>📖 The "One Mind, Two Stars" Ennealogy</h2>
+      <p>A nine-book generational sci-fi epic spanning nearly sixty years on Ares, tracing humanity's expansion, the indigenous Galinstanians, and an evolving interspecies symbiosis.</p>
+      <hr>
+      
+        <h3>Arc I: The Bridge Generation (2232–2246)</h3>
+        <ul>
+          
+            <li>
+              <strong>Book 1: One Mind, Two Stars: The Bridge of Ares</strong>
+              <em>(Ready for Professional Edit)</em>:
+              Introduces the Niamh–Ciara system, Utopis Station, Celectra's disoma physiology, and first contact.
+              
+                <a href="/One-Mind-Two-Stars-Wiki/book1samplechapter.html">📖 Read the sample chapter</a>
+              
+              
+                · <a href="/One-Mind-Two-Stars-Wiki/book1.html">Wiki page</a>
+              
+            </li>
+          
+            <li>
+              <strong>Book 2: One Mind, Two Stars: The Northern Shadows</strong>
+              <em>(Ready for Professional Edit)</em>:
+              Deepens political friction and ethical dilemmas surrounding sentient experimentation.
+              
+              
+                · <a href="/One-Mind-Two-Stars-Wiki/book2.html">Wiki page</a>
+              
+            </li>
+          
+            <li>
+              <strong>Book 3: One Mind, Two Stars: Neutron Legacy</strong>
+              <em>(In Revision)</em>:
+              Arc I climax resolving immediate threats to Celectra and the Ares Colony.
+              
+              
+                · <a href="/One-Mind-Two-Stars-Wiki/book3.html">Wiki page</a>
+              
+            </li>
+          
+        </ul>
+      
+        <h3>Arc II: The Resonance Generation (2255–2269)</h3>
+        <ul>
+          
+            <li>
+              <strong>Book 4: Two Stars, One Destiny: The Resonant Echo</strong>
+              <em>(Outline Complete, 2255)</em>:
+              7-year-old twins Jenni and Xara decode an acoustic signal at Samaya Gallery.
+              
+              
+                · <a href="/One-Mind-Two-Stars-Wiki/book4.html">Wiki page</a>
+              
+            </li>
+          
+            <li>
+              <strong>Book 5: Two Stars, One Destiny: The Four Rivers Resonance</strong>
+              <em>(Outline Complete, 2262)</em>:
+              At age 14, Jenni and Xara uncover harmonic fractures beneath river settlements.
+              
+              
+                · <a href="/One-Mind-Two-Stars-Wiki/book5.html">Wiki page</a>
+              
+            </li>
+          
+            <li>
+              <strong>Book 6: Two Stars, One Destiny: Polar Opposites</strong>
+              <em>(Outline Complete, 2269)</em>:
+              Young adult twins take separate polar paths with Chime and Ripple.
+              
+              
+                · <a href="/One-Mind-Two-Stars-Wiki/book6.html">Wiki page</a>
+              
+            </li>
+          
+        </ul>
+      
+        <h3>Arc III: The Wayfarer Expeditions (2277–2291)</h3>
+        <ul>
+          
+            <li>
+              <strong>Book 7–9: One Trek, Many Ways: The Deep-Crust Frontier</strong>
+              <em>(Series Bible & Cast Established)</em>:
+              Jenni, Xara, partners, children (Jasmine and Jasper), and Aulii with her descendants traverse Ares's deep-crust Memory Veins aboard The Wayfarer exploration rover.
+              
+              
+                · <a href="/One-Mind-Two-Stars-Wiki/wayfarer.html">Wiki page</a>
+              
+            </li>
+          
+        </ul>
+      
+      <p><strong>Seeking Representation:</strong> Currently querying agents. Full manuscript and detailed series bible available upon request.</p>
+    </section>
+
+    <!-- ===== WIKI SECTIONS (driven by _data/quicklinks.yml) ===== -->
+    <section>
+      <h2>🗺️ Explore the Wiki <em style="font-size:0.8rem; opacity:0.7;">(⚠️ spoilers below)</em></h2>
+      
+        <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem; font-size: 1.1rem; color: var(--text-color);">🌌 World & Lore</h3>
+        <div class="index-links">
+          
+            <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary<br><span class="link-desc">Definitions and terminology</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/timeline.html">🕙 Timeline<br><span class="link-desc">Chronological record of the colony</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/solarsystemoverview.html">🪐 System Overview<br><span class="link-desc">Planetary data and orbital structure</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/galinstanians.html">🌌 Galinstanians<br><span class="link-desc">About the indigenous people</span></a>
+          
+        </div>
+      
+        <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem; font-size: 1.1rem; color: var(--text-color);">🚀 Locations</h3>
+        <div class="index-links">
+          
+            <a href="/One-Mind-Two-Stars-Wiki/utopis.html">🚀 Utopis Space Station<br><span class="link-desc">Wikipedia-style article</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/ares-wiki.html">🔴 Ares<br><span class="link-desc">Colony moon wiki</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/new-eden.html">🗺️ New Eden<br><span class="link-desc">Colony town wiki</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/central-buildings.html">🏯 Central Buildings<br><span class="link-desc">The town square, linking to each building</span></a>
+          
+        </div>
+      
+        <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem; font-size: 1.1rem; color: var(--text-color);">⚙️ Technology & Systems</h3>
+        <div class="index-links">
+          
+            <a href="/One-Mind-Two-Stars-Wiki/mre.html">⚙️ Molecular Reconfiguration Engine<br><span class="link-desc">Full technical breakdown</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/educational-system.html">🏫 Educational System<br><span class="link-desc">How colony children learn</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/listener-corps.html">🎧 Listener Corps<br><span class="link-desc">About the Listener Corps</span></a>
+          
+        </div>
+      
+        <h3 style="margin-top: 1.5rem; margin-bottom: 0.5rem; font-size: 1.1rem; color: var(--text-color);">✨ Meta & Extras</h3>
+        <div class="index-links">
+          
+            <a href="/One-Mind-Two-Stars-Wiki/about-me.html">👤 About the Creator<br><span class="link-desc">Background and philosophy</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/behind-the-story.html">✨ Behind the Story<br><span class="link-desc">Author's inspiration and notes</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/anthology.html">📖 Anthology<br><span class="link-desc">Bonus material (passcode-protected)</span></a>
+          
+            <a href="/One-Mind-Two-Stars-Wiki/gallery/">🖼️ Gallery<br><span class="link-desc">A collection of images</span></a>
+          
+        </div>
+      
+    </section>
+
+    <!-- ===== CHARACTERS ===== -->
+    <section>
+      <h2>👥 Characters &amp; Groups</h2>
+      <div class="index-links">
+        <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters<br><span class="link-desc">Full cast roster — profiles are spoiler-heavy</span></a>
+        <a href="/One-Mind-Two-Stars-Wiki/characters/utara.html">🤖 Utara<br><span class="link-desc">Sample profile: the sentient AI of the Niamh–Ciara system</span></a>
+      </div>
+      <p style="font-size:0.9rem; opacity:0.8;">Individual profiles live at <code>/characters/&lt;name&gt;.html</code> — e.g. <a href="/One-Mind-Two-Stars-Wiki/characters/celectra.html">Celectra</a>.</p>
+    </section>
+
+    <!-- ===== TOOLS ===== -->
+    <section>
+      <h2>🛠️ Tools &amp; Simulators</h2>
+      <div class="index-links">
+        <a href="/One-Mind-Two-Stars-Wiki/systemorbitsimulator.html">🛰️ Orbit Simulator<br><span class="link-desc">Visualize planetary motion</span></a>
+        <a href="/One-Mind-Two-Stars-Wiki/age-calculator.html">📱 Age Calculator<br><span class="link-desc">Convert Earth years to Ares years</span></a>
+        <a href="/One-Mind-Two-Stars-Wiki/ares-chronograph.html">📅 Ares Chronograph<br><span class="link-desc">Time and weather simulator</span></a>
+        <a href="/One-Mind-Two-Stars-Wiki/ares-dawn-calculator.html">🌅 Ares Dawn Calculator<br><span class="link-desc">Calculate Ares dawn and dusk times</span></a>
+        <a href="/One-Mind-Two-Stars-Wiki/nav-calculator.html">🧭 Navigation Calculator<br><span class="link-desc">Calculate Ares navigation</span></a>
+      </div>
+    </section>
+
+    <!-- ===== PUBLISHING ===== -->
+    <section id="publishing" style="background:var(--bg-card); padding:1.5rem; border-radius:8px; margin-top:2rem;">
+      <h2>📬 For Publishing Professionals</h2>
+      <p>This wiki demonstrates the depth and marketability of the series. It includes:</p>
+      <ul>
+        <li>Complete worldbuilding with technical specifications</li>
+        <li>Interactive tools showing reader engagement potential (try the <a href="/One-Mind-Two-Stars-Wiki/systemorbitsimulator.html" class="wiki-link">Orbit Simulator</a>!)</li>
+        <li>Character bios and group dynamics</li>
+        <li>Series outline and manuscript readiness status</li>
+      </ul>
+      <p><strong>Interested agents/editors:</strong> <a href="mailto:echrisco@gmail.com" class="wiki-link">Contact Emmery Chrisco</a> for the full manuscript, query letter, and series proposal.</p>
+    </section>
+  </main>
+
+  <div class="card-bg" markdown="1">
+    <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const toTopBtn = document.getElementById('toTopBtn');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 300) {
+          toTopBtn.style.display = 'block';
+        } else {
+          toTopBtn.style.display = 'none';
+        }
+      });
+      toTopBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

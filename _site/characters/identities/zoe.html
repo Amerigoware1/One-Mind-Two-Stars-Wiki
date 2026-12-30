@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Zoë Carisco Identity Sheet - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Dr. Zoë Carisco Identity Sheet</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "identity";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <h1>Visual Identity Sheet (Composite)</h1>
+<ul>
+  <li>
+    <!-- html2canvas CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  </li>
+</ul>
+
+<style>
+  /* Self-contained layout styling for the identity sheet */
+  #identity-sheet-container.identity-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #0f0a1c;
+    padding: 24px;
+    color: #fff;
+    font-family: inherit;
+    box-sizing: border-box;
+    width: fit-content;
+    margin: 0 auto;
+  }
+
+/* 3x3 Grid for Books 1 through 9 */
+  .age-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    width: 100%;
+    max-width: 600px; /* Adjust overall grid width as needed */
+  }
+
+  .age, .age.empty-slot {
+    width: 100%;
+    /* Use 2/3 for portrait book covers, or 3/2 if they are landscape */
+    aspect-ratio: 2 / 3; 
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .age.empty-slot {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px dashed rgba(255, 255, 255, 0.15);
+  }
+
+  .grid-actions {
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  .export-btn {
+    padding: 10px 18px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .export-btn:hover {
+    background: #4f46e5;
+  }
+</style>
+
+<div class="grid-actions">
+  <button id="download-sheet-btn" class="export-btn">📸 Save Sheet as WebP</button>
+</div>
+
+<div id="identity-sheet-container" class="identity-grid">
+  <!-- Age Progression (Books 1 through 9 in a 3x3 Grid) -->
+  <div class="age-grid">
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book1.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 1" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 1 (Age: 35.8)</div>
+      </div>
+    
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book2.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 2" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 2 (Age: 42.9)</div>
+      </div>
+    
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book3.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 3" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 3 (Age: 49.8)</div>
+      </div>
+    
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book4.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 4" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 4 (Age: 58.0)</div>
+      </div>
+    
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book5.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 5" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 5 (Age: 65.0)</div>
+      </div>
+    
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book6.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 6" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 6 (Age: 72.0)</div>
+      </div>
+    
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book7.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 7" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 7 (Age: 80.6)</div>
+      </div>
+    
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book8.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 8" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 8 (Age: 87.6)</div>
+      </div>
+    
+    
+    
+      <div class="identity-photo-block">
+        <!-- Assumes image naming convention: [character]-book[i].webp -->
+        <img src="/assets/images/zoe-book9.webp" alt="Dr. Zoë Carisco Identity Sheet - Book 9" />
+        
+        <!-- Dynamically build the variable name, e.g., 'book3_age', and fetch it -->
+        
+        <div class="photo-label">Book 9 (Age: 94.6)</div>
+      </div>
+    
+    
+  </div>
+
+  <!-- Identity Anchors -->
+  <div class="anchors">
+    <div>
+      <strong>Hair Styles</strong>
+      <ul>
+        
+        <li>Default: dark, with silver streaks by book 5</li>
+        
+        <li>Alternate: practical, professional</li>
+        
+        <li>Color: dark with silver streaks</li>
+        
+      </ul>
+    </div>
+    <div>
+      <strong>Color Swatches</strong>
+      <ul>
+        
+        <li>Skin tone: TBD — verify against portrait</li>
+        
+        <li>Hair tone: dark with silver streaks</li>
+        
+        <li>Clothing: practical professional attire</li>
+        
+      </ul>
+    </div>
+    <div>
+      <strong>Outfit Silhouettes</strong>
+      <ul>
+        
+        <li>Everyday: practical professional attire</li>
+        
+        <li>Formal: New Eden Psychology Division / council advisor attire</li>
+        
+        <li>Cultural: family gatherings, psychology offices</li>
+        
+
+        
+        <li class="insignia-item">
+          <div class="insignia-box">
+            <img src="/One-Mind-Two-Stars-Wiki/assets/images/insignias/med.webp" alt="Med Insignia" class="insignia-badge" onerror="this.style.display='none';" />
+          </div>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  <!-- Context & Symbols -->
+  <div class="context">
+    <div><strong>Props:</strong> Mother Xara's photograph • Private journal of Celectra's development • Psychology notes</div>
+    <div><strong>Scene:</strong> Home: Carisco family dwelling • Workplace: New Eden Psychology Division • Cultural: family gatherings, council advisory sessions</div>
+    <div><strong>Expressions:</strong> Neutral: calm, clinical • Happy: rare, quiet joy • Angry: rare, protective firmness • Afraid: grounding presence • Determined: unwavering presence</div>
+  </div>
+</div>
+
+<script>
+  document.getElementById('download-sheet-btn').addEventListener('click', async function () {
+    const btn = document.getElementById('download-sheet-btn');
+    const originalText = btn.innerText;
+    
+    try {
+      btn.innerText = '⏳ Preparing Export...';
+      let outputFolderHandle = await getSavedHandle();
+
+      // If no saved handle exists, or if permission cannot be verified/granted, prompt the picker fresh
+      if (!outputFolderHandle) {
+        outputFolderHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
+        await saveHandle(outputFolderHandle);
+      } else {
+        const perm = await outputFolderHandle.queryPermission({ mode: 'readwrite' });
+        if (perm !== 'granted') {
+          const newPerm = await outputFolderHandle.requestPermission({ mode: 'readwrite' });
+          if (newPerm !== 'granted') {
+            // Fallback to fresh picker if permission denied
+            outputFolderHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
+            await saveHandle(outputFolderHandle);
+          }
+        }
+      }
+
+      const gridElement = document.getElementById('identity-sheet-container');
+
+      // 1. Wait for every <img> to actually decode.
+      const imgs = gridElement.querySelectorAll('img');
+      await Promise.all([...imgs].map(img =>
+        img.complete
+        ? Promise.resolve()
+        : new Promise(res => { img.onload = res; img.onerror = res; })
+      ));
+
+      // 2. One frame for reflow after decode.
+      await new Promise(r => requestAnimationFrame(r));
+
+      // 3. Off-screen clone technique.
+      const clone = gridElement.cloneNode(true);
+      clone.style.position = 'fixed';
+      clone.style.top = '-10000px';
+      clone.style.left = '0';
+      clone.style.margin = '0';
+      clone.style.zIndex = '-1';
+      document.body.appendChild(clone);
+
+      // Re-wait for cloned <img>s.
+      await Promise.all([...clone.querySelectorAll('img')].map(img =>
+        img.complete && img.naturalWidth
+          ? Promise.resolve()
+          : new Promise(res => { img.onload = res; img.onerror = res; })
+      ));
+      await new Promise(r => requestAnimationFrame(r));
+
+      // --- Background-Image Swap Workaround for html2canvas ---
+      const liveImages = gridElement.querySelectorAll('img');
+      const clonedImages = clone.querySelectorAll('img');
+
+      liveImages.forEach((liveImg, index) => {
+        const rect = liveImg.getBoundingClientRect();
+        const cloneImg = clonedImages[index];
+
+        const bgDiv = document.createElement('div');
+        bgDiv.style.width = `${Math.ceil(rect.width)}px`;
+        bgDiv.style.height = `${Math.ceil(rect.height)}px`;
+        bgDiv.style.backgroundImage = `url("${liveImg.src}")`;
+        bgDiv.style.backgroundSize = 'cover';
+        bgDiv.style.backgroundPosition = 'top center';
+
+        const computedStyles = window.getComputedStyle(liveImg);
+        bgDiv.style.borderRadius = computedStyles.borderRadius;
+        bgDiv.style.boxShadow = computedStyles.boxShadow;
+        bgDiv.style.display = 'block';
+        bgDiv.className = cloneImg.className;
+
+        cloneImg.parentNode.replaceChild(bgDiv, cloneImg);
+      });
+      // -----------------------------------------------------------
+
+      const cRect = clone.getBoundingClientRect();
+      const cWidth = Math.ceil(cRect.width);
+      const cHeight = Math.ceil(cRect.height);
+
+      let canvas;
+      try {
+        canvas = await html2canvas(clone, {
+          useCORS: true,
+          scale: 2,
+          backgroundColor: '#0f0a1c',
+          width: cWidth,
+          height: cHeight,
+          windowWidth: cWidth,
+          windowHeight: cHeight,
+          x: 0,
+          y: 0,
+          scrollX: 0,
+          scrollY: 0
+        });
+      } finally {
+        clone.remove();
+      }
+
+      btn.innerText = '💾 Saving File...';
+
+      await new Promise((resolve, reject) => {
+        canvas.toBlob(async (blob) => {
+          if (!blob) {
+            reject(new Error('Canvas to Blob conversion failed.'));
+            return;
+          }
+          try {
+            const fileName = 'zoe-identity-sheet.webp';
+            const fileHandle = await outputFolderHandle.getFileHandle(fileName, { create: true });
+            const writable = await fileHandle.createWritable();
+            await writable.write(blob);
+            await writable.close();
+            console.log(`Saved ${fileName} directly to ${outputFolderHandle.name}!`);
+            resolve();
+          } catch (writeErr) {
+            reject(writeErr);
+          }
+        }, 'image/webp', 1.0);
+      });
+
+      btn.innerText = '✅ Saved Successfully!';
+      setTimeout(() => { btn.innerText = originalText; }, 3000);
+
+    } catch (err) {
+      console.error('Export error:', err);
+      alert('Export failed: ' + err.message);
+      btn.innerText = originalText;
+    }
+  });
+
+  // ---- IndexedDB handle persistence ----
+  function openHandleDB() {
+    return new Promise((res, rej) => {
+      const req = indexedDB.open('fs-handles', 1);
+      req.onupgradeneeded = () => req.result.createObjectStore('handles');
+      req.onsuccess = () => res(req.result);
+      req.onerror = () => rej(req.error);
+    });
+  }
+  async function getSavedHandle() {
+    const db = await openHandleDB();
+    return new Promise(res => {
+      const tx = db.transaction('handles', 'readonly').objectStore('handles').get('exportDir');
+      tx.onsuccess = () => res(tx.result || null);
+    });
+  }
+  async function saveHandle(handle) {
+    const db = await openHandleDB();
+    return new Promise(res => {
+      const tx = db.transaction('handles', 'readwrite').objectStore('handles').put(handle, 'exportDir');
+      tx.onsuccess = () => res();
+    });
+  }
+</script>
+
+
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

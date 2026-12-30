@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utopis-Labs 1–3 - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Utopis-Labs 1–3</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+    <table class="infobox">
+        <tr>
+            <td colspan="2" class="text-center pb-2">
+                <img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/utopis-lab.webp" alt="Utopis-Lab mobile research platform" class="portrait" />
+                <div class="image-caption">A Utopis-Lab module (generic-representation)</div>
+            </td>
+        </tr>
+        <tr><th>Type</th><td>Mobile research habitat ring</td></tr>
+        <tr><th>Operator</th><td>New Eden Colony / AI Utara</td></tr>
+        <tr><th>Parent Ship</th><td><a href="/One-Mind-Two-Stars-Wiki/utopis.html">Utopis</a></td></tr>
+        <tr><th>Detached</th><td>2215 (upon-arrival in ares system)</td></tr>
+        <tr><th>Diameter</th><td>~403 meters (external-shell)</td></tr>
+        <tr><th>Length</th><td>~150 meters</td></tr>
+        <tr><th>Rotation Rate</th><td>2 RPM (generates-0.9 g)</td></tr>
+        <tr><th>Propulsion</th><td>Independent fusion drives</td></tr>
+        <tr><th>Crew Capacity</th><td>~20–30 persons each</td></tr>
+        <tr><th>Primary Roles</th><td>Resource prospecting, particle physics, remote research, exile station</td></tr>
+        <tr><th>Current Status</th><td>All three active (lab 3-refitted after solar flare)</td></tr>
+    </table>
+</div>
+<div class="card-bg">
+
+  <p><strong>Utopis-Labs 1, 2, and 3</strong> are three identical mobile research platforms detached from the main <a href="/One-Mind-Two-Stars-Wiki/utopis.html">Utopis</a> spaceship upon its arrival in the Ares system. Each is a ~400‑meter‑diameter, ~150‑meter‑long habitat ring that maintains 0.9 g artificial gravity via 2 RPM rotation. Independently propelled, the labs conduct specialized exploration across Ares’ moons and planets, functioning as remote extensions of the New Eden colony. Though identical in design, each lab has developed a distinct operational history and mission profile.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="design-and-specifications">Design and Specifications</h2>
+
+  <p>All three Utopis-Labs share the same basic architecture as the original Utopis habitat cylinder, scaled down in length. Each features three radial stories, floor‑mounted portholes on the outer level, a central core with spoke elevators, and a small bridge module at the forward end. Independent fusion engines allow for repositioning within the Ares system, and each lab carries a full suite of scientific instruments tailored to its primary mission. The labs were designed to operate autonomously via delayed extention of Utara but remain in regular contact with Utopis Station.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="utopis-lab-3">Utopis-Lab 3</h2>
+
+  <p><strong>Primary Orbit:</strong> Oscar (moon-of oisín) – inner system.<br />
+<strong>Mission Focus:</strong> Mineral resource prospecting (titanium,-rare‑earth ores).</p>
+
+  <p>Utopis-Lab 3 gained particular significance during the events of <strong>Book 1 Prologue</strong>. Jenni Carisco was stationed aboard, conducting surveys of Oscar’s titanium‑rich regolith, essential for New Eden’s long‑term sustainability. The lab orbited the moon while Jenni’s husband remained on Utopis Station, 182 million kilometers away.</p>
+
+  <blockquote>
+    <p>“Jenni Carisco pressed her hand against the cold observation window of Utopis-Lab 3 and looked out at the pocked surface of Oscar, feeling the distance in her bones as it rolled beneath her like a sleeping giant.”</p>
+  </blockquote>
+
+  <p>During the prologue, Utopis-Lab 3 was struck by a <strong>solar flare</strong> , causing significant damage to external sensors and life‑support redundancies. Dr. Yuki Chen, the onboard medical officer, confirmed Jenni’s pregnancy in the immediate aftermath. The lab was forced to <strong>return to Utopis Station for an emergency refit</strong> , ending its first survey mission prematurely. After repairs, Lab 3 resumed operations around Oscar.</p>
+
+  <p><em>Known crew:</em> Jenni Carisco (geologist), Dr. Yuki Chen (medical-officer).</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="utopis-lab-2">Utopis-Lab 2</h2>
+
+  <p><strong>Primary Orbit:</strong> Osiris (moon-of ra).<br />
+<strong>Mission Focus:</strong> Particle physics / advanced alignment module research.</p>
+
+  <p>In <strong>Book 1, Chapter 2</strong> , Utopis-Lab 2 encountered a critical emergency: the particle alignment module — a key experiment using Amerigo’s invention — showed dangerous fluctuations, putting seventeen crew members at risk. Dr. Troy dispatched Amerigo (the-inventor) to resolve the crisis.</p>
+
+  <p>Commanded by <strong>Captain Voss</strong> , a decisive and experienced female officer, Lab 2 faced an even graver situation when Amerigo’s daughter, Celectra, went missing on Ares. Captain Voss made the extraordinary decision to <strong>redline the lab’s engines</strong> , performing a high‑risk, high‑speed burn to return to Ares as quickly as possible. This maneuver allowed Amerigo to reach the surface and begin the search for his daughter.</p>
+
+  <p><em>Notable personnel:</em> Captain Voss (commanding-officer), Amerigo (temporary-specialist), seventeen other crew members.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="utopis-lab-1">Utopis-Lab 1</h2>
+
+  <p><strong>Primary Orbit:</strong> Amaterasu (distant,-outer system).<br />
+<strong>Mission Focus:</strong> Long‑term astrophysical observation / later redesignated as exile station.</p>
+
+  <p>Utopis-Lab 1 operates in the remotest part of the Ares system, orbiting the icy moon Amaterasu. Originally tasked with deep‑space monitoring and cosmic background studies, the lab later gained a darker reputation as a place of <strong>permanent exile</strong>.</p>
+
+  <p>In <strong>Book 2, Chapter 19</strong> , Mr. Kret — a disgraced physician obsessed with consciousness transfer — was sentenced by colonial authorities to <strong>permanent exile aboard Utopis-Lab 1</strong>. The terms were brutal:</p>
+
+  <ul>
+    <li>Revocation of his medical license (permanent).</li>
+    <li>No contact with any Galinstanian populations.</li>
+    <li>No research privileges involving consciousness, sapient subjects, or any work that might enable continuation of his obsession.</li>
+    <li>Mandatory psychiatric treatment for unresolved grief and obsessive ideation.</li>
+    <li>Immediate recycling without appeal if terms are violated.</li>
+  </ul>
+
+  <p>Lab 1 thus became both a remote research station and a penal colony of one, a silent outpost at the edge of human‑occupied space.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="relationship-with-utopis-station-and-new-eden">Relationship with Utopis Station and New Eden</h2>
+
+  <p>All three labs remain in regular communication with <strong>Utopis Station</strong> (the-main cylinder in geostationary orbit above ares) and the surface colony of New Eden. AI Utara coordinates logistics, research data, and emergency responses. The labs return to Utopis Station periodically for major refits, crew rotations, or, as in Lab 3’s case, post‑damage repairs. Their independence allows the colony to maintain a dispersed presence across the Ares system, reducing vulnerability and expanding scientific reach.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="cultural-and-narrative-significance">Cultural and Narrative Significance</h2>
+
+  <p>The three Utopis‑Labs serve as narrative anchors across the book series. Lab 3 symbolizes personal sacrifice and the cost of exploration (jenni’s-pregnancy, the solar flare). Lab 2 represents desperate heroism and maternal command (captain-voss redlining engines to save a child). Lab 1 embodies exile, punishment, and the dark side of utopian ideals (kret’s-sentence). Though identical in steel and circuitry, each lab has acquired its own legend.</p>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

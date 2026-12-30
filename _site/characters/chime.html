@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chime (northern-territory) - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Chime (northern-territory)</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Chime (northern-territory)"
+           data-true-orientation="Asexual"
+           data-orientation-threshold="13"
+           data-birthday="~2200"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/chime-book4.webp"
+               alt="Chime (northern-territory)"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Northern Territory; New Eden; Bonded to Xara & Jenni Bowers</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>~2200</td></tr>
+          <tr><th>Birthplace</th><td>Northern Territory, Ares</td></tr>
+          <tr><th>Gender</th><td>Agender</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Asexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chime-book2.webp"
+                data-book-age="Unknown (toddler)">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chime-book3.webp"
+                data-book-age="Unknown (youngling)">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chime-book4.webp"
+                data-book-age="Unknown (youngling)">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chime-book5.webp"
+                data-book-age="Unknown (youngling)">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chime-book6.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chime-book7.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chime-book8.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/chime-book9.webp"
+                data-book-age="Unknown (elder)">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Chime is a member of the Northern Territory Galinstanian cluster—one of seven who lived in isolation before first contact. When Dr. Kret captured and tortured Chime for three days, the experience left deep scars. But the rescue that followed—humans and Galinstanians working together to escape a cave-in—became the foundation for something new: trust rebuilt from the ashes of violation.
+Now bonded to the Bowers twins, Xara and Jenni, Chime has transformed trauma into expertise. They are the signal expert of the Northern Territory group, able to distinguish between natural resonance and harmful interference with a sensitivity born of hypervigilance. Their arc is about healing—not as a destination, but as an ongoing practice of choosing trust over fear.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Chime’s form is slightly smaller than the other Northern Territory Galinstanians—not from youth but from the toll of captivity. Their surface carries a faint pattern that humans have learned to read as scar tissue: resonance disruptions that never fully smoothed, visible to those who know how to look.
+When calm, Chime pulses in gentle, rhythmic patterns—almost musical, which inspired their name. When distressed, their field becomes choppy, fragmented, the resonance breaking into discordant frequencies. Their movement is careful, as if expecting walls to appear where none exist.
+But around the twins—Xara and Jenni—Chime relaxes in ways they cannot achieve elsewhere. Their pseudopods flow more freely, their pulses steady into something approaching peace.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Chime is defined by:</p>
+    <ul>
+      <li>deep sensitivity to resonance anomalies (trauma-honed)</li>
+      <li>cautious trust that opens slowly but fully</li>
+      <li>musical perception of patterns others miss</li>
+      <li>fierce protectiveness toward the vulnerable</li>
+      <li>dark humor about suffering—a survival mechanism</li>
+    </ul>
+
+    <p>Their strengths include:</p>
+    <ul>
+      <li>signal differentiation (distinguishing intentional taps from noise)</li>
+      <li>understanding the psychology of confinement</li>
+      <li>empathy for trapped beings (having been one)</li>
+      <li>pattern recognition in chaotic resonance fields</li>
+      <li>ability to communicate urgency without panic</li>
+    </ul>
+
+    <p>Their weaknesses include:</p>
+    <ul>
+      <li>flashbacks triggered by certain resonance frequencies</li>
+      <li>difficulty being alone (isolation triggers trauma)</li>
+      <li>tendency toward hypervigilance that exhausts them</li>
+      <li>sometimes hesitates when swift action is needed</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Xara &amp; Jenni Bowers</strong> — bonded to both twins; Chime trusts them completely, a trust that astonished even Chime themselves after what Kret did.</li>
+      <li><strong>The Northern Territory Cluster (Harbor, Flicker, Logic, Spark, Guardian, Lyric)</strong> — family who hid helplessly during Chime’s torture; forgiveness was necessary, and hard-won.</li>
+      <li><strong>Celectra Carisco</strong> — rescuer and continued advocate; Chime sees her as proof that humans can be protectors.</li>
+      <li><strong>Stan</strong> — elder who helped Chime process trauma; a steady presence that asks nothing but offers everything.</li>
+      <li><strong>Kiri &amp; Orren</strong> — fellow Galinstanians who witnessed Chime’s healing journey.</li>
+      <li><strong>Ripple</strong> — younger Galinstanian whom Chime mentors in signal differentiation.</li>
+      <li><strong>Resonant Echo (the Four)</strong> — Chime helps them transition to freedom, recognizing their own past self in the Four’s trembling pseudopods.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Chime’s arc is about what happens after the torture ends. The rescue was only the beginning—healing takes years, decades, perhaps centuries for a species that measures time in resonance. Chime learns that trauma does not have to be the center of their identity. It can become a source of expertise, a reason to protect others, a bridge to those who suffer similarly.
+When the twins discover the trapped Four (later Resonant Echo), Chime steps forward not as a victim but as a guide. Having been trapped, Chime knows the way out—not just the physical path, but the psychological one.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Capture (pre-book 1):</strong> Kret takes Chime, tortures them for three days; the other six hide, listening helplessly.</li>
+      <li><strong>The Rescue (book 1):</strong> Celectra’s team captures Kret; he triggers a cave-in; Galinstanians dissolve stone while humans dig—first cooperation born of crisis.</li>
+      <li><strong>The Naming (book 1):</strong> Celectra facilitates naming; Chime receives their name from the collective recognition of their musical resonance patterns.</li>
+      <li><strong>The Bonding (book 2):</strong> Chime meets the Bowers twins and feels, for the first time since Kret, that trust might be possible again.</li>
+      <li><strong>The Testimony (book 3):</strong> Chime speaks to the Council about consent and violation, shaping Interface ethics.</li>
+      <li><strong>The Guide (book 5):</strong> Chime helps the twins interpret Resonant Echo’s tapping, recognizing the desperation beneath the code.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="galinstanian-wisdom">Galinstanian Wisdom</h2>
+    <ul>
+      <li><strong>On Trauma:</strong> “The harm does not disappear. But neither do I.”</li>
+      <li><strong>On Trust:</strong> “To trust again is not to forget. It is to remember and choose anyway.”</li>
+      <li><strong>On Hiding:</strong> “The others hid because they could not help. I do not blame them. I blame only the one who made hiding necessary.”</li>
+      <li><strong>On Rescue:</strong> “You did not save me from the cave. You saved me from being alone in it.”</li>
+      <li><strong>On Signal:</strong> “Desperation has a frequency. Once you hear it, you never mistake it for anything else.”</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Surviving Torture:</strong> What it means to carry scars that others cannot see.</li>
+      <li><strong>Trust After Betrayal:</strong> Learning to reach toward connection when connection has hurt you.</li>
+      <li><strong>Transformed Trauma:</strong> Pain becomes expertise, vigilance becomes protection.</li>
+      <li><strong>The Witness:</strong> The difference between those who caused harm and those who could only watch.</li>
+      <li><strong>Healing as Practice:</strong> Not a destination, but daily work.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Chime’s name came from their musical resonance patterns—even in distress, their pulses had a rhythmic quality.</li>
+      <li>They can identify individual Galinstanians by resonance signature alone, even through significant interference.</li>
+      <li>Chime has never fully forgiven the other six for hiding, but has chosen to release the resentment—”Forgiveness is not forgetting; it is deciding not to let the wound rule you.”</li>
+      <li>The twins’ presence is the only thing that consistently calms Chime’s trauma responses.</li>
+      <li>Chime maintains a private resonance archive of “safe frequencies”—patterns that never trigger flashbacks.</li>
+      <li>They have taught the twins to recognize the difference between a signal of distress and a signal of deception.</li>
+      <li>Chime was the first Galinstanian to voluntarily enter a human dwelling after the rescue—a small act of immense courage.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Northern Territory</h3>
+        <div class="arc-text">
+          <p>Chime is part of the Northern Territory cluster—a group of Galinstanians living in isolation, unaware of humans until Dr. Kret’s expedition. When Kret captures Chime and subjects them to three days of torture in the name of “science,” the other six hide helplessly, listening to Chime’s pain through the bismuth network. The rescue changes everything. Celectra and her team arrive, capture Kret, but he triggers a cave-in that traps everyone—humans and Galinstanians alike. Working together, the Galinstanians dissolve stone from within while humans dig from without. In the aftermath, Chime begins the long process of healing, supported by their cluster and their new human friends. Chime becomes central to the healing journey of the Northern Territory cluster. Their trauma from Kret’s experiments manifests as hesitation in communion and fear of isolation. Stan helps Chime process what happened, teaching them that harm does not have to define identity.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — The Communion Interface</h3>
+        <div class="arc-text">
+          <p>As the Communion Interface project develops, Chime serves as a cautionary voice about the ethics of technology that touches consciousness. Having been violated by Kret’s experiments, Chime understands intimately what it means to have one’s interiority invaded without consent. Their testimony helps shape the Interface’s consent protocols. Chime works alongside the twins’ mother, Celectra, to ensure that no Galinstanian will ever again be subjected to non-consensual communion.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>During the Four Rivers crisis, Chime’s sensitivity to resonance anomalies proves invaluable. Having learned to distinguish between natural fluctuations and harmful interference during their captivity, Chime helps Ripple and the twins identify the disturbance patterns. During the expedition, Chime bonds with the Bowers twins, recognizing in them the same open curiosity that Celectra first brought to Galinstanian relations. This bond becomes foundational—Chime learns to trust humans again through two children who ask nothing but connection. Chime’s arc in this book is about transforming trauma into expertise—the hypervigilance born of suffering becomes a gift to the community.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Resonant Echo Rescue</h3>
+        <div class="arc-text">
+          <p>When the twins discover the trapped Four (later-named Resonant Echo), Chime becomes their primary signal expert. Having been trapped themselves, Chime understands the psychology of confinement—the hope that flickers, the despair that threatens to extinguish it. Chime guides the twins in interpreting the tapping patterns, recognizing the desperation beneath the code. After the rescue, Chime helps Resonant Echo transition to freedom, offering the hard-won wisdom of one who has been on both sides of the wall.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Resonance Anchor</h3>
+        <div class="arc-text">
+          <p>As the Bowers twins enter adulthood, Chime’s bond with them deepens into a permanent, symbiotic resonance anchor. Chime takes on a mentorship role for younger Galinstanians like Ripple, teaching them how to navigate human interaction without losing their connection to the collective bismuth network. Chime’s ability to distinguish between natural resonance and harmful interference makes them an invaluable consultant for the colony’s expanding infrastructure.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Silence of the Wayfarer</h3>
+        <div class="arc-text">
+          <p>The departure of the Wayfarer is a profound shock to Chime’s nervous system. For a species that experiences connection through constant EM resonance, the physical departure of their bonded humans, Xara and Jenni, creates a “phantom limb” sensation—a deep, aching silence in their field. Chime struggles with this separation but learns to maintain a faint, long-range quantum resonance link via holochat, discovering a new, painful, but beautiful kind of patience and love that spans the stars.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Guardian of the Deep Network</h3>
+        <div class="arc-text">
+          <p>As the Odin mining initiative expands, Chime’s deep understanding of resonance and confinement makes them a vital consultant for the exo-suit and life-support teams. Working alongside human engineers, Chime ensures that the heavy mining tech doesn’t accidentally disrupt deep-planetary resonance networks. They become a revered elder of the Northern Territory cluster, carrying the wisdom of both trauma and profound interspecies love.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — The Echo Across the Stars</h3>
+        <div class="arc-text">
+          <p>Chime has fully adapted to the “long silence” of the Wayfarer. They spend their time weaving the history of the Northern Territory and the human-Galinstanian bond into the collective memory of their cluster. When Celectra achieves her ultimate political and scientific harmony, Chime is there as a living testament to the fact that trust can be rebuilt from the deepest wounds, and that love does not require physical proximity to resonate.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/chime.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/chime-identity-sheet.webp"
+        alt="Chime (northern-territory) Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

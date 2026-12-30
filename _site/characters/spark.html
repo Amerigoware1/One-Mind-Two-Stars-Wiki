@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spark (northern-territory) - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Spark (northern-territory)</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Spark (northern-territory)"
+           data-true-orientation="Asexual"
+           data-orientation-threshold="13"
+           data-birthday="~654"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/spark-book2.webp"
+               alt="Spark (northern-territory)"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Northern Territory; New Eden; Bonded to Zuri</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>~654</td></tr>
+          <tr><th>Birthplace</th><td>Northern Territory, Ares</td></tr>
+          <tr><th>Gender</th><td>Agender</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Asexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/spark-book2.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/spark-book3.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/spark-book4.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/spark-book5.webp"
+                data-book-age="Unknown (adult)">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/spark-book6.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/spark-book7.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/spark-book8.webp"
+                data-book-age="Unknown (elder)">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/spark-book9.webp"
+                data-book-age="Unknown (elder)">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Spark is a member of the Northern Territory Galinstanian cluster, named by Zuri during the rescue celebration in Book 2. Zuri, giggling as Spark attempted to replicate the shape of a human face, chose “Spark” because Spark “makes everything feel more fun.” The name captured Spark’s essence: playful, curious, bright—the one who finds joy even in darkness.
+During Chime’s torture, Spark was forced into terrified stillness, their natural lightness crushed by helplessness. After the rescue, Spark made a conscious choice: to become the joy keeper. Not to deny the trauma, but to insist that darkness does not get the final word.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Spark’s form is fluid and expressive, constantly shifting in ways that suggest playfulness. Their surface shimmers with brighter highlights than other Galinstanians—as if light lingers longer on them. When Spark is happy (which is often), their pulses quicken into something approaching a giggle in resonance form.
+Spark moves with exaggerated gestures when interacting with humans, having learned that physical comedy translates across species. They can approximate human facial expressions in pseudopod form, though the results are always slightly melted and hilarious—exactly as intended.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Spark is defined by:</p>
+    <ul>
+      <li>infectious joy that lifts entire rooms</li>
+      <li>playful curiosity about everything</li>
+      <li>deliberate lightness (a choice, not ignorance)</li>
+      <li>ability to find humor in dark situations without dismissing pain</li>
+      <li>deep well of sadness that makes their joy meaningful</li>
+    </ul>
+
+    <p>Their strengths include:</p>
+    <ul>
+      <li>cheering up distressed beings of any species</li>
+      <li>making complex ideas approachable through play</li>
+      <li>noticing small delights that others overlook</li>
+      <li>helping traumatized beings rediscover joy</li>
+      <li>defusing tension with well-timed humor</li>
+    </ul>
+
+    <p>Their weaknesses include:</p>
+    <ul>
+      <li>sometimes uses humor to avoid processing difficult emotions</li>
+      <li>can seem frivolous to those who don’t know their history</li>
+      <li>deeply affected when their joy is rejected</li>
+      <li>carries hidden grief about Chime’s torture</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Zuri</strong> — bonded human who named them “Spark”; their connection is built on shared delight and mutual joy.</li>
+      <li><strong>The Northern Territory Cluster (Chime, Harbor, Flicker, Logic, Guardian, Lyric)</strong> — family; Spark is the one who makes them laugh when memory presses too hard.</li>
+      <li><strong>Chime</strong> — Spark carries grief for Chime’s suffering; expresses care through gentle play and small surprises.</li>
+      <li><strong>Celectra Carisco</strong> — rescuer; Spark pulses brighter whenever she enters a room.</li>
+      <li><strong>Ripple</strong> — younger Galinstanian; Spark teaches that joy is not weakness.</li>
+      <li><strong>Resonant Echo (the Four)</strong> — Spark helps them discover delight after trauma, offering silly pseudopod faces and gentle resonance games.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Spark’s arc is about the courage of joy. For three days, Spark hid in terrified silence while Chime suffered. After the rescue, Spark could have retreated into darkness. Instead, they chose lightness—not as denial, but as defiance.
+When Zuri named them “Spark,” Zuri saw the truth: Spark makes everything feel more fun. But that fun is hard-won. Spark’s story is about learning that joy is not the absence of pain—it is the choice to let pain coexist with delight. And that making others laugh is a form of healing, for both the joker and the audience.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Silence (Book 2, pre-rescue):</strong> Spark forced into terrified stillness while Chime suffers; the weight of helplessness.</li>
+      <li><strong>The Cave-In (Book 2):</strong> Spark works alongside others to dissolve stone, finding purpose in collective action.</li>
+      <li><strong>The Naming (Book 2):</strong> Zuri names them “Spark”—”because they make everything feel more fun.”</li>
+      <li><strong>The Integration (Book 3):</strong> Spark steps back from central narrative, focusing on bringing lightness to the Galinstanian community.</li>
+      <li><strong>The Morale Keeper (Book 4):</strong> During the Resonant Echo acoustic investigations, Spark helps younger beings stay calm through play.</li>
+      <li><strong>The Joy Teacher (Book 5):</strong> Spark helps Resonant Echo discover delight, proving that joy survives trauma.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="galinstanian-wisdom">Galinstanian Wisdom</h2>
+    <ul>
+      <li><strong>On Joy:</strong> “Darkness does not get the final word. I refuse to give it that power.”</li>
+      <li><strong>On Humor:</strong> “Laughter is not the opposite of grief. It is grief’s companion.”</li>
+      <li><strong>On Hiding:</strong> “I hid because I was afraid. Now I shine because I am still here.”</li>
+      <li><strong>On Play:</strong> “Serious problems do not require serious faces. They require serious hearts. My face can be silly.”</li>
+      <li><strong>On Fun:</strong> “Making everything feel more fun is not escape. It is insistence that life continues.”</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Joy as Defiance:</strong> Choosing lightness in the face of darkness is an act of courage.</li>
+      <li><strong>Humor as Healing:</strong> Laughter can be a bridge across trauma.</li>
+      <li><strong>Play as Serious Business:</strong> Fun is not frivolous; it is survival.</li>
+      <li><strong>The Courage to Be Bright:</strong> It is harder to shine after suffering than to dim.</li>
+      <li><strong>Shared Delight:</strong> Joy multiplies when shared across species.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Spark’s name came from Zuri’s childhood giggle; Zuri said Spark “sparkles” even without light.</li>
+      <li>Spark can imitate human facial expressions in pseudopod form—badly, and deliberately so.</li>
+      <li>They have a private resonance pattern that only Zuri can trigger, a kind of secret handshake in pulse form.</li>
+      <li>Spark still has nightmares about Chime’s torture but wakes themselves by pulsing a bright, silly rhythm.</li>
+      <li>The other Northern Cluster members come to Spark when they need to remember why survival matters.</li>
+      <li>Spark once made Celectra laugh so hard her two bodies giggled out of sync.</li>
+      <li>They maintain a mental catalog of “things that are funny to both species”—it is surprisingly long.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Northern Territory</h3>
+        <div class="arc-text">
+          <p>Spark is part of the Northern Territory cluster—seven Galinstanians living in isolation. When Dr. Kret captures Chime and tortures them for three days, Spark hides with the others, their naturally playful, curious nature forced into terrified silence. The experience is particularly crushing for Spark, whose essence craves joy and exploration. The rescue follows: Celectra’s team captures Kret, but he triggers a cave-in. Spark works alongside the other Galinstanians to dissolve stone from within while humans dig from without. After the escape, Spark emerges as the most lighthearted of the cluster—a deliberate choice to counter the darkness they all survived. During the celebration, Spark meets Zuri, a child with an infectious giggle. Zuri perceives Spark’s playful, curious presence and names them “Spark”—”Because they make everything feel more fun.” The name fits perfectly. Spark and Zuri bond over shared delight in exploration, laughter, and finding joy in small things.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — The Communion Interface</h3>
+        <div class="arc-text">
+          <p>Spark is mentioned as being part of the Northern Territory cluster during their integration period. Zuri, now an adolescent, is busy with school and growing up; their contact is less frequent but warm. Spark continues to bring lightness to the Galinstanian community, a quiet beacon of resilience in the background of New Eden life.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Resonant Echo</h3>
+        <div class="arc-text">
+          <p>When the seven-year-old Bowers twins decode the acoustic signal at the Samaya Gallery, Spark’s bright energy becomes invaluable. While the adults focus on the technical and emotional weight of the discovery, Spark plays with the younger Galinstanians and human children, using resonance-aware games to keep their anxiety at bay. Their presence is a deliberate, joyful counterweight to the tension of the acoustic investigations.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>During the Four Rivers crisis, when the fourteen-year-old twins uncover harmonic fractures beneath the river settlements, Spark helps maintain morale among the younger beings. When the Resonant Echo rescue succeeds, Spark helps the newly freed collective experience their first moments of genuine delight, teaching them that joy is not a betrayal of suffering but a triumph over it. Their arc culminates in the quiet satisfaction of being useful—the one who reminds everyone that survival is not just about enduring, but about finding reasons to pulse with brightness.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Polar Opposites &amp; The Bright Spark</h3>
+        <div class="arc-text">
+          <p>As the adult twins take separate polar paths with Chime and Ripple, Spark remains in New Eden. They help the colony’s children cope with the anxiety of the long-distance journeys by organizing playful, resonance-aware games that teach them how to “send joy” to their loved ones far away. Spark’s bond with Zuri has matured; Zuri is now a young adult, and they share a deep understanding that play is not the opposite of seriousness—it is how seriousness becomes bearable.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Wayfarer's Wake &amp; The Odin Horizon</h3>
+        <div class="arc-text">
+          <p>The Wayfarer departs to investigate the deep caves of the Memory Veins. Spark feels the emotional shift in the colony, but channels it into bright, comforting pulses for the families left behind. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Spark helps design the “joy protocols” for the crew of The Sleipnir, ensuring the psychological resilience of the next generation of explorers. They prove that joy and movement are just as vital to the colony’s survival as data and engineering.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Two Ships, One Home</h3>
+        <div class="arc-text">
+          <p>The Sleipnir launches off-page toward Odin, but Spark helps the colony process this second major departure by weaving tales of light and laughter into the community’s collective memory. Working closely with Zuri, Spark ensures the deep-crust comms relays transmit comforting, playful resonance frequencies to the children at night. They become the undisputed emotional spark of New Eden’s cross-species community, a living shield against the anxieties of the expansion era.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Light</h3>
+        <div class="arc-text">
+          <p>An elder of the Northern Cluster, Spark has fully adapted to the “long silence” of the Wayfarer and the distant hum of The Sleipnir en route to Odin. They weave the history of the human-Galinstanian bond into the collective memory of their cluster, teaching the next generation that joy is not a betrayal of suffering, but a triumph over it. Their legacy is one of lightness: the promise that even in the deepest dark, a single, bright pulse can guide the way home.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/spark.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/spark-identity-sheet.webp"
+        alt="Spark (northern-territory) Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

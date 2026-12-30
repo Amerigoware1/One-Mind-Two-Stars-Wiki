@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jia Kiran Chentel - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Jia Kiran Chentel</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Jia Kiran Chentel"
+           data-true-orientation="Unknown"
+           data-orientation-threshold="13"
+           data-birthday="September 5, 2251"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/jia-book6.webp"
+               alt="Jia Kiran Chentel"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Colony</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>September 5, 2251</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Unknown</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jia-book4.webp"
+                data-book-age="3.4">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jia-book5.webp"
+                data-book-age="10.4">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jia-book6.webp"
+                data-book-age="17.3">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jia-book7.webp"
+                data-book-age="24.3">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jia-book8.webp"
+                data-book-age="31.3">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jia-book9.webp"
+                data-book-age="38.3">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Jia Kiran Chentel is the second daughter of Ananya and Chen Wei. Born in 2251, she grows up as the spirited, energetic middle child. Fiercely loyal, humorous, and independent, Jia carves out her own path in New Eden while maintaining a tight-knit bond with her siblings and parents.</p>
+
+    <p>Unlike her older sister and younger brother, Jia doesn’t pursue a career in advanced research or interspecies relations. Instead, she discovers a calling in healthcare, where her practical instincts, social nature, and empathy allow her to make a tangible difference in people’s lives. By Book 9, she is an experienced senior community health nurse and a mother herself.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Jia shares the warm brown skin and dark hair of her family. As a child, her hair was a wild tangle of curls she refused to tame; as an adult, she often keeps it cut short for practicality, although she occasionally wears it longer and loose.</p>
+
+    <p>She carries an infectious, energetic smile that she inherited from her mother, balancing out her father’s more analytical demeanor.</p>
+
+    <p>Her clothing reflects her practical personality. Outside work, she favors comfortable, casual attire. Professionally, she wears a modern medical uniform suited to New Eden’s advanced clinical environment, generally favoring charcoal and teal.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Jia is defined by:</p>
+    <ul>
+      <li><strong>Fierce independence:</strong> She prefers finding her own solutions rather than relying on others.</li>
+      <li><strong>Sharp, playful humor:</strong> She has inherited her mother’s ability to find humor in everyday situations.</li>
+      <li><strong>Unwavering loyalty:</strong> Family and friends are extremely important to her.</li>
+      <li><strong>Energetic curiosity:</strong> She enjoys exploring, learning, and experiencing new things.</li>
+      <li><strong>Practical empathy:</strong> She prefers helping someone directly rather than simply discussing what ought to be done.</li>
+    </ul>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li>Quickly making friends and connecting with others.</li>
+      <li>Creative problem-solving.</li>
+      <li>High emotional intelligence.</li>
+      <li>Remaining composed during unexpected situations.</li>
+      <li>Recognizing when someone needs reassurance as much as practical assistance.</li>
+      <li>Working effectively with people of different ages and backgrounds.</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>A tendency to be impatient.</li>
+      <li>Occasionally acting before thinking.</li>
+      <li>Getting easily bored with routine.</li>
+      <li>Sometimes taking on too much responsibility because she dislikes leaving problems unresolved.</li>
+      <li>Finding it difficult to switch off from work-related concerns.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="education--career">Education &amp; Career</h2>
+    <ul>
+      <li><strong>Occupation:</strong> Senior Community Health Nurse</li>
+      <li><strong>Affiliation:</strong> New Eden Medical Center</li>
+      <li><strong>Specialization:</strong> Emergency care, community health, and pediatric nursing.</li>
+    </ul>
+
+    <p>Jia’s career develops from a desire to help people directly. While her family has made significant contributions to science and interspecies relations, she discovers that her own strengths are better suited to practical healthcare.</p>
+
+    <p>Her professional progression follows four stages:</p>
+    <ul>
+      <li><strong>Book 6 (Age 17.3):</strong> Begins volunteering at New Eden’s medical center. Helps with patient assistance, rehabilitation activities, and community health programs. Discovers that she enjoys working directly with patients and supporting medical staff.</li>
+      <li><strong>Book 7 (Age 24.3):</strong> Completes nursing education and becomes a qualified nurse. Works in general clinical care, gaining experience with patients of different ages and medical needs.</li>
+      <li><strong>Book 8 (Age 31.3):</strong> Becomes an experienced clinical nurse with a strong background in emergency care. Begins mentoring younger staff and develops a particular interest in pediatric nursing.</li>
+      <li><strong>Book 9 (Age 38.3):</strong> Advances to senior community health nurse. Coordinates nursing services, community health initiatives, and emergency preparedness while remaining actively involved in patient care.</li>
+    </ul>
+
+    <h3 id="professional-interests">Professional Interests</h3>
+    <ul>
+      <li>Emergency medicine and rapid patient assessment.</li>
+      <li>Preventative and community healthcare.</li>
+      <li>Pediatric nursing and child development.</li>
+      <li>Patient education and rehabilitation.</li>
+      <li>Family health and maternal care.</li>
+      <li>Medical team coordination and mentorship.</li>
+    </ul>
+
+    <h3 id="working-philosophy">Working Philosophy</h3>
+    <p>Jia believes that healthcare is about more than treating injuries or illnesses. It is about making people feel safe, respected, and cared for.</p>
+
+    <p>Her direct manner and natural humor can be especially helpful with anxious patients and children. She isn’t afraid to be firm when necessary, but she understands that compassion is often just as important as medical knowledge.</p>
+
+    <p>By Book 9, she has become the kind of experienced nurse younger staff can turn to for practical advice, while still preferring to spend part of her working day directly with patients rather than remaining behind a coordinator’s desk.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Ananya Chentel</strong> — Mother; Jia shares her direct humor and practical approach to life. They have a particularly close relationship, and Jia often turns to her mother for advice.</li>
+      <li><strong>Chen Wei Chentel</strong> — Father; she respects his quiet focus, though she often struggles to sit still in his lab. Despite their different interests, she appreciates his thoughtful and dependable nature.</li>
+      <li><strong>Tara Hui Chentel</strong> — Older sister; they are highly protective of one another, even when they bicker. Jia admires Tara’s intelligence and determination, though she sometimes teases her for being overly academic.</li>
+      <li><strong>Aditi Ming Chentel</strong> — Younger brother; Jia treats him with a mix of fierce protectiveness and playful teasing. She is proud of his accomplishments but makes certain he doesn’t take himself too seriously.</li>
+      <li><strong>Her own children</strong> — By Book 8, Jia begins building a family of her own. By Book 9, she is a devoted mother, balancing family responsibilities with her healthcare career.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Jia’s story is about finding her own identity in a family of overachievers.</p>
+
+    <p>As the middle child, she navigates the shadows of her older sister’s academic nature and the professional accomplishments of her younger brother, eventually forging a path that is vibrant, social, and entirely her own.</p>
+
+    <p>Rather than pursuing groundbreaking scientific discoveries or becoming a bridge between civilizations, Jia chooses a profession built around the everyday needs of the people who make up those civilizations.</p>
+
+    <p>She becomes a healthcare professional who helps keep New Eden healthy, safe, and thriving.</p>
+
+    <p>Her work may not attract the same attention as her family’s scientific and diplomatic accomplishments, but its importance is no less significant. She embodies the joyful, thriving community that her parents worked so hard to protect.</p>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — Toddler Years (age-3.4)</h3>
+        <div class="arc-text">
+          <p>At just over three years old, Jia is the energetic toddler of the Chentel family. Born in 2251, she is constantly underfoot, full of questions, and unafraid to interrupt her parents’ serious technical discussions with demands for snacks or attention. She navigates the northern cluster rescue era mostly through the lens of a happy, busy childhood surrounded by extended family.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Middle Child (age-10.4)</h3>
+        <div class="arc-text">
+          <p>At ten years old, Jia is highly observant and fiercely independent. She loves exploring the colony and often tags along with her older sister Tara. While her parents are busy with the Resonance Stewardship Program, Jia finds her own ways to get into mild mischief, occasionally crossing paths with the Galinstanians through the colony’s open communication channels.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Discovering Healthcare (age-17.3)</h3>
+        <div class="arc-text">
+          <p>At seventeen, Jia is coming into her own. She has developed a sharp sense of humor, reminiscent of her mother’s grounding wit, and a deep loyalty to her friends and family. While considering her future, she begins volunteering at New Eden’s medical center. Initially helping with patient assistance, rehabilitation activities, and community health programs, she discovers that she enjoys working directly with people. Her energy, empathy, and practical approach make healthcare an appealing alternative to following her family’s scientific and technical traditions.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — A Nurse's Calling (age-24.3)</h3>
+        <div class="arc-text">
+          <p>At twenty-four, Jia has completed her nursing education and established herself as a qualified nurse at New Eden’s medical center. She enjoys the variety and unpredictability of clinical work, particularly emergency care and general nursing. Her ability to connect quickly with patients and colleagues makes her a valued member of the medical team. She is still developing her professional confidence, learning to balance her natural impatience with the patience required to care for people.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — An Experienced Clinician (age-31.3)</h3>
+        <div class="arc-text">
+          <p>At thirty-one, Jia has become an experienced clinical nurse with a strong background in emergency care and community health. She is comfortable handling unexpected situations, coordinating patient care, and mentoring younger nursing staff. She has also discovered a particular fondness for pediatric nursing, finding that her energetic personality and straightforward humor help put young patients at ease. As the colony buzzes with the off-page prep for the Odin super-Earth initiative, Jia finds herself conducting pre-departure physicals and stress-management workshops for the mining crews, balancing the demands of professional healthcare with the equally important responsibilities of motherhood.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — A Family &amp; A Community (age-38.3)</h3>
+        <div class="arc-text">
+          <p>At thirty-eight, Jia is a senior community health nurse in New Eden. Although she has taken on greater responsibility for coordinating nursing services, community health initiatives, and emergency preparedness, she remains actively involved in patient care. Her experience with children and families has made pediatric and family health an important part of her work. She is settled and thriving, raising her own children while maintaining close relationships with her siblings and their families. The Odin mission remains the steady background news of her days, a testament to the colony’s reach. The three Chentel siblings form a strong core for the extended Chentel and Patel families.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/jia.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/jia-identity-sheet.webp"
+        alt="Jia Kiran Chentel Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

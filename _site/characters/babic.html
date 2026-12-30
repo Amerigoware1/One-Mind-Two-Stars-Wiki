@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rhea Babić - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Rhea Babić</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Rhea Babić"
+           data-true-orientation="heterosexual"
+           data-orientation-threshold="14"
+           data-birthday="July 22, 2092"
+           data-death-date="April 14, 2274">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/babic-book1.webp"
+               alt="Rhea Babić"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Colony Orbital & System Coordination Division; Senior Council Member</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>July 22, 2092</td></tr>
+          <tr><th>Birthplace</th><td>Croatia, Earth</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/babic-book1.webp"
+                data-book-age="50.2">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/babic-book2.webp"
+                data-book-age="57.3">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/babic-book3.webp"
+                data-book-age="64.2">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/babic-book4.webp"
+                data-book-age="72.5">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/babic-book5.webp"
+                data-book-age="79.5">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/babic-book6.webp"
+                data-book-age="86.4">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/babic-book7.webp"
+                data-book-age="Deceased">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images=""
+                data-book-age="">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Rhea Babić is the council member responsible for orbital mechanics, navigation, and system-wide coordination. A former cartographer and aerospace engineer from Croatia, she specializes in translating complex spatial data into actionable maps and protocols. Her work became essential during the Galinstanian surveys, where her ability to visualize three-dimensional subsurface territories helped establish boundaries that respected both human needs and Galinstanian sovereignty.
+Her arc explores the challenge of drawing boundaries between worlds that occupy the same physical space—how do you map coexistence when two species share a moon but experience it differently?</p>
+  </div>
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Babić has the lean build of someone who spent years in low-gravity simulation training. Her dark brown hair is cut short and practical, and she wears it with a slight wave that suggests she doesn’t spend much time worrying about appearance. Her eyes are warm brown, often crinkled at the corners from habitual squinting at displays and star charts. She favors comfortable layers—soft sweaters over flight suits—and always carries a stylus tucked behind her ear. There’s a small scar on her left cheekbone from a childhood accident she refuses to explain.</p>
+  </div>
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p><strong>Spatial Intelligence:</strong> Babić thinks in three dimensions. She can mentally rotate complex structures, predict orbital trajectories, and visualize subsurface cavern networks with equal ease. This makes her invaluable for mapping Galinstanian territory.
+<strong>Diplomatic Precision:</strong> Unlike Sebastiani’s confrontational skepticism, Babić expresses concerns through careful questions that guide others to conclusions. She’s a consensus-builder who respects dissent.
+<strong>Patience:</strong> Years of working with orbital mechanics—where timing matters more than speed—have given her an almost meditative calm. Crisis doesn’t rattle her; it focuses her.
+<strong>Technical Versatility:</strong> She’s equally comfortable discussing fusion drive maintenance, cave survey methodology, and diplomatic protocol. This breadth makes her a bridge between specialties.</p>
+  </div>
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Sebastiani:</strong> They disagree frequently but respect each other deeply. Babić often translates Sebastiani’s bluntness into language the council can hear.</li>
+      <li><strong>Roan:</strong> Collaborated closely on survey protocols; their working relationship is built on mutual competence and shared commitment to accuracy.</li>
+      <li><strong>Celectra:</strong> Treats the child as a full professional partner, never talking down or oversimplifying. Celectra trusts her implicitly.</li>
+      <li><strong>Troy:</strong> Shares his appreciation for methodical science; they often consult each other on technical matters outside their portfolios.</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ol>
+      <li><strong>The Mapping Initiative:</strong> She volunteers to lead the dangerous work of subsurface surveying, knowing that accurate maps are the foundation of peaceful coexistence.</li>
+      <li><strong>The Babić Projection:</strong> Her innovative mapping system becomes the standard for all future territorial negotiations, earning recognition from both humans and Galinstanians.</li>
+      <li><strong>The Corridor Agreement:</strong> She negotiates the first formal passage rights through Galinstanian territory, establishing precedent for all future interactions.</li>
+    </ol>
+  </div>
+<div class="card-bg">
+
+    <h2 id="philosophy">Philosophy</h2>
+    <p><em>“Maps don’t create borders. They reveal where borders already exist.”</em>
+Babić believes that understanding precedes agreement. You cannot negotiate territory you cannot visualize, and you cannot respect boundaries you cannot measure. Her work is driven by the conviction that clarity—however difficult—is kinder than ambiguity.</p>
+  </div>
+<div class="card-bg">
+
+    <h2 id="quotes">Quotes</h2>
+    <ul>
+      <li>“We need to see what we’re sharing before we can share it well.”</li>
+      <li>“A map is a promise. It says: this is real, this is known, this can be trusted.”</li>
+      <li>“The spaces between us matter as much as the spaces we occupy.”</li>
+      <li>“Coexistence isn’t a line. It’s a volume.”</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Visualization as Understanding:</strong> How do we comprehend realities that don’t match our sensory experience?</li>
+      <li><strong>Boundaries and Connection:</strong> Can borders enable relationship rather than prevent it?</li>
+      <li><strong>The Ethics of Mapping:</strong> Who has the right to name and define territory?</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Created the first complete topographical map of Ares during her first year on the colony</li>
+      <li>Speaks four languages fluently and is learning Galinstanian electromagnetic patterns as a “fifth language”</li>
+      <li>Collects antique compasses and navigation instruments from Earth</li>
+      <li>Has a habit of sketching maps on napkins during conversations</li>
+      <li>Named after the Greek goddess Rhea by parents who hoped she’d “mother new worlds”</li>
+    </ul>
+  </div>
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — The Cartographer of Coexistence</h3>
+        <div class="arc-text">
+          <p>Babić appears primarily in council sessions, where she serves as a stabilizing presence. During the Galinstanian disclosure, she listens intently but doesn’t speak until the discussion turns to practical implementation. Her contributions are brief but crucial: - She asks clarifying questions about the scope of Galinstanian territory - She notes the need for accurate mapping before any mining resumption - She abstains from the final vote alongside Sebastiani and Thälmann, though her reasoning is procedural rather than ideological
+Her silence during Sebastiani’s confrontation with Amerigo is deliberate—she recognizes that some arguments must play out without intervention.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — </h3>
+        <div class="arc-text">
+          <p>Babić’s role expands significantly in Book 2 as the colony undertakes the survey process mandated by the First Contact Committee. Her responsibilities include: - Leading the team that maps Galinstanian habitat zones - Developing the “Babić Projection,” a three-dimensional mapping system that accounts for both surface infrastructure and subsurface territories - Establishing navigation corridors that allow human exploration without infringing on Galinstanian space - Training a new generation of cartographers in interspecies cooperation protocols</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — </h3>
+        <div class="arc-text">
+          <p>Babić’s mapping work evolves from survey to infrastructure as the colony’s  relationship with Galinstanian territory becomes more complex. - Develops the “Living Map” system—a dynamic, constantly updated 
+  three-dimensional model of all human-Galinstanian shared space</p>
+<ul>
+  <li>Confronts a crisis when human expansion into a new sector is discovered to 
+overlap with previously unmapped Galinstanian habitat; her error (or 
+incomplete data) threatens trust</li>
+  <li>Works to establish formal survey protocols that include Galinstanian 
+input from the beginning rather than human analysis followed by negotiation</li>
+  <li>Begins training a new generation of cartographers, recognizing that 
+her expertise must be institutionalized</li>
+  <li>Personal challenge: the death of a colleague during a survey mission 
+forces her to confront the risks of her work</li>
+</ul>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — </h3>
+        <div class="arc-text">
+          <p>Babić’s role expands as the colony’s spatial relationship with Galinstanians  matures from coexistence to collaboration. - Leads the “Deep Survey” initiative, exploring previously inaccessible 
+  subsurface regions to identify new resources and potential habitats</p>
+<ul>
+  <li>The Babić Projection is adopted as the standard for all colony planning, 
+both human and interspecies</li>
+  <li>Navigates a conflict between human mining interests and Galinstanian 
+territorial claims, using her maps to demonstrate the value of areas 
+neither species had previously considered significant</li>
+  <li>Begins experiencing vision problems from decades of close work with 
+displays; adapts her methods but hides the extent of her impairment</li>
+  <li>Key moment: a near-disaster during a survey mission requires her to 
+make split-second spatial judgments despite her failing eyesight; she 
+succeeds but knows she can’t continue indefinitely</li>
+</ul>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — </h3>
+        <div class="arc-text">
+          <p>Babić transitions from active cartography to strategic planning and  succession preparation. - Formally steps back from field work, appointing a successor to lead 
+  survey teams</p>
+<ul>
+  <li>Focuses on the “Generational Map”—a long-term projection of how human 
+and Galinstanian territories might evolve over the next century</li>
+  <li>Advocates for a permanent cartographic institute that can function 
+beyond individual expertise</li>
+  <li>Mentors her successor through the political complexities of 
+interspecies mapping, including negotiating with Sebastiani-types 
+who distrust anything they can’t personally verify</li>
+  <li>Begins writing “The Ethics of Mapping,” a philosophical work on the 
+responsibilities of those who define territory</li>
+</ul>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Book 6 Title (Placeholder)</h3>
+        <div class="arc-text">
+          <p>Babić’s final years are characterized by legacy-building—and her last great  project: commissioning the Wayfarer. - The Babić Institute is formally established; she donates her archives 
+  and serves as honorary director</p>
+<ul>
+  <li>Publishes “The Ethics of Mapping,” which becomes a foundational text - Her final major initiative: she champions and secures council approval for 
+the construction of a deep-crust exploration rover capable of traversing 
+Ares’ unmapped wilderness while maintaining absolute acoustic isolation. 
+She writes the mission charter herself, specifying that the vessel must 
+serve not conquest but stewardship—its purpose to listen, not to claim</li>
+  <li>She works closely with Fabrication Annex 3 and the Science and Technology 
+Center on the design specifications, insisting on the mag-lev suspension 
+system that will protect both crew and Galinstanian Memory Veins from 
+vibration corruption. Her years of mapping subsurface territories inform 
+every structural decision</li>
+  <li>She proposes the name “Wayfarer”—a traveler who passes through without 
+leaving harm—and the council approves it unanimously</li>
+  <li>Key moment: she visits the construction bay near the end of her life, 
+too frail to climb inside but placing her hand on the hull of Segment 3, 
+the resonance chamber. She tells her successor: “This is the map I could 
+never draw. Make sure they use it well.”</li>
+  <li>Private moments: she records a personal log for the future crew—people 
+she will never meet—offering advice not about survival but about listening</li>
+</ul>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — Deceased</h3>
+        <div class="arc-text">
+          <p>Babić passes away off-page prior to Book 7’s start (death date: April 14, 2274),  three years before the Wayfarer’s first deployment (2277). Her legacy  shapes the expedition in ways both practical and spiritual: - The Wayfarer launches with her charter as its governing document; the crew 
+  reads her words aloud at the commencement ceremony</p>
+<ul>
+  <li>Her design choices—the acoustic baffling, the mag-lev suspension, the 
+three-segment structure—prove essential during the expedition’s most 
+dangerous passages</li>
+  <li>The crew discovers her personal log, recorded for them, and play it during 
+a difficult moment in the field. Her voice, calm and precise, reminds them 
+that they are not conquerors but witnesses</li>
+  <li>Her insistence on the “Butterflies” (Papilio-Class personal flight harnesses) 
+saves lives when the main rover is immobilized and scouting must be done 
+on individual scale</li>
+  <li>The Babić Institute, now under new leadership, monitors the expedition’s 
+progress and maintains the “Living Map” that Babić began decades earlier</li>
+  <li>Her unpublished research on “perceptual mapping”—the attempt to represent 
+space as Galinstanians experience it—is included in the expedition’s 
+reference library; Aulii Vongphachanh draws on it when first attempting 
+to interface with Memory Veins from within the rover</li>
+  <li>Legacy: The Wayfarer becomes the model for all future deep-crust 
+exploration, and Babić’s charter is adopted as the ethical framework for 
+all human-Galinstanian shared expeditions</li>
+  <li>A memorial plaque inside Segment 2 (the Heart) bears her name and her 
+words: “The spaces between us matter as much as the spaces we occupy.”</li>
+</ul>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/babic.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/babic-identity-sheet.webp"
+        alt="Rhea Babić Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

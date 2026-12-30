@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artificial Neural Interface (ANI) - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Artificial Neural Interface (ANI)</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h1 id="overview">Overview</h1>
+    <p>The <strong>Artificial Neural Interface (ANI)</strong> is an intent-driven electromagnetic broadcast and translation system that allows humans to generate coherent ELF-band signals compatible with the Galinstanian bismuth network. It was developed to remove the colony’s dependence on a single biological bridge (Celectra’s natural Celectricity) and to create a standardized, scalable method of cross-species communication.</p>
+
+    <p>The original form factor was an open titanium helmet-style prototype. Later iterations refined the design into lighter headbands and pediatric caps. By the late 2270s a cortical-implant pathway was under active development for adult operators who required continuous high-bandwidth access.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h1 id="origin--development-book-3-canon">Origin &amp; Development (Book 3 Canon)</h1>
+
+    <ul>
+      <li><strong>Theoretical Foundation:</strong> The core architecture was first outlined in Dr. Celectra Carisco’s doctoral dissertation on synthetic neural bridging and exo-consciousness modeling.</li>
+      <li><strong>Medical Imperative:</strong> Development was compressed from a projected multi-year timeline into roughly twelve months when Celectra began experiencing severe Celectricity degradation. Continued full-time biological bridging risked autonomic cascade failure.</li>
+      <li><strong>Hardware Lead:</strong> Jaxon Bowers translated the theoretical framework into working hardware, incorporating restricted modulation research recovered from Douglas Kret’s archives.</li>
+      <li><strong>Computational Backbone:</strong> Utara supplied real-time translation algorithms, intent decoding, and safety monitoring layers.</li>
+    </ul>
+
+    <p>The prototype was successfully demonstrated in March 2247. By the end of Book 3 the device had permanently relieved Celectra of continuous broadcast duty and stabilized the colonial communication network.</p>
+  </div>
+  <div class="card-bg">
+    <div class="text-center">
+<a href="/One-Mind-Two-Stars-Wiki/assets/images/gallery/ani.png" target="_blank" rel="noopener noreferrer" class="diagram-thumbnail">
+<img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/ani.png" alt="ANI" class="img-thumbnail" />
+<div class="caption small text-muted">Click to enlarge: ANI Prototype</div>
+</a>
+</div>
+  </div>
+</div>
+<p>&lt;/div&gt;</p>
+
+<div class="card-bg">
+
+  <h1 id="technical-phases-of-the-original-prototype">Technical Phases of the Original Prototype</h1>
+
+  <p>The first-generation open-helmet ANI (the titanium frame shown in the gallery) was deliberately developed in two sequential phases:</p>
+
+  <h3 id="phase-1--human--galinstanian-broadcast">Phase 1 — Human → Galinstanian Broadcast</h3>
+  <p>Humans already possessed the passive ability to receive Galinstanian ELF broadcasts (the Listener Corps had been training on this for years). Phase 1 added the missing outbound channel: a synthetic electromagnetic field generator capable of producing phase-coherent signals that the bismuth network could interpret as intentional communication.<br />
+This phase solved the original “bridge” problem and allowed trained operators to speak to Galinstanian clusters without Celectra’s biological mediation.</p>
+
+  <h3 id="phase-2--bidirectional-integration-with-utara">Phase 2 — Bidirectional Integration with Utara</h3>
+  <p>Once outbound broadcast was reliable, Phase 2 added a second, parallel channel:</p>
+  <ul>
+    <li>Direct mental communication with the colonial AI framework Utara.</li>
+    <li>Continuous, low-latency biometric and intent monitoring so that Utara could proactively adjust environmental controls, medical alerts, and resource allocation without requiring verbal or manual input.</li>
+  </ul>
+
+  <p>Phase 2 effectively turned the ANI into a three-way interface: human ↔ Galinstanian ↔ Utara. This dual-function design became the foundation for all subsequent versions.</p>
+
+</div>
+
+<div class="card-bg">
+
+  <h1 id="limits-of-the-phase-2-interface">Limits of the Phase 2 Interface</h1>
+
+  <p>Utara cannot and will not take thoughts that are not directed at her. This is architectural and ethical at once, not a tuning parameter. The intent decoder resolves an addressed intent — a request framed and aimed. Ambient cognition has no addressee, so it is not a signal she can parse; it is private content she has no channel for.</p>
+
+  <h3 id="consequences">Consequences</h3>
+
+  <ul>
+    <li>She cannot overhear, cannot infer from background thought, and cannot surveil. Nothing she holds came from an unaddressed mind.</li>
+    <li>She will refuse a request that would require reading one, and has — declining the 2255 expansion of broadcast-monitoring authority on the grounds that a system which takes undirected thought is no longer a system.</li>
+    <li>She cannot perceive anything outside her own sensor field. Rock, depth, and EM attenuation are blind spots regardless of consent.</li>
+    <li>She acts autonomously only inside consent parameters a user sets, and never on inferred need when an explicit command exists. Biometric data is opt-in, granular, encrypted, and locally processed.</li>
+    <li>She logs every request received and every autonomous action taken, and a user may see what she is monitoring and why.</li>
+    <li>Pediatric caps carry a stricter intent gate than adult headbands: a child wondering at a thing is explicitly not a command. This is why children can receive on the passive band while their outbound channel stays narrow.</li>
+  </ul>
+
+  <p>The interface can therefore be blind for two different reasons — because nothing was addressed, or because the signal never reached the sensor. In the 2255 Samaya Gallery incident it was both.</p>
+
+</div>
+
+<div class="card-bg">
+
+  <h1 id="engineering--key-contributors">Engineering &amp; Key Contributors</h1>
+  <ul>
+    <li><strong>Dr. Celectra Carisco</strong> — Theoretical architect and primary author of the neural-bridge model.</li>
+    <li><strong>Jaxon Bowers</strong> — Lead systems engineer; designed and fabricated the original open-helmet hardware and integrated the Kret modulation data.</li>
+    <li><strong>Utara</strong> — Computational co-designer; supplied translation, intent decoding, and continuous safety monitoring.</li>
+    <li><strong>Ananya Patel</strong> — First human operator to successfully transmit and verify a Phase-1 broadcast.</li>
+    <li><strong>Chen Wei &amp; Amerigo Carisco</strong> — Systems calibration, signal integrity, and field stabilization.</li>
+    <li><strong>Xan Carisco</strong> — Developed the secondary acoustic (glockenspiel) translation pathway used as a fallback and training tool.</li>
+  </ul>
+
+</div>
+
+<div class="card-bg">
+
+  <h1 id="form-factor-evolution">Form-Factor Evolution</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Period</th>
+        <th>Form Factor</th>
+        <th>Primary Users</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>2247 (prototype)</td>
+        <td>Open titanium helmet</td>
+        <td>Adult researchers &amp; early Listener Corps</td>
+        <td>Two-phase development (see above)</td>
+      </tr>
+      <tr>
+        <td>Mid-2250s onward</td>
+        <td>Lightweight headband / cap</td>
+        <td>General adult population &amp; Resonance Stewardship</td>
+        <td>Standardized, mass-produced</td>
+      </tr>
+      <tr>
+        <td>Books 4–6 (2255–2269)</td>
+        <td>Pediatric ANI caps</td>
+        <td>Jenni &amp; Xara (and later cohort children)</td>
+        <td>Calibrated for developing brains; lower bandwidth &amp; stricter thermal limits</td>
+      </tr>
+      <tr>
+        <td>Late 2270s →</td>
+        <td>Cortical implants (emerging)</td>
+        <td>Adult high-bandwidth operators</td>
+        <td>Still experimental at the start of the Wayfarer expeditions; intended for long-duration deep-crust work</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Pediatric caps remained the standard for children and adolescents through the early Wayfarer years (Book 7). Full cortical implantation was reserved for adults who had completed neurological maturity assessments and required continuous or high-load access.</p>
+
+</div>
+
+<div class="card-bg">
+
+  <h1 id="societal--political-impact">Societal &amp; Political Impact</h1>
+
+  <h3 id="institutional-liberation">Institutional Liberation</h3>
+  <p>The ANI removed the single-point-of-failure that Celectra’s biology represented. Formal diplomacy, routine Council business, and administrative communication could now be handled by any trained adult operator. This freed Celectra to shift her focus to pedagogy, curriculum design, and longer-term exo-consciousness research.</p>
+
+  <h3 id="everyday-integration">Everyday Integration</h3>
+  <p>Once the hardware footprint expanded past the initial research teams, cross-species interaction moved out of laboratories and into ordinary colonial life:</p>
+  <ul>
+    <li>Social spaces and collaborative art (Samaya Gallery and later joint projects)</li>
+    <li>Classroom and youth learning circles</li>
+    <li>Joint resource management, agricultural tuning, and non-destructive geological survey work</li>
+  </ul>
+
+  <p>By 2255 the ANI infrastructure had grown large enough to support the creation of the <strong>Resonance Stewardship Program</strong>, which shifted the primary mission from translation to active protection and study of the planetary bismuth network itself.</p>
+
+</div>
+
+<div class="card-bg">
+
+  <h1 id="technical-constraints--safety">Technical Constraints &amp; Safety</h1>
+
+  <p>All external ANI devices (helmets, headbands, and pediatric caps) operate under strict thermal, bandwidth, and calibration limits. Prolonged high-load use produces measurable physiological side-effects (elevated metabolic demand, residual EM after-effects, calibration drift). These effects are especially carefully monitored in pediatric users.</p>
+
+  <p>The original open-helmet design included visible waveguide channels and a modular processor module; later caps traded some peak power for comfort, lower profile, and tighter pediatric safety envelopes. Cortical implants, when they mature, are expected to reduce external hardware mass and latency but introduce new medical and ethical considerations around permanence and consent.</p>
+
+</div>
+
+<div class="text-center">
+<a href="/One-Mind-Two-Stars-Wiki/assets/images/gallery/anis.webp" target="_blank" rel="noopener noreferrer" class="diagram-thumbnail">
+<img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/anis.webp" alt="ANIs" class="img-thumbnail" />
+<div class="caption small text-muted">Click to enlarge: ANI caps</div>
+</a>
+</div>
+<p>&lt;/div&gt;
+&lt;/div&gt;</p>
+<div class="card-bg">
+
+  <h1 id="historical-impact">Historical Impact</h1>
+  <p>The successful 2247 demonstration of the Phase-1 and Phase-2 prototype permanently stabilized the colonial communication network, halted Celectra’s biological degradation, and established the technical foundation for all subsequent human–Galinstanian interaction. Every later generation of interface—lightweight adult headbands, pediatric caps, and the emerging cortical implants—descends directly from that first open titanium helmet and the two-phase architecture it embodied.</p>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

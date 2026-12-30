@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nexus - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">The Nexus</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+    <table class="infobox">
+      <tr>
+        <td colspan="2" class="text-center pb-2">
+          <!--Using a placeholder image; replace with actual Nexus artwork when available-->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/nexus.webp" alt="Concept art of The Nexus" class="portrait" />
+          <div class="image-caption">The Nexus at dusk (concept-art)</div>
+        </td>
+      </tr>
+      <tr>
+        <th>Type</th>
+        <td>Community Center / Culinary &amp; Cultural Hub</td>
+      </tr>
+      <tr>
+        <th>Location</th>
+        <td>New Eden Settlement, Town Hub</td>
+      </tr>
+      <tr>
+        <th>Levels</th>
+        <td>5 (ground-+ 4 upper levels + sub-level)</td>
+      </tr>
+      <tr>
+        <th>Key Feature</th>
+        <td>Utara's "Core Well" central sculpture</td>
+      </tr>
+      <tr>
+        <th>Affiliation</th>
+        <td>New Eden Colony / Utara AI</td>
+      </tr>
+      <tr>
+        <th>Access</th>
+        <td>Open to all citizens</td>
+      </tr>
+    </table>
+  </div>
+<div class="card-bg">
+
+  <h2 id="overview">Overview</h2>
+
+  <p>The <strong>Nexus</strong> is the beating heart of the New Eden settlement — a multi-level facility dedicated to bringing citizens together. While home synthesizers provide efficient nutrition and personal AI assistance, the Nexus offers what solitude cannot: genuine human friction, shared discovery, and communal celebration. It houses industrial-grade gastronomy, immersive holochambers, a tactile archive, collaborative guild rooms, and a physical manifestation of the colony AI, Utara.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="architecture--layout">Architecture &amp; Layout</h2>
+
+  <p>Designed as a vertical campus, the Nexus integrates social, digital, and creative spaces around a central architectural feature known as the <strong>Core Well</strong> — a shifting kinetic sculpture that also serves as Utara’s primary physical node. Levels are connected by open ramps and light-filled atria, encouraging visual and physical connectivity.</p>
+
+  <h3 id="level-by-level-breakdown">Level-by-Level Breakdown</h3>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Level</th>
+        <th>Name</th>
+        <th>Primary Function</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Sub</td>
+        <td>The Processing Node</td>
+        <td>Physical hardware for Utara’s local presence and high-end synthesis</td>
+      </tr>
+      <tr>
+        <td>0</td>
+        <td>The Atrium (lobby)</td>
+        <td>Meeting point, primary Utara hologram interaction</td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>The Great Hall</td>
+        <td>Social &amp; Culinary Level — dining, celebrations, industrial gastronomy</td>
+      </tr>
+      <tr>
+        <td>2-3</td>
+        <td>Holochambers &amp; Data Suites</td>
+        <td>Immersive environments, narrative VR, Tactile Archive</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Guild Suites</td>
+        <td>Collaborative project rooms, whiteboard walls, brainstorming</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="the-social--culinary-level-ground-floor">The Social &amp; Culinary Level (ground-floor)</h2>
+
+  <p>This is where the “merry-making” happens. While home synthesizers focus on optimized nutrition, the Nexus houses <strong>Industrial-Grade Gastronomy</strong> units capable of complex textures and experimental “New Eden” flavors. Citizens gather here for vintage Earth recipes that require specialized molecular bonding, or to share meals in a communal setting.</p>
+
+  <ul>
+    <li><strong>Layout:</strong> Open-plan “Conversation Terraces” and sunken seating pits encourage interaction.</li>
+    <li><strong>Service Model:</strong> No waiters — Utara manifests requested items directly at communal tables or high-speed delivery ports.</li>
+    <li><strong>Atmosphere:</strong> Warm lighting, ambient social hum, and the scent of real-cooked meals.</li>
+  </ul>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="holochamber--data-suites-mid-levels">Holochamber &amp; Data Suites (mid-levels)</h2>
+
+  <p>Acting as the <strong>Grand Theater</strong> of New Eden, this level houses large-scale immersive environments. Citizens can experience historical settings or fantastical landscapes together, in full sensory detail.</p>
+
+  <h3 id="the-tactile-archive">The Tactile Archive</h3>
+
+  <p>Physical books are rare, but this level serves as a unique “library” where <strong>Solid-Light</strong> projections allow researchers to “handle” historical artifacts or rare books without damaging a digital original. It bridges the gap between pure data and physical interaction.</p>
+
+  <h3 id="popular-experiences">Popular Experiences</h3>
+
+  <ul>
+    <li>Walking through a 20th-century rainforest with neighbors</li>
+    <li>Interactive history lessons with volumetric characters</li>
+    <li>Art gallery openings in simulated classical spaces</li>
+  </ul>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="collaborative-guild-rooms-upper-floors">Collaborative “Guild” Rooms (upper-floors)</h2>
+
+  <p>These spacious meeting and conference rooms are distinct from the Council Chamber — they aren’t for law-making, but for <strong>doing</strong>. They serve as incubators for creativity and collective problem-solving.</p>
+
+  <ul>
+    <li><strong>Whiteboard Walls:</strong> Entire surfaces that Utara can instantly turn into interactive 3D displays, schematics, or shared canvases.</li>
+    <li><strong>Typical Uses:</strong> Hobbyist gatherings, engineering brainstorming, novelist workshops, or drafting proposals (e.g.,-a new wing for the science center).</li>
+    <li><strong>Real-time Assistance:</strong> Utara participates actively, helping visualize concepts and pull relevant data.</li>
+  </ul>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="utaras-presence-the-core-well">Utara’s Presence: The “Core Well”</h2>
+
+  <p>Unlike the ubiquitous ceiling speakers elsewhere, Utara’s presence in the Nexus is <em>architectural</em> and <em>tangible</em>. The central feature of the building is a <strong>Light Column</strong> — a shifting kinetic sculpture that runs through all levels, pulsing with data and light.</p>
+
+  <ul>
+    <li><strong>Tangible Avatar:</strong> In the Nexus, Utara can manifest as a high-resolution hologram, appearing at the head of a conference table or as a friendly guide in the lobby.</li>
+    <li><strong>The Ultimate Hostess:</strong> She greets visitors, facilitates gatherings, and ensures the building feels alive and responsive.</li>
+    <li><strong>Processing Node (sub-level):</strong> Beneath the building lies the physical hardware that powers Utara’s enhanced local capabilities and high-end synthesis.</li>
+  </ul>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="cultural-significance">Cultural Significance</h2>
+
+  <p>In a colony of scientists and technical experts, the Nexus is the rare place where one can argue orbital mechanics over a synthesized 1950s milkshake. It provides essential “friction” of human interaction — the spontaneous conversations, shared discoveries, and collective joy that home-based life and AI schooling cannot replicate. It is both a luxury and a necessity: the living room of the colony.</p>
+
+  <h3 id="typical-scenes">Typical Scenes</h3>
+
+  <ul>
+    <li>Engineers celebrating a launch success in the Great Hall.</li>
+    <li>Children experiencing their first immersive dinosaur documentary.</li>
+    <li>A novelist’s group debating character arcs with Utara’s hologram as moderator.</li>
+    <li>Couples meeting for a date at a quiet Conversation Terrace.</li>
+  </ul>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="quick-reference">Quick Reference</h2>
+
+  <p>Level | Feature | Human Activity<br />
+—|—|—<br />
+<strong>0 (lobby)</strong> | The Atrium | Meeting up, interacting with Utara’s primary avatar<br />
+<strong>1 (social)</strong> | The Great Hall | Dining, drinking, colony-wide celebrations<br />
+<strong>2-3 (digital)</strong> | Holochambers | Narrative immersion, VR history, “Library” access<br />
+<strong>4 (collab)</strong> | Guild Suites | Project planning, artistic collaboration, deep-dives<br />
+<strong>Sub-Level</strong> | The Processing Node | Physical hardware for Utara’s local presence and high-end synthesis</p>
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

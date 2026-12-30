@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chime and Candlelight - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+  <style>
+    .page-content {
+      font-family: "Lora", serif !important;
+      color: #d7fcff;
+    }
+
+    .page-content i,
+    .page-content em {
+      font-weight: 550;
+      letter-spacing: 0.02em;
+      color: #9df5fd;
+    }
+  </style>
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Chime and Candlelight</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  const dossierReturnLabel = "Return to Anthology index";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "true" === "true";
+  const archiveReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  const archiveReturnLabel = "Return to Anthology index";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Anthology index";
+  const NewEdenReturnLabel = "Return to Anthology index";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    
+<!-- _includes/tts-reader.html -->
+<style>
+  .tts-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .tts-controls button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background: var(--neon-violet, #bb86fc);
+    /* Changed from white to a dark indigo/charcoal for razor-sharp contrast */
+    color: #12121c;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    /* Adds a smooth easing effect instead of a sudden jump on hover */
+    transition: all 0.2s ease-in-out;
+  }
+
+  /* Enhanced Hover & Active States */
+  .tts-controls button:hover:not(:disabled) {
+    /* Shifts the button color slightly brighter/closer to a neon glow */
+    background: #d7b4ff;
+    /* Subtle lift effect */
+    transform: translateY(-1px);
+    /* Optional soft glow to match the sci-fi theme */
+    box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  }
+
+  .tts-controls button:active:not(:disabled) {
+    /* Depresses the button slightly when clicked */
+    transform: translateY(1px);
+    box-shadow: none;
+  }
+
+  .tts-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    /* Strips the hover transform effects for disabled states */
+    transform: none;
+  }
+
+  /* Sharpening up the Select dropdown border to match */
+  .tts-controls select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    background: #1a1a26;
+    /* Darkened slightly to anchor it */
+    color: var(--text-primary, #eee);
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+
+  .tts-controls select:focus {
+    /* Brightens the border when user is selecting a voice */
+    border-color: #d7b4ff;
+  }
+
+  .tts-container {
+    position: relative;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    padding: 20px;
+    background: var(--bg-card, #1a1a2a);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .tts-container.tts-active {
+    border-color: var(--neon-cyan, #00e8ff);
+    box-shadow: 0 0 12px rgba(0, 232, 255, 0.5);
+    animation: borderPulse 2s infinite ease-in-out;
+  }
+
+  @keyframes borderPulse {
+    0% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+
+    50% {
+      box-shadow: 0 0 18px rgba(0, 232, 255, 0.8);
+    }
+
+    100% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+  }
+
+  .tts-page {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  .tts-page.active {
+    display: block;
+    opacity: 1;
+  }
+
+.tts-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-top: 10px;
+  border-top: 1px solid var(--neon-violet, #bb86fc);
+}
+
+.tts-nav button {
+  padding: 6px 14px;
+  background: var(--neon-violet, #bb86fc);
+  border: none;
+  border-radius: 4px;
+  /* Swapped from white to match the razor-sharp contrast of the TTS controls */
+  color: #12121c; 
+  font-weight: bold;
+  cursor: pointer;
+  /* Smoothes out your existing mouseover shift so it glides like silk */
+  transition: all 0.2s ease-in-out; 
+}
+
+/* Enhanced Hover state to match the top controls */
+.tts-nav button:hover:not(:disabled) {
+  background: #d7b4ff;
+  box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  /* If your existing mouseover logic is handled via JS or a different class, 
+     this transition will ensure the visual blending remains perfectly fluid. */
+}
+
+/* Tactile click feedback */
+.tts-nav button:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.tts-nav button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+  .tts-highlight {
+    background: var(--neon-cyan, #00e8ff);
+    color: #000;
+    border-radius: 3px;
+    padding: 2px 3px;
+  }
+</style>
+
+<div class="tts-wrapper">
+  <div class="tts-controls">
+    <button id="ttsPlayBtn" onclick="toggleTTS()">▶️ Play Audio</button>
+    <button id="ttsStopBtn" onclick="stopTTS()" disabled="">⏹️ Stop</button>
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect" onchange="changeVoice()"></select>
+  </div>
+
+  <div class="tts-container" id="ttsContainer">
+    <div id="ttsContent">
+      
+<h1 id="chime-and-candlelight-extended-version-of-book-2-chapter-25">Chime and Candlelight (extended version of Book 2, Chapter 25)</h1>
+
+<p>Xan exploded into consciousness at dawn, which was unfortunate because neither star would actually rise for another hour. Celectra heard him through her bedroom wall—the telltale thump of small feet hitting the floor, followed by the patter of running down the hallway.</p>
+
+<p>“It’s my birthday!” His voice carried the particular pitch that only six-year-olds achieved when excited. “I’m six! That’s a whole hand plus one more!”</p>
+
+<p>Both her bodies groaned in stereo, burying both faces in pillows. Through the wall, she heard her mother’s patient voice: “Yes, love. And the suns will still rise whether you’re awake to see them or not. Back to bed for one more hour.”</p>
+
+<p>“But Mommy—”</p>
+
+<p>“Bed. Birthday boys need their rest for the celebration later.”</p>
+
+<p>Celectra smiled into her pillows, both bodies relaxing back into warmth. March 8, 2240. Xan’s sixth birthday. It was hard to believe the tiny baby who’d grabbed both her fingers simultaneously on his first day home was now tall enough to reach the kitchen counter and could beat her at games of chance.</p>
+
+<p>She drifted back toward sleep, letting the pre-dawn quiet settle around her.</p>
+
+<!-- page -->
+
+<p>The next time she woke, it was to the scent of real eggs—actual eggs from the chicken coop, not the reconstituted protein squares that passed for breakfast most days. Both her bodies sat up simultaneously, following her nose toward the kitchen.</p>
+
+<p>The table was already set with Xan’s favorite plates—the ones with Earth animals that nobody on Ares had ever seen in person. Her brother sat at his place, practically vibrating with contained excitement while Amerigo finished plating scrambled eggs and Zoë arranged fresh fruit—another birthday luxury.</p>
+
+<p>“Morning, sunshine,” Amerigo said as she paused in the doorway.</p>
+
+<p>“Morning, Daddy.” Both her voices were still sleep-rough. “Something smells amazing.”</p>
+
+<p>“Real eggs,” Xan announced proudly. “Because I’m six, and that’s important.”</p>
+
+<p>“Very important,” Zoë agreed, setting the fruit bowl down. “Practically ancient.”</p>
+
+<p>They gathered around the table, and Xan couldn’t wait any longer. “Can I open presents now? Please?”</p>
+
+<p>“After breakfast,” Amerigo said firmly. “Growing boys need protein.”</p>
+
+<!-- page -->
+
+<p>Xan ate faster than Celectra had ever seen him manage, practically inhaling eggs while bouncing in his chair. The moment he swallowed his last bite, he looked at their parents with enormous hopeful eyes.</p>
+
+<p>Zoë laughed. “All right, all right. Presents.”</p>
+
+<p>The gifts were small but thoughtful. A new stylus for his holopad—the good kind with pressure sensitivity for drawing. A set of colored pencils that Uncle Alex had special-ordered from Utopis Station. A book about Earth animals that Aunt Dee had found in the settlement’s library archives.</p>
+
+<p>“This is great!” Xan clutched the pencil set like treasure. “I can draw in color now! Real color, not just the holopad simulation!”</p>
+
+<p>Celectra had been waiting for the right moment. Both her bodies reached under the table to retrieve a wrapped package—small, carefully packaged in fabric she’d decorated herself.</p>
+
+<p>“This one’s from me,” both her voices said.</p>
+
+<!-- page -->
+
+<p>Xan tore into it with six-year-old enthusiasm, then stopped. Inside was a smooth river stone, polished by millennia of water flow, with a spiral carved into its surface. But the spiral glowed faintly—bismuth inlay, catching the morning light.</p>
+
+<p>“Celly…” His voice went soft with wonder. “Did you make this?”</p>
+
+<p>“Kiri helped with the carving,” both her voices admitted. “But I designed it. See how the spiral goes inward? That’s like communion—going deeper into connection. And the bismuth means you’re always connected to the network, even when you can’t hear it directly.”</p>
+
+<p>Xan held it up, watching the inlay shimmer. “It’s perfect. Thank you!”</p>
+
+<p>He launched himself at both of her for a hug, nearly knocking her right body off balance. Celectra caught him—four arms wrapping around one excited six-year-old—and felt that familiar warmth of being exactly where she belonged.</p>
+
+<p>The moment stretched, perfect and complete, until Celectra felt it—a gentle pulse through the bismuth network that made both her bodies tense slightly.</p>
+
+<!-- page -->
+
+<p><em>Bridge?</em> Stan’s presence was careful, respectful of the family moment. <em>Forgive the intrusion. But the young one has reached something worth marking.</em></p>
+
+<p>Both her bodies straightened, carefully extracting from Xan’s hug while maintaining the connection. <em>What’s happened?</em></p>
+
+<p><em>A first thought entirely their own,</em> Stan sent, and something in the resonance carried real warmth. <em>Not drawn from the rescue’s vocabulary, not built with our help word by word. Small. Simple. But theirs, made without anyone shaping it for them first.</em> A pause. <em>It is not maturity, bridge—that remains years away, as we told you. But it is the kind of first step your own people mark with candles and cake, is it not? We understand today is significant for the small human as well.</em></p>
+
+<p>Celectra felt all four hemispheres align in sudden recognition: two milestones, small and large, both worth marking on the same day.</p>
+
+<p><em>Would your family honor us by joining both celebrations? We would learn your birthday traditions, and you would witness this first step of ours.</em></p>
+
+<p>“Celectra?” Zoë’s voice pulled her back. Her mother was watching both faces with that psychologist’s awareness that caught every subtle shift. “You’re communing. Is everything all right?”</p>
+
+<!-- page -->
+
+<p>Both her bodies blinked, refocusing on the physical world. “Stan just contacted me. The young one—the child from the northern cluster—has managed their first fully original thought. Small, but real. The Galinstanians want to mark it. Today. This afternoon.”</p>
+
+<p>“Today?” Amerigo asked.</p>
+
+<p>“Today. Stan wants to combine it with Xan’s birthday celebration—a cultural exchange. Both of them are marking a step forward, and both communities want to be there for it.”</p>
+
+<p>Xan’s eyes went wide. “The little one who was trapped? They’re like… growing up too?”</p>
+
+<p>“Not exactly like a human growing up,” both Celectra’s voices explained. “It’s not really about years for them. It’s about reaching a new step—small ones, one at a time, over a really long time. Today’s just one of the steps. But it matters to them, the same way turning six matters to you.”</p>
+
+<p>Zoë and Amerigo exchanged one of those wordless parental conversations—a look that contained entire discussions about appropriateness, safety, and whether this was a good idea.</p>
+
+<!-- page -->
+
+<p>“It would be educational,” Zoë said finally. “And symbolic. Both our peoples marking their young taking a step forward.”</p>
+
+<p>“Plus, Xan’s been asking to visit the caves more,” Amerigo added. “This would be supervised and purposeful.”</p>
+
+<p>“Can I?” Xan asked, already bouncing again. “Please? I want to meet them! The little one who Celly helped save!”</p>
+
+<p>Both of Celectra’s faces smiled. “What do you think, Stan? Would this afternoon work?”</p>
+
+<p><em>The collective would be honored,</em> Stan replied immediately. <em>We will prepare the main chamber. Bring your human traditions—whatever marks the occasion. We will share ours in return.</em></p>
+
+<p>“It’s settled then,” Zoë said. “Birthday party in the caves. That’s certainly a first for New Eden.”</p>
+
+<!-- page -->
+
+<p>By midday, Celectra was helping Xan get ready while explaining what to expect. Both her bodies sat on his bed while he sorted through his closet, trying to decide what one wore to a joint human-alien celebration.</p>
+
+<p>“So they don’t count years?” Xan asked, holding up two different shirts for inspection.</p>
+
+<p>“The blue one,” Celectra’s left body said. “And no, not years. It’s not really about years for them at all. Today’s step is small, honestly. Don’t expect anything huge.”</p>
+
+<p>“Like when I started real school instead of just playing?”</p>
+
+<p>“Kind of. More like your first day of school, not your graduation.”</p>
+
+<p>Xan pulled on the blue shirt, then turned to face both of her. “Celly? Why don’t the Galinstanians have names? You call Stan ‘Stan,’ but you said once that they don’t actually name each other.”</p>
+
+<!-- page -->
+
+<p>This was going to take some explaining. Both her bodies settled more comfortably on his bed, preparing for story time.</p>
+
+<p>“When I first met Stan,” her right body began, “he didn’t have a name. None of them did. They know each other through presence—the way their consciousness feels in the network. It’s like… imagine if instead of learning people’s names, you learned what they felt like. Stan feels steady and constant, like something you could anchor to.”</p>
+
+<p>“But that’s confusing for humans,” her left body continued. “We need words to identify individuals. So I started naming them, and they accepted the names as gifts—ways for us to recognize them as distinct beings, not just parts of the collective.”</p>
+
+<p>“How did you pick the names?”</p>
+
+<p>“Stan was easy—his biology is based on gallium, indium, and tin, which together make an alloy called Galinstan. But he felt so steady that ‘Stan’ just seemed right. And he chose to be ‘he’ instead of ‘them’ because it made communication easier.”</p>
+
+<p>Xan nodded, processing. “What about the others?”</p>
+
+<!-- page -->
+
+<p>“Kiri feels sharp and precise, like cutting crystal—’Kiri’ sounds that way to me. Orren feels warm and ancient and wise, like a teacher. I try to match the name to how their presence feels.”</p>
+
+<p>“So the little one doesn’t have a name yet?”</p>
+
+<p>Both Celectra’s faces fell slightly. “No. In all the chaos—the rescue, the tribunal, everything since—I never sat down to really listen to them properly. I know what they went through, but not who they are.”</p>
+
+<p>Xan was quiet for a moment, that particular six-year-old silence that meant serious thinking was happening. “Maybe I could name them?”</p>
+
+<p>Both her bodies straightened in surprise. “You?”</p>
+
+<p>“Well, it’s kind of both our birthdays. We’re both doing something new today. And you said you name them by feeling what they’re like. I can feel things a little bit. Maybe not as good as you, but I can try.”</p>
+
+<!-- page -->
+
+<p>Her four hemispheres spun through the implications: he was showing initiative, his communion abilities were developing rapidly, and he wanted to contribute something meaningful.</p>
+
+<p>“I think that’s a wonderful idea,” both her voices said softly. “But Xan—you’re not going to hear them talk, not really, not like I do. You’ll mostly just feel a little warm or cool, fast or slow. And you’ll be able to <em>watch</em> them, which honestly tells you almost as much. Some of the best names come from watching, not hearing.”</p>
+
+<p>“What if I pick wrong, though?”</p>
+
+<p>“There’s no wrong,” both her voices assured him. “Just different. Stan could have been ‘Steady’ or ‘Anchor’ or anything else that captured that feeling. I chose ‘Stan,’ but other names would have worked too.”</p>
+
+<p>Xan nodded, looking nervous but determined. “Okay. I’ll try. But you have to help me.”</p>
+
+<p>“Deal.”</p>
+
+<!-- page -->
+
+<p>A knock at the front door announced the arrival of Xan’s friends—seven chattering five- to seven-year-olds who’d been invited to the celebration. Kowan Elian was there, along with twins Emma and Ethan Johnson, Sofia Patel (Ananya’s cousin), Zuri Yazzie, Aulii Vongphachanh’s younger brother Hiro, and Duška Santoso.</p>
+
+<p>“Are we really going in the caves?” Sofia asked, eyes wide.</p>
+
+<p>“With real aliens?” Hiro added.</p>
+
+<p>“Yes and yes,” Zoë confirmed. “But remember—you’re guests. Best behavior, respectful curiosity, and no running off.”</p>
+
+<p>Celectra settled the wide brims of her hats before she stepped outside, the motion automatic. The group of ten humans—two adults, one teenager, and seven children—loaded into a hoverbus at the town square and headed toward the cave entrance. Amerigo carried the birthday cake in a specialized thermal container while Zoë managed the candles and various other party supplies.</p>
+
+<!-- page -->
+
+<p>Celectra walked with Xan and his friends into the cave’s entry door, both her bodies flanking the group while answering their excited questions.</p>
+
+<p>“Will we be able to talk to them?” Emma asked.</p>
+
+<p>“You’ll be able to feel a little of what they’re sending, if they’re sending something simple and direct at you,” Celectra explained. “Full sentences take a lot of practice—more than any of you have had. Mostly you’ll feel warm or cool, calm or excited. That’s it, and that’s actually a lot, for a first time. You won’t be able to talk back at all—that’s the part only I can do.”</p>
+
+<p>“Because of your Celectricity,” Kowan said, who’d been studying it in school.</p>
+
+<p>“Exactly. I can broadcast as well as receive. You’ll mostly just feel things, and you’ll be able to watch them, which tells you a lot too. But that’s still real, and it still counts. I’ll relay whatever you want to say to them, and I’ll tell you what they send back.”</p>
+
+<p>They descended carefully, the children staying close together, their chatter quieting as the stone walls enclosed them.</p>
+
+<!-- page -->
+
+<p>The main communion chamber had been prepared. Stan, Kiri, and Orren were positioned near the entrance—familiar presences that Celectra had known for seven years. The seven members of the northern cluster arranged themselves in a welcoming semicircle, and in the center, slightly smaller than the others, was the young one.</p>
+
+<p>The cushions dragged from Celectra’s resonance chamber were arranged in a comfortable seating area, and the chamber’s luminescent strips had been adjusted to create a warm, welcoming glow rather than the usual stark illumination.</p>
+
+<p><em>Welcome,</em> Stan sent, and the whole chamber seemed to warm at once—not words exactly, more like standing in sunlight after a cold morning.</p>
+
+<p>Xan’s friends gasped in unison.</p>
+
+<p>“I felt that!” Sofia whispered, both hands pressed to her chest. “Like something happy came right into me!”</p>
+
+<p>“Me too!” Ethan confirmed. “Was that talking?”</p>
+
+<p>“Sort of,” Celectra said. “That’s about as much of their ‘talking’ as most people ever get without a lot of practice. A feeling instead of words. But it’s real. That’s really them saying hello.”</p>
+
+<!-- page -->
+
+<p>The young one flowed forward, and their movement made a sound—faint, but real, ringing against the stone like a struck glass left to sing. Celectra had heard it before, distantly, in every Galinstanian’s movement, but never this clear, this close.</p>
+
+<p><em>Greeting,</em> the young one sent—to Celectra, simple and plain, the same hard-won handful of words from the rescue. <em>Thank you. For finding. For safe.</em></p>
+
+<p>“They said thank you,” Celectra told the room, translating. “For finding them. For being safe now.”</p>
+
+<p>“They sound like bells!” Xan whispered, wonder in his voice, head tilted toward the sound rather than the thought. “Did you hear that? When they moved?”</p>
+
+<p>“I heard it,” Celectra said, both faces smiling. “That’s real, Xan. Your own ears, not your head. You don’t need any special ability for that one.”</p>
+
+<!-- page -->
+
+<p>Stan moved forward, his form flowing with characteristic steadiness. <em>We gather to mark two things. Xan Carisco reaches six years—a human step. And the young one has spoken a first thought entirely their own—a step of ours. Both small. Both worth marking.</em></p>
+
+<p><em>Both true,</em> Kiri added, her sharp presence cutting through with precision. <em>Consciousness growing, in whatever shape it grows.</em></p>
+
+<p><em>And so we celebrate,</em> Orren finished, his warm ancient presence wrapping around them like a blanket. <em>Both traditions. Both small steps. Both species learning to honor what the other values.</em></p>
+
+<p>Amerigo and Zoë had been setting up the cake during this exchange, and now Zoë stepped forward with six candles plus one—the traditional “one to grow on” that humans had been putting on birthday cakes since before spaceflight.</p>
+
+<!-- page -->
+
+<p>“This is a human tradition,” Zoë explained, addressing the Galinstanians directly. “The birthday cake. We light candles—one for each year lived—and the child makes a wish before extinguishing them.”</p>
+
+<p>The candles were lit, their small flames dancing in the cave’s still air. The Galinstanians observed with obvious curiosity, their presences focused and attentive.</p>
+
+<p><em>Why create light only to extinguish it?</em> the young one asked, their transmission carrying genuine confusion.</p>
+
+<p>“It’s symbolic,” Celectra translated. “The wish you make while blowing them out is supposed to come true—or at least, that’s the tradition. It’s about hope for the future, not the fire itself.”</p>
+
+<p><em>Ah,</em> the parent sent, simple understanding rippling through the network. <em>Like shaping stone. Not for stone. For what stone becomes.</em></p>
+
+<!-- page -->
+
+<p>Stan, sensing the parent reaching for something bigger than their current words could hold, gently finished the thought for her: <em>They mean that intention outlasts the object, in our practice as much as yours. A stone shaped and then set aside still carries the shape of what someone once meant it to become. Your candles are the same, they think—brief, then gone, but the wish inside them does not need the flame to keep existing.</em></p>
+
+<p>“Exactly,” both Celectra’s voices confirmed.</p>
+
+<p>Xan stepped forward, six years old and suddenly solemn with the weight of tradition. He closed his eyes, and Celectra felt him draw a breath—making his wish in the private space all children kept for dreams and hopes.</p>
+
+<p>Then he blew, scattering candlelight into smoke.</p>
+
+<p>The Galinstanians’ collective presence rippled with something that felt like approval mixed with wonder. They were learning, Celectra realized. Not just witnessing but genuinely trying to understand why humans marked time this way and why breath and fire and wishes mattered.</p>
+
+<!-- page -->
+
+<p>The cake was cut and distributed—though of course, the Galinstanians couldn’t eat it. But they observed the ritual of sharing, of portioning out sweetness to be consumed together, and their attention suggested they grasped the symbolic weight even if they couldn’t participate directly.</p>
+
+<p>When the last crumb was eaten and the children’s chatter had settled into comfortable fullness, Stan moved to the center of the chamber.</p>
+
+<p><em>Now we share something of ours,</em> he sent—to the room generally, though Celectra felt the extra care in it meant for her specifically, the translator’s burden of making sure this landed right. <em>Not maturity. That is still years distant, and we do not pretend otherwise. But a first thought, complete and their own, is worth marking the way your people mark a first word, or a first step. We have asked the young one to share it.</em></p>
+
+<!-- page -->
+
+<p>The young one flowed forward, positioning themselves where all could observe—both the Galinstanian collective and the gathered humans. Their form pulsed once, and Celectra felt it arrive—not a speech, just a single, whole sentence, built without anyone’s help this time, small and entirely theirs:</p>
+
+<p><em>I am me. Also part. Both true.</em></p>
+
+<p>It wasn’t much. Four words, plain as the rescue vocabulary that had built them. But Celectra felt the weight underneath it—the enormous distance between borrowed words and a thought a mind had shaped for itself, from nothing, for the first time in its existence.</p>
+
+<p>“That’s it?” Xan whispered, sounding faintly disappointed on the young one’s behalf.</p>
+
+<p>“That’s everything,” Celectra said, and found her voice had gone thick. “Xan, that’s the first sentence they ever built themselves. Not one Stan taught them, not one they borrowed from the rescue. Theirs. Do you remember your first real sentence?”</p>
+
+<p>“No.”</p>
+
+<p>“Neither do I. But somebody in this room remembers watching you say it, and thought it was the best thing they’d ever heard. That’s what this is.”</p>
+
+<!-- page -->
+
+<p>The collective’s response rippled through the network with real intensity—not overwhelming, but warm, contained, more like a held breath let out all at once. Pride. Recognition. The specific, disproportionate joy adults reserve for a child’s very first accomplishments.</p>
+
+<p><em>Well spoken,</em> Stan sent, formal in the way that meant this mattered. <em>The young one has taken the first true step of many thousands still ahead. We honor it exactly as much as it deserves—no more, no less. That is enough.</em></p>
+
+<p><em>Well spoken,</em> Kiri echoed.</p>
+
+<p><em>A good beginning,</em> Orren added, patient as ever.</p>
+
+<p><em>My small one,</em> the parent sent, and even translated secondhand through Celectra, the pride in it needed no elaboration at all.</p>
+
+<!-- page -->
+
+<p>At a subtle shift in the collective’s harmonic—too low for human ears, but strong enough to prickle Celectra’s skin—the elder Galinstanians began to move.</p>
+
+<p>Not forward. <em>Inward.</em></p>
+
+<p>Each of them flowed themselves across the floor, mercury-smooth, their surfaces dimly reflective rather than luminous. They reached the young one together. Temporary protrusions extended—a dozen of them—gentle, deliberate, never abrupt. Like liquid seeking connection. They touched the young one’s surface and did not withdraw. Instead, the contact softened. Edges blurred. Where elder met young, their skins briefly lost distinction, merging without seam or scar.</p>
+
+<p>No liquid was visible. No vessels opened. Yet something <em>moved</em>.</p>
+
+<!-- page -->
+
+<p>Celectra felt it before she understood it—a pressure change in the air, like the moment before a storm breaks. The humans felt it too, though none could have said how: a sense of swelling presence, of matter gathering itself.</p>
+
+<p>The young one began to grow.</p>
+
+<p>Not explosively. Not violently. Slowly, inexorably—like breath drawn and held. Their surface stretched, smoothing rather than thinning, volume increasing without strain. Over seconds that felt far longer, the young one expanded—wider, taller, heavier—until they occupied noticeably more space than before.</p>
+
+<p>Roughly a quarter more.</p>
+
+<p>The elders remained connected throughout, their pseudopods thinning as the young one’s mass increased, their own bodies diminishing by almost imperceptible degrees. The transfer was silent, reverent. No force. No command.</p>
+
+<p><em>An offering.</em></p>
+
+<!-- page -->
+
+<p>When the flow ceased, the elders withdrew, reabsorbing their extensions. Their outlines stabilized—slightly smaller now, but no less whole.</p>
+
+<p>The young one remained. Larger. Denser. Their surface shimmered with the same dull, metallic sheen as before, but something about it had changed—not brightness, not color, but <em>presence</em>. It pressed gently against the awareness of everyone in the chamber, impossible to ignore.</p>
+
+<p><em>A gift of substance, to match the gift of thought,</em> Stan sent. <em>Not because the young one has arrived anywhere. Only because growth deserves company, and none of us wished them to grow alone today.</em></p>
+
+<p>The young one’s surface stilled, then sent a single, steady transmission, simple as everything else they had shared today:</p>
+
+<p><em>I accept.</em></p>
+
+<p>No human spoke. Somewhere, they all understood they had just witnessed something rare, even if none of them could have said exactly what it marked. Celectra felt tears slide down both her faces, unashamed.</p>
+
+<!-- page -->
+
+<p>This was what the bridge was for—not just treaties and trade negotiations, but this. A six-year-old human child and a Galinstanian taking its very first deliberate step, both being honored by their communities for becoming a little more than they were yesterday.</p>
+
+<p>“That was beautiful,” Zoë said softly, speaking for all the humans present.</p>
+
+<p><em>But something remains uneven,</em> Stan observed. <em>Among humans, individuals have names from the very beginning, long before any of this. The young one has taken this first step but still bears no name. That seems backward to us, now that we have seen how your people do it.</em></p>
+
+<p>Both Celectra’s bodies straightened, recognizing the opening. “Xan wants to try,” both her voices said. “Naming them. If that’s acceptable.”</p>
+
+<p><em>The small human who shares this day?</em> The young one’s presence flickered with interest. <em>This would be appropriate. We are both becoming more than we were.</em></p>
+
+<!-- page -->
+
+<p>Xan looked terrified and excited in equal measure. “What do I do?”</p>
+
+<p>“Come here,” both Celectra’s voices said gently. She guided her brother between her bodies. “Remember what I said—you’re not going to hear sentences. But I can open things up a little so the basic feeling comes through clearer, and you can really pay attention to how they move while it does. Between the two, you’ll have plenty to go on.”</p>
+
+<p>“Okay.” His voice was small but determined.</p>
+
+<p>Both her bodies placed hands on his shoulders, keeping her voice low. “Watch them move. Listen, too. And tell me what you feel underneath all that—just warm or cool, calm or excited. That’s all you’ll get, and that’s plenty.”</p>
+
+<!-- page -->
+
+<p>The young one flowed forward at her prompting, and there it was—that faint, real ringing sound their movement made against the stone, closer now, clear enough that Xan’s whole face changed.</p>
+
+<p>“There!” he said. “That sound! When they move, it’s like…” He tilted his head, listening hard. “Like tapping a really good crystal glass. Over and over, quiet, but it doesn’t stop.”</p>
+
+<p>“That’s actually them, moving,” Celectra confirmed. “Not in your head, Xan—your own ears. What do you feel, underneath the sound?”</p>
+
+<p>Xan closed his eyes, concentrating the way he did over a hard puzzle. “Warm,” he said finally. “Like—not hot. Just glad. A little bit shy, maybe. Like when you’re glad to meet somebody but you don’t know what to say yet.”</p>
+
+<p>“That’s real, too,” Celectra told him. “That’s about as deep as it goes for you right now, and it’s more than plenty. So—what word?”</p>
+
+<!-- page -->
+
+<p>Xan’s face scrunched up in thought. “Bell? No, that’s too simple. Ring? No, that doesn’t feel right.” He paused, trying different words. “Crystal? No, too sharp. Glass? Definitely not.”</p>
+
+<p>The silence stretched while Xan searched. Celectra let him take his time, feeling the young one wait, patient, their ringing presence steady while the small human tried to find language for something he was mostly working out on his own.</p>
+
+<p>“Chime,” Xan said suddenly, his eyes opening. “That’s it. Chime. Like the windchimes on our porch.”</p>
+
+<p><em>Why that word?</em> Stan asked gently.</p>
+
+<p>“Because it’s bells but gentle,” Xan explained, gaining confidence. “And it keeps going even after you stop touching it—like an echo that stays with you.” He thought about the rescue, about everything he’d been told, in a hundred family conversations, about a small one calling and calling into a silence that wouldn’t answer. “Like how they kept calling for help even when no one could hear them. They never stopped trying to connect. That’s what a chime does—it keeps reaching out with sound, hoping someone will hear.”</p>
+
+<!-- page -->
+
+<p>Both Celectra’s bodies turned to the young one, translating Xan’s reasoning through the network with all the layers her brother couldn’t quite articulate: the surface meaning of the word, the emotional association with persistence and hope, the connection to their specific experience of isolation, the way the sound quality matched their presence. All of it woven together into one gifted name.</p>
+
+<p><em>Chime,</em> the young one repeated, testing the word. Their presence flickered with something that felt like wonder. <em>I am Chime. This makes me… separate? But also more connected? I am myself with a word that humans can speak?</em></p>
+
+<p>“Yes,” both Celectra’s voices confirmed. “You are Chime. And when humans speak your name, they will think of bells and clarity and the courage to keep calling even in silence.”</p>
+
+<p><em>Chime,</em> their parent repeated, their presence warm with approval. <em>It is a good name. A true name.</em></p>
+
+<p>“Chime,” Xan said again, grinning. “You’ll still be here next time I come, right?”</p>
+
+<p>Chime’s presence brightened. <em>Yes. I will be here.</em></p>
+
+<p>“Good,” Xan murmured, and tapped once, very gently, on Chime’s metal surface. One finger, one promise.</p>
+
+<p><em>The small human has gifted well,</em> Stan observed. <em>Xan Carisco and Chime are now bonded by this naming. They will carry this connection forward.</em></p>
+
+<!-- page -->
+
+<p>The northern cluster performed their version of celebration—complex harmonics rippling through the network that even the human children could partially perceive. It felt like music without sound, like joy translated into vibration.</p>
+
+<p>Then came the gifts.</p>
+
+<p>Chime’s parent flowed forward, carrying something small and crystalline that caught the light like captured starlight. They deposited it carefully in front of Xan—a raw aquamarine, uncut but perfectly clean, its blue-green facets showing where it had survived dissolution in hydrofluoric acid.</p>
+
+<p><em>From stone,</em> the parent sent—simple, direct. <em>For small human. Good stone.</em></p>
+
+<p>Stan added, gently expanding what the parent didn’t yet have words to say herself: <em>It comes from deep rock, shaped by pressure that destroys weaker material. She chose it because it survived, the way your family has survived difficult things this year. March’s stone, she wishes you to know, for March’s child.</em></p>
+
+<p>“It’s beautiful,” Xan breathed, picking it up carefully. “Thank you.”</p>
+
+<!-- page -->
+
+<p>Celectra helped him pull out his own gift—a small sculpture he’d been working on in art class, fired clay glazed in blues and greens that echoed the aquamarine. It was abstract but clearly represented two forms flowing together, meeting and merging.</p>
+
+<p>“I made this,” Xan said shyly, offering it toward Chime. “It’s supposed to be connection. How we’re different but coming together. You can’t eat it or anything, but you can touch it. Feel the texture.”</p>
+
+<p>Chime flowed forward, a quicksilver pseudopod extending to encompass the sculpture. For a long moment, they were still, perceiving it through touch and chemical analysis.</p>
+
+<p><em>Beautiful,</em> Chime sent finally, their presence warm with something like genuine pleasure. <em>Smooth. Rough. Together. Like the aquamarine. Thank you, Xan Carisco.</em></p>
+
+<p>“You’re welcome, Chime.” Xan smiled, enormous and unselfconscious. “We’re friends now, right?”</p>
+
+<p><em>Yes. Friends.</em> A pause. <em>You cannot answer me the way I answer you. But you gave me a name. That connects us anyway.</em></p>
+
+<!-- page -->
+
+<p>The celebration continued for another hour. Formal ceremony gave way to the more immediate curiosity of touch.</p>
+
+<p>“Can I… can I feel you?” Sofia asked shyly, reaching toward one of the northern cluster members. “You look smooth, but I don’t know if you actually are.”</p>
+
+<p>The Galinstanian—their presence carrying a steady, patient quality—flowed closer, extending a pseudopod that Sofia carefully touched. Her eyes went wide.</p>
+
+<p>“It’s cool! And smooth but also kind of… grippy? Like it wants to hold on.”</p>
+
+<p>Celectra felt the patient one’s curiosity ripple outward as they explored Sofia in turn, extending another pseudopod to trace the contours of her cheeks and forehead—a physical question, not a spoken one, the same way a hand runs over an unfamiliar object to understand its shape. “They’re wondering how you’re built,” she translated. “Being that rigid, being that shape—it’s strange to them. They want to know how you get through small spaces.”</p>
+
+<p>“We don’t flow,” Sofia giggled as the pseudopod tickled her nose. “We squeeze.”</p>
+
+<p>Celectra relayed that too, and felt something like amusement ripple back—simple, warm, unmistakable even without words.</p>
+
+<!-- page -->
+
+<p>The other children quickly joined in, each gravitating toward different northern cluster members. Emma and Ethan, the twins, approached the same Galinstanian—one whose presence felt quick and bright, like sunlight on water. The Galinstanian seemed fascinated by their similarities and differences, flowing between them repeatedly as if trying to understand the pattern.</p>
+
+<p>“They’re asking why you look similar but not the same,” Celectra translated, amused. “They can sense you came from the same… origin point? But you’re clearly different.”</p>
+
+<p>“We’re twins,” Emma explained. “We were born at the same time, but we’re not identical.”</p>
+
+<p>“I’m a boy, and she’s a girl,” Ethan added helpfully.</p>
+
+<p><em>Ah,</em> the bright one sent—to Celectra, simple, testing the new concept. <em>Same start. Different now.</em></p>
+
+<p>“They think that makes sense,” Celectra told the twins, smiling. “Same beginning, different path. Like two branches off one root, they’re saying.” She left out the part where that particular phrasing was mostly her own, built from four words and a lot of practice guessing what a new idea was reaching for.</p>
+
+<!-- page -->
+
+<p>Kowan had found a Galinstanian whose presence felt methodical, careful, patient with detail. He’d been asking Celectra questions about molecular structure all week, and now he was getting to ask some of them directly, one at a time, with her relaying back and forth. The Galinstanian, meanwhile, extended a curious tendril toward his hair, exploring its texture with careful attention.</p>
+
+<p>“They want to know if it grows all the time,” Celectra relayed, “and if you have to cut it to keep it out of the way.”</p>
+
+<p>“Yeah, but it keeps my head warm,” Kowan pointed out practically, delighted that a whole different species found his hair scientifically interesting.</p>
+
+<!-- page -->
+
+<p>Zuri was giggling as a Galinstanian whose presence felt playful attempted to replicate the shape of his face, their amorphous body forming a rough approximation of a head, eyes, a nose—something between a mirror and a joke. Zuri laughed harder with every attempt.</p>
+
+<p>“You look funny! Like a melted version of me!”</p>
+
+<p>Celectra felt the attempt itself as a kind of question—simple curiosity about why faces mattered so much to humans—and answered it herself rather than trying to relay something that hadn’t really been sent in words at all. “They’re wondering how you tell each other apart, since they don’t have faces like that.”</p>
+
+<p>“We look at faces,” Zuri explained, still laughing. “Everyone’s is different.”</p>
+
+<p>Hiro had approached Chime’s parent with the particular reverence children showed to other people’s parents. The parent’s presence was warm, protective, and she explored Hiro’s hand with careful curiosity, one tendril tracing each finger in turn.</p>
+
+<!-- page -->
+
+<p>“They’ve never seen fingers before,” Celectra guessed, watching the slow, careful exploration. “Ask them what they think.”</p>
+
+<p>The parent’s answer arrived simple, almost delighted: <em>Many parts. Move alone. Interesting.</em></p>
+
+<p>“They think it’s interesting that your fingers move separately,” Celectra translated.</p>
+
+<p>“I can tie my shoes all by myself,” Hiro said proudly, holding up his hand so the parent could see all five fingers wiggle independently.</p>
+
+<p>Duška had found a Galinstanian whose surface moved and rippled with an unusual, deliberate grace—flowing and settling in ways that reminded Celectra of Kiri, but softer, slower, almost performative.</p>
+
+<p>“You move so fluidly,” Duška observed, watching, captivated. “Like dancing.”</p>
+
+<p>The Galinstanian rippled again in response—not words, just a kind of pleased flourish, an answer made of motion instead of meaning. Duška applauded, delighted, and Celectra didn’t bother translating. Some things didn’t need it.</p>
+
+<!-- page -->
+
+<p>Celectra watched the exchanges, her four hemispheres noting how naturally the connections had formed. Then she had an idea.</p>
+
+<p>“Stan?” both her voices called. “The northern cluster members—the other six besides Chime. They don’t have names yet either. And there are seven other children here…”</p>
+
+<p><em>You suggest each child names one?</em> Stan’s presence rippled with approval. <em>This would create bonds between the young of both species. Multiple bridges rather than one.</em></p>
+
+<p>“Exactly.”</p>
+
+<p>With Celectra and Stan facilitating, and building on the play they’d already shared, each child considered the Galinstanian they’d connected with and settled on a name.</p>
+
+<!-- page -->
+
+<p>Sofia’s chosen one moved slowly, curling protectively around a cluster of stones the way a cupped hand curls around something small. “They’re like a hug that’s a person,” she decided, watching them settle. “Like a safe place.” She named them Harbor.</p>
+
+<p>Emma and Ethan, remembering how their own Galinstanian had darted between them, faster than either could track: “They’re fast! Like thoughts that move too quick to catch!” They conferred and agreed on Flicker before either could claim it alone.</p>
+
+<p>Kowan watched his chosen one arrange and rearrange itself into careful, repeating shapes, adjusting each one until it was perfect. “Everything’s neat,” he said, delighted. “Like a filing system, but alive.” He named them Logic.</p>
+
+<!-- page -->
+
+<p>Zuri’s pick had spent the last hour making faces and catching light, bouncing brightness around the chamber like a game only they understood. “They’re funny!” Zuri said. “Not jokes-funny. Just—fun.” He named them Spark.</p>
+
+<p>Hiro, still holding up his wiggling fingers for Chime’s parent, decided without much hesitation. “They feel warm. Like they’d keep everyone safe.” He named her Guardian.</p>
+
+<p>Duška, remembering the dance: “They make pretty on purpose. Not just moving—like showing off, but nice showing off.” She named them Lyric.</p>
+
+<p>Each Galinstanian tested their new name the way Chime had, the collective humming approval through the chamber, and Celectra watched six more names settle into place—not because six children had read six minds, but because six children had paid close, patient attention to six strangers, and found something worth calling them by. The northern cluster now had names. Not gifts of telepathic insight. Gifts of noticing.</p>
+
+<!-- page -->
+
+<p><em>Seven names given in one day,</em> Stan observed. <em>The northern cluster is now distinct to human perception, each bonded to the child who found them worth naming. Harbor, Flicker, Logic, Spark, Guardian, Lyric, and Chime.</em></p>
+
+<p>“This is what the bridge does,” both Celectra’s voices said softly. “Not just me anymore. Seven new small bridges. Seven connections between species, built out of nothing more than paying attention.”</p>
+
+<p>The children and their newly named Galinstanian friends continued exploring each other through touch and careful watching, both species learning firsthand what Celectra had known for years: that connection required neither words nor telepathy. Just curiosity, gentleness, and the willingness to sit still long enough to notice someone else.</p>
+
+<!-- page -->
+
+<p>Finally, as the afternoon stretched toward evening, Zoë began gathering the tired but happy children for the upward climb.</p>
+
+<p>“Say thank you,” she prompted.</p>
+
+<p>A chorus of five- to eight-year-old voices: “Thank you!” “That was amazing!” “Can we come back?”</p>
+
+<p><em>You are always welcome,</em> Stan assured them. <em>Young minds are precious to both our peoples. We are honored to share our space with them.</em></p>
+
+<p>The ride back to the settlement was filled with excited chatter. Xan couldn’t stop talking about Chime, about the harmonics, about the aquamarine now clutched in his hand like the treasure it was.</p>
+
+<p>“That was special,” Amerigo said quietly to Celectra as they rode. “Both of them taking a step forward, marked by both communities.”</p>
+
+<p>“And Xan named them,” Zoë added. “That’s going to matter—he’ll always have that connection.”</p>
+
+<!-- page -->
+
+<p>Celectra watched her brother from the back seats. He was practically bouncing with his friends, all of them talking over each other about what they’d felt, what they’d seen, and what it meant to have alien friends.</p>
+
+<p><em>This is what the bridge is for,</em> she thought, the reflection settling across all four hemispheres in perfect agreement. <em>Not just treaties and trade, but these small moments. A human child naming an alien child. Two species learning each other’s celebrations. Connection at its most fundamental level.</em></p>
+
+<p>By the time they reached home after zigzagging around town to drop off the other children, Xan was visibly flagging. Six years old, an entire birthday celebration, and a cross-species celebration was apparently the limit of six-year-old energy reserves.</p>
+
+<p>“Bath and bed,” Zoë declared. “Big day. Tomorrow is still school, birthday or not.”</p>
+
+<p>“But it was the best birthday ever,” Xan mumbled, already half-asleep. “I have a friend who’s made of metal and sounds like bells. That’s so cool.”</p>
+
+<p>Both of Celectra’s faces smiled. “Yeah, little star. That is pretty cool.”</p>
+
+<!-- page -->
+
+<p>Later, after Xan was safely in bed and the house had settled into evening quiet, Celectra lay in her own bed and reached out through the network one more time.</p>
+
+<p><em>Stan? Are you there?</em></p>
+
+<p><em>Always, bridge. What troubles you?</em></p>
+
+<p><em>Nothing troubles me. I just wanted to say… thank you. For making today special for both of them. For understanding that it mattered.</em></p>
+
+<p><em>Chime asks if Xan will visit again,</em> Stan sent, warmth coloring his transmission. <em>They wish to learn more about human childhood. To understand what it means to grow measured in years rather than steps.</em></p>
+
+<p><em>I think Xan would love that.</em></p>
+
+<p><em>The small ones understand each other in ways we adults sometimes forget,</em> Stan observed. <em>Chime and Xan are both learning to be more than they were. That is the purpose of celebration—not the counting of time passed, but the acknowledgment of growth, however small, however much further there still is to go.</em></p>
+
+<!-- page -->
+
+<p>Celectra felt that settle into her consciousness, each hemisphere processing it slightly differently but all arriving at the same conclusion: growth wasn’t about timelines or milestones. It was about becoming more than you were, however long that took, measured however made sense for your species.</p>
+
+<p>She was still growing. Still becoming. Still figuring out how to be fourteen and a bridge and a sister and a friend and a girlfriend and all the other things she was learning to be simultaneously.</p>
+
+<p><em>Thank you, Stan,</em> she sent one more time. <em>For everything.</em></p>
+
+<p><em>Rest well, bridge. Tomorrow brings its own celebrations.</em></p>
+
+<p>Both her bodies smiled in the darkness. Somewhere deep in the caves, Chime was settling into their first night with a name—one small step further into a very long becoming, bonded to a human child through nothing more complicated than attention and care.</p>
+
+<p>And here, in a small house in New Eden, a six-year-old boy slept with an aquamarine clutched in one hand, likely dreaming of bell-voiced metal friends flowing beneath the stone.</p>
+
+<p>Two children, two species, two small steps forward.</p>
+
+<p>And somehow it all made sense.</p>
+
+    </div>
+  </div>
+
+  <div class="tts-nav" id="ttsNav" style="display:none;">
+    <button id="ttsPrev" onclick="changeTtsPage(-1)">⬅️ Previous</button>
+    <span id="ttsPageCounter">Page 1</span>
+    <button id="ttsNext" onclick="changeTtsPage(1)">Next ➡️</button>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    const synth = window.speechSynthesis;
+    let utterance = null;
+    let isPaused = false;
+    let voices = [];
+    let currentPage = 0;
+    let pages = [];
+    let currentWordIndex = -1;
+
+    // --- Voice persistence helpers ---
+    function saveVoice(voice) {
+      if (!voice) return;
+      const data = {
+        name: voice.name,
+        lang: voice.lang,
+        voiceURI: voice.voiceURI
+      };
+      try {
+        localStorage.setItem('preferredVoice', JSON.stringify(data));
+      } catch (e) { }
+    }
+
+    function loadVoice() {
+      try {
+        const raw = localStorage.getItem('preferredVoice');
+        if (!raw) return null;
+        return JSON.parse(raw);
+      } catch { return null; }
+    }
+
+    function applyStoredVoice() {
+      const stored = loadVoice();
+      if (!stored) return false;
+      const select = document.getElementById('voiceSelect');
+      let foundIndex = -1;
+      for (let i = 0; i < voices.length; i++) {
+        const v = voices[i];
+        if (v.voiceURI === stored.voiceURI) {
+          foundIndex = i;
+          break;
+        }
+        if (v.name === stored.name && v.lang === stored.lang) {
+          foundIndex = i;
+          break;
+        }
+      }
+      if (foundIndex > -1) {
+        select.value = foundIndex;
+        return true;
+      }
+      return false;
+    }
+
+    // --- Word wrapping for highlighting ---
+    function wrapWordsPreservingHTML(element) {
+      const walker = document.createTreeWalker(
+        element,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) {
+        textNodes.push(node);
+      }
+
+      textNodes.forEach(textNode => {
+        const words = textNode.textContent.split(/(\s+)/);
+        const frag = document.createDocumentFragment();
+
+        words.forEach((w, i) => {
+          if (w.trim()) {
+            const span = document.createElement('span');
+            span.className = 'tts-word';
+            span.dataset.index = i;
+            span.textContent = w;
+            frag.appendChild(span);
+          } else {
+            frag.appendChild(document.createTextNode(w));
+          }
+        });
+
+        textNode.replaceWith(frag);
+      });
+    }
+
+
+    // --- Page splitting based on <!-- page --> ---
+    function splitIntoPages() {
+      const content = document.getElementById('ttsContent');
+      const raw = content.innerHTML;
+      const parts = raw.split(/<!--\s*page\s*-->/i);
+
+      if (parts.length > 1) {
+        content.innerHTML = "";
+        parts.forEach((html, i) => {
+          const page = document.createElement('div');
+          page.className = 'tts-page' + (i === 0 ? ' active' : '');
+          page.innerHTML = html.trim();
+          content.appendChild(page);
+        });
+        return true;
+      }
+      return false;
+    }
+
+    // --- Page handling ---
+    function initPages() {
+      const content = document.getElementById('ttsContent');
+
+      // Try to split based on <!-- page --> markers
+      splitIntoPages();
+
+      let pageElements = content.querySelectorAll('.tts-page');
+
+      if (pageElements.length > 0) {
+        pages = Array.from(pageElements);
+        document.getElementById('ttsNav').style.display = 'flex';
+      } else {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'tts-page active';
+        while (content.firstChild) wrapper.appendChild(content.firstChild);
+        content.appendChild(wrapper);
+        pages = [wrapper];
+        document.getElementById('ttsNav').style.display = 'none';
+      }
+
+      // Wrap words on each page for highlighting
+      pages.forEach(page => wrapWordsPreservingHTML(page));
+
+
+      currentPage = 0;
+      updateNavButtons();
+      updatePageCounter();
+    }
+
+    function updateNavButtons() {
+      const prev = document.getElementById('ttsPrev');
+      const next = document.getElementById('ttsNext');
+      if (!prev || !next) return;
+      prev.disabled = (currentPage === 0);
+      next.disabled = (currentPage === pages.length - 1);
+    }
+
+    function updatePageCounter() {
+      const counter = document.getElementById('ttsPageCounter');
+      if (!counter) return;
+      counter.textContent = `Page ${currentPage + 1} of ${pages.length}`;
+    }
+
+    function getCurrentPageText() {
+      if (!pages.length) return '';
+      const el = pages[currentPage];
+      return el.innerText.trim() || '';
+    }
+
+    // --- Voice list ---
+    function populateVoiceList() {
+      if (!synth) return;
+      voices = synth.getVoices();
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      select.innerHTML = '';
+      voices.forEach((voice, i) => {
+        const opt = document.createElement('option');
+        opt.textContent = `${voice.name} (${voice.lang})`;
+        opt.value = i;
+        if (voice.default) opt.selected = true;
+        select.appendChild(opt);
+      });
+      applyStoredVoice();
+    }
+
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = populateVoiceList;
+    }
+
+    // --- TTS controls (global) ---
+    window.toggleTTS = function () {
+      if (!synth) return;
+      const container = document.getElementById('ttsContainer');
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+
+      if (synth.speaking && !isPaused) {
+        synth.pause();
+        isPaused = true;
+        if (playBtn) playBtn.textContent = '⏸️ Resume';
+        if (container) container.classList.remove('tts-active');
+        return;
+      }
+      if (isPaused) {
+        synth.resume();
+        isPaused = false;
+        if (playBtn) playBtn.textContent = '⏸️ Pause';
+        if (container) container.classList.add('tts-active');
+        return;
+      }
+
+      const text = getCurrentPageText();
+      if (!text) return;
+
+      utterance = new SpeechSynthesisUtterance(text);
+      const selectedIndex = document.getElementById('voiceSelect')?.value;
+      if (voices[selectedIndex]) utterance.voice = voices[selectedIndex];
+
+      // Reset highlight state
+      clearHighlights();
+
+      utterance.onstart = function () {
+        if (container) container.classList.add('tts-active');
+      };
+
+      utterance.onend = function () {
+        if (currentPage < pages.length - 1) {
+          changeTtsPage(1);
+          setTimeout(() => window.toggleTTS(), 300);
+        } else {
+          stopTTS();
+        }
+      };
+
+      // Word boundary highlighting + autoscroll
+      utterance.onboundary = function (event) {
+        if (event.name !== 'word') return;
+
+        const pageEl = pages[currentPage];
+        const words = pageEl.querySelectorAll('.tts-word');
+        if (!words.length) return;
+
+        const idx = event.charIndex;
+        let runningLength = 0;
+        let targetIndex = -1;
+
+        for (let i = 0; i < words.length; i++) {
+          const w = words[i].innerText;
+          const start = runningLength;
+          const end = runningLength + w.length;
+
+          if (idx >= start && idx < end) {
+            targetIndex = i;
+            break;
+          }
+          runningLength = end + 1; // approximate space
+        }
+
+        if (targetIndex !== -1) {
+          if (currentWordIndex !== -1 && words[currentWordIndex]) {
+            words[currentWordIndex].classList.remove('tts-highlight');
+          }
+          words[targetIndex].classList.add('tts-highlight');
+          currentWordIndex = targetIndex;
+
+          // Autoscroll to keep highlighted word in view
+          words[targetIndex].scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+        }
+      };
+
+      if (playBtn) playBtn.textContent = '⏸️ Pause';
+      if (stopBtn) stopBtn.disabled = false;
+      synth.speak(utterance);
+    };
+
+    function clearHighlights() {
+      currentWordIndex = -1;
+      pages.forEach(page => {
+        page.querySelectorAll('.tts-word.tts-highlight').forEach(span => {
+          span.classList.remove('tts-highlight');
+        });
+      });
+    }
+
+    window.stopTTS = function () {
+      if (!synth) return;
+      synth.cancel();
+      isPaused = false;
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+      const container = document.getElementById('ttsContainer');
+      if (playBtn) playBtn.textContent = '▶️ Play Audio';
+      if (stopBtn) stopBtn.disabled = true;
+      if (container) container.classList.remove('tts-active');
+      clearHighlights();
+    };
+
+    window.changeVoice = function () {
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      const idx = select.value;
+      if (voices[idx]) saveVoice(voices[idx]);
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      }
+    };
+
+    window.changeTtsPage = function (step) {
+      const newPage = currentPage + step;
+      if (newPage < 0 || newPage >= pages.length) return;
+
+      pages[currentPage].classList.remove('active');
+      currentPage = newPage;
+      pages[currentPage].classList.add('active');
+      updateNavButtons();
+      updatePageCounter();
+
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      } else {
+        clearHighlights();
+        const container = document.getElementById('ttsContainer');
+        if (container) container.scrollTop = 0;
+      }
+    };
+
+    // --- Initialisation ---
+    function init() {
+      populateVoiceList();
+      initPages();
+    }
+
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      setTimeout(init, 0);
+    } else {
+      window.addEventListener('load', init);
+    }
+  })();
+</script>
+
+<div style="margin-top: 2rem; text-align: center; color: #aaa; font-size: 0.85rem;">
+  <a href="/One-Mind-Two-Stars-Wiki/anthology.html" style="color: #bb86fc;">← Back to Extended Archive</a>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

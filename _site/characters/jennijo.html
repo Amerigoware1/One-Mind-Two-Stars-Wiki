@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jenni Jo Carisco-Bowers - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Jenni Jo Carisco-Bowers</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Jenni Jo Carisco-Bowers"
+           data-true-orientation="Homosexual"
+           data-orientation-threshold="14"
+           data-birthday="November 15, 2247"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book6.webp"
+               alt="Jenni Jo Carisco-Bowers"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Carisco-Bowers Extended Family; Resonance Stewardship Program (Senior Resonance Psychologist)</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>November 15, 2247</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Homosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book3.webp"
+                data-book-age="Infant">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book4.webp"
+                data-book-age="7.1">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book5.webp"
+                data-book-age="14.1">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book6.webp"
+                data-book-age="21.1">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book7.webp"
+                data-book-age="28.1">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book8.webp"
+                data-book-age="35.1">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/jennijo-book9.webp"
+                data-book-age="43.1">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Dr. Jenni Jo Carisco-Vance (née Carisco) is the older of Celectra’s twin daughters and Ares’ foremost Resonance Psychologist. At seven years old in Book 4, she experiences resonance as a feeling—warmth, pressure, brightness, unease—long before she can articulate the underlying patterns. By twenty-one, her arc shifts from raw, unfiltered empathy to profound, deliberate stabilization.
+Following in the psychological footsteps of her grandmother, Dr. Zoë Carisco, Jenni earns her PsyD to specialize in the mental and emotional fallout of resonance events. As the romantic partner of Dr. Elara Vance and mother to Jasmine, Jenni evolves into a leader who bridges the gap between human emotion, psychological health, and Galinstanian flow. She is the “heart” to Xara’s “mind,” forming the emotional and psychological bedrock of the colony’s next generation.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Jenni stands at 158 cm with a slender, graceful build. She has medium brown skin with a warm undertone, and dark brown, thick, voluminous curly hair that she often pulls back or styles with bismuth-thread beads. Her dark brown, almond-shaped eyes are rich, expressive, and immediately convey her emotional state.
+She moves with a soft, instinctive awareness of her surroundings, often leaning into resonance rather than analyzing it. Her posture is relaxed, her gestures vivid and unfiltered. By Book 6, she favors a youthful take on Listener Corps practical attire accented with bismuth-thread weaving. Like many in her family, she rarely wears shoes indoors, preferring to feel the subtle, emotional vibrations of the colony’s architecture through the soles of her feet.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Jenni is defined by her evolved emotional intelligence, instinctive resonance sensitivity, and warm, protective openness. She has transitioned from a “feel first, think second” teenager to a mature Resonance Psychologist who knows how to channel her vast empathy without losing herself.</p>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li><strong>Resonance Psychology (PsyD):</strong> Expert in diagnosing and treating ANI trauma, sensory overload, “resonance sickness,” and the psychological toll of harmonic biomes.</li>
+      <li><strong>Empathic Stabilization:</strong> Unparalleled ability to detect emotional-harmonic shifts and deliver calming pulses during resonance instability.</li>
+      <li><strong>Intuitive Bridging:</strong> A natural, effortless understanding of Galinstanian emotional fields, allowing her to communicate with them on a level pure data cannot reach.</li>
+      <li><strong>Emotional Courage:</strong> Willingness to step into chaotic, painful resonance fields to anchor others, protected by the grounding routines her partner, Elara, teaches her.</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>Occasional lingering tendency to prioritize emotion over structural analysis (though she now relies on Elara to bridge this gap).</li>
+      <li>Can still struggle to articulate the depth of what she intuitively perceives, requiring patience from those who don’t “feel” the music the way she does.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Dr. Elara Vance</strong> — romantic partner and wife; the “structure” to her “flow.” Elara provides the grounded, analytical container that keeps Jenni’s expansive emotions safe, while Jenni brings color, warmth, and spontaneous joy into Elara’s highly structured life.</li>
+      <li><strong>Jasmine Carisco-Vance</strong> — daughter; conceived via IVG, Jasmine inherited Jenni’s expressive warmth and deep empathic connection, balanced by Elara’s striking amber eyes and calm observation.</li>
+      <li><strong>Xara Zo Carisco</strong> — twin sister; their dynamic has matured from childhood codependency to profound interdependence. Where Xara maps the song, Jenni feels it.</li>
+      <li><strong>Kael Aoki &amp; Jasper Aoki-Carisco</strong> — brother-in-law and nephew; Jenni adores Jasper’s dual-channel perception and often plays acoustic games with him, helping him ground his overwhelming sensory input.</li>
+      <li><strong>Ripple</strong> — closest friend and emotional partner; their bond transcends typical human–Galinstanian connection, serving as the foundation for Jenni’s entire stewardship and psychological philosophy.</li>
+      <li><strong>Dr. Zoë Carisco</strong> — grandmother and professional inspiration; Jenni’s pursuit of her PsyD is a direct homage to Zoë, carrying forward the family legacy of psychological healing and wisdom.</li>
+      <li><strong>Celectra &amp; Jaxon</strong> — parents; Jenni’s sensitivity mirrors Celectra’s, while her steadiness and physical grounding come from Jaxon.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Jenni’s arc centers on the evolution of empathy into science. As a child, she was a sponge for the world’s feelings, often overwhelmed by the emotional weight of the colony and the Galinstanians. Her journey is about learning that empathy is not just about feeling what others feel; it is about having the psychological training and personal boundaries to hold that weight and transform it into stability. By earning her PsyD, partnering with Elara, and raising Jasmine, Jenni proves that the “heart” of the Stewardship Program is not a weakness to be managed, but the very engine of their survival.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>First Pulses (Book 4):</strong> At age seven, provides crucial stabilizing emotional pulses during the Resonant Echo decoding at the Samaya Gallery, proving her innate sensitivity.</li>
+      <li><strong>Junior Steward (Book 5):</strong> Joins the Resonance Stewardship Program, specializing in emotional-harmonic modulation and deepening her bond with Ripple during the Four Rivers crisis.</li>
+      <li><strong>The Northern Pole Crisis (Book 6):</strong> At the Northern Pole, her intuitive feelings detect the root of a harmonic anomaly that defies Xara’s data. She trusts her instincts, allowing Elara to translate her feelings into a colony-saving protocol.</li>
+      <li><strong>The Harmonic Conception (Book 6):</strong> She and Elara conceive their daughter, Jasmine, via the Harmonic IVG Protocol, blending their emotional and scientific legacies into a new life.</li>
+      <li><strong>The PsyD Achievement (Book 7):</strong> Officially earns her doctorate in Resonance Psychology, following in her grandmother Zoë’s footsteps, and joins the Global Survey Team to study the psychological impacts of the Ares wilderness.</li>
+      <li><strong>The Empathic Framework (Book 8):</strong> Co-authors the new stewardship protocols that officially integrate emotional intelligence and psychological resilience into the colony’s hard science.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="jennis-observations">Jenni’s Observations</h2>
+    <ul>
+      <li>“Xara sees the notes on the page. I feel the vibration in the wood. We need both to hear the song.” — Jenni, age 14 (Book 5)</li>
+      <li>“I didn’t have the data, Elara. I just knew it was hurting. You took my ‘knowing’ and made it a map.” — Jenni to Elara, after the Polar Crisis (Book 6)</li>
+      <li>“Empathy isn’t about drowning with them. It’s about building a boat strong enough for both of you.” — Jenni, teaching a Stewardship cadet (Book 8)</li>
+      <li>“Zoë taught me how to listen to the mind. Ripple taught me how to listen to the soul. I just had to learn how to protect my own while doing both.” — Jenni, upon earning her PsyD (Book 7)</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Heart and Mind:</strong> Learning that emotional intuition and scientific/psychological analysis are complementary partners, not enemies.</li>
+      <li><strong>Boundaries of Empathy:</strong> Moving from absorbing the world’s pain to actively transforming and stabilizing it through professional and personal boundaries.</li>
+      <li><strong>The Intuitive Anchor:</strong> Proving that feeling deeply is a rigorous, vital form of strength and a legitimate scientific discipline.</li>
+      <li><strong>Legacy of Names:</strong> Carrying forward the warmth of her grandmother Jinan and the psychological wisdom of her grandmother Zoë, making them her own through a legacy of profound connection.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>She has medium brown skin and thick, voluminous dark brown curls, often styled with bismuth-thread beads that subtly glow when she is actively stabilizing a resonance field.</li>
+      <li>Like her mother and aunt, she rarely wears shoes indoors, preferring to feel the emotional and physical vibrations of the colony’s architecture through her bare feet.</li>
+      <li>She and Elara have a private, loving dynamic where Elara will physically pull Jenni out of a resonance field and make her sit in a quiet, dark room to “recalibrate” when Jenni is taking on too much emotional weight.</li>
+      <li>As a toddler, Jasmine frequently yells “Mommy!” in times of crisis or excitement, resulting in a chaotic, loving sprint from both Jenni and Elara, who inevitably arrive at the exact same time.</li>
+      <li>She is the only person who can reliably make Ripple “laugh” (a specific, rapid pulsing of light and warmth), a trick she learned when she was seven.</li>
+      <li>She keeps a small, smooth stone from the Northern Pole in her quarters, a reminder of the moment her intuition saved the colony and introduced her to the love of her life.</li>
+      <li>Jasmine’s amber eyes are a constant source of wonder to Jenni, who often jokes that her daughter looks like a wise little cat when she’s focusing on a holoscreen.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Birth and Early Bonding</h3>
+        <div class="arc-text">
+          <p>Jenni is born during the events of Book 3. She is named after her biological grandmother (Jinan “Jenni”) and Amerigo’s middle name (Giorgio). Even as an infant, she responds strongly to Celectra’s EM field and to the presence of Galinstanians.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Resonant Echo</h3>
+        <div class="arc-text">
+          <p>At seven years old, Jenni has known Ripple for five years. She remembers none of Ripple’s arrival, but she knows the story—the collapse, the migrating cluster, the moment she and Xara reached for Ripple and Ripple reached back. Jenni’s sensitivity allows her to detect emotional-harmonic shifts before adults notice them. During the Resonant Echo acoustic signal decoding at the Samaya Gallery, she plays a small but meaningful role, providing stabilizing emotional pulses during moments of instability alongside her sister and Ripple.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>At fourteen, Jenni becomes a junior member of the Resonance Stewardship Program. When the twins uncover harmonic fractures beneath the river settlements, she specializes in emotional-harmonic stabilization. She works closely with Ripple and Xara to soothe the distressed network, learning to trust her instincts while developing the discipline needed for planetary stewardship.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Intuitive Anchor</h3>
+        <div class="arc-text">
+          <p>At twenty-one, Jenni travels to the Northern Pole of Ares during the “Polar Opposites” crisis, separated from her twin sister, Xara. While Xara struggles with chaotic data at the Southern Pole, Jenni’s “feel first” instincts allow her to sense the emotional-harmonic root of the anomaly at the Northern Pole. She partners with Dr. Elara Vance, a brilliant bio-harmonic engineer who translates Jenni’s intuitive feelings into actionable, life-saving science. Together, they stabilize the colony’s network. Following the crisis, Jenni and Elara’s profound bond deepens into a life partnership, and they conceive their daughter, Jasmine, via Elara’s groundbreaking Harmonic IVG Protocol.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Resonance Psychologist</h3>
+        <div class="arc-text">
+          <p>Jenni officially earns her PsyD, following directly in the footsteps of her grandmother, Dr. Zoë Carisco. As the Global Planetary Survey Team travels the Ares wilderness aboard The Wayfarer, Jenni’s role becomes critical. She studies the psychological toll of living in wildly different harmonic biomes, developing protocols for “Resonance Acclimation” to ensure colonists don’t suffer from sensory overload or ANI dissociation. She learns to establish strict emotional boundaries, ensuring she no longer absorbs the ambient stress of the colony at the expense of her own mental health, while raising toddler Jasmine with Elara. Through the deep-crust comms relay, the crew receives the first major updates from the surface: the Odin super-Earth initiative is in full prep, with Andy Vogel’s exo-suit kinematics dominating the headlines. Jenni reflects on how the colony’s outward expansion mirrors their own inward journey into the deep crust.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Empathic Architect</h3>
+        <div class="arc-text">
+          <p>Jenni and Elara co-author a new framework for empathic stewardship, officially integrating emotional intelligence and psychological resilience into the colony’s hard science protocols. Jasmine (age 7) begins showing advanced harmonic anchoring traits. Jenni transitions from a field psychologist to a senior mentor, teaching Stewardship cadets that empathy is not just a feeling, but a rigorous, measurable metric in planetary survival and diplomatic integration. The off-page launch of the Odin vessel brings a new wave of data to the rover. Jenni uses this milestone to teach her cadets about the dual nature of their era—while the colony reaches outward to the stars, their family is diving inward to map the soul of Ares.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the Heart</h3>
+        <div class="arc-text">
+          <p>In her early forties, Jenni is a revered elder of emotional resonance and psychology on Ares. Jasmine (age 14) is a confident young steward in her own right. Jenni’s life’s work culminates in a deep, empathic communion with the Galinstanians, establishing the first formalized psychological care protocols for human-Galinstanian interface trauma. She proves that the “heart” of the colony is just as vital, and just as scientifically rigorous, as its “mind.” The Odin mission remains the steady background news of her days, a testament to the colony’s reach. Jenni’s legacy is secure: she taught humanity how to feel the song of a new world without losing themselves in the music.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/jennijo.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/jennijo-identity-sheet.webp"
+        alt="Jenni Jo Carisco-Bowers Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

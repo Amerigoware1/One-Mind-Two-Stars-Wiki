@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto-Otto - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Auto-Otto</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="card-bg">
+
+  <h1>Auto-Otto <span class="subtitle">(automatic induction charger)</span></h1>
+
+  <p class="pron">
+    <strong>Pronunciation:</strong> /ˈɔːtoʊ ˈɒtoʊ/
+    <button class="speak-button">🔊</button>
+  </p>
+
+  <p class="lede">
+    A magnetic induction charging ottoman. A soft landing pad for feet with an upper shelf that is firm
+    enough to charge devices without them slipping off.
+  </p>
+
+<figure>
+  <a href="/One-Mind-Two-Stars-Wiki/assets/images/gallery/auto-otto-section.svg" target="_blank" rel="noopener">
+    <img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/auto-otto-section.svg"
+         alt="End-view cross-section of the auto-otto"
+         style="display:block; width:50%; max-width:520px; height:auto; margin:0 auto;">
+  </a>
+  <figcaption>
+    End view, to scale. The flat top takes devices; the ramp takes feet. Nothing
+    in between is asked to do both.
+  </figcaption>
+</figure>
+
+  <h2>Form</h2>
+
+  <p>
+    Sixty centimetres deep, one hundred and ten long, forty-two tall — standard ottoman
+    height, long enough for two people or one person and a sprawl of devices. The profile
+    is a wedge: a flat top that runs the first twenty-six centimetres, then a ramp falling
+    away at a constant twenty-five degrees for the remaining thirty-four.
+  </p>
+
+  <p>
+    The flat top is the charging surface. A sixteen-centimetre coil zone sits centred on
+    it, with eight centimetres of clear margin at the crest so nothing is ever asked to
+    charge on a curve. The ramp is the foot surface: longer than a foot, angled to hold
+    one without sliding, and carrying no coils at all.
+  </p>
+
+  <p>
+    Every edge is radiused. Four centimetres at the crest, five where the ramp meets the
+    front face, three at the back, and a quiet 1.5 at the floor. The five-centimetre
+    radius is the one that matters — it's the edge a heel or an ankle crosses, and it's
+    the reason the object reads as furniture rather than as a plinth with a lid.
+  </p>
+
+  <h2>How it holds a device</h2>
+
+  <p>
+    A grid of neodymium discs under the flat top pulls Qi2 and MagSafe-class devices into
+    alignment and holds them there. The surface itself is tight-woven microfiber over a
+    thin closed-cell layer — high friction, low compression set, no heel divots, and a
+    predictable coil gap that stays inside Qi's tolerance whether the pad is empty or
+    someone's sitting on the edge of it.
+  </p>
+
+  <p>
+    Foreign object detection runs continuously. Keys, coins, cutlery, an abandoned spoon:
+    the pad sees a lossy load, idles that zone, and waits. It is not clever about it. It
+    is simply unwilling to energise a coil it can't account for.
+  </p>
+
+  <h2>Feet</h2>
+
+  <p>
+    Sitting on a sofa with the angled padding nearest you, gives your feet a warm, supported surface. The ramp is long enough to take a whole foot, and the angle is shallow enough that a heel can rest on it without the toes dangling. The knit face is soft, and the viscoelastic layer underneath gives a little, so the foot is supported without being squashed. The ramp is not a massage surface, and it does not vibrate. It is simply a warm, comfortable surface for your feet to rest on while you charge your devices.
+  </p>
+
+  <p>
+    The ramp runs warm. A resistive film under the knit face holds 38–40 °C, thermistor-
+    limited, on a twenty-minute auto-off. Warmth is the one thing a foot surface can
+    honestly claim: cold toes are a perfusion problem, and conducted heat into unloaded
+    skin is genuinely what helps.
+  </p>
+
+  <h2>Drawer</h2>
+
+  <p>
+    The base holds a device drawer, roughly thirty-four by fifty centimetres and twelve
+    deep, on a coil of its own. Its front panel is flush and smoked-translucent, so the
+    charge glow reads through it as a soft amber wash rather than a status light. It
+    opens on the far face — reachable when you stand, invisible from the sofa.
+  </p>
+
+  <p>
+    The drawer is vented at the back. Qi waste heat in a closed box will throttle a phone,
+    and a charging drawer that cooks its contents is worse than no charging drawer.
+  </p>
+
+  <h2>Light</h2>
+
+  <p>
+    Edge-lit under the lip, 2700 K, motion-triggered, spilling down onto the floor rather
+    than up into the room. Charging state shows as a faint diffusion through the
+    microfiber, not as an LED. Nothing on this object blinks.
+  </p>
+
+  <h2>Materials</h2>
+
+  <ul>
+    <li>Moulded shell — glass-fibre-reinforced polymer over a recycled aluminium spreader</li>
+    <li>Ramp face — looped knit over viscoelastic, zip-off</li>
+    <li>Top face — tight-woven microfiber over closed-cell, zip-off</li>
+    <li>Drawer front — smoked polycarbonate, flush, push-latch</li>
+  </ul>
+
+  <h2>What it doesn't do</h2>
+
+  <p class="see-also">
+    See also: <a href="/One-Mind-Two-Stars-Wiki/holopad.html">holopad</a> ·
+    <a href="/One-Mind-Two-Stars-Wiki/mre.html">Molecular Reconfiguration Engine</a>
+  </p>
+
+</div>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bismuth Network - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">The Bismuth Network</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+  <table>
+    <tr>
+      <td colspan="2" class="text-center pb-2">
+        <img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/bismuth-vein.webp" alt="Bismuth Network Fractal Geometries" class="portrait" style="width:280px; border-radius:0.5rem;" />
+        <div class="image-caption">Fractal Bismuth Veins Woven Through Deep Granite</div>
+      </td>
+    </tr>
+    <tr><th colspan="2">Geological &amp; Harmonic Specifications</th></tr>
+    <tr><th>Common Names</th><td>Memory Veins, The Waveguides, Lithic Grooves</td></tr>
+    <tr><th>Origin</th><td>Galinstanian Biomineralization (Millennia-scale)</td></tr>
+    <tr><th>Primary Composition</th><td>Bismuth crystals, Crystalline Granite, Native Metals</td></tr>
+    <tr><th>Core Function</th><td>Planetary Resonance Propagation &amp; Memory Storage</td></tr>
+    <tr><th>Depth Range</th><td>Surface outcroppings down to 2+ kilometers below New Eden</td></tr>
+    <tr><th>Recording Protocol</th><td>Sympathetic Electromagnetic Remanence (Non-linguistic)</td></tr>
+  </table>
+
+</div>
+
+<div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>The <strong>Bismuth Network</strong>—alternatively referred to as the <strong>Waveguides</strong> or <strong>Memory Veins</strong>—is a massive, moon-wide web of biologically plated mineral structures running deep through the subterranean granite of Ares. Deposited and shaped over millennia by the native Galinstanian clusters, these deep passage networks feature repeating, fractal geometries that serve as both a planetary electromagnetic communication grid and a permanent historical archive of the Galinstanian species.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="structural-architecture--the-waveguides">Structural Architecture &amp; The Waveguides</h2>
+    <p>Though occasionally mistaken for natural geological anomalies by early surface exploration teams, the network exhibits an unmistakable structural intentionality that far predates human civilization. Major characteristics include:</p>
+
+    <ul>
+      <li><strong>Fractal Geometries:</strong> The bismuth veins are woven through dense granite walls in repeating, intentional configurations that scale down to the microscopic limit, functioning as structural metamaterials.</li>
+      <li><strong>Subterranean Channels:</strong> Carved channels and precise basins smoothly guide subterranean water flow alongside the networks, maintaining the thermal and electrical grounding required for steady planetary conductivity.</li>
+      <li><strong>Electromagnetic Waveguides:</strong> Due to bismuth’s highly diamagnetic and conductive properties, these pathways act as literal physical waveguides, channeling the planet’s ambient electromagnetic currents and shielding local resonance from external cosmic interference.</li>
+    </ul>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="the-memory-veins--conscious-remanence">The Memory Veins &amp; Conscious Remanence</h2>
+    <p>The network operates as a living, lithic archive for the Galinstanian consciousness, storing history not through written language or digital bits, but through <strong>resonance-patterns</strong>.</p>
+
+    <blockquote>
+      <p><em>“What is recorded is not language but resonance-pattern, the electromagnetic signature of a mind at a specific moment, preservable in bismuth the way music is preservable in the grooves of a physical recording.”</em></p>
+    </blockquote>
+
+    <h3 id="the-lifecycle--the-return">The Lifecycle &amp; The Return</h3>
+    <p>When a Galinstanian’s physical structure fails due to age, contamination, or choice, their structural metals return to their base state, dispersing their consciousness into the planetary field. While their immediate localized presence is lost, their distinct electromagnetic signature seeps into the surrounding strata, leaving a permanent imprint within the memory veins. In this manner, the living clusters literally absorb the minerals of their ancestors, drawing continuation out of loss.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="colonial-responsibility--research">Colonial Responsibility &amp; Research</h2>
+    <p>Discovered deep beneath the center of New Eden, the accessibility of the Great Resonance archive poses profound philosophical and ethical questions for the colony. Because the entirety of native history since the Great Resonance is physically recorded in the stone beneath human settlements, the <a href="/One-Mind-Two-Stars-Wiki/listener-corps.html">Listener Corps</a> and the Resonance Stewardship Program treat these caverns as protected diplomatic archives rather than industrial resource sites.</p>
+
+    <p>Current research focuses on safe, non-destructive monitoring of the network’s active pulses, mapping the depths to better understand the planetary resonance field without disrupting the fragile, millennia-old signatures preserved in the stone.</p>
+
+  </div></div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

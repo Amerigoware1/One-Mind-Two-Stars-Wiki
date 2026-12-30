@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stan (northern-cluster) - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Stan (northern-cluster)</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Stan (northern-cluster)"
+           data-true-orientation="Asexual"
+           data-orientation-threshold="13"
+           data-birthday="~1882"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/stan-book1.webp"
+               alt="Stan (northern-cluster)"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Northern Cluster; Galinstanian Collective; New Eden Liaison</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>~1882</td></tr>
+          <tr><th>Birthplace</th><td>Northern Cluster, Ares</td></tr>
+          <tr><th>Gender</th><td>Male</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Asexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book1.webp"
+                data-book-age="~350">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book2.webp"
+                data-book-age="~357">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book3.webp"
+                data-book-age="~364">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book4.webp"
+                data-book-age="~371">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book5.webp"
+                data-book-age="~378">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book6.webp"
+                data-book-age="~385">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book7.webp"
+                data-book-age="~392">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book8.webp"
+                data-book-age="~399">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/stan-book9.webp"
+                data-book-age="~406">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Stan is an elder of the Northern Cluster and the first Galinstanian to establish sustained communication with humans. At first contact, he was chosen by the Galinstanian collective to serve as spokesperson—selected based on proximity and his relative “youth” among them (approximately 300 to 400 years old, young by their species’ standards). When seven-year-old Celectra, with a child’s instinct, assigned him the name “Stan” and thought of him as male, he accepted both without hesitation. This acceptance became foundational to human–Galinstanian relations: a gesture of respect from a species that understands identity differently.
+Over the decades that follow, Stan serves as cultural interpreter, guide, and steady presence through every major crisis. He represents not just Galinstanian wisdom, but the profound grace of being truly seen—and accepted—by another species.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Stan’s form is stable, grounded, and riverbank-solid—older and more settled than younger Galinstanians like Ripple. His surface carries the patina of centuries, with deeper resonance patterns that speak of long observation. When calm, he pulses in steady, measured rhythms; when concerned, his field deepens without losing its anchor.
+He moves with the deliberate grace of one who has never needed to hurry, yet can flow swiftly when the moment requires. His presence in any space immediately communicates: here is one who has witnessed much and carries it without weight.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Stan is defined by:</p>
+    <ul>
+      <li>patient wisdom accumulated over centuries</li>
+      <li>profound acceptance of others’ perceptions</li>
+      <li>quiet authority that guides without commanding</li>
+      <li>deep understanding of Galinstanian collective memory</li>
+      <li>protective instinct toward the young—both human and Galinstanian</li>
+    </ul>
+
+    <p>His strengths include:</p>
+    <ul>
+      <li>cross-species translation and cultural interpretation</li>
+      <li>knowledge of Galinstanian history and resonance patterns</li>
+      <li>steadying presence during crises</li>
+      <li>mentoring younger generations</li>
+      <li>bridging the gap between human urgency and Galinstanian patience</li>
+    </ul>
+
+    <p>His weaknesses include:</p>
+    <ul>
+      <li>occasional difficulty conveying the pace of Galinstanian time to humans</li>
+      <li>carries the weight of every harm done to his people</li>
+      <li>tendency to observe longer than humans find comfortable</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Celectra Carisco</strong> — first human to truly see him; their bond transcends translator and speaker—they are the original bridge, built on mutual acceptance.</li>
+      <li><strong>Jenni &amp; Xara Bowers</strong> — watches them with the quiet pride of an elder observing the next generation carry the work forward.</li>
+      <li><strong>Ripple</strong> — mentor and guide; Stan recognizes in Ripple the same potential he once saw in Celectra.</li>
+      <li><strong>Chime, Harbor, Logic, Spark, Guardian, Lyric</strong> — fellow Galinstanians; Stan is an elder among them, carrying collective memory.</li>
+      <li><strong>Amerigo Carisco</strong> — respects his scientific rigor and protective love for Celectra; collaborates on understanding the bismuth network.</li>
+      <li><strong>Jaxon Bowers</strong> — trusts his steady presence; recognizes in him the same grounding energy that younger Galinstanians need.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Stan’s arc is about the grace of acceptance—of a child’s naming, of human urgency, of the slow work of building understanding between species that perceive time differently. He represents the wisdom that knows when to speak and when to wait, when to guide and when to let the young find their own way. His greatest gift to humanity was not translation, but the simple act of accepting being seen—and named—by a seven-year-old who reached across the impossible.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Naming (Book 1):</strong> Seven-year-old Celectra, with a child’s instinct, names him “Stan” and thinks of him as male. He accepts—a gesture that becomes foundational to human–Galinstanian relations.</li>
+      <li><strong>The Translation (Book 1):</strong> Begins the long work of bridging not just language, but two species’ ways of perceiving reality.</li>
+      <li><strong>The Rescue (Book 2):</strong> Helps Chime and the captive Galinstanians begin healing from Kret’s experiments.</li>
+      <li><strong>The Counsel (Book 3):</strong> Offers Galinstanian perspective on using Kret’s research: knowledge gained through harm carries the harm within it.</li>
+      <li><strong>The Pattern (Book 4):</strong> Recognizes ancient resonance patterns during the Samaya Gallery acoustic investigations, guiding the twins.</li>
+      <li><strong>The Forest (Book 5):</strong> Pulses with quiet satisfaction as the bonds he planted become a forest of connection.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="galinstanian-wisdom">Galinstanian Wisdom</h2>
+    <ul>
+      <li><strong>On Naming:</strong> “A name is a gift. To refuse it would be to refuse the giving.”</li>
+      <li><strong>On Time:</strong> “You measure time in heartbeats; we measure it in resonance. Both are real. Both are true.”</li>
+      <li><strong>On Harm:</strong> “Knowledge gained through harm carries the harm within it. It cannot be separated.”</li>
+      <li><strong>On Generations:</strong> “The young must carry the work forward. We elders simply hold the memory of why it matters.”</li>
+      <li><strong>On Acceptance:</strong> “She saw me and named me. How could I be anything other than what she saw?”</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>The Grace of Acceptance:</strong> Being truly seen by another—and accepting that vision—is a profound act of trust.</li>
+      <li><strong>Generational Wisdom:</strong> Those who have witnessed centuries carry patterns that the young must learn.</li>
+      <li><strong>Translation as Bridge:</strong> True communication requires not just words, but mutual perception.</li>
+      <li><strong>Patience and Urgency:</strong> Two species learning to move at speeds the other can comprehend.</li>
+      <li><strong>The Weight of Memory:</strong> Carrying collective history without being crushed by it.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Stan’s name came from a seven-year-old’s instinct; he has never questioned or changed it.</li>
+      <li>At 300 to 400 years old, he was considered “young” when chosen as spokesperson—a deliberate choice by the collective to match Celectra’s youth.</li>
+      <li>He can recognize Celectra’s resonance pattern anywhere, even after decades, even through interference.</li>
+      <li>Stan has never needed to “sleep” as humans understand it, but enters periods of deep resonance contemplation.</li>
+      <li>He maintains a mental archive of every significant human–Galinstanian interaction since first contact.</li>
+      <li>The younger generation of Galinstanians, including Ripple, refer to him as “Elder Stan” with genuine respect.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book1" data-book="1">
+        Book 1
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book2" data-book="2">
+        Book 2
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book1" class="tab-content">
+        <h3>Book 1 — First Contact</h3>
+        <div class="arc-text">
+          <p>At first contact with humans, Stan is chosen by the Galinstanian collective to serve as spokesperson. The Galinstanians sense that seven-year-old Celectra is young, and select Stan based on proximity and his relative “youth” among them—approximately 300 to 400 years old, young by their species’ standards. When Celectra, with a child’s instinct, assigns him the name “Stan” and thinks of him as male, he accepts both without hesitation. This acceptance becomes foundational to human–Galinstanian relations: a gesture of respect from a species that understands identity differently. Stan begins the long work of translation—not just of language, but of two species learning to perceive each other. His patience and Celectra’s unique bridge create the first true cross-species communication.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book2" class="tab-content">
+        <h3>Book 2 — The Northern Territory</h3>
+        <div class="arc-text">
+          <p>Stan plays a crucial role in the Northern Territory expedition, guiding Celectra and the human team through Galinstanian territory. When the team discovers Dr. Kret’s captive Galinstanians, Stan helps Chime and the others process their trauma and begin the long journey toward healing. His presence anchors the rescue operation, and he advocates for the establishment of the Listener Corps as a formal bridge between species. Stan recognizes that Celectra cannot carry the weight alone and supports the training of human listeners who can share the burden.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — The Communion Interface</h3>
+        <div class="arc-text">
+          <p>As the Communion Interface project accelerates, Stan serves as a cultural consultant, helping engineers understand which aspects of Galinstanian communication can be translated into technology and which resist capture. He supports Celectra through her pregnancy, offering wisdom about generational continuity from a species that measures time in centuries. When debates arise about using Dr. Kret’s confiscated research, Stan offers a Galinstanian perspective: knowledge gained through harm carries the harm within it. His counsel helps shape the ethical framework for the Interface.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — The Resonant Echo</h3>
+        <div class="arc-text">
+          <p>At ~371, Stan helps contextualize the acoustic signal at the Samaya Gallery. When the seven-year-old twins decode the signal, Stan’s ancient memory of the bismuth network provides a crucial baseline for their early acoustic experiments. He acts as a quiet guardian of the acoustic space, ensuring the delicate resonance patterns aren’t disrupted by human anxiety, proving that the oldest voices still have much to teach the youngest.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Four Rivers Resonance</h3>
+        <div class="arc-text">
+          <p>At ~378, during the fourteen-year-old twins’ discovery of harmonic fractures beneath the river settlements, Stan’s deep understanding of the network’s original, undisturbed state provides invaluable context. He guides Ripple through their first encounter with large-scale resonance instability, providing the steady presence of an elder. When the Great Resonance stabilizes the network, Stan pulses with quiet satisfaction: the work of generations continues.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Polar Opposites &amp; The Cave Anchor</h3>
+        <div class="arc-text">
+          <p>At ~385, as the adult twins take separate polar paths, Stan remains a steady anchor in New Eden. He helps the surface-side teams understand the deep-cave resonance shifts reported by <em>The Wayfarer</em> crew as they explore the Memory Veins. He ensures the colony’s surface infrastructure remains harmonically stable while the rover investigates the underground cave systems, proving that the oldest voices still have much to teach the youngest.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Wayfarer's Wake &amp; The Sleipnir Horizon</h3>
+        <div class="arc-text">
+          <p><em>The Wayfarer</em> continues its surface and cave investigations, and Stan feels the physical absence of the crew’s resonance in the deep caves, a profound silence that echoes through the bismuth network. As the home front buzzes with the off-page prep for the <em>Sleipnir</em> super-Earth initiative, Stan reflects on the dual nature of exploration. He begins teaching younger Galinstanians about the “long silence” and how to maintain connection across vast distances, knowing the next generation (like the Yazzie and Chentel kids) will crew <em>The Sleipnir</em> to <em>Odin</em>.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — Two Ships, One Home</h3>
+        <div class="arc-text">
+          <p><em>The Sleipnir</em> launches off-page toward <em>Odin</em>, crewed by the next generation of New Eden’s youth. Stan helps the colony process this second major departure. He works closely with human engineers to ensure the <em>Sleipnir</em> tech doesn’t accidentally disrupt the deep-planetary resonance networks he has spent centuries memorizing. He becomes the undisputed historical anchor of New Eden’s cross-species community, a living library of the planet’s acoustic memory.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — Legacy of the First Bridge</h3>
+        <div class="arc-text">
+          <p>At ~406, Stan has fully adapted to the “long silence” of <em>The Wayfarer</em> and the distant hum of <em>The Sleipnir</em> en route to <em>Odin</em>. He weaves the history of the human-Galinstanian bond into the collective memory of his cluster, teaching the next generation that acceptance is not passive, but an active choice to build a bridge. His legacy is one of grace: the promise that even in the deepest dark, a single, pure note of connection can guide the way home.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/stan.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/stan-identity-sheet.webp"
+        alt="Stan (northern-cluster) Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

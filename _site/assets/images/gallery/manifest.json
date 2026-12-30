@@ -1,0 +1,3204 @@
+[
+  {
+    "file": "jenni-pregnant.webp",
+    "title": "Jenni Pregnant",
+    "description": "Jenni in her pregnancy.",
+    "tags": [
+      "jenni",
+      "carisco",
+      "pregnancy",
+      "space station",
+      "utopis",
+      "living quarters",
+      "pre-series"
+    ],
+    "width": 1664,
+    "height": 2496
+  },
+  {
+    "file": "newborn-celectra.webp",
+    "title": "Newborn Celectra",
+    "description": "A newborn Celectra in an incubator.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "space station",
+      "utopis",
+      "living quarters",
+      "pre-series",
+      "newborn"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "baby-celectra.webp",
+    "title": "Baby Celectra",
+    "description": "Celectra in a basinette.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "space station",
+      "utopis",
+      "living quarters",
+      "pre-series"
+    ],
+    "width": 720,
+    "height": 1080
+  },
+  {
+    "file": "baby-celectra-eating.mp4",
+    "title": "Baby Celectra",
+    "description": "Celectra eating in highchairs.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "space station",
+      "utopis",
+      "living quarters",
+      "pre-series"
+    ],
+    "width": 848,
+    "height": 1233,
+    "poster": "baby-celectra-eating.webp"
+  },
+  {
+    "file": "gazing-through-port-hole.webp",
+    "title": "Utopis Station Living Room",
+    "description": "The Carisco family's living quarters aboard the Utopis space station, featuring a view of Ares.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "space station",
+      "utopis",
+      "living quarters",
+      "book 1"
+    ],
+    "width": 1046,
+    "height": 1536
+  },
+  {
+    "file": "checkup.mp4",
+    "title": "Checkup with Dr. Cruiz",
+    "description": "A checkup with Dr. Cruiz in the Utopis station medical bay",
+    "tags": [
+      "celectra",
+      "carisco",
+      "space station",
+      "utopis",
+      "medical bay",
+      "book 1"
+    ],
+    "width": 832,
+    "height": 1248,
+    "poster": "checkup.webp"
+  },
+  {
+    "file": "celectra-reading.webp",
+    "title": "Celectra Reading",
+    "description": "Celectra reading a book in the Utopis station living quarters",
+    "tags": [
+      "celectra",
+      "carisco",
+      "space station",
+      "utopis",
+      "book 1"
+    ],
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "celectra-age8.webp",
+    "title": "Celectra at Age 8",
+    "description": "Celectra on her 8th birthday in Book 1's epilogue",
+    "tags": [
+      "celectra",
+      "carisco"
+    ],
+    "width": 1664,
+    "height": 2496
+  },
+  {
+    "file": "celectra-playing.webp",
+    "title": "Celectra at Age 8 Playing",
+    "description": "Celectra playing on the floor",
+    "tags": [
+      "celectra",
+      "carisco"
+    ],
+    "width": 672,
+    "height": 1000
+  },
+  {
+    "file": "celectra-karate.webp",
+    "title": "Celectra karate",
+    "description": "Celectra practicing sundome karate",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "karate"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "sparring-solo.mp4",
+    "title": "Celectra sparring solo",
+    "description": "Celectra practicing by herself in the dojo",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "karate"
+    ],
+    "width": 1024,
+    "height": 1536,
+    "poster": "sparring-solo.webp"
+  },
+  {
+    "file": "celectra-practicing.mp4",
+    "title": "Celectra practicing",
+    "description": "Celectra practicing karate",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "karate"
+    ],
+    "width": 720,
+    "height": 1080,
+    "poster": "celectra-self-sparing.webp"
+  },
+  {
+    "file": "celectra-self-sparing.webp",
+    "title": "Celectra Self-Sparring",
+    "description": "Celectra practicing karate by herself.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "karate"
+    ],
+    "width": 720,
+    "height": 1080
+  },
+  {
+    "file": "celectra-vs-aulii.mp4",
+    "title": "Celectra vs. Aulii",
+    "description": "Celectra sparring against Aulii in the dojo",
+    "tags": [
+      "celectra",
+      "carisco",
+      "aulii",
+      "Vongphachanh",
+      "athletic activities",
+      "karate"
+    ],
+    "width": 1226,
+    "height": 1283,
+    "poster": "celectra-vs-aulii.webp"
+  },
+  {
+    "file": "karate1.mp4",
+    "title": "Celectra vs. Aulii",
+    "description": "Celectra sparring, seamless transition from asynchronous to synchronous movements",
+    "tags": [
+      "celectra",
+      "carisco",
+      "aulii",
+      "Vongphachanh",
+      "athletic activities",
+      "karate"
+    ],
+    "width": 1024,
+    "height": 1536,
+    "poster": "karate1.webp"
+  },
+  {
+    "file": "acrobatics1.webp",
+    "title": "Celectra acrobatics",
+    "description": "Celectra practicing acrobatics",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "acrobatics"
+    ],
+    "width": 688,
+    "height": 1000
+  },
+  {
+    "file": "acrobatics2.webp",
+    "title": "Celectra Acrobatics",
+    "description": "Celectra practicing acrobatics.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "acrobatics"
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "dance.mp4",
+    "title": "Celectra dance",
+    "description": "Celectra practicing dance",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "dance"
+    ],
+    "width": 1024,
+    "height": 1536,
+    "poster": "dance.webp"
+  },
+  {
+    "file": "dance2.mp4",
+    "title": "Celectra dance",
+    "description": "Celectra practicing dance",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "dance"
+    ],
+    "width": 1024,
+    "height": 1536,
+    "poster": "dance2.webp"
+  },
+  {
+    "file": "celectra-studio.webp",
+    "title": "Celectra in Studio",
+    "description": "Celectra practicing dance in the studio",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "dance",
+      "book2"
+    ],
+    "width": 3552,
+    "height": 4736
+  },  
+  {
+    "file": "gymnastics.webp",
+    "title": "Celectra gymnastics",
+    "description": "Celectra practicing gymnastics",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "gymnastics"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "gymnastics2.webp",
+    "title": "Celectra Gymnastics",
+    "description": "Celectra practicing gymnastics.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "gymnastics"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "swim.webp",
+    "title": "Celectra swimming",
+    "description": "Celectra at swim practice",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "swimming"
+    ],
+    "width": 915,
+    "height": 915
+  },
+  {
+    "file": "swim2.webp",
+    "title": "Celectra Swimming",
+    "description": "Celectra at swim practice.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "athletic activities",
+      "swimming"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "yoga.webp",
+    "title": "Celectra yoga",
+    "description": "Celectra practicing yoga",
+    "tags": [
+      "celectra",
+      "carisco",
+      "yoga",
+      "activity",
+      "athletic activities",
+      "exercise"
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "splits.webp",
+    "title": "Splits",
+    "description": "A flexibility practice involving the splits.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "activity",
+      "athletic activities",
+      "exercise",
+      "flexibility"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "tri-yoga.webp",
+    "title": "Yoga",
+    "description": "A yoga practice.",
+    "tags": [
+      "keahi-calder",
+      "saoirse",
+      "kalea",
+      "indigo",
+      "yoga",
+      "activity",
+      "exercise"
+    ],
+    "width": 843,
+    "height": 1264
+  },
+  {
+    "file": "celectra-with-maya.webp",
+    "title": "Celectra at babysitter's",
+    "description": "Celectra at Lira and Maya's house as Lira babysits them.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "maya",
+      "keahi",
+      "babysitting"
+    ],
+    "width": 546,
+    "height": 546
+  },
+  {
+    "file": "celectra-book2-alt.webp",
+    "title": "Celectra at age fourteen",
+    "description": "Celectra at age fourteen",
+    "tags": [
+      "celectra",
+      "carisco",
+      "book 2"
+    ],
+    "width": 832,
+    "height": 1213
+  },
+  {
+    "file": "besties.webp",
+    "title": "Celectra at age fifteen",
+    "description": "Celectra at age fifteen with Stan and Ananya",
+    "tags": [
+      "celectra",
+      "carisco",
+      "stan",
+      "ananya",
+      "patel"
+    ],
+    "width": 1538,
+    "height": 1023
+  },
+  {
+    "file": "chilling-age18.webp",
+    "title": "Celectra chilling",
+    "description": "Celectra relaxing on her bed",
+    "tags": [
+      "celectra",
+      "carisco",
+      "new eden"
+    ],
+    "width": 1184,
+    "height": 864
+  },
+  {
+    "file": "celectra-pregnant.webp",
+    "title": "Celectra Pregnant",
+    "description": "Celectra carrying twins in her right body.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "new eden",
+      "twins",
+      "pregnant",
+      "book 3"
+    ],
+    "width": 1664,
+    "height": 2469
+  },
+  {
+    "file": "celectra-pregnant2.webp",
+    "title": "Celectra Pregnant",
+    "description": "Celectra carrying twins in her right body.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "twins",
+      "pregnant",
+      "book 3"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "dancing-with-jaxon.webp",
+    "title": "Dancing with Jaxon",
+    "description": "Celectra and Jaxon dancing at the Nexus in New Eden.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "jaxon",
+      "bowers",
+      "new eden",
+      "nexus",
+      "book 3"
+    ],
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "file": "celectra-working.webp",
+    "title": "Celectra working",
+    "description": "Celectra working in the tech lab at the Science and Technology Center in New Eden.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "new eden",
+      "tech lab",
+"book 3"
+    ],
+    "width": 1025,
+    "height": 1534
+  },
+  {
+    "file": "celectra-age32.webp",
+    "title": "Celectra at Age 32",
+    "description": "Celectra in her thirties, showing the passage of time.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "new eden",
+      "tech lab",
+      "book 4"
+    ],
+    "width": 1664,
+    "height": 2496
+  },
+  {
+    "file": "celectra-reclining.webp",
+    "title": "Celectra at Age 64",
+    "description": "Celectra in her sixties, showing the passage of time.",
+    "tags": [
+      "celectra",
+      "carisco",
+      "new eden",
+      "home",
+      "book 9"
+    ],
+    "width": 5472,
+    "height": 3072
+  },  
+  {
+    "file": "ananya-chenwei.webp",
+    "title": "Ananya and Chen Wei",
+    "description": "Ananya and Chen Wei at the Nexus in New Eden.",
+    "tags": [
+      "ananya",
+      "patel",
+      "chen wei",
+      "nexus",
+      "new eden",
+      "book 3"
+    ],
+    "width": 3552,
+    "height": 4736
+  },
+  {
+    "file": "xan-birthday.webp",
+    "title": "Xan's 7th Birthday",
+    "description": "Xan's birthday party in the cave.",
+    "tags": [
+      "xan",
+"carisco",
+      "birthday",
+      "cave",
+      "book 2"
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "xan-chime.webp",
+    "title": "Xan playing with chime",
+    "description": "Xan playing with the chime in the cave.",
+    "tags": [
+      "xan",
+      "carisco",
+      "chime",
+      "cave",
+      "book 2"
+    ],
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "file": "xan-age7.webp",
+    "title": "Xan playing",
+    "description": "Xan playing a video game at home.",
+    "tags": [
+      "xan",
+      "carisco",
+      "playing",
+      "childhood home"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "xan-alt.webp",
+    "title": "Xan playing",
+    "description": "Xan playing the glockenspiel in a cave.",
+    "tags": [
+      "xan",
+      "carisco",
+      "playing",
+      "cave",
+      "glockenspiel"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "xan-duska-playing.webp",
+    "title": "Xan and Duška playing",
+    "description": "Xan playing a video game at Duška's house.",
+    "tags": [
+      "xan",
+      "duška",
+      "santoso",
+      "playing",
+      "childhood home",
+      "carisco"
+    ],
+    "width": 1186,
+    "height": 784
+  },
+  {
+    "file": "xan-floating.webp",
+    "title": "Xan at the grotto",
+    "description": "Xan relaxing in the geothermal pool",
+    "tags": [
+      "xan",
+      "grotto",
+      "carisco"
+    ],
+    "width": 720,
+    "height": 1080
+  },
+  {
+    "file": "carisco-family.webp",
+    "title": "The Carisco Family Portrait",
+    "description": "A formal portrait of the Carisco family from Book 2, showing the growing family.",
+    "tags": [
+      "carisco",
+      "family",
+      "portrait",
+      "book 2"
+    ],
+    "width": 864,
+    "height": 1232
+  },
+  {
+    "file": "carisco-family-cave.webp",
+    "title": "The Carisco Family Portrait",
+    "description": "A snapshot of the Carisco family from Book 2, showing the growing family in the cave.",
+    "tags": [
+      "carisco",
+      "family",
+      "portrait",
+      "book 2",
+      "cave"
+    ],
+    "width": 832,
+    "height": 1040
+  },
+  {
+    "file": "chen-celectra-video-chat.webp",
+    "title": "Chen and Celectra Video Chat",
+    "description": "A video chat between Chen and Celectra.",
+    "tags": [
+      "yuki",
+      "chen",
+      "celectra",
+      "carisco",
+      "video chat",
+      "book 5"
+    ],
+    "width": 1248,
+    "height": 832
+  },
+  {
+    "file": "zoe-age36.webp",
+    "title": "Dr. Zoë Kret",
+    "description": "A portrait of Dr. Zoë Kret at age 36 in Book 1",
+    "tags": [
+      "zoë",
+      "carisco",
+      "kret",
+      "portrait",
+      "book 1"
+    ],
+    "width": 1028,
+    "height": 1530
+  },
+  {
+    "file": "bowers-home.webp",
+    "title": "Bowers Home",
+    "description": "Exterior view of Celectra and Jaxon's home.",
+    "tags": [
+      "bowers",
+      "home",
+      "house",
+      "new eden",
+      "ares"
+    ],
+    "width": 434,
+    "height": 434
+  },
+  {
+    "file": "jaxon-age12.webp",
+    "title": "Jaxon at age 12",
+    "description": "Jaxon at age 12.",
+    "tags": [
+      "bowers",
+      "jaxon",
+      "youth",
+      "new eden",
+      "ares"
+    ],
+    "width": 630,
+    "height": 1260
+  },
+  {
+    "file": "bowers-living-room.webp",
+    "title": "Bowers Living Room",
+    "description": "Interior view of Celectra and Jaxon's home.",
+    "tags": [
+      "bowers",
+      "carisco",
+      "carisco-bowers",
+      "home",
+      "house",
+      "new eden",
+      "ares"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "bowers-babies.webp",
+    "title": "Jenni and Xara Bowers as Babies",
+    "description": "Celectra's identical twin babies, Jenni Jo and Xara Zo Bowers as babies.",
+    "tags": [
+      "jenni jo",
+      "xara zo",
+      "bowers",
+      "carisco",
+      "carisco-bowers",
+      "baby",
+      "babies"
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "jenni-xara-first-birthday.mp4",
+    "title": "Jenni and Xara Bowers 1st Birthday",
+    "description": "Celectra's identical twin babies, Jenni Jo and Xara Zo Bowers one-year-old.",
+    "tags": [
+      "jenni jo",
+      "xara zo",
+      "bowers",
+      "carisco",
+      "carisco-bowers",
+      "toddlers",
+      "toddler",
+      "birthday"
+    ],
+    "width": 1237,
+    "height": 928,
+    "poster": "jenni-xara-first-birthday.webp"
+  },
+  {
+    "file": "wedding.webp",
+    "title": "Bowers Wedding",
+    "description": "Celectra and Jaxon getting married.",
+    "tags": [
+      "celectra",
+      "jaxon",
+      "bowers",
+      "carisco",
+      "carisco-bowers",
+      "wedding",
+      "new eden",
+      "ares",
+"book 3"
+    ],
+    "width": 1000,
+    "height": 672
+  },
+  {
+    "file": "bowers-twins.webp",
+    "title": "Jenni and Xara Bowers at Age Seven",
+    "description": "Celectra's identical twin girls, Jenni Jo and Xara Zo Bowers at age seven.",
+    "tags": [
+      "jenni jo",
+      "xara zo",
+      "bowers",
+      "carisco",
+      "carisco-bowers",
+      "book 4"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "bowers-evening.webp",
+    "title": "Bowers Family",
+    "description": "Candid photo of the Bowers relaxing before bed.",
+    "tags": [
+      "jenni jo",
+      "xara zo",
+      "bowers",
+      "celectra",
+      "jaxon",
+      "carisco",
+      "carisco-bowers",
+      "book 4"
+    ],
+    "width": 845,
+    "height": 634
+  },
+  {
+    "file": "bowers-lazy-afternoon.webp",
+    "title": "Bowers Family",
+    "description": "Candid photo of the Bowers relaxing at home.",
+    "tags": [
+      "jenni jo",
+      "xara zo",
+      "bowers",
+      "celectra",
+      "jaxon",
+      "carisco",
+      "carisco-bowers",
+      "book 4"
+    ],
+    "width": 845,
+    "height": 634
+  },
+  {
+    "file": "xara-jenni-podchair.webp",
+    "title": "Reading Twins",
+    "description": "Seven-year-old twins reading",
+    "tags": [
+      "jenni jo",
+      "xara zo",
+      "reading",
+      "pod chair",
+      "book 4",
+      "carisco",
+      "carisco-bowers"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "xara-and-jenni.webp",
+    "title": "Xara and Jenni",
+    "description": "Portrait of Xara and Jenni at age 7 in book 4.",
+    "tags": [
+      "xara zo",
+      "jenni jo",
+      "book 4",
+      "carisco",
+      "carisco-bowers"
+    ],
+    "width": 928,
+    "height": 1152
+  },
+  {
+    "file": "jennijo-age7.webp",
+    "title": "Jenni Jo at Age 7",
+    "description": "Portrait of Jenni Jo at age 7 in book 4.",
+    "tags": [
+      "jenni jo",
+      "computer lab",
+      "book 4",
+      "carisco",
+      "carisco-bowers"
+    ],
+    "width": 648,
+    "height": 1000
+  },
+  {
+    "file": "girls-day-out.webp",
+    "title": "Three Generations of women doing yoga",
+    "description": "A portrait of Zoë, Celectra, Jenni and Xara (age 10) doing yoga together.",
+    "tags": [
+      "xara zo",
+      "jenni jo",
+      "celectra",
+      "zoe",
+      "carisco",
+      "carisco-bowers",
+      "family"
+    ],
+    "width": 1402,
+    "height": 1122
+  },
+  {
+    "file": "girls-day-out-2.webp",
+    "title": "Three Generations of women doing yoga",
+    "description": "A portrait of Zoë, Celectra, Jenni and Xara (age 10) doing yoga together",
+    "tags": [
+      "xara zo",
+      "jenni jo",
+      "celectra",
+      "zoe",
+      "family",
+      "carisco",
+      "carisco-bowers"
+    ],
+    "width": 1024,
+    "height": 816
+  },
+  {
+    "file": "chentel-family.webp",
+    "title": "Ananya and Chen Wei with children",
+    "description": "Portrait of Ananya and Chen Wei with their family.",
+    "tags": [
+      "ananya",
+      "chen wei",
+      "tara hui",
+      "jia kiran",
+      "aditi ming",
+      "chentel",
+      "family",
+      "book 4.5"
+    ],
+    "width": 1448,
+    "height": 1086
+  },
+  {
+    "file": "aditi-baby.webp",
+    "title": "Baby Aditi",
+    "description": "Aditi Ming as a baby.",
+    "tags": [
+      "aditi ming",
+      "chentel",
+      "family",
+      "baby"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "aditi-visiting-home.webp",
+    "title": "Aditi Visiting Home",
+    "description": "Aditi visiting her family at home.",
+    "tags": [
+      "aditi ming",
+      "chentel",
+      "family"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "jennijo-age14.webp",
+    "title": "Jenni at Age 14",
+    "description": "Portrait of Jenni at age 14 in book 5.",
+    "tags": [
+      "jenni jo",
+      "carisco",
+      "bowers",
+      "carisco-bowers",
+      "book 5"
+    ],
+    "width": 720,
+    "height": 1080
+  },
+  {
+    "file": "jenni-xara-aerial.mp4",
+    "title": "Xara and Jenni perform",
+    "description": "Portrait of Xara and Jenni at age 14 performing an aerial dance.",
+    "tags": [
+      "xara zo",
+      "jenni jo",
+      "dance",
+      "book 5",
+      "carisco",
+      "carisco-bowers"
+    ],
+    "width": 4096,
+    "height": 4096,
+    "poster": "jenni-xara-aerial.webp"
+  },
+  {
+    "file": "elara-jenni-spicy.webp",
+    "title": "Jenni and Elara as Teens",
+    "description": "Portrait of Jenni and Elara during their teenage years.",
+    "tags": [
+      "jenni jo",
+      "elara",
+      "vance",
+      "book 5",
+      "carisco",
+      "carisco-bowers"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "jenni-elara-teens.webp",
+    "title": "Jenni and Elara as Teens",
+    "description": "Jenni and Elara during their teenage years.",
+    "tags": [
+      "jenni jo",
+      "elara",
+      "vance",
+      "book 5",
+      "carisco",
+      "carisco-bowers"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "alex-and-dee.webp",
+    "title": "Uncle Alex and Aunt Dee",
+    "description": "Uncle Alex and Aunt Dee dancing at Jaxon's 10th birthday party in Book 1",
+    "tags": [
+      "alex",
+      "dee",
+      "dance",
+      "kiss",
+      "book 1",
+      "cruiz"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "dee.mp4",
+    "title": "Dee with wise words",
+    "description": "Dee speaks words of wisdom.",
+    "tags": [
+      "dee",
+      "bonzi",
+      "gardening",
+      "hydoponics",
+      "book 57",
+      "cruiz"
+    ],
+    "width": 843,
+    "height": 1264,
+    "poster": "dee.webp"
+  },
+  {
+    "file": "ani.png",
+    "title": "Artificial Neural Interface",
+    "description": "The experimental ANI device that allows neural linking between humans and Galinstanian consciousness and, eventually, Utara.",
+    "tags": [
+      "technology",
+      "ani",
+      "interface"
+    ],
+    "width": 1205,
+    "height": 722
+  },
+  {
+    "file": "anis.webp",
+    "title": "Artificial Neural Interfaces",
+    "description": "Artificial Neural Interface devices.",
+    "tags": [
+      "technology",
+      "ani",
+      "interface"
+    ],
+    "width": 2735,
+    "height": 1126
+  },
+  {
+    "file": "ani-sun-hat-femme.png",
+    "title": "Artificial Neural Interface (gen 2)",
+    "description": "The experimental ANI device that allows neural linking between humans and Galinstanian consciousness and, eventually, Utara.",
+    "tags": [
+      "technology",
+      "ani",
+      "interface",
+      "sun hat",
+      "femme"
+    ],
+    "width": 1199,
+    "height": 1312
+  },
+  {
+    "file": "ani-sun-hat-uni.png",
+    "title": "Artificial Neural Interface (gen 2)",
+    "description": "The experimental ANI device that allows neural linking between humans and Galinstanian consciousness and, eventually, Utara.",
+    "tags": [
+      "technology",
+      "ani",
+      "interface",
+      "sun hat",
+      "uni"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "celectra_cabinet.png",
+    "title": "Celectra's Cabinet of Stones",
+    "description": "An illuminated cabinet containing Celectra's rock collection including large, precious stones that Galanstanians leave behind as insoluble waste.",
+    "tags": [
+      "celectra",
+      "rocks",
+      "stones",
+      "cabinet",
+      "collection"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "celectrum.mp4",
+    "title": "Celectrum",
+    "description": "An instrument invented by Jaxon in book 2",
+    "tags": [
+      "celectrum",
+      "instrument",
+      "music"
+    ],
+    "width": 832,
+    "height": 1248,
+    "poster": "celectrum.jpg"
+  },
+  {
+    "file": "ananya-age9.webp",
+    "title": "Ananya at age 9",
+    "description": "Ananya at age 9",
+    "tags": [
+      "ananya",
+      "patel",
+      "book 1"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "ananya-alt.webp",
+    "title": "Ananya at age 12",
+    "description": "Ananya at age 12 living on Utopis",
+    "tags": [
+      "ananya",
+      "patel",
+      "utopis"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "ananya-age16.mp4",
+    "title": "Ananya at age 16",
+    "description": "Ananya at age 16 living in New Eden",
+    "tags": [
+      "ananya",
+      "patel",
+      "new eden"
+    ],
+    "width": 1024,
+    "height": 1536,
+    "poster": "ananya-age16.webp"
+  },
+  {
+    "file": "chenwei-age10.webp",
+    "title": "Chen Wei at age 10",
+    "description": "Chen Wei practicing acrobatics at age 10",
+    "tags": [
+      "chen wei",
+      "book 1",
+      "athletic activities"
+    ],
+    "width": 1664,
+    "height": 928
+  },
+  {
+    "file": "chenwei-alt.webp",
+    "title": "Chen Wei at age 10",
+    "description": "Chen Wei practicing acrobatics at age 10",
+    "tags": [
+      "chen wei",
+      "book 1",
+      "athletic activities"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "hiro-aulii.webp",
+    "title": "Hiro and Aulii Vongphachanh",
+    "description": "Hiro and Aulii sparing in their yard",
+    "tags": [
+      "hiro",
+      "aulii",
+      "Vongphachanh",
+      "karate",
+      "athletic activities"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "hiro-kisa.webp",
+    "title": "Hiro and Sensei Kisa",
+    "description": "Sensei Kisa teaching Hiro at the dojo",
+    "tags": [
+      "hiro",
+      "kisa",
+      "dojo",
+      "karate",
+      "athletic activities"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "kowan-playing.webp",
+    "title": "Kowan playing",
+    "description": "Kowan playing in his living room",
+    "tags": [
+      "kowan",
+      "elian",
+      "playing",
+      "book 2"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "duska-book2-alt.webp",
+    "title": "Duška at age 5",
+    "description": "Duška at age 5",
+    "tags": [
+      "duška",
+      "santoso",
+      "book 2"
+    ],
+    "width": 896,
+    "height": 1184
+  },
+  {
+    "file": "duska-xan-playing.webp",
+    "title": "Duška and Xan playing",
+    "description": "Duška at age 5 playing with 6-year-old Xan",
+    "tags": [
+      "duška",
+      "santoso",
+      "xan",
+      "carisco",
+      "book 2"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "duska-dancing.webm",
+    "title": "Duška dancing",
+    "description": "Duška at age 5 dancing in a studio at the Activity Center",
+    "tags": [
+      "duška",
+      "santoso",
+      "activity center",
+      "dancing",
+      "athletic activities",
+      "book 2"
+    ],
+    "width": 720,
+    "height": 960,
+    "poster": "duska-dance.webp"
+  },
+  {
+    "file": "duska-dance.webp",
+    "title": "Duska Dancing",
+    "description": "Duska dancing at the activity center.",
+    "tags": [
+      "duska",
+      "santoso",
+      "activity center",
+      "dancing",
+      "athletic activities",
+      "book 2"
+    ],
+    "width": 720,
+    "height": 960
+  },
+  {
+    "file": "xan-duska-oxi.mp4",
+    "title": "Duška and Xan with with Oxi",
+    "description": "Duška and Xan playing with with Oxi at home",
+    "tags": [
+      "duška",
+      "santoso",
+      "xan",
+      "carisco",
+      "oxi",
+      "book 4"
+    ],
+    "width": 672,
+    "height": 1000,
+    "poster": "xan-duska-oxi.webp"
+  },
+  {
+    "file": "baby-oxion.webp",
+    "title": "Baby Oxion",
+    "description": "Baby Oxion, the child of Duška and Xan in a basinet",
+    "tags": [
+      "baby",
+      "oxi",
+      "oxion",
+      "book 4"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "ethan-age10.webp",
+    "title": "Ethan at age 10",
+    "description": "Ethan at age 10",
+    "tags": [
+      "ethan",
+      "johnson",
+      "book 2"
+    ],
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "file": "ethan-and-emma.webp",
+    "title": "Ethan and Emma at age 6",
+    "description": "Ethan and Emma at age 6",
+    "tags": [
+      "ethan",
+      "emma",
+      "johnson",
+      "book 2"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "nyanhial-ethan.webp",
+    "title": "Nyanhial and Ethan",
+    "description": "Nyanhial and Ethan ready for the Nexus in New Eden",
+    "tags": [
+      "nyanhial",
+      "dok",
+      "ethan",
+      "johnson",
+      "book 4"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "ethan-nyanhial.webp",
+    "title": "Nyanhial and Ethan",
+    "description": "Nyanhial and Ethan as young adults in love",
+    "tags": [
+      "nyanhial",
+      "dok",
+      "ethan",
+      "johnson",
+      "book 4"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "ethan-nyanhial-with-baby.webp",
+    "title": "Ethan and Nyanhial with Baby",
+    "description": "Ethan and Nyanhial with their baby",
+    "tags": [
+      "ethan",
+      "johnson",
+      "nyanhial",
+      "dok",
+      "baby",
+      "book 4"
+    ],
+    "width": 1028,
+    "height": 1530
+  },
+  {
+    "file": "hiro-kowan.webp",
+    "title": "Hiro and Kowan",
+    "description": "Hiro and Kowan at the Nexus in New Eden",
+    "tags": [
+      "hiro",
+      "vongphachanh",
+      "kowan",
+      "elian",
+      "new eden",
+      "nexus"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "hiro-kowan-first-kiss.webp",
+    "title": "Hiro and Kowan's First Kiss",
+    "description": "Hiro and Kowan's First Kiss at the Nexus in New Eden",
+    "tags": [
+      "hiro",
+      "vongphachanh",
+      "kowan",
+      "elian",
+      "new eden",
+      "nexus"
+    ],
+    "width": 5024,
+    "height": 3360
+  },
+  {
+    "file": "sofia-hiro-kowan-throuple.webp",
+    "title": "Hiro, Sofia, and Kowan walking together",
+    "description": "A throuple, Hiro, Sofia, and Kowan, walking together outside the Nexus in New Eden",
+    "tags": [
+      "hiro",
+      "vongphachanh",
+      "kowan",
+      "elian",
+      "sofia",
+      "patel",
+      "new eden",
+      "nexus",
+      "throuple",
+      "book 4"
+    ],
+    "width": 3552,
+    "height": 4736
+  },
+  {
+    "file": "throuple-breakfast.webp",
+    "title": "Hiro, Sofia, and Kowan at breakfast",
+    "description": "A throuple, Hiro, Sofia, and Kowan, ready for breakfast in New Eden",
+    "tags": [
+      "hiro",
+      "vongphachanh",
+      "kowan",
+      "elian",
+      "sofia",
+      "patel",
+      "new eden",
+      "nexus",
+      "throuple",
+      "book 4"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "kowan-sofia-hiro.mp4",
+    "title": "Hiro, Sofia, and Kowan together",
+    "description": "A throuple, Hiro, Sofia, and Kowan, saying goodbye before work in New Eden",
+    "tags": [
+      "hiro",
+      "vongphachanh",
+      "kowan",
+      "elian",
+      "sofia",
+      "patel",
+      "new eden",
+      "nexus",
+      "throuple",
+      "book 4"
+    ],
+    "width": 3360,
+    "height": 5024,
+    "poster": "kowan-sofia-hiro.webp"
+  },    
+  {
+    "file": "swimming-hole.webp",
+    "title": "The Swimming Hole",
+    "description": "The swimming hole and entrance to the extensive cave system explored over fourteen years. These caves hold ancient Galinstanian secrets.",
+    "tags": [
+      "environment",
+      "cave",
+      "exploration",
+      "ancient"
+    ],
+    "width": 992,
+    "height": 736
+  },
+  {
+    "file": "cave.png",
+    "title": "Boreshaft Entrance",
+    "description": "The Boreshaft Entrance to the Deep Caves",
+    "tags": [
+      "environment",
+      "cave",
+      "exploration",
+      "ancient"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "cave-system.webp",
+    "title": "The Deep Caves",
+    "description": "The extensive cave system explored over fourteen years. These caves hold ancient Galinstanian secrets.",
+    "tags": [
+      "environment",
+      "cave",
+      "exploration",
+      "ancient"
+    ],
+    "width": 921,
+    "height": 1152
+  },
+  {
+    "file": "hub-sketch.webp",
+    "title": "Glide Pod Hub Sketch",
+    "description": "A sketch of the glide pod hub.",
+    "tags": [
+      "glide pod",
+      "hub",
+      "sketch"
+    ],
+    "width": 1024,
+    "height": 559
+  },
+  {
+    "file": "strider.webp",
+    "title": "Strider",
+    "description": "An illustration of a strider.",
+    "tags": [
+      "strider",
+      "transport",
+      "new eden"
+    ],
+    "width": 807,
+    "height": 450
+  },
+  {
+    "file": "galinstanian.jpg",
+    "title": "Galinstanian Being",
+    "description": "A rare capture of a Galinstanian in their natural form, displaying the characteristic quicksilver reflections.",
+    "tags": [
+      "galinstanian",
+      "alien",
+      "species",
+      "stan"
+    ],
+    "width": 768,
+    "height": 512
+  },
+  {
+    "file": "galinstanian-cross-section.webp",
+    "title": "Galinstanian Cross-Section",
+    "description": "A cross-section diagram of Galinstanian anatomy.",
+    "tags": [
+      "galinstanian",
+      "alien",
+      "species",
+      "anatomy"
+    ],
+    "width": 1408,
+    "height": 768
+  },
+  {
+    "file": "bismuth-vein.webp",
+    "title": "Bismuth Vein",
+    "description": "A bismuth vein in the rock.",
+    "tags": [
+      "bismuth",
+      "geology",
+      "rocks",
+      "minerals"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "cryo-silk.webp",
+    "title": "Cryo-Silk",
+    "description": "A sample of cryo-silk.",
+    "tags": [
+      "cryo-silk",
+      "technology",
+      "material"
+    ],
+    "width": 1792,
+    "height": 2400
+  },
+  {
+    "file": "grotto.webp",
+    "title": "Grotto",
+    "description": "The subterrainian geothermal pool grotto",
+    "tags": [
+      "cave",
+      "grotto",
+      "pool",
+      "geothermal"
+    ],
+    "width": 843,
+    "height": 1264
+  },
+  {
+    "file": "listener-corps.png",
+    "title": "Listener Corps Emblem",
+    "description": "The elite Listener Corps, trained to communicate with Galinstanian consciousness through neural interfaces.",
+    "tags": [
+      "listener corps",
+      "organization",
+      "elite"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "maya-painting.webp",
+    "title": "Maya Painting",
+    "description": "Maya creating a fingerpaint masterpiece at age 6.",
+    "tags": [
+      "maya",
+      "keahi",
+      "paint",
+      "childhood",
+      "book 1"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "maya-drawing.webp",
+    "title": "Maya Drawing",
+    "description": "Maya drawing Stan at age 14 (book 2).",
+    "tags": [
+      "maya",
+      "keahi",
+      "drawing",
+      "childhood",
+      "book 1"
+    ],
+    "width": 720,
+    "height": 1080
+  },
+  {
+    "file": "lira-maya-relaxing.webp",
+    "title": "Maya and Lira Relaxing",
+    "description": "Maya and Lira relaxing together.",
+    "tags": [
+      "maya",
+      "lira",
+      "keahi",
+      "relaxing",
+      "nexus"
+    ],
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "file": "sam-altr.webp",
+    "title": "Sam Childhood",
+    "description": "Sam as a toddler on Utopis.",
+    "tags": [
+      "sam",
+      "calder",
+      "utopis",
+      "homework"
+    ],
+    "width": 928,
+    "height": 928
+  },
+  {
+    "file": "sam-alt-12.webp",
+    "title": "Sam Childhood",
+    "description": "Sam doing homework on Utopis.",
+    "tags": [
+      "sam",
+      "calder",
+      "utopis",
+      "homework"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "sam-masc-age12.webp",
+    "title": "Sam Childhood",
+    "description": "Sam masculine at age 12 (no wig).",
+    "tags": [
+      "sam",
+      "calder",
+      "utopis",
+      "homework"
+    ],
+    "width": 1664,
+    "height": 2512
+  },
+  {
+    "file": "sam-alt.webp",
+    "title": "Sam Homework",
+    "description": "Sam doing homework on Utopis.",
+    "tags": [
+      "sam",
+      "calder",
+      "utopis",
+      "homework"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "sam-book1-alt.webp",
+    "title": "Sam playing",
+    "description": "Sam playing on Utopis.",
+    "tags": [
+      "sam",
+      "calder",
+      "utopis",
+      "homework"
+    ],
+    "width": 832,
+    "height": 1216
+  },
+  {
+    "file": "sam-age11.webp",
+    "title": "Sam playing dressup",
+    "description": "Sam playing dressup on Utopis.",
+    "tags": [
+      "sam",
+      "calder",
+      "utopis",
+      "playing"
+    ],
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "file": "sam-book2-alt.webp",
+    "title": "Sam Age 12",
+    "description": "Sam using a holopad.",
+    "tags": [
+      "sam",
+      "calder",
+      "utopis",
+      "homework"
+    ],
+    "width": 832,
+    "height": 1216
+  },
+  {
+    "file": "maya-and-sam.webp",
+    "title": "Maya and Sam",
+    "description": "Maya and Sam at the Samaya Gallery and Museum of Integration's grand opening between books 4 and 5.",
+    "tags": [
+      "maya",
+      "keahi",
+      "sam",
+      "calder",
+      "gallery",
+      "museum",
+      "Integration",
+      "new eden"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "sam-and-maya.mp4",
+    "title": "Sam and Maya",
+    "description": "Sam and Maya celebrating the grand opening of the Samaya Gallery and Museum of Integration between books 4 and 5.",
+    "tags": [
+      "maya",
+      "keahi",
+      "sam",
+      "calder",
+      "gallery",
+      "museum",
+      "Integration",
+      "new eden"
+    ],
+    "width": 1024,
+    "height": 1536,
+    "poster": "sam-and-maya.webp"
+  },
+  {
+    "file": "leila-alt.webp",
+    "title": "Leila at age 15",
+    "description": "Leila at age 15 practicing karate in the dojo",
+    "tags": [
+      "leila",
+      "al-farsi",
+      "book 2",
+      "karate",
+      "athletic activities"
+    ],
+    "width": 807,
+    "height": 450
+  },
+  {
+    "file": "logic-in-motion.webp",
+    "title": "Logic animated in the desert",
+    "description": "Logic animated in the desert",
+    "tags": [
+      "logic",
+      "galinstanian",
+      "alien",
+      "book 3"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "kiri.webp",
+    "title": "Kiri",
+    "description": "Kiri in the cave",
+    "tags": [
+      "kiri",
+      "galinstanian",
+      "alien",
+      "book 3"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "nyanhial-nhial.mp4",
+    "title": "Nyanhial & Nhial",
+    "description": "Nyanhial & Nhial doing schoolwork",
+    "tags": [
+      "nyanhial",
+      "nhial",
+      "dok",
+      "book 1"
+    ],
+    "width": 1086,
+    "height": 1448,
+    "poster": "nyanhial-nhial.webp"
+  },
+  {
+    "file": "nyanhial-age8.webp",
+    "title": "Nyanhial Chilling",
+    "description": "Nyanhial relaxing at home",
+    "tags": [
+      "nyanhial",
+      "dok",
+      "book 1"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "nyanhial-soccer.webp",
+    "title": "Nyanhial Soccer",
+    "description": "Nyanhial on the soccer field",
+    "tags": [
+      "nyanhial",
+      "dok",
+      "book 2",
+      "soccer"
+    ],
+    "width": 1023,
+    "height": 1537
+  },
+  {
+    "file": "oxi-age7-grotto.webp",
+    "title": "Oxi at the grotto",
+    "description": "Oxi getting into the grotto hot pool",
+    "tags": [
+      "oxi",
+      "carisco",
+      "grotto"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "oxi-grotto.webp",
+    "title": "Oxi at the grotto",
+    "description": "Oxi floating in the geothermal pool",
+    "tags": [
+      "oxi",
+      "carisco",
+      "grotto"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "roan-in-office.webp",
+    "title": "Roan in the office",
+    "description": "Roan working in her office",
+    "tags": [
+      "evelyn",
+      "roan",
+      "book 3"
+    ],
+    "width": 1195,
+    "height": 896
+  },
+  {
+    "file": "sofia-age9.webp",
+    "title": "Sofia reading",
+    "description": "Sofia reading her holopad before bed.",
+    "tags": [
+      "sofia",
+      "patel",
+      "reading",
+      "holopad",
+      "childhood"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "holopad.webp",
+    "title": "Holopad",
+    "description": "A handheld holopad.",
+    "tags": [
+      "technology",
+      "holopad"
+    ],
+    "width": 780,
+    "height": 1601
+  },
+  {
+    "file": "shawanna-age9.webp",
+    "title": "Shawanna at age 9",
+    "description": "Shawanna at age 9, examining a rock sample.",
+    "tags": [
+      "shawanna",
+      "morris",
+      "space station",
+      "utopis",
+      "living quarters",
+      "book 1"
+    ],
+    "width": 672,
+    "height": 1000
+  },
+  {
+    "file": "shawanna-age15.webp",
+    "title": "Shawanna at age 15",
+    "description": "Shawanna at age 15, studying in her quarters.",
+    "tags": [
+      "shawanna",
+      "morris",
+      "space station",
+      "utopis",
+      "living quarters",
+      "book 2"
+    ],
+    "width": 848,
+    "height": 1262
+  },
+  {
+    "file": "shawanna-cooking.webp",
+    "title": "Shawanna cooking",
+    "description": "Shawanna cooking in her kitchen.",
+    "tags": [
+      "shawanna",
+      "morris",
+      "space station",
+      "utopis",
+      "cooking",
+      "book 3"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "shawanna-relaxing.webp",
+    "title": "Shawanna relaxing",
+    "description": "Shawanna relaxing in the Nexus.",
+    "tags": [
+      "shawanna",
+      "morris",
+      "nexus",
+      "new eden",
+      "relaxing",
+      "book 4"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "zahara-age7.webp",
+    "title": "Zahara at age 7",
+    "description": "Zahara at age 7, playing in her living room.",
+    "tags": [
+      "zahara",
+      "solari",
+      "childhood",
+      "utopis",
+      "playing",
+      "book 1"
+    ],
+    "width": 783,
+    "height": 1174
+  },
+  {
+    "file": "zahara-celectra.webp",
+    "title": "Zahara with Celectra",
+    "description": "Zahara playing in her living room with Celectra.",
+    "tags": [
+      "zahara",
+      "solari",
+      "childhood",
+      "utopis",
+      "playing",
+      "celectra",
+      "book 2"
+    ],
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "file": "zahara-age28.webp",
+    "title": "Zahara at age 28",
+    "description": "Zahara at age 28, relaxing at home.",
+    "tags": [
+      "zahara",
+      "solari",
+      "home",
+      "Utopis",
+      "relaxing",
+      "book 4"
+    ],
+    "width": 672,
+    "height": 1000
+  },
+  {
+    "file": "zahara-playing.mp4",
+    "title": "Zahara at age 28",
+    "description": "Zahara at age 28, playing at home.",
+    "tags": [
+      "zahara",
+      "solari",
+      "home",
+      "Utopis",
+      "playing",
+      "book 4"
+    ],
+    "width": 672,
+    "height": 1000,
+    "poster": "zahara-playing.webp"
+  },
+  {
+    "file": "zuri-age8.webp",
+    "title": "Zuri playing",
+    "description": "Zuri playing in his yard.",
+    "tags": [
+      "zuri",
+      "yazzie",
+      "childhood",
+      "new eden",
+      "ares",
+      "playing",
+      "book 2"
+    ],
+    "width": 783,
+    "height": 1174
+  },
+  {
+    "file": "zuri-age8-nexus.webp",
+    "title": "Zuri at Age 8",
+    "description": "Zuri at the Nexus.",
+    "tags": [
+      "zuri",
+      "yazzie",
+      "childhood",
+      "new eden",
+      "nexus",
+      "book 2"
+    ],
+    "width": 720,
+    "height": 1080
+  },
+  {
+    "file": "zuri-shandi.mp4",
+    "title": "Zuri with Shandi",
+    "description": "Zuri at home tickling his baby sister, Shandi.",
+    "tags": [
+      "zuri",
+      "shandi",
+      "yazzie",
+      "childhood",
+      "new eden",
+      "nexus",
+      "book 2"
+    ],
+    "width": 5024,
+    "height": 3360,
+    "poster": "zuri-shandi.webp"
+  },
+  {
+    "file": "zuri-playing.webp",
+    "title": "Zuri Playing",
+    "description": "Zuri playing in his yard.",
+    "tags": [
+      "zuri",
+      "childhood",
+      "new eden",
+      "ares",
+      "book 2"
+    ],
+    "width": 720,
+    "height": 1080
+  },
+  {
+    "file": "zuri-emma-with-twins.mp4",
+    "title": "Zuri, Emma, and the Twins",
+    "description": "Zuri, Emma, and the twins playing together.",
+    "tags": [
+      "zuri",
+      "yazzie",
+      "emma",
+      "johnson",
+      "twins",
+      "book 4"
+    ],
+    "width": 1536,
+    "height": 1024,
+    "poster": "zuri-emma-with-twins.webp"
+  },
+  {
+    "file": "extended-blended-family.webp",
+    "title": "Extended Blended Family",
+    "description": "A portrait of an extended blended family.",
+    "tags": [
+      "ethan",
+      "emma",
+      "johnson",
+      "zuri",
+      "yazzie",
+      "nyanhial",
+      "dok",
+      "family",
+      "blended",
+      "new eden",
+      "book 4"
+    ],
+    "width": 4992,
+    "height": 3360
+  },
+  {
+    "file": "shandi-teaching.mp4",
+    "title": "Shandi Teaching Acrobatics",
+    "description": "Shandi teaching a student acrobatics.",
+    "tags": [
+      "shandi",
+      "yazzie",
+      "teaching",
+      "acrobatics",
+      "new eden",
+      "activity center",
+      "activity",
+      "book 5"
+    ],
+    "width": 3360,
+    "height": 4492,
+    "poster": "shandi-teaching.webp"
+  },
+  {
+    "file": "andy-stretching.webp",
+    "title": "Andy stretching",
+    "description": "Andy stretching in the morning.",
+    "tags": [
+      "andy",
+      "vogel",
+      "childhood",
+      "new eden",
+      "book 6"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "andy-acrobatics.webp",
+    "title": "Andy doing acrobatics",
+    "description": "Andy doing acrobatics at the activity center.",
+    "tags": [
+      "andy",
+      "vogel",
+      "childhood",
+      "new eden",
+      "book 7"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "elara-age8.mp4",
+    "title": "Elara at age 8",
+    "description": "Elara at age 8, playing in her living room.",
+    "tags": [
+      "elara",
+      "vance",
+      "childhood",
+      "new eden",
+      "book 4"
+    ],
+    "width": 843,
+    "height": 1264,
+    "poster": "elara-age8.webp"
+  },
+  {
+    "file": "xara-kael-age14.webp",
+    "title": "Xara and Kael at age 14",
+    "description": "Xara and Kael at age 14, young love.",
+    "tags": [
+      "xara",
+      "bowers",
+      "kael",
+      "aoki",
+      "childhood",
+      "new eden",
+      "book 5"
+    ],
+    "width": 1664,
+    "height": 2496
+  },
+  {
+    "file": "jenni-elara-pregnant.webp",
+    "title": "Jenni and Elara as young adults",
+    "description": "Portrait of Jenni and Elara during Jenni's pregnancy.",
+    "tags": [
+      "jenni jo",
+      "bowers",
+      "elara",
+      "vance",
+      "pregnancy",
+      "book 6"
+    ],
+    "width": 843,
+    "height": 1264
+  },
+  {
+    "file": "xara-kael-age21.mp4",
+    "title": "Xara and Kael at age 21",
+    "description": "Xara and Kael at age 21, in their early twenties.",
+    "tags": [
+      "xara",
+      "bowers",
+      "kael",
+      "aoki",
+      "book 6",
+      "new eden"
+    ],
+    "width": 720,
+    "height": 1080,
+    "poster": "xara-kael-age21.webp"
+  },
+  {
+    "file": "xara-pregnant.webp",
+    "title": "Xara at age 21",
+    "description": "Xara at age 21, pregnant with Jasper.",
+    "tags": [
+      "xara",
+      "bowers",
+      "pregnancy",
+      "book 6"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "jasmine-age3.webp",
+    "title": "Jasmine at age 3",
+    "description": "Jasmine at age 3, playing at Celectra's.",
+    "tags": [
+      "jasmine",
+      "carisco-vance",
+      "childhood",
+      "new eden",
+      "book 6"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "jasmine-jasper-twister.mp4",
+    "title": "Jasmine and Jasper playing",
+    "description": "Jasmine and Jasper playing together at Celectra's.",
+    "tags": [
+      "jasmine",
+      "jasper",
+      "carisco-vance",
+      "aoki-carisco",
+      "childhood",
+      "new eden",
+      "book 6"
+    ],
+    "width": 1536,
+    "height": 1024,
+    "poster": "jasmine-jasper-twister.webp"
+  },
+  {
+    "file": "jasmine-with-jasper-xara-kael.webp",
+    "title": "Jasmine with Jasper, Xara and Kael",
+    "description": "Jasmine with Jasper, Xara and Kael.",
+    "tags": [
+      "jasmine",
+      "carisco-vance",
+      "jasper",
+      "xara",
+      "kael",
+      "aoki-carisco",
+      "book 6",
+      "new eden",
+      "childhood"
+    ],
+    "width": 842,
+    "height": 1264
+  },
+  {
+    "file": "mei-aulii.webp",
+    "title": "Mei and Aulii",
+    "description": "Mei and Aulii, mother and daughter in the kitchen of their home in New Eden.",
+    "tags": [
+      "mei",
+      "aulii",
+      "vongphachanh",
+      "mother",
+      "daughter",
+      "new eden",
+      "book 4"
+    ],
+    "width": 842,
+    "height": 1264
+  },
+  {
+    "file": "mei-age18.webp",
+    "title": "Mei at age 18",
+    "description": "Mei at age 18, studying in the living room of her home in New Eden.",
+    "tags": [
+      "mei",
+      "aulii",
+      "vongphachanh",
+      "new eden",
+      "book 5"
+    ],
+    "width": 1124,
+    "height": 1686
+  },
+  {
+    "file": "aulii-memory-vein.webp",
+    "title": "Aulii studying Memory Vein",
+    "description": "Aulii studying a Memory Vein in the caves.",
+    "tags": [
+      "aulii",
+      "vongphachanh",
+      "new eden",
+      "book 6",
+      "memory vein",
+      "cave"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "mei-age31.webp",
+    "title": "Mei at Age 31",
+    "description": "Mei at age 31.",
+    "tags": [
+      "mei",
+      "vongphachanh",
+      "new eden",
+      "book 5"
+    ],
+    "width": 1024,
+    "height": 572
+  },
+  {
+    "file": "mei-with-sora.webp",
+    "title": "Mei with Sora",
+    "description": "Mei with Sora, enjoying binary sunshine outside their home in New Eden.",
+    "tags": [
+      "mei",
+      "sora",
+      "vongphachanh",
+      "new eden",
+      "book 6"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "mei-with-sora2.webp",
+    "title": "Mei with Sora",
+    "description": "Mei with Sora, enjoying binary sunshine outside their home in New Eden.",
+    "tags": [
+      "mei",
+      "sora",
+      "vongphachanh",
+      "new eden",
+      "book 6"
+    ],
+    "width": 672,
+    "height": 1000
+  },
+  {
+    "file": "mei-sora-nia.webp",
+    "title": "Mei, Sora and Nia",
+    "description": "Mei, Sora and Nia together in the foyer of their home in New Eden.",
+    "tags": [
+      "mei",
+      "sora",
+      "nia",
+      "vongphachanh",
+      "new eden",
+      "book 7"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "aulii-wayfarer.webp",
+    "title": "Aulii outside the Wayfarer",
+    "description": "Aulii outside the Wayfarer.",
+    "tags": [
+      "aulii",
+      "wayfarer",
+      "ares",
+      "new eden"
+    ],
+    "width": 3360,
+    "height": 4992
+  },
+  {
+    "file": "sora-nia-book7.webp",
+    "title": "Sora and Nia onboard the Wayfarer",
+    "description": "Sora and Nia in the dining area of the Wayfarer.",
+    "tags": [
+      "nia",
+      "sora",
+      "wayfarer",
+      "book 7",
+      "vongphachanh"
+    ],
+    "width": 2720,
+    "height": 1536
+  },
+  {
+    "file": "wayfarer-exterior.webp",
+    "title": "The Wayfarer",
+    "description": "The Wayfarer, a rover used by the crew.",
+    "tags": [
+      "wayfarer",
+      "rover",
+      "ares",
+      "new eden"
+    ],
+    "width": 5472,
+    "height": 3072
+  },
+  {
+    "file": "samir-nia.webp",
+    "title": "Samir and Nia onboard the Wayfarer",
+    "description": "Samir and Nia in the cockpit of the Wayfarer.",
+    "tags": [
+      "nia",
+      "vongphachanh",
+      "samir",
+      "reyes",
+      "wayfarer",
+      "book 7"
+    ],
+    "width": 832,
+    "height": 1248
+  },
+  {
+    "file": "nia-eating.webp",
+    "title": "Nia eating",
+    "description": "Nia eating in the dining area of the Wayfarer.",
+    "tags": [
+      "nia",
+      "wayfarer",
+      "book 7",
+      "vongphachanh"
+    ],
+    "width": 1664,
+    "height": 2496
+  },
+  {
+    "file": "nia-age13.webp",
+    "title": "Nia at age 13",
+    "description": "Nia at age 13, standing in the cockpit of the Wayfarer at night.",
+    "tags": [
+      "nia",
+      "wayfarer",
+      "book 7",
+      "vongphachanh"
+    ],
+    "width": 720,
+    "height": 1280
+  },
+  {
+    "file": "sora-nia-chatting.webp",
+    "title": "Sora and Nia chatting",
+    "description": "Sora and Nia chatting in the living room of the Wayfarer as teenagers.",
+    "tags": [
+      "sora",
+      "nia",
+      "wayfarer",
+      "book 8",
+      "vongphachanh"
+    ],
+    "width": 2528,
+    "height": 1696
+  },
+  {
+    "file": "nia-greasing-motor.webp",
+    "title": "Nia greasing a motor",
+    "description": "Nia greasing a motor below the living room of the Wayfarer.",
+    "tags": [
+      "nia",
+      "wayfarer",
+      "book 8",
+      "vongphachanh"
+    ],
+    "width": 1376,
+    "height": 768
+  },
+  {
+    "file": "jia-being-silly.webp",
+    "title": "Jia being silly",
+    "description": "Jia being silly at home in New Eden.",
+    "tags": [
+      "jia",
+      "chentel",
+      "new eden",
+      "book 4.5"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "jia-studying.webp",
+    "title": "Jia studying",
+    "description": "Jia studying at home in New Eden.",
+    "tags": [
+      "jia",
+      "chentel",
+      "new eden",
+      "book 5"
+    ],
+    "width": 1448,
+    "height": 1086
+  },
+  {
+    "file": "jia-age17.webp",
+    "title": "Jia at Age 17",
+    "description": "Jia at age 17.",
+    "tags": [
+      "jia",
+      "chentel",
+      "new eden",
+      "book 5"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "keahi-calder-family.webp",
+    "title": "Keahi-calder family",
+    "description": "The Keahi-calder family in the living room of their home in New Eden.",
+    "tags": [
+      "keahi-calder",
+      "sam",
+      "maya",
+      "indigo",
+      "kalea",
+      "saoirse",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 1312,
+    "height": 1199
+  },
+  {
+    "file": "keahi-calder-family-book6.webp",
+    "title": "Keahi-calder family",
+    "description": "The Keahi-calder family in the living room of their home in New Eden.",
+    "tags": [
+      "keahi-calder",
+      "sam",
+      "maya",
+      "indigo",
+      "kalea",
+      "saoirse",
+      "new eden",
+      "family",
+      "book 6"
+    ],
+    "width": 3584,
+    "height": 4704
+  },  
+  {
+    "file": "indigo-lab.webp",
+    "title": "Indigo in the Lab",
+    "description": "Indigo in the lab in New Eden.",
+    "tags": [
+      "indigo",
+      "keahi-calder",
+      "new eden",
+      "book 5"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "indigo-playroom.webp",
+    "title": "Indigo in the Playroom",
+    "description": "Indigo in the playroom in New Eden.",
+    "tags": [
+      "indigo",
+      "keahi-calder",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "indigo-modeling.webp",
+    "title": "Indigo Modeling",
+    "description": "Indigo modeling an outfit.",
+    "tags": [
+      "indigo",
+      "keahi-calder",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "file": "kalea-studying.webp",
+    "title": "Kalea Studying",
+    "description": "Kalea studying at home in New Eden.",
+    "tags": [
+      "kalea",
+      "keahi-calder",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "file": "kalea-playroom.webp",
+    "title": "Kalea in the Playroom",
+    "description": "Kalea in the gallery playroom in New Eden.",
+    "tags": [
+      "kalea",
+      "keahi-calder",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 5024,
+    "height": 3360
+  },
+  {
+    "file": "keahi-calder-triplets-home.mp4",
+    "title": "Keahi-calder triplets",
+    "description": "The Keahi-calder triplets in the living room of their home in New Eden.",
+    "tags": [
+      "keahi-calder",
+      "indigo",
+      "kalea",
+      "saoirse",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 1024,
+    "height": 1536,
+    "poster": "keahi-calder-triplets-home.webp"
+  },
+  {
+    "file": "keahi-calder-triplets-playing.webp",
+    "title": "Keahi-calder triplets playing",
+    "description": "The Keahi-calder triplets and Oxi Carisco playing in the gallery playroom in New Eden.",
+    "tags": [
+      "keahi-calder",
+      "indigo",
+      "kalea",
+      "saoirse",
+      "oxi",
+      "carisco",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "art-class-book5.webp",
+    "title": "Art Class Book 5",
+    "description": "The characters in the art class at the gallery in New Eden.",
+    "tags": [
+      "art",
+      "class",
+      "keahi-calder",
+      "indigo",
+      "kalea",
+      "saoirse",
+      "maya",
+      "gallery",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 1664,
+    "height": 2496
+  },
+  {
+    "file": "art-class-book6.webp",
+    "title": "Art Class Book 6",
+    "description": "The characters in the art class at the gallery in New Eden.",
+    "tags": [
+      "art",
+      "class",
+      "keahi-calder",
+      "indigo",
+      "kalea",
+      "saoirse",
+      "maya",
+      "gallery",
+      "new eden",
+      "family",
+      "book 6"
+    ],
+    "width": 1094,
+    "height": 1437
+  },  
+  {
+    "file": "saoirse-being-silly.webp",
+    "title": "Saoirse being silly",
+    "description": "Saoirse being silly in the gallery playroom in New Eden.",
+    "tags": [
+      "keahi-calder",
+      "saoirse",
+      "new eden",
+      "family",
+      "book 5"
+    ],
+    "width": 3360,
+    "height": 5024
+  },
+  {
+    "file": "reclamatic.png",
+    "title": "Reclamatic (cleaning bot)",
+    "description": "A robotic floor cleaner that uses MRI tech to deatomize dust, debris, germs and even stains.",
+    "tags": [
+      "robot",
+      "bot",
+      "cleaning",
+      "cleaner"
+    ],
+    "width": 775,
+    "height": 458
+  },
+  {
+    "file": "auto-otto-section.svg",
+    "title": "Auto Otto Section",
+    "description": "A cutaway diagram of the Auto Otto system.",
+    "tags": [
+      "auto otto",
+      "technology",
+      "diagram"
+    ],
+    "width": 1040,
+    "height": 780
+  },
+  {
+    "file": "utopis.mp4",
+    "title": "Utopis",
+    "description": "Exterior view of the space station, Utopis. Home of Celectra and Amergio through most of book 1.",
+    "tags": [
+      "utopis",
+      "space station",
+      "orbit",
+      "childhood home"
+    ],
+    "width": 1536,
+    "height": 1024,
+    "poster": "utopis.png"
+  },
+  {
+    "file": "utopis-transparent.webp",
+    "title": "Utopis",
+    "description": "A transparent-background illustration of the Utopis space station.",
+    "tags": [
+      "utopis",
+      "space station",
+      "orbit"
+    ],
+    "width": 946,
+    "height": 651
+  },
+  {
+    "file": "ares-chaos.webp",
+    "title": "Utopis in orbit",
+    "description": "Utopis in orbit around the moon Ares as Ares orbits Chaos.",
+    "tags": [
+      "ares",
+      "chaos",
+      "planet",
+      "moon",
+      "orbit",
+      "utopis",
+      "space station"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "ares.gif",
+    "title": "Ares Rotating",
+    "description": "Ares, a moon of Chaos rotating. It's the home of New Eden and most of the characters.",
+    "tags": [
+      "ares",
+      "moon",
+      "planet"
+    ],
+    "width": 340,
+    "height": 340
+  },
+  {
+    "file": "ares.png",
+    "title": "Map of Ares around New Eden",
+    "description": "A Map showing the New Eden area of Ares.",
+    "tags": [
+      "ares",
+      "map",
+      "new eden"
+    ],
+    "width": 1042,
+    "height": 576
+  },
+  {
+    "file": "chaos-demeter-view-from-ares.mp4",
+    "altFile": "chaos-demeter-view-twilight.webp",
+    "title": "View of Chaos and Demeter from Ares",
+    "description": "A view of Chaos and Demeter from the perspective of Ares (Day / Twilight).",
+    "tags": [
+      "ares",
+      "chaos",
+      "demeter",
+      "daytime",
+      "twilight"
+    ],
+    "width": 1536,
+    "height": 1024,
+    "poster": "chaos-demeter-view-from-ares.webp"
+  },
+  {
+    "file": "chaos-demeter-view-twilight.webp",
+    "title": "View of Chaos and Demeter from Ares at Twilight",
+    "description": "A twilight view of Chaos and Demeter from Ares.",
+    "tags": [
+      "ares",
+      "chaos",
+      "demeter",
+      "twilight"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "pison-river.webp",
+    "title": "Pison River",
+    "description": "The Pison River flows through the desert of Ares lined with fruit trees.",
+    "tags": [
+      "ares",
+      "map",
+      "new eden",
+      "pison river"
+    ],
+    "width": 768,
+    "height": 512
+  },
+  {
+    "file": "new-eden-book1.webp",
+    "title": "New Eden",
+    "description": "New Eden in books 1 and 2.",
+    "tags": [
+      "new eden",
+      "town",
+      "book1",
+      "book 2"
+    ],
+    "width": 3072,
+    "height": 4096
+  },
+  {
+    "file": "new-eden-labeled.png",
+    "title": "New Eden Map",
+    "description": "A labeled map of New Eden.",
+    "tags": [
+      "new eden",
+      "map",
+      "town"
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "new-eden-book3.webp",
+    "title": "New Eden",
+    "description": "New Eden in books 3 and 4.",
+    "tags": [
+      "new eden",
+      "town",
+      "book3",
+      "book 4"
+    ],
+    "width": 1611,
+    "height": 2000
+  },
+  {
+    "file": "town-square.webp",
+    "title": "New Eden Town Square",
+    "description": "The town square in New Eden.",
+    "tags": [
+      "new eden",
+      "town",
+      "town square"
+    ],
+    "width": 749,
+    "height": 404
+  },
+  {
+    "file": "new-eden-book5.webp",
+    "title": "New Eden",
+    "description": "New Eden in books 5.",
+    "tags": [
+      "new eden",
+      "town",
+      "book5"
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "activity.webp",
+    "title": "Activity Center",
+    "description": "Activity center (Mall of Motion).",
+    "tags": [
+      "activity",
+      "motion",
+      "gym",
+      "exercize",
+      "swim",
+      "PE"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "activity-center-ground-floor.webp",
+    "title": "Activity Center Ground Floor",
+    "description": "A floor plan of the Activity Center ground floor.",
+    "tags": [
+      "activity center",
+      "map",
+      "building"
+    ],
+    "width": 1408,
+    "height": 768
+  },
+  {
+    "file": "activity-center-upper-floors.webp",
+    "title": "Activity Center Upper Floors",
+    "description": "A floor plan of the Activity Center's upper floors.",
+    "tags": [
+      "activity center",
+      "map",
+      "building"
+    ],
+    "width": 1264,
+    "height": 842
+  },
+  {
+    "file": "pool-room.webp",
+    "title": "Pool Room",
+    "description": "The pool room.",
+    "tags": [
+      "pool",
+      "activity",
+      "swim",
+      "activity center"
+    ],
+    "width": 1264,
+    "height": 842
+  },
+  {
+    "file": "swim-meet.webp",
+    "title": "Swim Meet",
+    "description": "Swim meet in the pool room",
+    "tags": [
+      "pool",
+      "activity",
+      "swim",
+      "activity center"
+    ],
+    "width": 1264,
+    "height": 842
+  },
+  {
+    "file": "gallery.webp",
+    "title": "Samaya Gallery and Museum of Integration",
+    "description": "Art gallery and museum founded and directed by Maya and Sam.",
+    "tags": [
+      "maya",
+      "sam",
+      "gallery",
+      "museum",
+      "integration"
+    ],
+    "width": 941,
+    "height": 627
+  },
+  {
+    "file": "great-grand-stallion.webp",
+    "title": "Great Grand stallion",
+    "description": "Celectra's impression of the invented character from her therapy sessions.",
+    "tags": [
+      "maya",
+      "sam",
+      "gallery",
+      "museum",
+      "integration"
+    ],
+    "width": 941,
+    "height": 627
+  },
+  {
+    "file": "reminiscence.webp",
+    "title": "Reminiscence",
+    "description": "An illustration accompanying Reminiscence.",
+    "tags": [
+      "reminiscence",
+      "anthology"
+    ],
+    "width": 1592,
+    "height": 988
+  },
+  {
+    "file": "medical.webp",
+    "title": "The Medical Center",
+    "description": "The Medical Center is where all health matters are addressed.",
+    "tags": [
+      "medical",
+      "medicine",
+      "surgery",
+      "psychology",
+      "doctor",
+      "nurse"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "medical-center-schematic.png",
+    "title": "Medical Center Schematic",
+    "description": "A schematic of the medical center.",
+    "tags": [
+      "medical",
+      "medicine",
+      "schematic"
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "pacifier1.webp",
+    "title": "Pacifier",
+    "description": "A pacifier design.",
+    "tags": [
+      "pacifier",
+      "weapon",
+      "technology"
+    ],
+    "width": 2528,
+    "height": 1696,
+    "category": "Technology & Science"
+  },
+  {
+    "file": "pacifier2.webp",
+    "title": "Pacifier",
+    "description": "An alternate pacifier design.",
+    "tags": [
+      "pacifier",
+      "weapon",
+      "technology"
+    ],
+    "width": 2528,
+    "height": 1696,
+    "category": "Technology & Science"
+  },
+  {
+    "file": "ripple-emulating-toddler.png",
+    "title": "Ripple Emulating a Toddler",
+    "description": "A Ripple emulating a toddler.",
+    "tags": [
+      "ripple",
+      "toddler",
+      "galinstanian",
+      "alien"
+    ],
+    "width": 682,
+    "height": 1024
+  },
+  {
+    "file": "nexus.webp",
+    "title": "The Nexus",
+    "description": "The Nexus, a place communal social space.",
+    "tags": [
+      "social",
+      "dining",
+      "food",
+      "drink",
+      "relaxation",
+      "study"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "observatory.webp",
+    "title": "The Observatory",
+    "description": "The Observatory. Professional research, star gazing, planetarium",
+    "tags": [
+      "observatory",
+      "space",
+      "stars",
+      "planets",
+      "moons",
+      "science"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "plenum.webp",
+    "title": "The Plenum",
+    "description": "The Plenum houses the council chamber and offices and security.",
+    "tags": [
+      "plenum",
+      "council",
+      "government",
+      "security"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "resonance-chamber.webp",
+    "title": "Resonance Chamber",
+    "description": "The Resonance Chamber in New Eden.",
+    "tags": [
+      "resonance chamber",
+      "music",
+      "new eden"
+    ],
+    "width": 4000,
+    "height": 5994
+  },
+  {
+    "file": "chamber.png",
+    "title": "Resonance Chamber",
+    "description": "An illustration of the Resonance Chamber.",
+    "tags": [
+      "resonance chamber",
+      "music",
+      "new eden"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "science.webp",
+    "title": "The Science and Technology Center",
+    "description": "The Science and Technology Center contains labs and workshops.",
+    "tags": [
+      "science",
+      "technology",
+      "ANI",
+      "dr. troy",
+      "amerigo",
+      "celectra"
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "file": "mononous-disomas.webp",
+    "title": "Mononous Disomas",
+    "description": "An illustration of Mononous Disomas.",
+    "tags": [
+      "science",
+      "biology",
+      "mononous disomas"
+    ],
+    "width": 2752,
+    "height": 1536
+  },
+  {
+    "file": "utopis.webp",
+    "title": "Utopis",
+    "description": "Exterior view of the Utopis space station.",
+    "tags": [
+      "utopis",
+      "space station",
+      "orbit",
+      "childhood home"
+    ],
+    "width": 1000,
+    "height": 688
+  }
+]

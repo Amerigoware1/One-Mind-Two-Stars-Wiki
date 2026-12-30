@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cryo-Silk - Technical Specifications & History - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Cryo-Silk - Technical Specifications & History</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+  <table>
+    <tr>
+      <td colspan="2" class="text-center pb-2">
+        <img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/cryo-silk.webp" alt="Cryo-silk garmet" class="portrait" style="width:280px; border-radius:0.5rem;" />
+        <div class="image-caption">Cryo-silk garmet on a mannequin</div>
+      </td>
+    </tr>
+    <tr><th colspan="2">Material Specifications</th></tr>
+    <tr><th>Origin</th><td>Medical emergency development (Celectra neonatal case); decentralized open-source synthesis</td></tr>
+    <tr><th>Primary Composition</th><td>Graphene-infused high-denier lyocell; beechwood MicroModal dermal layer; passive polymer optical fiber matrix</td></tr>
+    <tr><th>Core Function</th><td>Thermoregulating, dermatologically protective, bacteriostatic smart textile with passive phototherapeutic luminance matrix</td></tr>
+  </table>
+
+</div>
+<div class="article-content"> <div class="card-bg">
+
+    <h1 id="material-profile-cryo-silk">Material Profile: Cryo-Silk</h1>
+
+    <p><strong>Classification:</strong> Advanced Biocarbon-Cellulosic Hybrid Textile</p>
+
+    <p><strong>Primary Composition:</strong> Graphene-infused high-denier lyocell, micro-gauge fine beechwood MicroModal, integrated passive polymer optical fiber (pof) matrix.</p>
+
+    <p>Cryo-silk is a non-proprietary, open-source advanced smart-apparel material. Engineered to bridge the gap between heavy industrial durability and hyper-sensitive dermatological protection, it has become the mainstream global standard for civilian and stellar attire synthesized via the Molecular Reconfiguration Engine (mre).</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="origins--discovery">Origins &amp; Discovery</h2>
+
+    <p>Unlike corporate-designed synthetic polymers, cryo-silk was born entirely out of medical emergency. Following the birth of Celectra, who exhibited severe congenital albinism, standard MRE-synthesized fabrics quickly proved catastrophic to the infant’s highly delicate skin. Within her first week of life, standard synthetic blends caused persistent, severe diaper rashes and friction-induced systemic fevers that conventional medical protocols failed to soothe.</p>
+
+    <p>Faced with an urgent medical crisis, <strong>Dr. Alex Cruiz</strong> collaborated with his best friend and Celectra’s father, master materials scientist <strong>Amerigo Carisco</strong>. Working directly at the atomic level, Amerigo bypassed standard MRE textile algorithms to construct a radical new material framework. Within a week of Celectra’s birth, the duo successfully synthesized the first cryo-silk diapers, followed forty-eight hours later by optimized crib sheets. The breakthrough instantly alleviated the infant’s epidermal inflammation and regulated her body temperature.</p>
+
+  </div> <div class="card-bg">
+
+    <h2 id="technical-architecture">Technical Architecture</h2>
+
+    <ul>
+      <li><strong>The Dermal Interface (micromodal):</strong> The next-to-skin layer utilizes a fine-gauge, silky beechwood MicroModal weave. This eliminates micro-abrasions, keeping even the most hypersensitive skin from becoming raw or itchy—a chronic failure point of standard synthesized MRE clothing.</li>
+      <li><strong>The Structural Core (high-denier-lyocell):</strong> Extruded from heavy eucalyptus filaments, this layer provides a high-strength, tear-resistant framework that ensures excellent dimensional stability and a clean, tailored drape that resists wrinkling.</li>
+      <li><strong>The Thermal Circuit (atomically-infused-graphene):</strong> Infused directly into the lyocell matrix by Amerigo Carisco’s custom code, the graphene functions as a passive heat-distribution grid. It actively wicks localized body heat away from hot spots to eliminate localized chills and breaks friction-induced fevers. Furthermore, its permanent bacteriostatic nature offers non-chemical antimicrobial odor protection that never washes out.</li>
+      <li><strong>The Luminance Matrix (micro-fiber-optics):</strong> Woven alongside the lyocell channels, ultra-flexible polymer optical fibers leak light evenly along their lateral surfaces. Originally engineered by Dr. Cruiz as a wearable phototherapy blue-light grid to treat newborn jaundice and promote skin healing, these passive plastic fibers carry zero electrical current or heat risk to the wearer.</li>
+    </ul>
+
+  </div> <div class="card-bg">
+
+    <h2 id="mainstream-adoption-and-evolution">Mainstream Adoption and Evolution</h2>
+
+    <p>What began as a bespoke medical solution for a single child rapidly disrupted the entire planetary and station apparel landscape. As early adapters felt the material and witnessed its performance, the limitations of older synthesized garments became glaringly obvious. The global population, tired of the stiff, itchy, or sweaty drawbacks of standard synthetic MRE outputs, began favoring cryo-silk for everyday life.</p>
+
+    <p>By the time Celectra reached adulthood, cryo-silk had completely decentralized into the mainstream. Because Dr. Cruiz and Amerigo Carisco published the molecular patterns openly, the material schematic is available on all public networks. Today, it is the most frequently requested material profile for domestic, workplace, and travel garments worldwide. The original therapeutic micro-fiber-optic grid has since evolved into a highly celebrated cultural design aesthetic, allowing users to customize their attire with fluid, holopad-controlled, color-shifting swirls for the night scene.</p>
+
+  </div> </div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

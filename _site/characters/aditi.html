@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditi Ming Chentel - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Aditi Ming Chentel</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Aditi Ming Chentel"
+           data-true-orientation="Unknown"
+           data-orientation-threshold="13"
+           data-birthday="July 14, 2258"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book8.webp"
+               alt="Aditi Ming Chentel"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>New Eden Colony; Inter-Species Ethics Mediator; The Sleipnir Crew</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>July 14, 2258</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Male</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Unknown</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book5.webp"
+                data-book-age="3.5">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book6.webp"
+                data-book-age="10.5">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book7.webp"
+                data-book-age="17.5">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book8.webp"
+                data-book-age="24.5">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book9.webp"
+                data-book-age="31.5">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Aditi Ming Chentel is the youngest child and only son of Ananya and Chen Wei. Born in 2258, he represents the next generation of New Eden—children born entirely into a world where Galinstanian communication is established. Gentle, methodical, and observant, Aditi grows up surrounded by the accomplishments of the previous generation without feeling compelled to imitate them. Instead, he develops a deep interest in the ethical responsibilities that accompany communication between fundamentally different forms of intelligence. Eventually becoming an Inter-Species Ethics Mediator and a key crew member of <em>The Sleipnir</em>, he helps maintain and strengthen the relationship between humanity and the Galinstanians while building a quiet, stable family life of his own.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Aditi has a calm, steady gaze, warm brown eyes, and a friendly, approachable smile. He has his father’s dark hair and his mother’s warm skin tone. His hair is naturally dark brown, nearly black, and he generally keeps it neatly styled. As an adult, he develops an athletic but naturally proportioned physique. His appearance matures from a youthful, somewhat boyish face into a more defined and confident adult appearance without losing his approachable expression. His clothing tends toward comfortable, sophisticated futuristic attire. In professional settings, he favors charcoal and black cryo-silk outfits with understated silver detailing. By adulthood, he uses a discreet, advanced ANI neural interface, potentially integrated directly into his nervous system.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Aditi is defined by:</p>
+    <ul>
+      <li>Gentle patience — He rarely rushes to judgment and gives others time to express themselves.</li>
+      <li>Methodical thinking — He approaches complicated problems systematically.</li>
+      <li>Deep empathy — He makes a genuine effort to understand perspectives different from his own.</li>
+      <li>Observational calm — He notices subtleties in behavior and communication that others frequently overlook.</li>
+      <li>Intellectual curiosity — He is fascinated by the differences between human and Galinstanian cognition.</li>
+    </ul>
+
+    <p>His strengths include:</p>
+    <ul>
+      <li>Listening closely and identifying the underlying causes of disagreements.</li>
+      <li>Analyzing complex ethical and philosophical problems.</li>
+      <li>Understanding different models of consciousness and individuality.</li>
+      <li>Communicating through advanced ANI technology.</li>
+      <li>Remaining calm and impartial under pressure.</li>
+      <li>Finding compromises that respect fundamentally different perspectives.</li>
+    </ul>
+
+    <p>His weaknesses include:</p>
+    <ul>
+      <li>Occasionally being too passive or indecisive.</li>
+      <li>Feeling overshadowed by his older, more outspoken sisters.</li>
+      <li>Holding onto stress internally.</li>
+      <li>Sometimes overanalyzing situations when a decision requires intuition.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="education--career">Education &amp; Career</h2>
+    <p><strong>Occupation:</strong> Inter-Species Ethics Mediator
+<strong>Affiliation:</strong> Resonance Stewardship Program / <em>The Sleipnir</em> Crew
+<strong>Professional Specialization:</strong> Comparative ethics, sentient rights, informed consent, memory preservation, and human-Galinstanian relations.</p>
+
+    <p>Aditi’s professional development follows a natural progression:</p>
+    <ul>
+      <li><strong>Book 7 — Age 17.5:</strong> Begins exploring cognitive science, comparative philosophy, and interspecies ethics. Develops an interest in the rights and responsibilities associated with human-Galinstanian integration.</li>
+      <li><strong>Book 8 — Age 24.5:</strong> Completes advanced studies and joins the Resonance Stewardship Program as an ethics researcher. Selected as the Ethics Mediator for <em>The Sleipnir</em> mission to <em>Odin</em>. Works at the Resonance Research Center, examining communication, consciousness, memory rights, and informed consent.</li>
+      <li><strong>Book 9 — Age 31.5:</strong> Becomes a senior Inter-Species Ethics Mediator. Works at the Inter-Species Mediation Center, facilitating discussions, advising researchers, and resolving disagreements between human and Galinstanian participants across the interplanetary comms relay.</li>
+    </ul>
+
+    <p><strong>ANI Communication Interface</strong>
+Aditi’s work depends on an advanced ANI interface that allows him to participate in two-way communication with the Galinstanians. This represents an important generational development. In Celectra’s youth, her unusual neurological connection made her the only human capable of direct two-way communication. By Aditi’s adulthood, technology has made this kind of interaction accessible to others. His interface becomes increasingly sophisticated throughout his career and may eventually be implanted or integrated directly into his nervous system. However, the technology does not make him an automatic expert in Galinstanian thought. Understanding their perspectives still requires empathy, training, and experience.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Ananya Chentel</strong> — Mother; she dotes on him, and he loves her deeply. Her scientific work and friendship with Celectra expose him to the history of human-Galinstanian relations from an early age.</li>
+      <li><strong>Chen Wei Chentel</strong> — Father; Aditi shares his quiet, analytical nature. They bond over technical puzzles, systems, and intellectual exploration, although Aditi ultimately chooses a different professional direction.</li>
+      <li><strong>Tara Hui Chentel &amp; Jia Kiran Chentel</strong> — Older sisters; he is accustomed to their bickering and loves them both, often acting as the calm peacekeeper between them. Despite their differences, he remains close to both.</li>
+      <li><strong>Celectra Carisco-Bowers (Aunt Celectra)</strong> — A close family friend and an especially important influence. Because Celectra and Ananya are best friends, Aditi grows up with Celectra as a familiar and affectionate presence. He is fascinated by her experiences with the Galinstanians and eventually benefits from her mentorship. Their relationship is both personal and intellectual: she understands the extraordinary history of human-Galinstanian communication, while he represents a generation that can take that relationship further through technology and professional expertise.</li>
+      <li><strong>His own children</strong> — By Book 9, Aditi is a dedicated father. He brings the same gentle patience and thoughtful attention to parenting that characterized his childhood.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Aditi’s story is about becoming a bridge between civilizations in his own right. He doesn’t seek to outdo his parents, grandparents, or Aunt Celectra. Instead, he builds upon their accomplishments and addresses the ethical challenges that emerge as human and Galinstanian societies become increasingly integrated. Where Celectra once served as the extraordinary living connection between two civilizations, Aditi helps make meaningful communication a sustainable, shared capability. His greatest professional strength isn’t knowing all the answers. It’s recognizing when he doesn’t. Ultimately, Aditi represents the success of New Eden: a child born into a peaceful, integrated society who grows up with the freedom to pursue a meaningful career, establish a family, and help protect the relationships that made his world possible.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Quiet Observer (Book 5):</strong> At age three, watches the formalization of the Resonance Stewardship Program, absorbing the culture of integration without yet understanding its weight.</li>
+      <li><strong>The Tinkerer (Book 6):</strong> At age ten, begins dissecting old ANI interfaces in quiet corners of the colony, showing his methodical, analytical mind.</li>
+      <li><strong>The Calling (Book 7):</strong> At age seventeen, realizes that while his family builds the technology of connection, his role is to build the ethics of connection.</li>
+      <li><strong>The Sleipnir Selection (Book 8):</strong> At age twenty-four, is chosen as the Ethics Mediator for the <em>Sleipnir</em> mission to <em>Odin</em>, proving that the next generation is ready to carry the colony’s values into the stars.</li>
+      <li><strong>The Mediator (Book 9):</strong> At age thirty-one, successfully mediates a complex memory-rights dispute between a human research team and a Galinstanian cluster via the deep-space comms relay.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>The Ethics of Connection:</strong> Technology enables communication, but ethics sustain it.</li>
+      <li><strong>Quiet Strength:</strong> You don’t have to be the loudest voice in the room to be the most impactful.</li>
+      <li><strong>Generational Evolution:</strong> Each generation builds upon the last, moving from survival to integration to ethical refinement.</li>
+      <li><strong>The Weight of Understanding:</strong> True empathy requires the patience to sit with discomfort and ambiguity.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>Aditi is the only member of the Chentel family who prefers tea over coffee, a habit he picked up from observing Galinstanian thermal rituals.</li>
+      <li>He keeps a small, smooth bismuth stone on his desk—a gift from Aunt Celectra when he was ten.</li>
+      <li>His ANI interface is custom-tuned to a slightly lower frequency than standard models, which he claims helps him “hear the spaces between the words.”</li>
+      <li>Despite being a mediator, he is notoriously bad at mediating arguments between his two older sisters, usually just hiding in his room until they finish.</li>
+      <li>He was the first human to successfully map a Galinstanian “consent waveform” using purely acoustic feedback, a breakthrough that became standard for the <em>Sleipnir</em> mission protocols.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — The Youngest (age-3.5)</h3>
+        <div class="arc-text">
+          <p>Born between Book 4 and Book 5, Aditi is the youngest of the Chentel siblings. At three and a half, he is a bundle of quiet energy, often observing his older sisters from the safety of his mother’s side. He grows up during the formalization of the Resonance Stewardship Program, blissfully unaware of the heavy lifting his parents are doing to secure his future.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — Childhood Explorations (age-10.5)</h3>
+        <div class="arc-text">
+          <p>At ten years old, Aditi is a curious boy with a quiet, thoughtful nature. He loves listening to stories about the early days of New Eden and the Galinstanians. He often finds quiet corners of the colony to read or tinker, developing a patient, methodical approach to life that reminds his parents of Chen Wei’s younger days.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — Discovering His Calling (age-17.5)</h3>
+        <div class="arc-text">
+          <p>At seventeen, Aditi has grown into a steady, reliable young man. He is less outwardly energetic than his sisters but possesses a deep reservoir of calm. Having grown up in a society where human-Galinstanian communication is already established, he becomes increasingly interested in the ethical and philosophical implications of interspecies integration. Inspired partly by his close relationship with Aunt Celectra, Aditi begins exploring cognitive science, comparative philosophy, and interspecies ethics. He initially considers diplomacy but discovers a stronger interest in the rights, responsibilities, and mutual understanding underlying diplomatic relationships.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Sleipnir Ethics Mediator (age-24.5)</h3>
+        <div class="arc-text">
+          <p>At twenty-four, Aditi has carved out his own professional niche as an emerging specialist in human-Galinstanian ethics and communication. After advanced studies, he is selected as the official Inter-Species Ethics Mediator for <em>The Sleipnir</em> mission to <em>Odin</em>. Working within the Resonance Research Center, he uses an advanced ANI interface to participate in two-way communication with the Galinstanians, helping establish the ethical standards for memory access, consent, and the rights of sentient individuals on a super-Earth. His relationship with Aunt Celectra becomes particularly valuable as she mentors him in understanding the subtleties of interspecies communication before he leaves the surface.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — A Father &amp; A Bridge Builder (age-31.5)</h3>
+        <div class="arc-text">
+          <p>At thirty-one, Aditi is a respected senior member of the Resonance Stewardship Program and a vital link between <em>The Sleipnir</em> and New Eden. With an increasingly sophisticated, discreet ANI neural interface, he facilitates discussions and resolves conflicts in an environment designed to treat both civilizations as equals. He is particularly valued for his patience, ability to recognize misunderstandings others overlook, and willingness to listen without judgment. Outside his professional responsibilities, Aditi becomes a deeply involved father, bringing the same gentle patience and methodical care to parenting that characterized his childhood. Together with his sisters and their families, he helps ensure that the Chentel legacy of stewardship and quiet strength carries securely into the future, even across the void to <em>Odin</em>.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/aditi.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/aditi-identity-sheet.webp"
+        alt="Aditi Ming Chentel Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

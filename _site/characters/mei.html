@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mei Vongphachanh - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Mei Vongphachanh</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "character";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="wrapper">
+  <div class="character-layout"><aside class="infobox-sidebar">
+      <div class="infobox" id="portrait-container"
+           data-title="Mei Vongphachanh"
+           data-true-orientation="Aromantic, Heterosexual"
+           data-orientation-threshold="16"
+           data-birthday="May 12, 2244"
+           data-death-date="">
+        <div class="portrait-box" id="portrait-box">
+          <img id="character-portrait"
+               src="/One-Mind-Two-Stars-Wiki/assets/images/mei-book5.webp"
+               alt="Mei Vongphachanh"
+               class="portrait">
+        </div>
+
+        <table>
+          <tr><th>Affiliation</th><td>Carisco-Bowers Extended Family; Global Planetary Survey Team (Expedition Botanist & Hydroponics Lead)</td></tr>
+          <tr>
+            <th>Status</th>
+            <td><span id="status-display">Alive</span></td>
+          </tr>
+          <tr><th>Birthday</th><td>May 12, 2244</td></tr>
+          <tr><th>Birthplace</th><td>New Eden, Ares</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr>
+            <th>Orientation</th>
+            <td><span id="orientation-display">Aromantic, Heterosexual</span></td>
+          </tr>
+        </table><span class="sr-only"
+                data-book-index="1"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="2"
+                data-book-images=""
+                data-book-age="">
+          </span><span class="sr-only"
+                data-book-index="3"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/mei-book3.webp"
+                data-book-age="2.4">
+          </span><span class="sr-only"
+                data-book-index="4"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/mei-book4.webp"
+                data-book-age="10.7">
+          </span><span class="sr-only"
+                data-book-index="5"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/mei-book5.webp"
+                data-book-age="17.7">
+          </span><span class="sr-only"
+                data-book-index="6"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/mei-book6.webp"
+                data-book-age="24.6">
+          </span><span class="sr-only"
+                data-book-index="7"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/mei-book7.webp"
+                data-book-age="31.6">
+          </span><span class="sr-only"
+                data-book-index="8"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/mei-book8.webp"
+                data-book-age="38.6">
+          </span><span class="sr-only"
+                data-book-index="9"
+                data-book-images="/One-Mind-Two-Stars-Wiki/assets/images/mei-book9.webp"
+                data-book-age="45.6">
+          </span></div>
+    </aside><main class="character-main ">
+  <div class="character-body" data-layout="character">
+    <div class="article-content">
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>Mei Vongphachanh is an Expedition Botanist, Hydroponics Lead, and a central pillar of the Global Planetary Survey Team aboard The Wayfarer. The daughter of Aulii Vongphachanh, Mei represents the colony’s evolution in both ecological survival and family structures. As an aromantic, heterosexual woman, she intentionally and transparently chose her genetic donors (Pedro and Diomid) through consensual, stigma-free encounters, building a fierce, loving family with her queerplatonic partner, Samir. Professionally, she is the master of closed-loop ecology, tasked with the monumental challenge of cultivating life and creating artificial oases on a planet with no native flora, all while carefully respecting the deep, resonant history of the world beneath her feet.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="physical-description">Physical Description</h2>
+    <p>Mei has a warm, grounded presence that contrasts beautifully with her mother’s rigid martial stillness. She has medium skin (5) with a warm, sun-kissed undertone from years spent in the rover’s UV-lit hydro-bays and on the surface. Her hair is very dark brown (8), worn in thick, loose waves—a deliberate, joyful contrast to Aulii’s tight, practical buns. Her dark brown, almond-shaped eyes are observant and crinkle easily when she laughs. She stands at 166 cm with a strong, capable, medium build, her hands often stained with hydroponic nutrients or Ares dust. She favors practical, layered expedition gear with deep pockets for seed samples and soil pH testers.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="personality--skills">Personality &amp; Skills</h2>
+    <p>Mei is defined by her pragmatic nurturing, fierce independence, and unapologetic authenticity. She views plants the way her mother views stone: as living records that require deep respect, precise care, and the humility to listen before acting.</p>
+
+    <p>Her strengths include:</p>
+    <ul>
+      <li><strong>Closed-Loop Ecology:</strong> Master of hydroponics, atmospheric scrubbing, and caloric yield optimization in zero-native-flora environments.</li>
+      <li><strong>Aquifer Tapping &amp; Oasis Creation:</strong> Expert in safely extracting subterranean water to create artificial surface oases without disrupting the bismuth network or Galinstanian archives.</li>
+      <li><strong>Radical Honesty:</strong> She communicates her needs, boundaries, and desires with absolute clarity, a trait that makes her an exceptional co-parent and partner.</li>
+      <li><strong>Maternal Devotion:</strong> Fiercely protective and deeply loving toward Sora and Nia, raising them to be independent, curious, and respectful of the planet.</li>
+    </ul>
+
+    <p>Her weaknesses include:</p>
+    <ul>
+      <li>Can be overly defensive of her family structure when encountering lingering, outdated Earth biases from older colonists.</li>
+      <li>Sometimes prioritizes the “health of the system” (whether a hydro-bay or her family) over her own need for rest.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="relationships">Relationships</h2>
+    <ul>
+      <li><strong>Samir</strong> — queerplatonic life partner, adoptive father to Sora and Nia, and Chief Pilot of The Wayfarer. Their partnership is the bedrock of the expedition. Samir provides the pragmatic, dynamic drive that keeps the rover moving, while Mei provides the rooted, nurturing stability that keeps the crew alive. Their love is profound, chosen, and entirely free of traditional romantic expectations.</li>
+      <li><strong>Aulii Vongphachanh</strong> — mother. Mei deeply respects Aulii’s mastery of stillness and lithic translation. While Aulii reads the history in the stone, Mei cultivates the life on the surface. They have a warm, occasionally teasing dynamic, with Mei often playfully encouraging her mother to “let her hair down” (literally and metaphorically).</li>
+      <li><strong>Sora &amp; Nia</strong> — her children. Sora (biological father: Pedro) and Nia (biological father: Diomid) are her greatest pride. She raises them with radical honesty, teaching them that their family was built on choice, consent, and fierce commitment.</li>
+      <li><strong>Pedro &amp; Diomid</strong> — off-page genetic donors. Willing, transparent single men who mutually satisfied Mei’s desires and her goal of pregnancy. By explicit, prior agreement, they have no parental responsibilities or custody, remaining in New Eden as friendly, respected members of the colony’s extended community.</li>
+      <li><strong>Dr. Elara Vance</strong> — peer and friend. Mei and Elara share a running joke about who has the more complicated “recipe” for life (Elara’s highly structured IVG protocol vs. Mei’s transparent, multi-donor biological approach). They bond over the shared experience of pioneering new ways to build families on Ares.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="story-overview-non-spoiler">Story Overview (non-spoiler)</h2>
+    <p>Mei’s arc is about cultivation without conquest. On a planet with no native flora, humanity cannot simply scatter seeds and hope; they must carefully, respectfully coax life from the deep aquifers without harming the ancient, resonant history beneath the soil. Professionally, Mei learns to treat the planet’s water table not as a resource to be extracted, but as a living vein to be shared. Personally, her journey reflects this same philosophy: she does not force her life into Earth’s outdated romantic paradigms. Instead, she cultivates a beautiful, non-traditional family with Samir, proving that the deepest roots are grown in the soil of radical honesty, consent, and chosen commitment.</p>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="key-moments">Key Moments</h2>
+    <ul>
+      <li><strong>The Genetic Selection (Book 6):</strong> Mei transparently and consensually arranges her encounters with Pedro and Diomid, finalizing the genetic payload for Sora and Nia, while Samir secures the flight plans for The Wayfarer.</li>
+      <li><strong>The First Oasis (Book 7):</strong> Mei successfully deploys the first micro-tap aquifer system, creating a small, artificial surface garden in the deep wilderness that provides fresh oxygen and psychological relief to the expedition crew.</li>
+      <li><strong>The Aquifer Crisis (Book 8):</strong> When a necessary water tap threatens a deep-crust bismuth vein, Mei redesigns the flow-rate on the fly, working in tandem with Xara and Aulii to save the ancient archive beneath the Euphrates headwaters.</li>
+      <li><strong>The Blueprint (Book 9):</strong> Mei’s oasis protocols are officially adopted by the New Eden Council as the mandatory standard for all future surface expansion, cementing her legacy as the woman who taught humanity how to garden on Ares.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="meis-observations">Mei’s Observations</h2>
+    <ul>
+      <li>“You don’t conquer the dirt, Sora. You ask it what it needs, and you listen to the water beneath it. That’s how you grow.” — Mei, teaching Sora to plant a hydroponic starter (Book 7)</li>
+      <li>“People used to think love had to look a certain way to be real. Samir and I didn’t fall in love. We built a life. And I’d trust him with my children, and my life, a thousand times over.” — Mei, defending her family structure to a visiting council member (Book 7)</li>
+      <li>“The stone remembers, Mama. But the water? The water feeds. I just make sure it flows where it’s welcome.” — Mei, to Aulii, after successfully navigating the Aquifer Crisis (Book 8)</li>
+      <li>“I didn’t need a husband to be a mother. I needed a partner to be a pilot. Pedro and Diomid gave me the seeds; Samir helps me fly the ship.” — Mei, in a personal journal entry (Book 8)</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="themes">Themes</h2>
+    <ul>
+      <li><strong>Cultivation vs. Conquest:</strong> Learning to grow life on a barren world by respecting its deep, hidden structures, rather than forcing it to bend to human will.</li>
+      <li><strong>The Evolution of Family:</strong> Celebrating aromantic identity, queerplatonic partnerships, and transparent, consensual co-parenting as profound, legitimate, and deeply loving family structures.</li>
+      <li><strong>Radical Honesty:</strong> The idea that true intimacy—whether with a partner, a child, or a planet—requires the courage to state exactly what you need and what you can give.</li>
+      <li><strong>Roots and Water:</strong> The complementary dynamic between Aulii (the stone/roots) and Mei (the water/cultivation), showing how different generations approach the same world with different, equally vital tools.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="trivia">Trivia</h2>
+    <ul>
+      <li>She deliberately wears her hair in thick, loose waves as a joyful, rebellious contrast to her mother Aulii’s tight, practical martial arts buns.</li>
+      <li>She has a running, highly technical debate with Dr. Elara Vance about whose family-building method required more “lab time” (Elara’s IVG protocol vs. Mei’s transparent donor agreements).</li>
+      <li>She is the only person on the expedition who can get Samir to sit completely still in the rover’s hydro-bay, just watching the seedlings grow without checking a flight manifest.</li>
+      <li>Her hydro-bay on The Wayfarer features a small, carefully cultivated patch of Earth-origin lavender, engineered to thrive in Ares’ ambient resonance. She uses it to calm the crew during high-stress wilderness transits.</li>
+      <li>Sora and Nia call her “Mama Mei” and Samir “Papa Samir,” a title he earned the day he successfully landed the massive, jointed rover on a narrow canyon ledge without spilling a single drop of the hydro-bay’s water.</li>
+    </ul>
+  </div>
+
+<div class="card-bg">
+
+    <div class="tab-container">
+
+  <!-- TAB BUTTONS -->
+  <div class="tab-buttons">
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book3" data-book="3">
+        Book 3
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book4" data-book="4">
+        Book 4
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book5" data-book="5">
+        Book 5
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book6" data-book="6">
+        Book 6
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book7" data-book="7">
+        Book 7
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book8" data-book="8">
+        Book 8
+      </button>
+    
+      
+      
+
+      <button class="tab-btn" data-tab="book9" data-book="9">
+        Book 9
+      </button>
+    
+  </div>
+
+  <!-- TAB CONTENT -->
+  <div class="tab-content-wrapper">
+    
+      
+      
+
+      <div id="book3" class="tab-content">
+        <h3>Book 3 — Toddlerhood</h3>
+        <div class="arc-text">
+          <p>At 2.4 years old, Mei is growing up with Aulii in their home in New Eden. Her father, Elias (a structural ecologist of European/African descent), has already passed on.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book4" class="tab-content">
+        <h3>Book 4 — Growing Up</h3>
+        <div class="arc-text">
+          <p>At 10.7 years of age, Mei is still growing and learning. She loves gardening and collecting plants. She had potted plants indoors and many more outside around her mother’s zen garden. Her home has an empty room originally intended as a spare bedroom where she practices martial arts learned from her mother at the dojo.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book5" class="tab-content">
+        <h3>Book 5 — Studying</h3>
+        <div class="arc-text">
+          <p>At 17.7 years, Mei is finishing her education with an emphasis in botany and horticulture. Her experience with boys has led her to lean toward the “open mind, open heart, and open body” philosophy.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book6" class="tab-content">
+        <h3>Book 6 — The Roots of Tomorrow (age-24.6)</h3>
+        <div class="arc-text">
+          <p>At twenty-five, Mei is already a master of closed-loop ecology. With Ares possessing no native flora, survival in the wilderness requires more than just water; it requires calories, oxygen, and psychological comfort. Mei is appointed the Expedition Botanist and Hydroponics Lead for the newly christened Wayfarer. While her mother, Aulii, prepares to read the deep stone, Mei prepares the living payload. She spends Book 6 securing the colony’s genetic banks, calibrating the rover’s internal hydro-bays, and designing the delicate, non-invasive aquifer taps that will allow them to create artificial surface oases without fracturing the bismuth network. Off-page, Mei’s personal life is as intentional as her botanical layouts. An aromantic, heterosexual woman, she rejects Earth’s outdated romantic paradigms. Through transparent, consensual encounters with willing single men—Pedro and Diomid—she conceives her children, Sora and Nia. Her queerplatonic partner, Samir, stands by her side as the co-parent and the newly appointed Chief Pilot of The Wayfarer, ready to drive their chosen family into the unknown. As the rover prepares to depart, the crew receives the first major surface updates via the deep-crust comms relay: the Odin super-Earth initiative is in full prep, with Andy Vogel’s exo-suit kinematics dominating the headlines. Mei reflects on how the colony’s outward expansion mirrors their own inward journey.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book7" class="tab-content">
+        <h3>Book 7 — The Oasis Maker (age-31.6)</h3>
+        <div class="arc-text">
+          <p>Aboard The Wayfarer, Mei is the heartbeat of the rover’s internal ecosystem. As the expedition pushes beyond the mapped settlements along the Gihon and Hiddekel rivers, Mei’s role becomes critical. She manages the hydroponics that feed the crew and carefully deploys the micro-taps into subterranean aquifers to create the first artificial surface oases. Her arc centers on the delicate balance of cultivation. She must coax life from the barren Ares dirt while ensuring her water taps do not disrupt the deep-crust resonance fields or the Galinstanian clusters below. She becomes a master of “ecological humility,” proving that humanity can plant roots on Ares without conquering it. Her domestic life with Samir and the children flourishes in the back of the mag-lev rover, a testament to a family built on fierce, chosen commitment rather than traditional romance. Through the rover’s comms array, the crew receives confirmation that the Odin vessel has launched. Mei uses this milestone to teach Sora and Nia about the dual nature of their era—while the colony reaches outward to the stars, their family is diving inward to map the soul of Ares.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book8" class="tab-content">
+        <h3>Book 8 — The Deep Water (age-38.6)</h3>
+        <div class="arc-text">
+          <p>When the expedition reaches the deep canyons near the Euphrates headwaters, Mei faces her greatest professional crisis. A necessary aquifer tap threatens to intersect with a fragile, unmapped bismuth vein guarding an ancient Galinstanian archive. Mei must redesign the oasis filtration and flow-rate on the fly, working in tandem with Xara’s structural maps and Aulii’s lithic translations. She learns to “listen” to the water table, treating the aquifer not as a resource to be extracted, but as a living vein to be shared. Her success saves the archive and establishes the protocol for all future surface settlements. Meanwhile, she navigates the challenges of raising Sora and Nia in the deep wilderness, relying on her mother’s grounding stillness and Samir’s pragmatic warmth.</p>
+
+        </div>
+      </div>
+    
+      
+      
+
+      <div id="book9" class="tab-content">
+        <h3>Book 9 — The Garden of Ares (age-45.6)</h3>
+        <div class="arc-text">
+          <p>In her mid-forties, Mei is the foremost expert on artificial oasis ecology on Ares. The network of sustainable, resonance-safe surface gardens she designed along the expedition’s route has become the blueprint for the colony’s expansion. As Sora and Nia step into their own roles as wilderness scouts, Mei reflects on the dual gardens she has cultivated: the physical oases that allow humanity to breathe on Ares, and the beautiful, non-traditional family she built with Samir. She proves that life on a barren world doesn’t require forcing the planet to bend to human will; it requires the patience to learn how to grow alongside it. The Odin mission remains the steady background news of her days, a testament to the colony’s reach, while she watches her own children take root in the deep crust.</p>
+
+        </div>
+      </div>
+    
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+
+    
+    
+
+    <div class="identity-sheet">
+      <a href="/One-Mind-Two-Stars-Wiki/characters/identities/mei.html">Identity Sheet</a>
+      <img src="/One-Mind-Two-Stars-Wiki/assets/images/identity/mei-identity-sheet.webp"
+        alt="Mei Vongphachanh Identity Sheet">
+    </div>
+  </div>
+</main>
+    </div>
+    </div>
+
+<!-- Floating Return to Top Button -->
+<button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const container = document.getElementById('portrait-container');
+  const portrait = document.getElementById('character-portrait');
+  const orientationSpan = document.getElementById('orientation-display');
+  const statusSpan = document.getElementById('status-display');
+
+  const initialPortrait = portrait ? portrait.src : null;
+  const placeholder = "/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png";
+
+  if (!container || !portrait || !orientationSpan || !statusSpan) return;
+
+  // --- Read data from container ---
+  const trueOrientation = container.dataset.trueOrientation || '';
+  const threshold = parseFloat(container.dataset.orientationThreshold) || 13;
+  const birthdayStr = container.dataset.birthday || '';
+  const deathDateStr = container.dataset.deathDate || '';
+
+  // Extract years from date strings (e.g. "October 11, 2225" -> 2225)
+  function extractYear(dateStr) {
+    const match = dateStr.match(/\d{4}/);
+    return match ? parseInt(match[0], 10) : null;
+  }
+
+  const birthYear = extractYear(birthdayStr);
+  const deathYear = extractYear(deathDateStr);
+
+  // Book years (as provided)
+  const bookYears = {
+    1: 2232,
+    2: 2239,
+    3: 2246,
+    4: 2255,
+    5: 2262,
+    6: 2270,
+    7: 2278,
+    8: 2286,
+    9: 2294
+  };
+
+  // --- Build book data ---
+  const bookData = {};
+  container.querySelectorAll('span[data-book-index]').forEach(span => {
+    const idx = span.dataset.bookIndex;
+    const imagesStr = span.dataset.bookImages || '';
+    const ageStr = span.dataset.bookAge || '';
+
+    const imgs = imagesStr
+      .split(',')
+      .map(i => i.trim())
+      .filter(i => i.length > 0);
+
+    bookData[idx] = {
+      images: imgs,
+      age: ageStr
+    };
+  });
+
+  // --- Helpers ---
+  function randomFrom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  // Extract Earth years from a string like "7.0 Earth / 6.28 Ares"
+  function parseEarthYears(ageStr) {
+    const match = ageStr.match(/^([\d.]+)\s*Earth/);
+    if (match) {
+      return parseFloat(match[1]);
+    }
+    return null;
+  }
+
+  // --- Update orientation based on book index ---
+  function updateOrientation(bookIndex) {
+    if (!bookIndex) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const data = bookData[bookIndex];
+    if (!data || !data.age) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    const earthAge = parseEarthYears(data.age);
+    if (earthAge === null) {
+      orientationSpan.textContent = trueOrientation;
+      return;
+    }
+
+    orientationSpan.textContent = (earthAge < threshold) ? 'none' : trueOrientation;
+  }
+
+  // --- Update status based on book index ---
+  function updateStatus(bookIndex) {
+    if (!bookIndex) {
+      // No tab active → keep the static YAML status
+      // (statusSpan already has the static value from the table)
+      return;
+    }
+
+    const bookYear = bookYears[bookIndex];
+    if (bookYear === undefined) {
+      // Unknown book index – leave static
+      return;
+    }
+
+    if (birthYear === null) {
+      // No birthday – cannot determine
+      statusSpan.textContent = 'Unknown';
+      return;
+    }
+
+    let newStatus;
+
+    if (bookYear < birthYear) {
+      newStatus = 'Pre-birth';
+    } else if (deathYear !== null && bookYear > deathYear) {
+      newStatus = 'Deceased';
+    } else {
+      newStatus = 'Alive';
+    }
+
+    statusSpan.textContent = newStatus;
+  }
+
+  // --- Update portrait based on book index ---
+  function updatePortrait(bookIndex, explicitImage) {
+    if (explicitImage && explicitImage.trim()) {
+      portrait.src = explicitImage.trim();
+      return;
+    }
+
+    if (bookIndex && bookData[bookIndex] && bookData[bookIndex].images.length) {
+      const selected = randomFrom(bookData[bookIndex].images);
+      portrait.src = selected;
+    } else {
+      portrait.src = initialPortrait;
+    }
+  }
+
+  // --- Tab click handler ---
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Update active class
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+
+      // Show tab content
+      const targetId = this.dataset.tab;
+      if (targetId) {
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add('active');
+      }
+
+      // Update portrait, orientation, and status
+      const bookIndex = this.dataset.book;
+      const explicitImage = this.dataset.image || this.getAttribute('data-image');
+      updatePortrait(bookIndex, explicitImage);
+      updateOrientation(bookIndex);
+      updateStatus(bookIndex);
+    });
+  });
+
+  // --- Initial load ---
+  const activeTab = document.querySelector('.tab-btn.active');
+  if (activeTab) {
+    const bookIndex = activeTab.dataset.book;
+    const explicitImage = activeTab.dataset.image || activeTab.getAttribute('data-image');
+    updatePortrait(bookIndex, explicitImage);
+    updateOrientation(bookIndex);
+    updateStatus(bookIndex);
+  } else {
+    // No active tab → keep YAML portrait, true orientation, and static status
+    portrait.src = initialPortrait;
+    orientationSpan.textContent = trueOrientation;
+    // statusSpan already contains the static value
+  }
+
+  // --- Fallback if portrait fails ---
+  portrait.addEventListener('error', function () {
+    if (!this.dataset.fallbacked) {
+      this.dataset.fallbacked = '1';
+      this.src = placeholder;
+    }
+  });
+
+});
+</script>
+
+<style>
+.character-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.character-layout .character-main.full-width {
+  grid-column: 1 / -1;
+}
+
+.infobox-sidebar {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  z-index: 100;
+}
+
+.infobox {
+  background: #0c0028;
+  border: 1px solid #1e0a47;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infobox .portrait-box {
+  margin-bottom: 1rem;
+}
+
+.infobox .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.infobox table {
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.infobox th {
+  text-align: left;
+  padding: 0.3rem 0;
+  font-weight: 600;
+  width: 40%;
+}
+
+.infobox td {
+  padding: 0.3rem 0;
+}
+
+.character-main {
+  min-width: 0;
+}
+
+.character-header h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .infobox-sidebar {
+    position: static;
+    order: -1;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.tab-btn {
+  cursor: pointer;
+  padding: 0.4em 0.8em;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.30);
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tab-btn.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid currentColor;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+</style>
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MLV-01 "Strider" Maglev Buggy - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">MLV-01 "Strider" Maglev Buggy</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "";
+  const dossierReturnLabel = "Return to Character";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "";
+  const archiveReturnLabel = "Return to Archive";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Central Buildings";
+  const NewEdenReturnLabel = "Return to New Eden";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="infobox">
+  <table>
+    <tr>
+      <td colspan="2" class="text-center pb-2">
+        <img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/strider.webp" alt="Strider Maglev Buggy" class="portrait" />
+        <div class="image-caption">MLV-01 Strider</div>
+      </td>
+    </tr>
+    <tr><th colspan="2">MLV-01 "Glide Pod" Maglev Buggy</th></tr>
+    <tr><th>Classification</th><td>Recreational All-Terrain Vehicle</td></tr>
+    <tr><th>Common Names</th><td>Glide Pod, Dust-Skimmer, Glider-Kart</td></tr>
+    <tr><th>Manufacturer</th><td>Fabrication Annex 1</td></tr>
+    <tr><th>Development</th><td>Science and Technology Center</td></tr>
+    <tr><th>Technology</th><td>Hubless Maglev Drive, Kinetic Harvesting</td></tr>
+    <tr><th>Capacity</th><td>1-2 passengers (twin recumbent)</td></tr>
+    <tr><th>Dimensions</th><td>2.5m L × 1.2m W × 0.8m H</td></tr>
+    <tr><th>Wheel Diameter</th><td>45cm (hubless maglev)</td></tr>
+    <tr><th>Power Source</th><td>Solid-state battery + regenerative suspension</td></tr>
+    <tr><th>Top Speed</th><td>85 km/h</td></tr>
+    <tr><th>Control System</th><td>AI-assisted armrest controls</td></tr>
+    <tr><th>Safety Features</th><td>AI governor, terrain scanning, geo-fencing</td></tr>
+    <tr><th>Primary Use</th><td>Recreation, light utility, desert exploration</td></tr>
+    <tr><th>Operator</th><td>New Eden Colony</td></tr>
+    <tr><th>Status</th><td>Active service</td></tr>
+  </table>
+
+</div>
+<div class="article-content">
+<div class="card-bg">
+
+    <p><strong>Class:</strong> Recreational All-Terrain Vehicle
+<strong>Manufacturer:</strong> Fabrication Annex 1
+<strong>Development:</strong> Science and Technology Center (Prototype Workshops)
+<strong>Production Era:</strong> 2200s - Present</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="overview">Overview</h2>
+    <p>The MLV-01 is a high-mobility recreational vehicle designed for low-gravity and rough-terrain environments (specifically lunar and Martian regolith). It bridges the gap between a high-speed go-kart and a rugged dune buggy, utilizing advanced magnetic levitation to provide a “zero-friction” ride experience.</p>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="technical-specifications">Technical Specifications</h2>
+    <ul>
+      <li><strong>Capacity:</strong> 2 Passengers (Twin Recumbent)</li>
+      <li><strong>Driver Fit:</strong> Adjustable rail system (Fits US Size 7+)</li>
+      <li><strong>Top Speed:</strong> 85 km/h</li>
+      <li><strong>Drive Type:</strong> 4-Wheel Independent Hubless Maglev</li>
+      <li><strong>Power Source:</strong> Solid-State Battery + Kinetic Regenerative Suspension</li>
+    </ul>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="propulsion-the-independent-maglev-wheel">Propulsion: The Independent Maglev Wheel</h2>
+    <!-- ![Technical Sketch: Independent Maglev Wheel Hub Isolation System](./assets/images/gallery/hub-sketch.webp){: width="50%" } -->
+    <div class="card-bg">
+      <div class="text-center">
+<a href="/One-Mind-Two-Stars-Wiki/assets/images/gallery/hub-sketch.webp" target="_blank" rel="noopener noreferrer" class="diagram-thumbnail">
+<img src="/One-Mind-Two-Stars-Wiki/assets/images/gallery/hub-sketch.webp" alt="Maglev Wheel Hub" class="img-thumbnail" />
+<div class="caption small text-muted">Click to enlarge: Technical Sketch: Independent Maglev Wheel Hub Isolation System</div>
+</a>
+</div>
+    </div>
+    <p>The vehicle utilizes a revolutionary <strong>Hubless Induction Drive</strong>.</p>
+    <ul>
+      <li><strong>Zero Physical Connection:</strong> There is no axle. The tire assembly floats around the central structural spar via a magnetic gap.</li>
+      <li><strong>Ground-Contact Tire:</strong> The tire contains embedded permanent magnets.</li>
+      <li><strong>Induction Drive:</strong> Superconducting coils in the hub create a rotating magnetic field that drives the tire.</li>
+      <li><strong>Sealed Hub:</strong> The central hub is hermetically sealed to protect superconducting components from abrasive regolith dust.</li>
+    </ul>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="suspension--ride-quality">Suspension &amp; Ride Quality</h2>
+    <p>The MLV-01 features a <strong>Dual-Stage Magnetic Isolation System</strong>:</p>
+    <ol>
+      <li><strong>Wheel Isolation:</strong> The tires float on “Repulsion Vectors,” allowing them to absorb large impacts from rocks and craters without transferring shock to the chassis.</li>
+      <li><strong>Cockpit Isolation:</strong> The twin recumbent seats ride on a secondary maglev rail. Active sensors adjust the magnetic field in real-time to cancel out G-forces.
+        <ul>
+          <li><em>Result:</em> While the wheels violently bounce over rough terrain, the occupants experience a smooth, gliding sensation, often described as “flying through space.”</li>
+        </ul>
+      </li>
+    </ol>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="power-generation-kinetic-harvesting">Power Generation: Kinetic Harvesting</h2>
+    <p>The vehicle employs <strong>Electrodynamic Suspension (EDS)</strong>. As the wheels bounce over uneven terrain, the fluctuating magnetic gap between the tire and the hub induces an electrical current (Faraday’s Law of Induction).</p>
+    <ul>
+      <li><strong>Rough Terrain Bonus:</strong> The bumpier the road, the more efficiently the vehicle recharges its batteries.</li>
+      <li><strong>Smooth Terrain Mode:</strong> On flat surfaces, the vehicle runs on stored battery power.</li>
+    </ul>
+
+  </div>
+
+<div class="card-bg">
+
+    <h2 id="controls">Controls</h2>
+    <ul>
+      <li><strong>Seating:</strong> Twin recumbent seats with telescoping magnetic rails to accommodate drivers from age 7+ to adult.</li>
+      <li><strong>Interface:</strong> Controls are mounted on the armrests to maintain stability during high-G maneuvers.
+        <ul>
+          <li><strong>Right Arm:</strong> Throttle and Steering (Torque Vectoring).</li>
+          <li><strong>Left Arm:</strong> Braking (Regenerative) and Suspension Height adjustment.</li>
+        </ul>
+      </li>
+    </ul>
+
+  </div>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

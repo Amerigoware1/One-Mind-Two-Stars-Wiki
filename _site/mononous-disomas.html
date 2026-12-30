@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mononous Disomas – Celectra's Neural Dossier - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Mononous Disomas – Celectra's Neural Dossier</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "/One-Mind-Two-Stars-Wiki/characters/celectra.html";
+  
+  const isDossier = "true" === "true";
+  const dossierReturnUrl = "/One-Mind-Two-Stars-Wiki/characters/celectra.html";
+  const dossierReturnLabel = "Return to Celectra";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "false" === "true";
+  const archiveReturnUrl = "/One-Mind-Two-Stars-Wiki/characters/celectra.html";
+  const archiveReturnLabel = "Return to Celectra";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Celectra";
+  const NewEdenReturnLabel = "Return to Celectra";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    <div class="card-bg">
+
+  <h1 id="one-mind-spanning-two-bodies--congenital-dualbody-unification">One Mind Spanning Two Bodies – Congenital Dual‑Body Unification</h1>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="condition-summary">Condition Summary</h2>
+
+  <p>Formal Designation:</p>
+
+  <p>Mononous Disomas (greek:-μονόνοος δισώματος – “single mind, two bodies”)</p>
+
+  <p>Etiology:</p>
+
+  <p>In utero high‑energy proton &amp; gamma radiation exposure (coronal-mass ejection) during neural tube formation, first trimester.</p>
+
+  <p>Core Phenomenon:</p>
+
+  <p>Unified consciousness, fully shared autonomic regulation, and inter‑brain neural synchronization across two physically distinct bodies.</p>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="etiology--developmental-mechanism">Etiology &amp; Developmental Mechanism</h2>
+
+  <h3 id="the-flare-event">💥 The Flare Event</h3>
+
+  <ul>
+    <li>Timing &amp; Agent:</li>
+  </ul>
+
+  <p>Exposure to Niamh’s coronal mass ejection (proton-radiation + gamma) for ~8 minutes during the first trimester, while aboard Utopis‑Lab 3.</p>
+
+  <ul>
+    <li>Critical Window:</li>
+  </ul>
+
+  <p>Radiation struck during neural tube formation – a period when embryonic brains normally develop separate identity boundaries. Instead, proton flux fused signalling channels between the developing cortices, creating a permanent inter‑brain bridge.</p>
+
+  <ul>
+    <li>Secondary Effects:</li>
+  </ul>
+
+  <p>Placental vascular weakening → <a href="/One-Mind-Two-Stars-Wiki/celectragrowth.html"> growth restriction &amp; prematurity</a> (1.3 kg-each). Melanoblast apoptosis → <a href="/One-Mind-Two-Stars-Wiki/celectra-care-protocol-dossier.html"> congenital albinism</a> (ca‑rev). Optic cups already differentiated → retained brown irises.</p>
+
+</div>
+<div class="card-bg">
+
+  <h3 id="the-neural-bridge">🧠 The Neural Bridge</h3>
+
+  <ul>
+    <li>“Celectricity” Hypothesis:</li>
+  </ul>
+
+  <p>During fetal development, soft, unfused skulls allowed weak electrical signals to pass between brains. As heads moved apart, the link strengthened like a muscle – now a robust, low‑latency inter‑brain connection.</p>
+
+  <ul>
+    <li>Autonomic Unification:</li>
+  </ul>
+
+  <p>One brain (likely-the left body’s) acts as master regulator for both hearts, lungs, and other autonomic systems. Explains identical vitals and shared physiological response to exercise.</p>
+
+  <ul>
+    <li>Corpus Callosum Enhancement:</li>
+  </ul>
+
+  <p>Each individual brain exhibits a corpus callosum nearly twice the normal density, enhancing intra‑hemispheric communication – the foundation for “genius‑squared” cognition.</p>
+
+</div>
+<div class="card-bg">
+
+  <h3 id="biogenic-mineralization">🧬 Biogenic Mineralization</h3>
+
+  <ul>
+    <li>The Waveguide Skull:</li>
+  </ul>
+
+  <p>Magnesium and iron-oxide lacing in the bone matrix. This creates a biogenic antenna that focuses “celectricity” into a stable standing wave between bodies.</p>
+
+  <ul>
+    <li>Metabolic Priority:</li>
+  </ul>
+
+  <p>In utero and during childhood, the body scavenged dietary minerals to reinforce the skull structure, contributing to her suppressed physical growth.</p>
+
+</div>
+<div class="card-bg">
+
+  <h3 id="the-celectric-tax-metabolism">🔥 The Celectric Tax (metabolism)</h3>
+
+  <p>Maintaining a high-fidelity consciousness across two bodies requires a massive caloric expenditure.</p>
+
+  <p>TEE = BMR + TEF + AT + CE</p>
+
+  <ul>
+    <li>CE (celectric-expenditure):</li>
+  </ul>
+
+  <p>The energy required to keep the “hum” stable. Celectra’s BMR is ~2.5x higher than average.</p>
+
+  <ul>
+    <li>Thermal Signature:</li>
+  </ul>
+
+  <p>Core temperature remains at 38.5°C. She acts as a biological “space heater,” especially in the space between her two bodies.</p>
+
+  <h3 id="metabolic-expenditure-monitor">Metabolic Expenditure Monitor</h3>
+
+  <p>Baseline Human (resting) ~2,000 kcal/day</p>
+
+  <p>Celectra (standard-dual-body sync) ~5,000 kcal/day</p>
+
+  <p>Deep Communion / Planetary Resonance ~12,500 kcal/day</p>
+
+  <p>*Note: During Deep Communion events, glucose depletion occurs in &lt; 15 minutes without external supplementation.</p>
+
+  <h3 id="cms-1-formula-cellular-metabolic-stabilizer-1"><a href="./cms-1-formula.html">CMS-1 Formula (Cellular Metabolic Stabilizer-1)</a></h3>
+  <p>A highly specialized, rapid-absorption nutrient compound essential for sustaining anomalous, dual-bodied human physiology.</p>
+
+  <ul>
+    <li><strong>Origin History:</strong> Originally synthesized on Utopis Station as a desperate maternal therapeutic to treat Jenni Carisco’s severe, unexplained gestational demineralization. Standard medical formulas could not keep pace with her rapid bone-density loss and vascular degradation.</li>
+    <li><strong>The Retrospective Discovery:</strong> Post-mortem metabolic analysis revealed that Jenni’s body was being systematically depleted by her fetuses. The developing twins were pulling immense amounts of calcium, magnesium, and complex lipids to forge a biogenic, electromagnetic network entirely new to human biology.</li>
+    <li><strong>Modern Application:</strong> Following Jenni’s passing, Dr. Alex Cruiz modified the formula into a pediatric protocol. CMS-1 bypasses slow standard digestion to deliver immediate “rocket fuel” (including MCT emulsions and Magnesium Glycinate) directly to the neural bridge. It remains a lifelong requirement for Celectra Carisco to offset her 2.5x Basal Metabolic Rate and prevent “Neural Brownouts” during high-bandwidth Galinstanian communion.</li>
+  </ul>
+
+</div>
+<div class="card-bg">
+
+  <h2 id="clinical-manifestations--diagnostic-evidence">Clinical Manifestations &amp; Diagnostic Evidence</h2>
+
+  <p>Shared Sensation &amp; Perception</p>
+
+  <ul>
+    <li>Touch, tickle, or pain on one body is felt by both.</li>
+    <li>Flashcard test: facing away, Celectra correctly identifies images shown only to the other body.</li>
+  </ul>
+
+  <p>Unified Physiology</p>
+
+  <ul>
+    <li>Identical resting heart rate (92 bpm) and synchronized exercise response.</li>
+    <li>Jumping jacks with one body → both heart rates rise and fall together.</li>
+    <li>Shared respiratory rate and identical biometrics (height,-weight, vitals).</li>
+  </ul>
+
+  <p>Cognitive Synchrony</p>
+
+  <ul>
+    <li>Identical answers on separate tests – same correct and <em>same wrong</em> answers.</li>
+    <li>Silent reading by one body → perfect verbal read‑out by the other in real time.</li>
+    <li>Sentence completion, dual‑voice unison speech.</li>
+  </ul>
+
+  <p>Neuroimaging Findings</p>
+
+  <ul>
+    <li>No standard corpus callosum between bodies – instead, anomalous inter‑brain signal alignment.</li>
+    <li>Electra’s brain (left-body) shows dominant autonomic control centers; Celeste’s brain shows complementary activity.</li>
+    <li>Unprecedented neural synchronization density (observed-via qeeg and functional mri).</li>
+  </ul>
+
+  <div class="card-bg">
+
+    <h3 id="iv-implications--unique-vulnerabilities">IV. Implications &amp; Unique Vulnerabilities</h3>
+
+    <p><strong>✅ Advantages:</strong> True cognitive redundancy – two brains running one consciousness. Enhanced problem‑solving (synergistic-intellect), physical coordination across two bodies, and doubled sensory input. Described by Celectra as “genius squared”.</p>
+
+    <p><strong>⚠️ Risks &amp; Unknowns:</strong> Extreme electromagnetic sensitivity (unquantified). Forced separation is not merely theoretical: Dr. Kret separated her against her will twice in Book 1, the second nearly killing her. She later used voluntary separation on her own terms to defeat Kret. Long‑term neural bridge stability unknown; no precedent in medical literature.</p>
+
+    <p><strong>📏 Separation Range &amp; Aids:</strong> Celectra’s self-separation limit is well established in the first three books, contrary to the earlier assumption that it had never been tested.</p>
+    <ul>
+      <li><strong>Baseline:</strong> ~40 m without aids.</li>
+      <li><strong>Book 2:</strong> Bismuth circlets/necklaces double her natural range to ~80 m.</li>
+      <li><strong>Book 3:</strong> Overuse of her Celectricity to communicate with Galinstanians, compounded by pregnancy, reduces her range.</li>
+      <li><strong>Book 4:</strong> A pair of bio-power circlets and time without frequent communion restore her ~80 m limit; her unassisted range is about ~35 m.</li>
+      <li><strong>Precedent:</strong> Dr. Kret forced separation twice in Book 1 (the second nearly fatal); she has also separated voluntarily to defeat Kret.</li>
+    </ul>
+
+    <p><strong>🛡️ Protective Factors:</strong> Redundant circulatory/respiratory systems with centralized control. If one heart fails, the other brain’s motor control might maintain perfusion (theoretical). Early acceptance of singular identity reduces psychological fragmentation.</p>
+
+    <p><strong>🔬 Research Caution:</strong> As stated by Dr. Cruiz: <em>“If we try to map this too aggressively, dissect it, replicate it… we could destroy what makes her functional while trying to understand what makes her unique.”</em></p>
+
+  </div>
+  <div class="card-bg">
+
+    <h2 id="ongoing-management--specialist-oversight">Ongoing Management &amp; Specialist Oversight</h2>
+
+    <p>Primary Care Team</p>
+
+    <p>Dr. Alex Cruiz (neurology-&amp; radiation medicine) + Dr. Zoë Kret (psychological-development, ares colony).</p>
+
+    <p>Monitoring Protocol</p>
+
+    <p>Quarterly inter‑brain synchronization scans; annual psychological assessment focused on identity cohesion and separation anxiety; continuous biometric logging (identical-vitals tracking).</p>
+
+    <p>Lifestyle Accommodations</p>
+
+    <p>Both bodies always kept within proximity (no-forced separation). Educational curriculum adapted for dual‑body participation but unified evaluation. “Celectra” used as singular name across all records.</p>
+
+    <p>Contraindications</p>
+
+    <p>Experimental neural interference, surgical separation attempts, or any procedure that disrupts inter‑brain signalling. Avoid high‑intensity electromagnetic fields near either body.</p>
+
+    <p>Dr. Cruiz’s closing note: <em>“We don’t know what we don’t know. But she’s thriving – healthy, brilliant, and happy. Sometimes that has to be enough.”</em></p>
+
+  </div>
+  <div class="card-bg">
+
+    <h3 id="etymology--identity-affirmation">Etymology &amp; Identity Affirmation</h3>
+
+    <p>The term <strong>Mononous Disomas</strong> was coined by Dr. Alex Cruiz (greek:-<em>mono‑nous</em> = single mind, <em>dis‑somas</em> = two bodies). Celectra initially resisted the clinical label (“eww.-i’m not sick.”) but later accepted it as a neutral descriptor. She personally chose the merged name <strong>Celectra</strong> at age 5, replacing “Celeste and Electra” to reflect her singular identity. The dossier respects her preference while documenting the scientific classification.</p>
+
+    <p>Utara (colony-educator) confirmation: “I believe she is correct about being one person.” – validated by identical wrong answers on separated tests.</p>
+
+  </div>
+  <div class="card-bg">
+
+    <p>🎥 <strong>Visual Log / Media Attachment</strong>
+<a href="/One-Mind-Two-Stars-Wiki/assets/images/gallery/Science_of_Mononous_Disomas.mp4">▶ Access Visual Recording: Celectra Synchronization Test</a>
+<em>Note: External media link. Requires standard clearance to view.</em></p>
+
+  </div>
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

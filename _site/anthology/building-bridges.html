@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Building Bridges - One Mind, Two Stars Wiki</title>
+
+  <!--  LINK YOUR CSS HERE (adjust path if needed) -->
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/wikistyle.css">
+  <link rel="stylesheet" href="/One-Mind-Two-Stars-Wiki/theme-system.css">
+  <link rel="icon" type="image/png" href="/One-Mind-Two-Stars-Wiki/assets/images/favicon.png">
+  <!-- Optional: Favicon, meta tags, etc. -->
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+  <style>
+    .page-content {
+      font-family: "Lora", serif !important;
+      color: #d7fcff;
+    }
+
+    .page-content i,
+    .page-content em {
+      font-weight: 550;
+      letter-spacing: 0.02em;
+      color: #9df5fd;
+    }
+  </style>
+  
+
+
+</head>
+
+<body>
+
+  <div class="top-banner">
+  <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+    
+    <span class="banner-title" style="font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.1rem; color: #ffffff;">
+      One Mind, Two Stars Wiki
+    </span>
+    <span class="page-title">Building Bridges</span>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <a href="/One-Mind-Two-Stars-Wiki/" class="home-button">🏠 Home</a>
+      <a href="/One-Mind-Two-Stars-Wiki/glossary.html" class="home-button">📘 Glossary</a> 
+      
+      <select id="themeSelect" aria-label="Choose theme">
+        <option value="neon">Neon</option>
+        <option value="gold">Gold</option>
+        <option value="holo">Holo</option>
+      </select>
+      
+      <span id="dynamic-banner-nav" style="display: flex; gap: 1rem;"></span>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById('themeSelect');
+  if (!select) return;
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-gold', 'theme-holo');
+    if (theme === 'gold') {
+      document.body.classList.add('theme-gold');
+    } else if (theme === 'holo') {
+      document.body.classList.add('theme-holo');
+    }
+    localStorage.setItem('preferred-theme', theme);
+    select.value = theme;
+  }
+
+  // Restore saved theme immediately
+  const saved = localStorage.getItem('preferred-theme') || 'neon';
+  applyTheme(saved);
+
+  // Listen for changes
+  select.addEventListener('change', function () {
+    applyTheme(select.value);
+  });
+})();
+
+// Dynamic banner navigation (runs after DOM is ready)
+document.addEventListener("DOMContentLoaded", function() {
+  const bannerNav = document.getElementById('dynamic-banner-nav');
+  if (!bannerNav) return;
+
+  const currentLayout = "default";
+  const isSampleChapter = "false" === "true";
+  const seriesOverviewUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  
+  const isDossier = "false" === "true";
+  const dossierReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  const dossierReturnLabel = "Return to Anthology index";
+  const glossaryReturnUrl = "/One-Mind-Two-Stars-Wiki/glossary.html#medical";
+  const glossaryReturnLabel = "Return to Glossary (Medical)";
+
+  const isArchive = "true" === "true";
+  const archiveReturnUrl = "/One-Mind-Two-Stars-Wiki/anthology.html";
+  const archiveReturnLabel = "Return to Anthology index";
+
+  const isBuildingPage = "false" === "true";
+  const buildingReturnUrl = "/One-Mind-Two-Stars-Wiki/central-buildings.html";
+  const NewEdenReturnUrl = "/One-Mind-Two-Stars-Wiki/new-eden.html";
+  const buildingReturnLabel = "Return to Anthology index";
+  const NewEdenReturnLabel = "Return to Anthology index";
+  
+  if (isDossier && dossierReturnUrl) {
+    const topBanner = bannerNav.closest('.top-banner');
+    if (topBanner) {
+      const existingGlossaryBtn = topBanner.querySelector('a[href$="glossary.html"]');
+      if (existingGlossaryBtn) existingGlossaryBtn.remove();
+    }
+    const topBtn = document.createElement('a');
+    topBtn.href = dossierReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹🧍‍♀️ ${dossierReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+    
+    const glossaryBtn = document.createElement('a');
+    glossaryBtn.href = glossaryReturnUrl;
+    glossaryBtn.className = 'home-button';
+    glossaryBtn.textContent = `‹📘 ${glossaryReturnLabel}`;
+    bannerNav.appendChild(glossaryBtn);
+  } 
+  else if (currentLayout === 'character') {
+    const topBtn = document.createElement('a');
+    topBtn.href = "/One-Mind-Two-Stars-Wiki/_characters/"; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹👨🏻‍👩🏻‍👦🏻‍👦🏻 Return to Characters";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isSampleChapter) {
+    const topBtn = document.createElement('a');
+    topBtn.href = seriesOverviewUrl; 
+    topBtn.className = 'home-button';
+    topBtn.textContent = "‹📚 Series Overview";
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isArchive) {
+    const topBtn = document.createElement('a');
+    topBtn.href = archiveReturnUrl;
+    topBtn.className = 'home-button';
+    topBtn.textContent = `‹📖 ${archiveReturnLabel}`;
+    bannerNav.appendChild(topBtn);
+  }
+  else if (isBuildingPage) {
+    const topBtnA = document.createElement('a');
+    topBtnA.href = buildingReturnUrl;
+    topBtnA.className = 'home-button';
+    topBtnA.textContent = `‹🏛️ Return to Central Buildings`;
+    bannerNav.appendChild(topBtnA);
+    
+    const topBtnB = document.createElement('a');
+    topBtnB.href = NewEdenReturnUrl;
+    topBtnB.className = 'home-button';
+    topBtnB.textContent = `‹🏛️ Return to New Eden`;
+    bannerNav.appendChild(topBtnB);
+  }
+});
+</script>
+
+<style>
+/* Page title – Neon (default) */
+.page-title {
+  background: linear-gradient(90deg, #d15eed, #00ffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+/* Top banner background – Neon */
+.top-banner {
+  background: linear-gradient(125deg, #13132b, #241442, #0f3d59, #411c1c);
+  background-size: 400% 400%;
+  animation: color-swirl 6s ease infinite;
+}
+
+/* Gold overrides */
+body.theme-gold .top-banner {
+  background: linear-gradient(125deg, #030303, #0a0a0a, #10100c, #16140e);
+  background-size: 400% 400%;
+}
+
+body.theme-gold .page-title {
+  background: linear-gradient(90deg, #fff8e0, #f5e6a3 25%, #d4af37 50%, #a67c00 80%, #e8d48b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Holo overrides */
+body.theme-holo .top-banner {
+  background: linear-gradient(125deg, #02040a, #041220, #0a1a2e, #12081c);
+  background-size: 400% 400%;
+}
+
+body.theme-holo .page-title {
+  background: linear-gradient(90deg, #00f5ff, #c77dff 40%, #ff00aa 70%, #00f5ff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: holoText 6s linear infinite;
+}
+
+@keyframes color-swirl {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes holoText {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+</style>
+
+  <main class="page-content">
+    
+<!-- _includes/tts-reader.html -->
+<style>
+  .tts-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .tts-controls button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background: var(--neon-violet, #bb86fc);
+    /* Changed from white to a dark indigo/charcoal for razor-sharp contrast */
+    color: #12121c;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    /* Adds a smooth easing effect instead of a sudden jump on hover */
+    transition: all 0.2s ease-in-out;
+  }
+
+  /* Enhanced Hover & Active States */
+  .tts-controls button:hover:not(:disabled) {
+    /* Shifts the button color slightly brighter/closer to a neon glow */
+    background: #d7b4ff;
+    /* Subtle lift effect */
+    transform: translateY(-1px);
+    /* Optional soft glow to match the sci-fi theme */
+    box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  }
+
+  .tts-controls button:active:not(:disabled) {
+    /* Depresses the button slightly when clicked */
+    transform: translateY(1px);
+    box-shadow: none;
+  }
+
+  .tts-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    /* Strips the hover transform effects for disabled states */
+    transform: none;
+  }
+
+  /* Sharpening up the Select dropdown border to match */
+  .tts-controls select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    background: #1a1a26;
+    /* Darkened slightly to anchor it */
+    color: var(--text-primary, #eee);
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+
+  .tts-controls select:focus {
+    /* Brightens the border when user is selecting a voice */
+    border-color: #d7b4ff;
+  }
+
+  .tts-container {
+    position: relative;
+    border: 1px solid var(--neon-violet, #bb86fc);
+    padding: 20px;
+    background: var(--bg-card, #1a1a2a);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .tts-container.tts-active {
+    border-color: var(--neon-cyan, #00e8ff);
+    box-shadow: 0 0 12px rgba(0, 232, 255, 0.5);
+    animation: borderPulse 2s infinite ease-in-out;
+  }
+
+  @keyframes borderPulse {
+    0% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+
+    50% {
+      box-shadow: 0 0 18px rgba(0, 232, 255, 0.8);
+    }
+
+    100% {
+      box-shadow: 0 0 12px rgba(0, 232, 255, 0.4);
+    }
+  }
+
+  .tts-page {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+
+  .tts-page.active {
+    display: block;
+    opacity: 1;
+  }
+
+.tts-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-top: 10px;
+  border-top: 1px solid var(--neon-violet, #bb86fc);
+}
+
+.tts-nav button {
+  padding: 6px 14px;
+  background: var(--neon-violet, #bb86fc);
+  border: none;
+  border-radius: 4px;
+  /* Swapped from white to match the razor-sharp contrast of the TTS controls */
+  color: #12121c; 
+  font-weight: bold;
+  cursor: pointer;
+  /* Smoothes out your existing mouseover shift so it glides like silk */
+  transition: all 0.2s ease-in-out; 
+}
+
+/* Enhanced Hover state to match the top controls */
+.tts-nav button:hover:not(:disabled) {
+  background: #d7b4ff;
+  box-shadow: 0 0 10px rgba(187, 134, 252, 0.4);
+  /* If your existing mouseover logic is handled via JS or a different class, 
+     this transition will ensure the visual blending remains perfectly fluid. */
+}
+
+/* Tactile click feedback */
+.tts-nav button:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.tts-nav button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+  .tts-highlight {
+    background: var(--neon-cyan, #00e8ff);
+    color: #000;
+    border-radius: 3px;
+    padding: 2px 3px;
+  }
+</style>
+
+<div class="tts-wrapper">
+  <div class="tts-controls">
+    <button id="ttsPlayBtn" onclick="toggleTTS()">▶️ Play Audio</button>
+    <button id="ttsStopBtn" onclick="stopTTS()" disabled="">⏹️ Stop</button>
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect" onchange="changeVoice()"></select>
+  </div>
+
+  <div class="tts-container" id="ttsContainer">
+    <div id="ttsContent">
+      
+<p>The classroom met on Tuesday and Thursday mornings in the Nexus’s largest room, which had been reconfigured for the purpose—desks arranged in a horseshoe, a holo-display at the open end, and two chairs at the front that Celectra had positioned herself in, one body in each, before the first child arrived.</p>
+
+<p>Santos had insisted on adult oversight for the sessions, which Celectra considered reasonable. A ten-year-old teaching other children about first contact was—she had heard Santos use the phrase “extraordinarily irregular” twice—something that required a professional framework around it. Zoë served as session lead on record; Lira Keahi, at sixteen, managed the display when Utara wasn’t doing it and distributed materials with the organized efficiency of someone who had decided to take this seriously. The arrangement meant Celectra could simply teach, which suited her considerably better than managing a room.</p>
+
+<p>She had been nervous the first week. She wasn’t nervous anymore.</p>
+
+<p>There were eleven of them this Thursday, ranging from six to sixteen—a cross-section of New Eden’s younger generation that Zoë and Santos had assembled with some care, drawing from families already briefed on first contact and cleared for basic disclosure. It wasn’t a secret exactly, not anymore, but it was still managed. The colony’s adults were still finding their footing with the knowledge; the children, in Celectra’s experience, were considerably faster.</p>
+
+<p>“Last week we talked about how the Galinstanians perceive their environment,” she said, one body writing key terms on the display while the other faced the class. “Today I want to start somewhere different. I want to start with something that confused me for a long time.” She set down her stylus with her left hand and picked up the celestite specimen from the side table—pale blue-grey, its surface catching the morning light from the east-facing windows. “What is this?”</p>
+
+<p>“A rock,” said a boy named Kai Vasquez, age twelve, with the confidence of someone who considers this unanswerable.</p>
+
+<!-- page -->
+
+<p>“A mineral specimen,” said Aulii Vongphachanh, age eleven, who considered precision a form of courtesy. Aulii was compact and careful in everything she did, including questions. Her mother sat on the athletics committee, and her father worked on the colony’s water reclamation systems. She had been coming to Celectra’s sessions since the first week without missing once.</p>
+
+<p>“Both,” Celectra agreed. “It’s celestite. It came from Oisín, the closest planet to Niamh. My mother found it via a sample collection drone on a survey mission before I was born.” She set it down. “Now. Is it art?”</p>
+
+<p>Silence. The particular silence of children deciding whether the question is a trick.</p>
+
+<p>“It’s pretty,” offered a girl named Maya Keahi, who was nine and almost always had a sketchbook open on her desk, which Celectra had stopped discouraging after the second session because Maya’s drawings of what Celectra described had turned out to be the best teaching tool in the room. “Things can be pretty without being art.”</p>
+
+<p>“Can they?”</p>
+
+<p>Maya considered this with the seriousness she gave most things. “I think art is when someone chooses to make something. The rock just—happened.”</p>
+
+<!-- page -->
+
+<p>“That’s a useful distinction,” Celectra said. “Hold onto it. Because the Galinstanians have been doing something in the caves for hundreds of thousands of years, and whether it’s art or something else entirely is one of the most interesting questions I’ve come across.” She nodded to Utara, who ran the display for her on session days. “Can you put up the scan from the committee visit, please? The fractal wall section.”</p>
+
+<p>The holo-display bloomed with Uncle Doc’s imaging data—the fractal geometries of the carved granite walls, the bismuth veins threading through them at every scale, the patterns repeating from the macro level down to the resolution limit of the scanner.</p>
+
+<p>The room went quiet in a different way.</p>
+
+<p>“That’s underground?” Aulii asked.</p>
+
+<p>“About two kilometers below where we’re sitting.”</p>
+
+<p>“And they made it.”</p>
+
+<!-- page -->
+
+<p>“They metabolized their way through it,” Celectra said. “The Galinstanians eat rock—they dissolve the mineral content they need, and the structure left behind is what you’re looking at. So the architecture is literally what remains after they’ve taken their nutrition from the stone.” She let that sit. “Now. Is that art?”</p>
+
+<p>“It’s both,” Maya said immediately, her pencil already moving. “Like how birds build nests—it’s practical, but it’s also beautiful, and they choose the shape even if the choice is instinctive.”</p>
+
+<p>“Stan would find that analogy interesting,” Celectra said. “I’ll tell him.”</p>
+
+<p>“Stan talks to you?” asked Kai.</p>
+
+<p>“Stan thinks to me. That’s how it works—they modulate electromagnetic fields, and my brain can receive the signal. You can all receive it too when you’re in the caves. You’ll feel it as words, roughly, though it’s more layered than that. Like hearing music and understanding what it’s about even if you don’t speak the composer’s language.”</p>
+
+<p>“But we can’t talk back,” said Maya’s older sister, Lira Keahi, age sixteen and the oldest in the group, who had the habit of cutting directly to the limiting principle of any situation.</p>
+
+<!-- page -->
+
+<p>“No. Only I can transmit on their frequency. Everyone else is silent to them the way a radio station is silent to other radio stations—you’re broadcasting, but not with enough amplitude; the signal strength is too low.”</p>
+
+<p>“Why you?” Lira asked. Not unkindly. Just precisely.</p>
+
+<p>“That’s actually the most important question in this whole session,” Celectra said. “And the honest answer is, because of the same solar flare that makes me what I am.”</p>
+
+<p>She had explained this before—to Zoë, to Uncle Doc, to Santos—but not to children, and children asked different questions than adults did. Adults asked about mechanism. Children asked about what it felt like.</p>
+
+<p>She sat with it for a moment, both bodies, finding the right words.</p>
+
+<p>“When I was in my mother’s womb,” she said, “there was a solar flare. A big one. It exposed her—and me—to a lot of radiation at a very specific moment when my brains were forming. Instead of developing as two separate identities with identical bodies, which was what should have happened—” she paused— “or instead of being damaged beyond survival, which was the more likely outcome, my brains built a connection between them. A bridge. They had to shout to each other across the space between my two heads, and over time the shouting became a signal, and the signal became—me.”</p>
+
+<!-- page -->
+
+<p>She touched the celestite with one hand, the other held open on her knee.</p>
+
+<p>“The signal my brains use to talk to each other runs in the extremely low frequency range. The same range the Galinstanians use to think. When I’m near the bismuth network, my ambient processing—just the background noise of my mind doing what minds do—broadcasts on their frequency. They received it the first time I visited New Eden and understood it immediately, the way you’d understand emotion in someone’s voice even if you didn’t speak their language.” Both her mouths curved. “They’ve told me I felt curious. They said curiosity was the first thing they heard clearly, after seventeen years of noise from our radios that meant nothing to them.”</p>
+
+<p>“Were you scared?” Maya asked. She had stopped drawing. “When Stan first talked to you in the caves?”</p>
+
+<p>“Yes,” Celectra said, without hesitation. “And curious. Both at once. Which is probably why he recognized me.”</p>
+
+<p>Laughter. She had learned, over weeks of these sessions, exactly where the laughter was.</p>
+
+<p>“I have a question,” said a boy named Chen Wei, age seven, who had been quiet for most of the session with the concentrated quiet of someone assembling something complicated. “If they can feel emotions through the network, and I’m near the network, can they feel my emotions?”</p>
+
+<!-- page -->
+
+<p>Celectra looked at him. “What makes you ask?”</p>
+
+<p>“Because if they can feel when someone is sad—” he stopped, reformulated— “I mean, if a feeling is like a frequency, and the network carries frequencies, then wouldn’t everyone near the network be broadcasting whether they wanted to or not?”</p>
+
+<p>The room was very still.</p>
+
+<p>Celectra looked at Chen Wei with both sets of eyes and felt the particular quality of attention she reserved for questions that deserved it. He was seven years old, and he had just identified something it had taken Roan three cave visits to articulate.</p>
+
+<p>“You’re right,” she said. “And wrong. Human neural signals don’t carry outside the scalp in a way the Galinstanians can receive—your brains don’t broadcast on their frequency. You’re silent to them, the same way most radio stations are silent to each other. The exception is me.” She paused. “But what you’ve just described—the idea that being near the network means broadcasting whether you intend to or not—that’s exactly my situation. Everything I feel and perceive near a bismuth vein reaches them to some degree. Not as words. As texture. Temperature. The quality of a feeling rather than its content.”</p>
+
+<p>Chen Wei nodded, satisfied, and went back to his notes.</p>
+
+<!-- page -->
+
+<p>“Which means,” Lira said, connecting the thread, “that you have to be careful. Near the network.”</p>
+
+<p>“I have to be aware,” Celectra corrected gently. “Not careful in the sense of hiding—they’ve been clear that they don’t want me to manage what I send, because managed feelings are harder to read than genuine ones. But to be aware that what I’m experiencing is reaching them. Which means—” she looked around the room— “it’s one of many reasons why I don’t take everyone down to the caves. The Galinstanians are a discovery, not an experience. Not yet.”</p>
+
+<p>“When will they be?” Maya asked.</p>
+
+<p>“When we’ve had enough time to understand each other properly. When there are protocols in place for how contact happens and who it happens with.” She picked up the celestite again. “This rock took a very long time to form. Good things often do.”</p>
+
+<p>They broke for fifteen minutes mid-session, the children spilling into the corridor for water and movement. Celectra stayed at the front, one body reviewing notes while the other stretched, and Aulii lingered—she usually did, with questions she’d apparently decided were too specific for the group.</p>
+
+<p>“The fractal wall pattern,” Aulii said, setting her notes on the desk between them. “You said it encodes their history. Like a record.” She had drawn a diagram—precise, geometric—of what she’d seen on the display. “Is it read-only? Or can they write to it?”</p>
+
+<!-- page -->
+
+<p>“They write to it constantly,” Celectra said. “Every significant event, every major decision, every shift in the network’s structure. Stan says if you knew how to read it, you could trace the entire history of the species back to the Great Resonance.”</p>
+
+<p>“But you can’t read it.”</p>
+
+<p>“Not yet. Stan’s been—” she searched for the right word— “orienting me. Showing me how the patterns relate to each other. It’s not a language exactly. More like a topology. The shape of the record matters as much as its content.” Both her mouths curved. “I’ve been studying it for three months, and I think I understand about two percent of it.”</p>
+
+<p>Aulii’s pencil was moving before Celectra finished speaking. “That’s a project,” she said.</p>
+
+<p>“That’s a lifetime of projects,” Celectra agreed. “Probably more than one lifetime.”</p>
+
+<p>Aulii looked up. “Could a human learn to read it? With enough time?”</p>
+
+<!-- page -->
+
+<p>“I genuinely don’t know. Stan thinks it’s possible in principle—the pattern recognition required isn’t beyond human cognition, he says. But it would need someone who could spend a lot of time near the network, receiving, before anything started to resolve into meaning.” She picked up her stylus. “Which is another reason why the access protocols matter. Comprehension isn’t something you can rush.”</p>
+
+<p>Aulii absorbed this with the same expression she’d had at the karate tournament—not frustrated by a limitation, but calculating the path around it. Celectra had noticed this about her in the first session and had been tracking it since. Aulii Vongphachanh did not accept walls as final answers. She looked for the door.</p>
+
+<p>“I want to learn,” Aulii said. It wasn’t a request exactly. It was closer to a statement of intent.</p>
+
+<p>“I know,” Celectra said. “I’ll tell Stan.”</p>
+
+<p>⁂</p>
+
+<p>The afternoon session ran long because Maya had brought her sketchbook, and once she started sharing it—Galinstanians flowing along the cave floor in careful anatomically-plausible detail, the bismuth vein cross-sections rendered with an accuracy that made Celectra stop and stare, a diagram of the ELF frequency spectrum with human neural range and Galinstanian range shown in overlapping bands—the class had dissolved into something more like a seminar, everyone leaning over the book and asking questions that generated other questions.</p>
+
+<!-- page -->
+
+<p>“How did you know the field lines would curve like that?” Celectra asked, pointing at Maya’s rendering of a Galinstanian in motion, the electromagnetic field around its form shown as visible arcs.</p>
+
+<p>“I asked Utara for a model of galinstan conductivity and electromagnetic field propagation and then I drew what that would look like if it were also alive,” Maya said, as if this were obvious. “Is it wrong?”</p>
+
+<p>“It’s probably right,” Celectra said slowly. “Dr. Cruiz’s scanner readings suggest the field shape during active transmission looks very close to this.” She looked at the girl with both sets of eyes. “How long did this take you?”</p>
+
+<p>“A few evenings.”</p>
+
+<p>“Have you shown this to Uncle—to Dr. Cruiz?”</p>
+
+<p>Maya shook her head.</p>
+
+<!-- page -->
+
+<p>“He would very much like to see it,” Celectra said. “Will you let me show him?”</p>
+
+<p>The flush of pleasure across Maya’s face was immediate and total, the kind that arrives before a person can decide whether to show it. “Yes,” she said. “I mean—yes. If it’s actually useful.”</p>
+
+<p>“It’s the clearest visual representation of Galinstanian field dynamics I’ve seen,” Celectra said. “It’s useful.”</p>
+
+<p>She added it to her notes and moved back to the front of the room, and the session continued.</p>
+
+<p>⁂</p>
+
+<p>When the last child had gone and the room was quiet, Celectra gathered her materials with the methodical efficiency of someone who had developed a post-session routine: notes sorted, display cleared, the celestite back in the specimen bag, the two chairs returned to their positions facing each other rather than the class. She had started sitting in both at the end of each session—a small private ritual, the two bodies facing each other in the empty room, the particular comfort of being fully present in her own company for a moment before the day continued.</p>
+
+<!-- page -->
+
+<p>She sat.</p>
+
+<p>Through the east-facing windows, the afternoon light was changing, the twin stars beginning their descent toward the ridge. New Eden’s sounds drifted up from the plaza below.</p>
+
+<p>She thought about Chen Wei’s question. About frequencies and broadcasting and the difference between sending and receiving. She thought about Aulii’s careful notebook and Maya’s field-line drawings and the way Lira had cut directly to the limiting principle, and she thought that the colony’s next generation was going to be considerably less afraid of the Galinstanians than its first one had been, and that this was largely because of what was happening in this room on Tuesday and Thursday mornings, and that was—significant.</p>
+
+<p>She sat with that for a moment, both bodies, both sets of eyes on the door the children had walked out of.</p>
+
+<p>It was one thing to be a bridge. Bridges were useful, but they didn’t move—they waited for people to decide to cross. What she was building in this room was something different. She was building people who would want to.</p>
+
+
+    </div>
+  </div>
+
+  <div class="tts-nav" id="ttsNav" style="display:none;">
+    <button id="ttsPrev" onclick="changeTtsPage(-1)">⬅️ Previous</button>
+    <span id="ttsPageCounter">Page 1</span>
+    <button id="ttsNext" onclick="changeTtsPage(1)">Next ➡️</button>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    const synth = window.speechSynthesis;
+    let utterance = null;
+    let isPaused = false;
+    let voices = [];
+    let currentPage = 0;
+    let pages = [];
+    let currentWordIndex = -1;
+
+    // --- Voice persistence helpers ---
+    function saveVoice(voice) {
+      if (!voice) return;
+      const data = {
+        name: voice.name,
+        lang: voice.lang,
+        voiceURI: voice.voiceURI
+      };
+      try {
+        localStorage.setItem('preferredVoice', JSON.stringify(data));
+      } catch (e) { }
+    }
+
+    function loadVoice() {
+      try {
+        const raw = localStorage.getItem('preferredVoice');
+        if (!raw) return null;
+        return JSON.parse(raw);
+      } catch { return null; }
+    }
+
+    function applyStoredVoice() {
+      const stored = loadVoice();
+      if (!stored) return false;
+      const select = document.getElementById('voiceSelect');
+      let foundIndex = -1;
+      for (let i = 0; i < voices.length; i++) {
+        const v = voices[i];
+        if (v.voiceURI === stored.voiceURI) {
+          foundIndex = i;
+          break;
+        }
+        if (v.name === stored.name && v.lang === stored.lang) {
+          foundIndex = i;
+          break;
+        }
+      }
+      if (foundIndex > -1) {
+        select.value = foundIndex;
+        return true;
+      }
+      return false;
+    }
+
+    // --- Word wrapping for highlighting ---
+    function wrapWordsPreservingHTML(element) {
+      const walker = document.createTreeWalker(
+        element,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) {
+        textNodes.push(node);
+      }
+
+      textNodes.forEach(textNode => {
+        const words = textNode.textContent.split(/(\s+)/);
+        const frag = document.createDocumentFragment();
+
+        words.forEach((w, i) => {
+          if (w.trim()) {
+            const span = document.createElement('span');
+            span.className = 'tts-word';
+            span.dataset.index = i;
+            span.textContent = w;
+            frag.appendChild(span);
+          } else {
+            frag.appendChild(document.createTextNode(w));
+          }
+        });
+
+        textNode.replaceWith(frag);
+      });
+    }
+
+
+    // --- Page splitting based on <!-- page --> ---
+    function splitIntoPages() {
+      const content = document.getElementById('ttsContent');
+      const raw = content.innerHTML;
+      const parts = raw.split(/<!--\s*page\s*-->/i);
+
+      if (parts.length > 1) {
+        content.innerHTML = "";
+        parts.forEach((html, i) => {
+          const page = document.createElement('div');
+          page.className = 'tts-page' + (i === 0 ? ' active' : '');
+          page.innerHTML = html.trim();
+          content.appendChild(page);
+        });
+        return true;
+      }
+      return false;
+    }
+
+    // --- Page handling ---
+    function initPages() {
+      const content = document.getElementById('ttsContent');
+
+      // Try to split based on <!-- page --> markers
+      splitIntoPages();
+
+      let pageElements = content.querySelectorAll('.tts-page');
+
+      if (pageElements.length > 0) {
+        pages = Array.from(pageElements);
+        document.getElementById('ttsNav').style.display = 'flex';
+      } else {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'tts-page active';
+        while (content.firstChild) wrapper.appendChild(content.firstChild);
+        content.appendChild(wrapper);
+        pages = [wrapper];
+        document.getElementById('ttsNav').style.display = 'none';
+      }
+
+      // Wrap words on each page for highlighting
+      pages.forEach(page => wrapWordsPreservingHTML(page));
+
+
+      currentPage = 0;
+      updateNavButtons();
+      updatePageCounter();
+    }
+
+    function updateNavButtons() {
+      const prev = document.getElementById('ttsPrev');
+      const next = document.getElementById('ttsNext');
+      if (!prev || !next) return;
+      prev.disabled = (currentPage === 0);
+      next.disabled = (currentPage === pages.length - 1);
+    }
+
+    function updatePageCounter() {
+      const counter = document.getElementById('ttsPageCounter');
+      if (!counter) return;
+      counter.textContent = `Page ${currentPage + 1} of ${pages.length}`;
+    }
+
+    function getCurrentPageText() {
+      if (!pages.length) return '';
+      const el = pages[currentPage];
+      return el.innerText.trim() || '';
+    }
+
+    // --- Voice list ---
+    function populateVoiceList() {
+      if (!synth) return;
+      voices = synth.getVoices();
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      select.innerHTML = '';
+      voices.forEach((voice, i) => {
+        const opt = document.createElement('option');
+        opt.textContent = `${voice.name} (${voice.lang})`;
+        opt.value = i;
+        if (voice.default) opt.selected = true;
+        select.appendChild(opt);
+      });
+      applyStoredVoice();
+    }
+
+    if (synth && synth.onvoiceschanged !== undefined) {
+      synth.onvoiceschanged = populateVoiceList;
+    }
+
+    // --- TTS controls (global) ---
+    window.toggleTTS = function () {
+      if (!synth) return;
+      const container = document.getElementById('ttsContainer');
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+
+      if (synth.speaking && !isPaused) {
+        synth.pause();
+        isPaused = true;
+        if (playBtn) playBtn.textContent = '⏸️ Resume';
+        if (container) container.classList.remove('tts-active');
+        return;
+      }
+      if (isPaused) {
+        synth.resume();
+        isPaused = false;
+        if (playBtn) playBtn.textContent = '⏸️ Pause';
+        if (container) container.classList.add('tts-active');
+        return;
+      }
+
+      const text = getCurrentPageText();
+      if (!text) return;
+
+      utterance = new SpeechSynthesisUtterance(text);
+      const selectedIndex = document.getElementById('voiceSelect')?.value;
+      if (voices[selectedIndex]) utterance.voice = voices[selectedIndex];
+
+      // Reset highlight state
+      clearHighlights();
+
+      utterance.onstart = function () {
+        if (container) container.classList.add('tts-active');
+      };
+
+      utterance.onend = function () {
+        if (currentPage < pages.length - 1) {
+          changeTtsPage(1);
+          setTimeout(() => window.toggleTTS(), 300);
+        } else {
+          stopTTS();
+        }
+      };
+
+      // Word boundary highlighting + autoscroll
+      utterance.onboundary = function (event) {
+        if (event.name !== 'word') return;
+
+        const pageEl = pages[currentPage];
+        const words = pageEl.querySelectorAll('.tts-word');
+        if (!words.length) return;
+
+        const idx = event.charIndex;
+        let runningLength = 0;
+        let targetIndex = -1;
+
+        for (let i = 0; i < words.length; i++) {
+          const w = words[i].innerText;
+          const start = runningLength;
+          const end = runningLength + w.length;
+
+          if (idx >= start && idx < end) {
+            targetIndex = i;
+            break;
+          }
+          runningLength = end + 1; // approximate space
+        }
+
+        if (targetIndex !== -1) {
+          if (currentWordIndex !== -1 && words[currentWordIndex]) {
+            words[currentWordIndex].classList.remove('tts-highlight');
+          }
+          words[targetIndex].classList.add('tts-highlight');
+          currentWordIndex = targetIndex;
+
+          // Autoscroll to keep highlighted word in view
+          words[targetIndex].scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+        }
+      };
+
+      if (playBtn) playBtn.textContent = '⏸️ Pause';
+      if (stopBtn) stopBtn.disabled = false;
+      synth.speak(utterance);
+    };
+
+    function clearHighlights() {
+      currentWordIndex = -1;
+      pages.forEach(page => {
+        page.querySelectorAll('.tts-word.tts-highlight').forEach(span => {
+          span.classList.remove('tts-highlight');
+        });
+      });
+    }
+
+    window.stopTTS = function () {
+      if (!synth) return;
+      synth.cancel();
+      isPaused = false;
+      const playBtn = document.getElementById('ttsPlayBtn');
+      const stopBtn = document.getElementById('ttsStopBtn');
+      const container = document.getElementById('ttsContainer');
+      if (playBtn) playBtn.textContent = '▶️ Play Audio';
+      if (stopBtn) stopBtn.disabled = true;
+      if (container) container.classList.remove('tts-active');
+      clearHighlights();
+    };
+
+    window.changeVoice = function () {
+      const select = document.getElementById('voiceSelect');
+      if (!select) return;
+      const idx = select.value;
+      if (voices[idx]) saveVoice(voices[idx]);
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      }
+    };
+
+    window.changeTtsPage = function (step) {
+      const newPage = currentPage + step;
+      if (newPage < 0 || newPage >= pages.length) return;
+
+      pages[currentPage].classList.remove('active');
+      currentPage = newPage;
+      pages[currentPage].classList.add('active');
+      updateNavButtons();
+      updatePageCounter();
+
+      if (synth.speaking) {
+        stopTTS();
+        window.toggleTTS();
+      } else {
+        clearHighlights();
+        const container = document.getElementById('ttsContainer');
+        if (container) container.scrollTop = 0;
+      }
+    };
+
+    // --- Initialisation ---
+    function init() {
+      populateVoiceList();
+      initPages();
+    }
+
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      setTimeout(init, 0);
+    } else {
+      window.addEventListener('load', init);
+    }
+  })();
+</script>
+
+<div style="margin-top: 2rem; text-align: center; color: #aaa; font-size: 0.85rem;">
+  <a href="/One-Mind-Two-Stars-Wiki/anthology.html" style="color: #bb86fc;">← Back to Extended Archive</a>
+
+</div>
+
+  </main>
+
+
+  <footer>
+    <footer class="site-footer">
+  
+  <div class="card-bg" markdown="1">
+  <p>Back to <a href="/One-Mind-Two-Stars-Wiki/">🏠 Home</a> | <a href="/One-Mind-Two-Stars-Wiki/glossary.html">📘 Glossary</a> | <a href="/One-Mind-Two-Stars-Wiki/_characters/">👨🏻‍👩🏻‍👦🏻‍👦🏻 Characters</a></p>
+  <p>&copy; 2026 One Mind, Two Stars — All Rights Reserved</p>
+  </div>
+
+
+  <!-- Back to Top Button -->
+  <button id="toTopBtn" aria-label="Return to top">⬆️ Top</button>
+  <script>
+    const toTopBtn = document.getElementById("toTopBtn");
+
+    window.addEventListener("scroll", () => {
+      if (document.documentElement.scrollTop > 200) {
+        toTopBtn.style.display = "block";
+      } else {
+        toTopBtn.style.display = "none";
+      }
+    });
+       toTopBtn.addEventListener("click", () => {
+       window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>    
+</footer>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',  // or 'dark' if your site has a dark background
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>
