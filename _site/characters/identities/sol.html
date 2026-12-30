@@ -240,6 +240,7 @@ body.theme-holo .page-title {
     display: flex;
     align-items: center;
     justify-content: center;
+    aspect-ratio: 2 / 3
   }
 
   .img-box img {
@@ -293,16 +294,18 @@ body.theme-holo .page-title {
   }
 
   /* Save Button */
-  .save-btn {
-    margin-bottom: 20px;
-    padding: 10px 20px;
-    background: #007bff;
-    color: white;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 1em;
-  }
+.save-btn {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 20px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+}
 </style>
 
 <!-- Save Button for your Playwright script -->
@@ -331,7 +334,7 @@ body.theme-holo .page-title {
       <div class="identity-photo-block">
         <div class="img-box">
           <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book5.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 5" />
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book5.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 5" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
         </div>
         
         <div class="photo-label">Book 5 (Age: 3.6)</div>
@@ -342,7 +345,7 @@ body.theme-holo .page-title {
       <div class="identity-photo-block">
         <div class="img-box">
           <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book6.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 6" />
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book6.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 6" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
         </div>
         
         <div class="photo-label">Book 6 (Age: 10.6)</div>
@@ -353,7 +356,7 @@ body.theme-holo .page-title {
       <div class="identity-photo-block">
         <div class="img-box">
           <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book7.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 7" />
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book7.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
         </div>
         
         <div class="photo-label">Book 7 (Age: 19.2)</div>
@@ -364,7 +367,7 @@ body.theme-holo .page-title {
       <div class="identity-photo-block">
         <div class="img-box">
           <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book8.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 8" />
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book8.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
         </div>
         
         <div class="photo-label">Book 8 (Age: 26.2)</div>
@@ -375,7 +378,7 @@ body.theme-holo .page-title {
       <div class="identity-photo-block">
         <div class="img-box">
           <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book9.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 9" />
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/sol-book9.webp" alt="Sol Nizhóní Yazzie Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
         </div>
         
         <div class="photo-label">Book 9 (Age: 33.2)</div>
@@ -417,8 +420,8 @@ body.theme-holo .page-title {
 </div>
 
 <script>
-  document.getElementById('download-sheet-btn').addEventListener('click', async function () {
-    const btn = document.getElementById('download-sheet-btn');
+  document.getElementById('save-btn').addEventListener('click', async function () {
+    const btn = document.getElementById('save-btn');
     const originalText = btn.innerText;
     
     try {

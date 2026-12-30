@@ -244,6 +244,7 @@ body.theme-holo .page-title {
     display: flex;
     align-items: center;
     justify-content: center;
+    aspect-ratio: 2 / 3
   }
 
   .img-box img {
@@ -297,16 +298,18 @@ body.theme-holo .page-title {
   }
 
   /* Save Button */
-  .save-btn {
-    margin-bottom: 20px;
-    padding: 10px 20px;
-    background: #007bff;
-    color: white;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 1em;
-  }
+.save-btn {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 20px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+}
 </style>
 
 <!-- Save Button for your Playwright script -->
@@ -343,7 +346,7 @@ body.theme-holo .page-title {
       <div class="identity-photo-block">
         <div class="img-box">
           <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nia-book7.webp" alt="Nia Vongphachanh Identity Sheet - Book 7" />
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nia-book7.webp" alt="Nia Vongphachanh Identity Sheet - Book 7" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
         </div>
         
         <div class="photo-label">Book 7 (Age: 8.1)</div>
@@ -354,7 +357,7 @@ body.theme-holo .page-title {
       <div class="identity-photo-block">
         <div class="img-box">
           <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nia-book8.webp" alt="Nia Vongphachanh Identity Sheet - Book 8" />
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nia-book8.webp" alt="Nia Vongphachanh Identity Sheet - Book 8" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
         </div>
         
         <div class="photo-label">Book 8 (Age: 15.1)</div>
@@ -365,7 +368,7 @@ body.theme-holo .page-title {
       <div class="identity-photo-block">
         <div class="img-box">
           <!-- relative_url fixes the 404 base URL issue -->
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nia-book9.webp" alt="Nia Vongphachanh Identity Sheet - Book 9" />
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/nia-book9.webp" alt="Nia Vongphachanh Identity Sheet - Book 9" data-placeholder="/One-Mind-Two-Stars-Wiki/assets/images/portrait-placeholder.png" onerror="if (!this.dataset.fallbackApplied) { this.dataset.fallbackApplied = '1'; this.src = this.dataset.placeholder; }" />
         </div>
         
         <div class="photo-label">Book 9 (Age: 22.1)</div>
@@ -407,8 +410,8 @@ body.theme-holo .page-title {
 </div>
 
 <script>
-  document.getElementById('download-sheet-btn').addEventListener('click', async function () {
-    const btn = document.getElementById('download-sheet-btn');
+  document.getElementById('save-btn').addEventListener('click', async function () {
+    const btn = document.getElementById('save-btn');
     const originalText = btn.innerText;
     
     try {
