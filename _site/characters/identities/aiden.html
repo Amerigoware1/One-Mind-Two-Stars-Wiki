@@ -215,71 +215,123 @@ body.theme-holo .page-title {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
-  .identity-grid {
+  /* Grid Layout for the Photos */
+  .identity-grid-container {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
-    gap: 14px;
-    max-width: 1100px;          /* caps the saved webp width */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
   }
+  
+  /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
     flex-direction: column;
-    background: #0d0d14;
-    border: 1px solid #2a2a3a;
+    background: #1a1a24;
+    border: 1px solid #333;
     border-radius: 8px;
     overflow: hidden;
   }
-  .identity-photo-block .img-box {
-    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+
+  /* Image Box - Fixed height prevents massive/cropped composites */
+  .img-box {
+    height: 350px; /* Adjust this number to make faces bigger/smaller */
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  .identity-photo-block .img-box img {
+
+  .img-box img {
     width: 100%;
     height: 100%;
-    object-fit: contain;        /* no cropping -> face always visible */
+    object-fit: contain; /* Ensures the whole face is visible, no cropping */
     object-position: center top;
-    display: block;
   }
+
   .photo-label {
-    padding: 6px 8px;
-    font-size: 13px;
+    padding: 8px;
     text-align: center;
-    color: #cfd2e0;
+    font-size: 0.9em;
+    color: #fff;
+    background: #111;
   }
-  /* graceful placeholder when a book's webp doesn't exist yet */
-  .identity-photo-block.no-img .img-box img { display: none; }
-  .identity-photo-block.no-img .img-box::after {
-    content: "No image";
-    color: #4a4a5a;
-    font-size: 12px;
+
+  /* Details Section (Hair, Colors, Outfits) */
+  .identity-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+  }
+
+  .identity-details h3 {
+    color: #fff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+    margin-top: 0;
+  }
+
+  .identity-details ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+  }
+
+  .identity-details li {
+    margin-bottom: 5px;
+  }
+
+  /* Footer Info */
+  .identity-footer {
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+    line-height: 1.6;
+  }
+
+  /* Save Button */
+  .save-btn {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
   }
 </style>
 
-<div class="identity-grid">
+<!-- Save Button for your Playwright script -->
+<p><button class="save-btn" onclick="saveAsWebP()">📸 Save Sheet as WebP</button></p>
+
+<!-- Photo Grid -->
+<div class="identity-grid-container">
   
-    
-      <!-- before character exists: render nothing -->
-    
-  
-    
-      <!-- before character exists: render nothing -->
-    
-  
-    
-      <!-- before character exists: render nothing -->
+     
+      <!-- Empty state for books before character appears -->
     
   
+     
+      <!-- Empty state for books before character appears -->
     
-      <!-- before character exists: render nothing -->
+  
+     
+      <!-- Empty state for books before character appears -->
+    
+  
+     
+      <!-- Empty state for books before character appears -->
     
   
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book5.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book5.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 5" />
         </div>
         
         <div class="photo-label">Book 5 (Age: 3.5)</div>
@@ -289,7 +341,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book6.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book6.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 6" />
         </div>
         
         <div class="photo-label">Book 6 (Age: 10.5)</div>
@@ -299,7 +352,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book7.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book7.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 7" />
         </div>
         
         <div class="photo-label">Book 7 (Age: 19.1)</div>
@@ -309,7 +363,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book8.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book8.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 8" />
         </div>
         
         <div class="photo-label">Book 8 (Age: 26.1)</div>
@@ -319,7 +374,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book9.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aiden-book9.webp" alt="Aiden Ayen Johnson Identity Sheet - Book 9" />
         </div>
         
         <div class="photo-label">Book 9 (Age: 33.0)</div>
@@ -328,16 +384,37 @@ body.theme-holo .page-title {
   
 </div>
 
-<p>Hair Styles
-Default: dark, tight curls — soft, springy, and often slightly tousled from playAlternate: neatly combed for formal colony events, though it rarely stays perfect for longColor: very dark brown (lightness 9/10), catching warm copper highlights in direct light
-Color Swatches
-Skin tone: 4.5 / 10, warm — a rich, glowing medium brown that beautifully blends Nyanhial’s depth with Ethan’s warmthHair tone: dark brown, nearly black in low lightClothing: comfortable, practical play clothes in warm earth tones, soft blues, and muted yellows
-Outfit Silhouettes
-Everyday: soft knit tunics and flexible trousers, designed for climbing, tumbling, and exploringFormal: crisp colony youth wear with subtle geometric piping (a quiet nod to his mother’s logistics background)Sleep: oversized, soft cotton shirts, often borrowed from Ethan</p>
+<!-- Character Details -->
+<div class="identity-details">
+  <div>
+    <h3>Hair Styles</h3>
+    <ul>
+      <li>Default: dark, tight curls — soft, springy, and often slightly tousled from play</li><li>Alternate: neatly combed for formal colony events, though it rarely stays perfect for long</li><li>Color: very dark brown (lightness 9/10), catching warm copper highlights in direct light</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Color Swatches</h3>
+    <ul>
+      <li>Skin tone: 4.5 / 10, warm — a rich, glowing medium brown that beautifully blends Nyanhial’s depth with Ethan’s warmth</li><li>Hair tone: dark brown, nearly black in low light</li><li>Clothing: comfortable, practical play clothes in warm earth tones, soft blues, and muted yellows</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Outfit Silhouettes</h3>
+    <ul>
+      <li>Everyday: soft knit tunics and flexible trousers, designed for climbing, tumbling, and exploring</li><li>Formal: crisp colony youth wear with subtle geometric piping (a quiet nod to his mother’s logistics background)</li><li>Sleep: oversized, soft cotton shirts, often borrowed from Ethan</li>
+    </ul>
+  </div>
+</div>
 
-<p>Props: Small, smooth river stones (gifts from Aunt Shandi for ‘balance training’) • A well-loved, slightly battered toy mag-lev rover • Nyanhial’s old, decommissioned datapad (used exclusively for drawing and tracing patterns)
-Scene: Home: Nyanhial and Ethan’s dwelling, New Eden — warm, organized, but always with a cleared space in the center for play • Play: The New Eden Acrobatics Guild mats (under Aunt Shandi’s watchful eye), the zero-G gym • Cultural: Family dinners with the extended Yazzie-Johnson-Dok clan, where he is usually passed around for cuddles
-Expressions: Neutral: curious, wide-eyed observation; taking in the room’s dynamics before engaging • Happy: bright, gap-toothed grin with deeply crinkling eyes • Angry: rare — usually just frustrated when his body won’t let him climb quite high enough yet • Afraid: seeks immediate physical contact, burying his face in a parent’s or aunt’s shoulder • Determined: tongue poking out the corner of his mouth when focusing on a complex puzzle or physical challenge</p>
+<!-- Footer Info -->
+<div class="identity-footer">
+  
+    <p><strong>Insignia:</strong> bridge</p>
+  
+  <p><strong>Props:</strong> Small, smooth river stones (gifts from Aunt Shandi for 'balance training') • A well-loved, slightly battered toy mag-lev rover • Nyanhial’s old, decommissioned datapad (used exclusively for drawing and tracing patterns)</p>
+  <p><strong>Scene:</strong> Home: Nyanhial and Ethan’s dwelling, New Eden — warm, organized, but always with a cleared space in the center for play • Play: The New Eden Acrobatics Guild mats (under Aunt Shandi’s watchful eye), the zero-G gym • Cultural: Family dinners with the extended Yazzie-Johnson-Dok clan, where he is usually passed around for cuddles</p>
+  <p><strong>Expressions:</strong> Neutral: curious, wide-eyed observation; taking in the room’s dynamics before engaging • Happy: bright, gap-toothed grin with deeply crinkling eyes • Angry: rare — usually just frustrated when his body won’t let him climb quite high enough yet • Afraid: seeks immediate physical contact, burying his face in a parent’s or aunt’s shoulder • Determined: tongue poking out the corner of his mouth when focusing on a complex puzzle or physical challenge</p>
+</div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

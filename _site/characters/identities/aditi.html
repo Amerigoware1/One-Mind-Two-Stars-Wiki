@@ -219,71 +219,123 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
-  .identity-grid {
+  /* Grid Layout for the Photos */
+  .identity-grid-container {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
-    gap: 14px;
-    max-width: 1100px;          /* caps the saved webp width */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
   }
+  
+  /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
     flex-direction: column;
-    background: #0d0d14;
-    border: 1px solid #2a2a3a;
+    background: #1a1a24;
+    border: 1px solid #333;
     border-radius: 8px;
     overflow: hidden;
   }
-  .identity-photo-block .img-box {
-    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+
+  /* Image Box - Fixed height prevents massive/cropped composites */
+  .img-box {
+    height: 350px; /* Adjust this number to make faces bigger/smaller */
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  .identity-photo-block .img-box img {
+
+  .img-box img {
     width: 100%;
     height: 100%;
-    object-fit: contain;        /* no cropping -> face always visible */
+    object-fit: contain; /* Ensures the whole face is visible, no cropping */
     object-position: center top;
-    display: block;
   }
+
   .photo-label {
-    padding: 6px 8px;
-    font-size: 13px;
+    padding: 8px;
     text-align: center;
-    color: #cfd2e0;
+    font-size: 0.9em;
+    color: #fff;
+    background: #111;
   }
-  /* graceful placeholder when a book's webp doesn't exist yet */
-  .identity-photo-block.no-img .img-box img { display: none; }
-  .identity-photo-block.no-img .img-box::after {
-    content: "No image";
-    color: #4a4a5a;
-    font-size: 12px;
+
+  /* Details Section (Hair, Colors, Outfits) */
+  .identity-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+  }
+
+  .identity-details h3 {
+    color: #fff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+    margin-top: 0;
+  }
+
+  .identity-details ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+  }
+
+  .identity-details li {
+    margin-bottom: 5px;
+  }
+
+  /* Footer Info */
+  .identity-footer {
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+    line-height: 1.6;
+  }
+
+  /* Save Button */
+  .save-btn {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
   }
 </style>
 
-<div class="identity-grid">
+<!-- Save Button for your Playwright script -->
+<p><button class="save-btn" onclick="saveAsWebP()">📸 Save Sheet as WebP</button></p>
+
+<!-- Photo Grid -->
+<div class="identity-grid-container">
   
-    
-      <!-- before character exists: render nothing -->
-    
-  
-    
-      <!-- before character exists: render nothing -->
-    
-  
-    
-      <!-- before character exists: render nothing -->
+     
+      <!-- Empty state for books before character appears -->
     
   
+     
+      <!-- Empty state for books before character appears -->
     
-      <!-- before character exists: render nothing -->
+  
+     
+      <!-- Empty state for books before character appears -->
+    
+  
+     
+      <!-- Empty state for books before character appears -->
     
   
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book5.webp" alt="Aditi Ming Chentel Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book5.webp" alt="Aditi Ming Chentel Identity Sheet - Book 5" />
         </div>
         
         <div class="photo-label">Book 5 (Age: 3.5)</div>
@@ -293,7 +345,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book6.webp" alt="Aditi Ming Chentel Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book6.webp" alt="Aditi Ming Chentel Identity Sheet - Book 6" />
         </div>
         
         <div class="photo-label">Book 6 (Age: 10.5)</div>
@@ -303,7 +356,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book7.webp" alt="Aditi Ming Chentel Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book7.webp" alt="Aditi Ming Chentel Identity Sheet - Book 7" />
         </div>
         
         <div class="photo-label">Book 7 (Age: 17.5)</div>
@@ -313,7 +367,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book8.webp" alt="Aditi Ming Chentel Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book8.webp" alt="Aditi Ming Chentel Identity Sheet - Book 8" />
         </div>
         
         <div class="photo-label">Book 8 (Age: 24.5)</div>
@@ -323,7 +378,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book9.webp" alt="Aditi Ming Chentel Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/aditi-book9.webp" alt="Aditi Ming Chentel Identity Sheet - Book 9" />
         </div>
         
         <div class="photo-label">Book 9 (Age: 31.5)</div>
@@ -332,16 +388,37 @@ body.theme-holo .page-title {
   
 </div>
 
-<p>Hair Styles
-Default: dark brown, straight, medium density — kept neat and shortAlternate: softly grown out at the temples during long research stintsColor: dark brown (lightness 8/10)
-Color Swatches
-Skin tone: 5.5 / 10, warm — warm medium, mother’s tone with father’s castHair tone: dark brown, nearly black in low lightClothing: simple neat colony wear in muted tones; mediation whites for formal duty
-Outfit Silhouettes
-Everyday: simple, tidy colony wear — nothing that draws attentionFormal: Inter-Species Mediation Center dress whites with bridge insigniaCultural: soft layered clothing for long ANI interface sessions</p>
+<!-- Character Details -->
+<div class="identity-details">
+  <div>
+    <h3>Hair Styles</h3>
+    <ul>
+      <li>Default: dark brown, straight, medium density — kept neat and short</li><li>Alternate: softly grown out at the temples during long research stints</li><li>Color: dark brown (lightness 8/10)</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Color Swatches</h3>
+    <ul>
+      <li>Skin tone: 5.5 / 10, warm — warm medium, mother's tone with father's cast</li><li>Hair tone: dark brown, nearly black in low light</li><li>Clothing: simple neat colony wear in muted tones; mediation whites for formal duty</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Outfit Silhouettes</h3>
+    <ul>
+      <li>Everyday: simple, tidy colony wear — nothing that draws attention</li><li>Formal: Inter-Species Mediation Center dress whites with bridge insignia</li><li>Cultural: soft layered clothing for long ANI interface sessions</li>
+    </ul>
+  </div>
+</div>
 
-<p>Props: ANI neural interface headset • Ethics case files and consent charters • Hand-bound notebook of mediation notes
-Scene: Home: Chentel family dwelling, New Eden • Workplace: Inter-Species Mediation Center; Resonance Research Center • Cultural: quiet reading corners, mediation chambers, family dinners
-Expressions: Neutral: calm, listening stillness • Happy: slow, unguarded warmth • Angry: rare — quiet, precise disappointment • Afraid: withdraws into methodical checklists • Determined: patient, immovable bridge-building</p>
+<!-- Footer Info -->
+<div class="identity-footer">
+  
+    <p><strong>Insignia:</strong> bridge</p>
+  
+  <p><strong>Props:</strong> ANI neural interface headset • Ethics case files and consent charters • Hand-bound notebook of mediation notes</p>
+  <p><strong>Scene:</strong> Home: Chentel family dwelling, New Eden • Workplace: Inter-Species Mediation Center; Resonance Research Center • Cultural: quiet reading corners, mediation chambers, family dinners</p>
+  <p><strong>Expressions:</strong> Neutral: calm, listening stillness • Happy: slow, unguarded warmth • Angry: rare — quiet, precise disappointment • Afraid: withdraws into methodical checklists • Determined: patient, immovable bridge-building</p>
+</div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

@@ -2,61 +2,111 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 <style>
-  .identity-grid {
+  /* Grid Layout for the Photos */
+  .identity-grid-container {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
-    gap: 14px;
-    max-width: 1100px;          /* caps the saved webp width */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
   }
+  
+  /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
     flex-direction: column;
-    background: #0d0d14;
-    border: 1px solid #2a2a3a;
+    background: #1a1a24;
+    border: 1px solid #333;
     border-radius: 8px;
     overflow: hidden;
   }
-  .identity-photo-block .img-box {
-    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+
+  /* Image Box - Fixed height prevents massive/cropped composites */
+  .img-box {
+    height: 350px; /* Adjust this number to make faces bigger/smaller */
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  .identity-photo-block .img-box img {
+
+  .img-box img {
     width: 100%;
     height: 100%;
-    object-fit: contain;        /* no cropping -> face always visible */
+    object-fit: contain; /* Ensures the whole face is visible, no cropping */
     object-position: center top;
-    display: block;
   }
+
   .photo-label {
-    padding: 6px 8px;
-    font-size: 13px;
+    padding: 8px;
     text-align: center;
-    color: #cfd2e0;
+    font-size: 0.9em;
+    color: #fff;
+    background: #111;
   }
-  /* graceful placeholder when a book's webp doesn't exist yet */
-  .identity-photo-block.no-img .img-box img { display: none; }
-  .identity-photo-block.no-img .img-box::after {
-    content: "No image";
-    color: #4a4a5a;
-    font-size: 12px;
+
+  /* Details Section (Hair, Colors, Outfits) */
+  .identity-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+  }
+
+  .identity-details h3 {
+    color: #fff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+    margin-top: 0;
+  }
+
+  .identity-details ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+  }
+
+  .identity-details li {
+    margin-bottom: 5px;
+  }
+
+  /* Footer Info */
+  .identity-footer {
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+    line-height: 1.6;
+  }
+
+  /* Save Button */
+  .save-btn {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
   }
 </style>
 
-<div class="identity-grid">
+<!-- Save Button for your Playwright script -->
+<button class="save-btn" onclick="saveAsWebP()">📸 Save Sheet as WebP</button>
+
+<!-- Photo Grid -->
+<div class="identity-grid-container">
   {% for i in (1..9) %}
-    {% if page.first_book and i < page.first_book %}
-      <!-- before character exists: render nothing -->
+    {% if page.first_book and i < page.first_book %} 
+      <!-- Empty state for books before character appears -->
     {% elsif page.last_book and i > page.last_book %}
-      <!-- after character's arc: render nothing -->
+      <!-- Empty state for books after character's arc -->
     {% else %}
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="{{ '/assets/images/' | relative_url }}{{ page.character }}-book{{ i }}.webp"
-               alt="{{ page.title }} - Book {{ i }}"
-               onerror="this.closest('.identity-photo-block').classList.add('no-img')">
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="{{ '/assets/images/' | relative_url }}{{ page.character }}-book{{ i }}.webp" alt="{{ page.title }} - Book {{ i }}">
         </div>
         {% assign age_key = 'book' | append: i | append: '_age' %}
         <div class="photo-label">Book {{ i }} (Age: {{ page[age_key] | default: "N/A" }})</div>
@@ -65,16 +115,37 @@
   {% endfor %}
 </div>
 
-Hair Styles
-{% for item in page.hair %}{{ item }}{% endfor %}
-Color Swatches
-{% for item in page.colors %}{{ item }}{% endfor %}
-Outfit Silhouettes
-{% for item in page.outfits %}{{ item }}{% endfor %}
-{% if page.insignia %}{% endif %}
-Props: {{ page.props | join: " • " }}
-Scene: {{ page.scene | join: " • " }}
-Expressions: {{ page.expressions | join: " • " }}
+<!-- Character Details -->
+<div class="identity-details">
+  <div>
+    <h3>Hair Styles</h3>
+    <ul>
+      {% for item in page.hair %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+  </div>
+  <div>
+    <h3>Color Swatches</h3>
+    <ul>
+      {% for item in page.colors %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+  </div>
+  <div>
+    <h3>Outfit Silhouettes</h3>
+    <ul>
+      {% for item in page.outfits %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+  </div>
+</div>
+
+<!-- Footer Info -->
+<div class="identity-footer">
+  {% if page.insignia %}
+    <p><strong>Insignia:</strong> {{ page.insignia }}</p>
+  {% endif %}
+  <p><strong>Props:</strong> {{ page.props | join: " • " }}</p>
+  <p><strong>Scene:</strong> {{ page.scene | join: " • " }}</p>
+  <p><strong>Expressions:</strong> {{ page.expressions | join: " • " }}</p>
+</div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

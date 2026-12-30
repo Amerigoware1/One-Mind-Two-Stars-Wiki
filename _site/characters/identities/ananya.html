@@ -219,55 +219,107 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
-  .identity-grid {
+  /* Grid Layout for the Photos */
+  .identity-grid-container {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
-    gap: 14px;
-    max-width: 1100px;          /* caps the saved webp width */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
   }
+  
+  /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
     flex-direction: column;
-    background: #0d0d14;
-    border: 1px solid #2a2a3a;
+    background: #1a1a24;
+    border: 1px solid #333;
     border-radius: 8px;
     overflow: hidden;
   }
-  .identity-photo-block .img-box {
-    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+
+  /* Image Box - Fixed height prevents massive/cropped composites */
+  .img-box {
+    height: 350px; /* Adjust this number to make faces bigger/smaller */
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  .identity-photo-block .img-box img {
+
+  .img-box img {
     width: 100%;
     height: 100%;
-    object-fit: contain;        /* no cropping -> face always visible */
+    object-fit: contain; /* Ensures the whole face is visible, no cropping */
     object-position: center top;
-    display: block;
   }
+
   .photo-label {
-    padding: 6px 8px;
-    font-size: 13px;
+    padding: 8px;
     text-align: center;
-    color: #cfd2e0;
+    font-size: 0.9em;
+    color: #fff;
+    background: #111;
   }
-  /* graceful placeholder when a book's webp doesn't exist yet */
-  .identity-photo-block.no-img .img-box img { display: none; }
-  .identity-photo-block.no-img .img-box::after {
-    content: "No image";
-    color: #4a4a5a;
-    font-size: 12px;
+
+  /* Details Section (Hair, Colors, Outfits) */
+  .identity-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+  }
+
+  .identity-details h3 {
+    color: #fff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+    margin-top: 0;
+  }
+
+  .identity-details ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+  }
+
+  .identity-details li {
+    margin-bottom: 5px;
+  }
+
+  /* Footer Info */
+  .identity-footer {
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+    line-height: 1.6;
+  }
+
+  /* Save Button */
+  .save-btn {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
   }
 </style>
 
-<div class="identity-grid">
+<!-- Save Button for your Playwright script -->
+<p><button class="save-btn" onclick="saveAsWebP()">📸 Save Sheet as WebP</button></p>
+
+<!-- Photo Grid -->
+<div class="identity-grid-container">
   
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book1.webp" alt="Ananya Patel Identity Sheet - Book 1" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book1.webp" alt="Ananya Patel Identity Sheet - Book 1" />
         </div>
         
         <div class="photo-label">Book 1 (Age: 8.2)</div>
@@ -277,7 +329,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book2.webp" alt="Ananya Patel Identity Sheet - Book 2" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book2.webp" alt="Ananya Patel Identity Sheet - Book 2" />
         </div>
         
         <div class="photo-label">Book 2 (Age: 15.3)</div>
@@ -287,7 +340,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book3.webp" alt="Ananya Patel Identity Sheet - Book 3" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book3.webp" alt="Ananya Patel Identity Sheet - Book 3" />
         </div>
         
         <div class="photo-label">Book 3 (Age: 22.2)</div>
@@ -297,7 +351,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book4.webp" alt="Ananya Patel Identity Sheet - Book 4" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book4.webp" alt="Ananya Patel Identity Sheet - Book 4" />
         </div>
         
         <div class="photo-label">Book 4 (Age: 30.4)</div>
@@ -307,7 +362,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book5.webp" alt="Ananya Patel Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book5.webp" alt="Ananya Patel Identity Sheet - Book 5" />
         </div>
         
         <div class="photo-label">Book 5 (Age: 37.4)</div>
@@ -317,7 +373,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book6.webp" alt="Ananya Patel Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book6.webp" alt="Ananya Patel Identity Sheet - Book 6" />
         </div>
         
         <div class="photo-label">Book 6 (Age: 44.4)</div>
@@ -327,7 +384,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book7.webp" alt="Ananya Patel Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book7.webp" alt="Ananya Patel Identity Sheet - Book 7" />
         </div>
         
         <div class="photo-label">Book 7 (Age: 51.4)</div>
@@ -337,7 +395,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book8.webp" alt="Ananya Patel Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book8.webp" alt="Ananya Patel Identity Sheet - Book 8" />
         </div>
         
         <div class="photo-label">Book 8 (Age: 60.0)</div>
@@ -347,7 +406,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book9.webp" alt="Ananya Patel Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/ananya-book9.webp" alt="Ananya Patel Identity Sheet - Book 9" />
         </div>
         
         <div class="photo-label">Book 9 (Age: 67.0)</div>
@@ -356,16 +416,37 @@ body.theme-holo .page-title {
   
 </div>
 
-<p>Hair Styles
-Default: dark wavy, practical high ponytailAlternate: loose after long lab shiftsColor: dark
-Color Swatches
-Skin tone: warm brown (Indian heritage)Hair tone: darkClothing: comfortable functional clothes with pockets
-Outfit Silhouettes
-Everyday: functional clothes with snack pocketsFormal: Listener Corps translator / xenobiology attire with bridge insigniaCultural: labs, Council sessions, field sites</p>
+<!-- Character Details -->
+<div class="identity-details">
+  <div>
+    <h3>Hair Styles</h3>
+    <ul>
+      <li>Default: dark wavy, practical high ponytail</li><li>Alternate: loose after long lab shifts</li><li>Color: dark</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Color Swatches</h3>
+    <ul>
+      <li>Skin tone: warm brown (Indian heritage)</li><li>Hair tone: dark</li><li>Clothing: comfortable functional clothes with pockets</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Outfit Silhouettes</h3>
+    <ul>
+      <li>Everyday: functional clothes with snack pockets</li><li>Formal: Listener Corps translator / xenobiology attire with bridge insignia</li><li>Cultural: labs, Council sessions, field sites</li>
+    </ul>
+  </div>
+</div>
 
-<p>Props: Snacks • Datapads • Xenobiology field kit • Listener Corps notes
-Scene: Home: Patel dwelling • Workplace: xenobiology labs / Listener Corps • Cultural: Council meetings, Stewardship Program
-Expressions: Neutral: direct, observant • Happy: sharp grin • Angry: impatient, no-nonsense • Afraid: grounding humor • Determined: disciplined support</p>
+<!-- Footer Info -->
+<div class="identity-footer">
+  
+    <p><strong>Insignia:</strong> bridge</p>
+  
+  <p><strong>Props:</strong> Snacks • Datapads • Xenobiology field kit • Listener Corps notes</p>
+  <p><strong>Scene:</strong> Home: Patel dwelling • Workplace: xenobiology labs / Listener Corps • Cultural: Council meetings, Stewardship Program</p>
+  <p><strong>Expressions:</strong> Neutral: direct, observant • Happy: sharp grin • Angry: impatient, no-nonsense • Afraid: grounding humor • Determined: disciplined support</p>
+</div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {

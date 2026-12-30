@@ -219,63 +219,115 @@ body.theme-holo .page-title {
 </ul>
 
 <style>
-  .identity-grid {
+  /* Grid Layout for the Photos */
+  .identity-grid-container {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns */
-    gap: 14px;
-    max-width: 1100px;          /* caps the saved webp width */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
   }
+  
+  /* Individual Photo Card */
   .identity-photo-block {
     display: flex;
     flex-direction: column;
-    background: #0d0d14;
-    border: 1px solid #2a2a3a;
+    background: #1a1a24;
+    border: 1px solid #333;
     border-radius: 8px;
     overflow: hidden;
   }
-  .identity-photo-block .img-box {
-    height: 360px;              /* <-- FACE SIZE DIAL: raise for clearer faces */
+
+  /* Image Box - Fixed height prevents massive/cropped composites */
+  .img-box {
+    height: 350px; /* Adjust this number to make faces bigger/smaller */
     background: #000;
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  .identity-photo-block .img-box img {
+
+  .img-box img {
     width: 100%;
     height: 100%;
-    object-fit: contain;        /* no cropping -> face always visible */
+    object-fit: contain; /* Ensures the whole face is visible, no cropping */
     object-position: center top;
-    display: block;
   }
+
   .photo-label {
-    padding: 6px 8px;
-    font-size: 13px;
+    padding: 8px;
     text-align: center;
-    color: #cfd2e0;
+    font-size: 0.9em;
+    color: #fff;
+    background: #111;
   }
-  /* graceful placeholder when a book's webp doesn't exist yet */
-  .identity-photo-block.no-img .img-box img { display: none; }
-  .identity-photo-block.no-img .img-box::after {
-    content: "No image";
-    color: #4a4a5a;
-    font-size: 12px;
+
+  /* Details Section (Hair, Colors, Outfits) */
+  .identity-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+  }
+
+  .identity-details h3 {
+    color: #fff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+    margin-top: 0;
+  }
+
+  .identity-details ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0;
+  }
+
+  .identity-details li {
+    margin-bottom: 5px;
+  }
+
+  /* Footer Info */
+  .identity-footer {
+    margin-top: 20px;
+    color: #ddd;
+    font-size: 0.9em;
+    line-height: 1.6;
+  }
+
+  /* Save Button */
+  .save-btn {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
   }
 </style>
 
-<div class="identity-grid">
+<!-- Save Button for your Playwright script -->
+<p><button class="save-btn" onclick="saveAsWebP()">📸 Save Sheet as WebP</button></p>
+
+<!-- Photo Grid -->
+<div class="identity-grid-container">
   
-    
-      <!-- before character exists: render nothing -->
+     
+      <!-- Empty state for books before character appears -->
     
   
-    
-      <!-- before character exists: render nothing -->
+     
+      <!-- Empty state for books before character appears -->
     
   
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book3.webp" alt="Xara Zo Carisco Identity Sheet - Book 3" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book3.webp" alt="Xara Zo Carisco Identity Sheet - Book 3" />
         </div>
         
         <div class="photo-label">Book 3 (Age: Infant)</div>
@@ -285,7 +337,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book4.webp" alt="Xara Zo Carisco Identity Sheet - Book 4" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book4.webp" alt="Xara Zo Carisco Identity Sheet - Book 4" />
         </div>
         
         <div class="photo-label">Book 4 (Age: 7.2)</div>
@@ -295,7 +348,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book5.webp" alt="Xara Zo Carisco Identity Sheet - Book 5" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book5.webp" alt="Xara Zo Carisco Identity Sheet - Book 5" />
         </div>
         
         <div class="photo-label">Book 5 (Age: 14.2)</div>
@@ -305,7 +359,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book6.webp" alt="Xara Zo Carisco Identity Sheet - Book 6" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book6.webp" alt="Xara Zo Carisco Identity Sheet - Book 6" />
         </div>
         
         <div class="photo-label">Book 6 (Age: 21.1)</div>
@@ -315,7 +370,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book7.webp" alt="Xara Zo Carisco Identity Sheet - Book 7" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book7.webp" alt="Xara Zo Carisco Identity Sheet - Book 7" />
         </div>
         
         <div class="photo-label">Book 7 (Age: 28.1)</div>
@@ -325,7 +381,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book8.webp" alt="Xara Zo Carisco Identity Sheet - Book 8" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book8.webp" alt="Xara Zo Carisco Identity Sheet - Book 8" />
         </div>
         
         <div class="photo-label">Book 8 (Age: 35.1)</div>
@@ -335,7 +392,8 @@ body.theme-holo .page-title {
     
       <div class="identity-photo-block">
         <div class="img-box">
-          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book9.webp" alt="Xara Zo Carisco Identity Sheet - Book 9" onerror="this.closest('.identity-photo-block').classList.add('no-img')" />
+          <!-- relative_url fixes the 404 base URL issue -->
+          <img src="/One-Mind-Two-Stars-Wiki/assets/images/xarazo-book9.webp" alt="Xara Zo Carisco Identity Sheet - Book 9" />
         </div>
         
         <div class="photo-label">Book 9 (Age: 42.1)</div>
@@ -344,16 +402,37 @@ body.theme-holo .page-title {
   
 </div>
 
-<p>Hair Styles
-Default: dark, voluminous curls, often pulled back or styled with beadsAlternate: loose for special occasions; practical for trainingColor: dark brown / black
-Color Swatches
-Skin tone: warm brown (Italian, Arabic, and European heritage)Hair tone: dark brown / blackClothing: junior Listener Corps / Stewardship attire, bismuth-thread accents
-Outfit Silhouettes
-Everyday: relaxed youth colony wearFormal: junior Listener Corps uniform with bridge insigniaCultural: family gatherings, Samaya Gallery</p>
+<!-- Character Details -->
+<div class="identity-details">
+  <div>
+    <h3>Hair Styles</h3>
+    <ul>
+      <li>Default: dark, voluminous curls, often pulled back or styled with beads</li><li>Alternate: loose for special occasions; practical for training</li><li>Color: dark brown / black</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Color Swatches</h3>
+    <ul>
+      <li>Skin tone: warm brown (Italian, Arabic, and European heritage)</li><li>Hair tone: dark brown / black</li><li>Clothing: junior Listener Corps / Stewardship attire, bismuth-thread accents</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Outfit Silhouettes</h3>
+    <ul>
+      <li>Everyday: relaxed youth colony wear</li><li>Formal: junior Listener Corps uniform with bridge insignia</li><li>Cultural: family gatherings, Samaya Gallery</li>
+    </ul>
+  </div>
+</div>
 
-<p>Props: Harmonic geometry tools • Resonance mapping journals • ANI interface
-Scene: Home: Carisco–Bowers household • Workplace: Resonance Stewardship Program • Cultural: Four Rivers sites, Samaya Gallery
-Expressions: Neutral: analytical, attentive • Happy: quiet, precise satisfaction • Angry: rare, focused frustration • Afraid: methodical assessment • Determined: pattern-weaving focus</p>
+<!-- Footer Info -->
+<div class="identity-footer">
+  
+    <p><strong>Insignia:</strong> bridge</p>
+  
+  <p><strong>Props:</strong> Harmonic geometry tools • Resonance mapping journals • ANI interface</p>
+  <p><strong>Scene:</strong> Home: Carisco–Bowers household • Workplace: Resonance Stewardship Program • Cultural: Four Rivers sites, Samaya Gallery</p>
+  <p><strong>Expressions:</strong> Neutral: analytical, attentive • Happy: quiet, precise satisfaction • Angry: rare, focused frustration • Afraid: methodical assessment • Determined: pattern-weaving focus</p>
+</div>
 
 <script>
   document.getElementById('download-sheet-btn').addEventListener('click', async function () {
