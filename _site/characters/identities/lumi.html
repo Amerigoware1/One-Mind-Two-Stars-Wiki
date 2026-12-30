@@ -294,7 +294,7 @@ body.theme-holo .page-title {
   }
 
   /* Save Button */
-.save-btn {
+.download-sheet-btn {
   display: block;
   width: fit-content;
   margin: 0 auto 20px;
@@ -309,7 +309,7 @@ body.theme-holo .page-title {
 </style>
 
 <!-- Save Button for your Playwright script -->
-<p><button class="save-btn" onclick="saveAsWebP()">📸 Save Sheet as WebP</button></p>
+<p><button id="download-sheet-btn" class="download-sheet-btn">📸 Save Sheet as WebP</button></p>
 
 <!-- Photo Grid -->
 <div class="identity-grid-container">
@@ -420,8 +420,8 @@ body.theme-holo .page-title {
 </div>
 
 <script>
-  document.getElementById('save-btn').addEventListener('click', async function () {
-    const btn = document.getElementById('save-btn');
+  document.getElementById('download-sheet-btn').addEventListener('click', async function () {
+    const btn = document.getElementById('download-sheet-btn');
     const originalText = btn.innerText;
     
     try {
