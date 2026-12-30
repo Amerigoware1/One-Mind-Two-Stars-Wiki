@@ -1,15 +1,15 @@
 ---
 layout: character
 title: Shandiin 'Shandi' Ajei Yazzie
-portrait: "/assets/images/shandi-book5.webp"
-portrait-book2: "/assets/images/shandi-book2.webp"
-portrait-book3: "/assets/images/shandi-book3.webp"
-portrait-book4: "/assets/images/shandi-book4.webp"
-portrait-book5: "/assets/images/shandi-book5.webp"
-portrait-book6: "/assets/images/shandi-book6.webp"
-portrait-book7: "/assets/images/shandi-book7.webp"
-portrait-book8: "/assets/images/shandi-book8.webp"
-portrait-book9: "/assets/images/shandi-book9.webp"
+portrait: "/assets/images/shandiin-book5.webp"
+portrait-book2: "/assets/images/shandiin-book2.webp"
+portrait-book3: "/assets/images/shandiin-book3.webp"
+portrait-book4: "/assets/images/shandiin-book4.webp"
+portrait-book5: "/assets/images/shandiin-book5.webp"
+portrait-book6: "/assets/images/shandiin-book6.webp"
+portrait-book7: "/assets/images/shandiin-book7.webp"
+portrait-book8: "/assets/images/shandiin-book8.webp"
+portrait-book9: "/assets/images/shandiin-book9.webp"
 affiliation: New Eden Acrobatics Guild
 birthday: July 19, 2236
 birthplace: New Eden, Ares
