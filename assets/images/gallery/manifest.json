@@ -2118,7 +2118,7 @@
     "height": 3360
   },
   {
-    "file": "shandi-teaching.webp",
+    "file": "shandi-teaching.mp4",
     "title": "Shandi Teaching Acrobatics",
     "description": "Shandi teaching a student acrobatics.",
     "tags": [
@@ -2132,7 +2132,8 @@
       "book 5"
     ],
     "width": 3360,
-    "height": 4492
+    "height": 4492,
+    "poster": "shandi-teaching.webp"
   },
   {
     "file": "andy-stretching.webp",
