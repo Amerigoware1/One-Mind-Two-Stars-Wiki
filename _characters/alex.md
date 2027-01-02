@@ -41,7 +41,7 @@ book3_arc: >
   Alex diagnoses Celectra’s pregnancy and explains the asymmetrical symptoms between her two bodies. He monitors the dangerous decline in her communion range and becomes the voice of medical reality during the ethical debates over using Kret’s research. He delivers the news of twins with a rare, unguarded smile. His guidance becomes essential to keeping Celectra and the babies safe.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  Alex monitors the 7-year-old twins' health during their early acoustic experiments. He warns that Galinstanians may experience "resonance fatigue" and helps coordinate safe fieldwork, shifting toward an elder advisor role.
+  Alex challenges diagnostic leaps and child safety in Council when the twins' tapping beneath the Samaya Gallery becomes a rescue of four trapped Galinstanians. He monitors the seven-year-olds' health during the acoustic sessions, warns that the trapped four may suffer resonance fatigue and nutritional strain, and helps coordinate safe fieldwork, shifting toward an elder advisor role.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
   Alex provides medical oversight for the 14-year-old twins' fieldwork as they uncover harmonic fractures. He designs long-term health protocols for resonance exposure, supporting the twins as they begin their stewardship roles.

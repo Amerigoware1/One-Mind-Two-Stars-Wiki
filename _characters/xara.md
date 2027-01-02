@@ -48,7 +48,7 @@ book4_arc: >
   The naming also serves as reconciliation: Zoë reclaims her mother's name from the shadow of Douglas Kret's crimes, ensuring that Xara is remembered for her warmth, not her husband's ambition.
 book5_title: "The Bridge She Built"
 book5_arc: >
-  By 2262, Xara is remembered as part of the foundational generation whose love and loss shaped the colony's ethical framework. When the twins (Xara Zoë and Jenni) lead the Resonant Echo rescue, Xara Zoë reflects: "My namesake taught my grandmother that people matter more than data. I'm trying to live by that."
+  By 2262, Xara is remembered as part of the foundational generation whose love and loss shaped the colony's ethical framework. When the twins (Xara Zoë and Jenni) lead the Four Rivers stabilization, seven years after the Samaya Gallery rescue, Xara Zoë reflects: "My namesake taught my grandmother that people matter more than data. I'm trying to live by that."
   Xara's arc culminates not in dramatic action, but in the quiet persistence of values: compassion, stability, and the courage to love deeply even when the future is uncertain. Her legacy is measured in the emotional resilience of those who carry her name—and in the colony's commitment to ensuring that progress never again comes at the cost of humanity.
 book6_title: "The Echo in the Stone"
 book6_arc: >

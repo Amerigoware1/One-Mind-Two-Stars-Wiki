@@ -48,7 +48,7 @@ book4_arc: >
 book5_title: "Living Legacy"
 book5_arc: >
   By 2262, Dr. Troy has been gone for nearly a decade, but her influence permeates every aspect of colony science. The "Troy Protocols" remain the gold standard for xenobiological research. Her name is invoked during ethics debates, her questions still asked by those she trained.
-  When the twins testify before Council about the Resonant Echo rescue, Amerigo reflects on how proud she would have been—not of the discovery, but of how it was made: with patience, respect, and attention to the vulnerable. Her legacy is not a monument, but a way of thinking that shaped generations.
+  When the twins testify before Council about the Four Rivers stabilization, Amerigo reflects on how proud she would have been—not of the discovery, but of how it was made: with patience, respect, and attention to the vulnerable. Her legacy is not a monument, but a way of thinking that shaped generations.
   As Celectra tells her own daughters: "Dr. Troy taught us that science without ethics is just violation with better equipment. She's the reason we ask 'Should we?' before we ask 'Can we?'"
 book6_title: "The Ethical Compass"
 book6_arc: >

@@ -41,7 +41,7 @@ book3_arc: >
   Webb officiates Celectra and Jaxon's wedding. His speech is gruff, heartfelt, and unexpectedly wise. He acknowledges Celectra's role in shaping the colony's future and expresses pride in Jaxon's growth. This moment marks a turning point in his relationship with the Carisco family.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  Webb, now in his seventies, becomes a steady background presence during the resonance crisis. He supports the Stewardship teams with agricultural logistics and helps maintain food stability during the disruptions. His relationship with the twins deepens as he becomes a kind of honorary grandfather.
+  Webb, now in his seventies, becomes a steady background presence during the Samaya Gallery entrapment. He supports the Stewardship teams with agricultural logistics and helps maintain food stability during the disruptions. His relationship with the twins deepens as he becomes a kind of honorary grandfather.
 book5_title: "Elder of the Colony"
 book5_arc: >
   Webb serves as a respected elder and advisor. He mentors younger agricultural scientists and provides historical perspective during Stewardship planning. His arc concludes with quiet dignity — a man who lived long enough to see the colony become something better than he imagined.

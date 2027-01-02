@@ -58,7 +58,7 @@ book3_arc: >
   closing chapters she is pregnant with their first child, Tara.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  Ananya applies her xenobiology training to study the acoustic resonance decoded by the 7-year-old twins at Samaya Gallery. She helps refine the hybrid communication protocols that integrate Celectra's natural communion with Xan's glockenspiel system.
+  Ananya applies her xenobiology training to study the four Galinstanians trapped beneath the Samaya Gallery, whose tap-code tapping the 7-year-old twins heard. She helps refine the hybrid communication protocols that integrate Celectra's natural communion with Xan's glockenspiel system.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
   As a senior Listener Corps trainer, Ananya advocates for acoustic methods and ethical oversight during the 14-year-old twins' discovery of harmonic fractures. Her steady presence helps the colony navigate the transition from "one bridge" to "many bridges."

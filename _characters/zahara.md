@@ -41,7 +41,7 @@ book3_arc: >
   Zahara officially joins the Administrative Corps, taking on clerical duties that require immense attention to detail. She begins organizing the colony's early historical logs, including the records of the Galinstanian integration. Her unique perspective as a lifelong Utopis resident makes her an invaluable asset in bridging human and Galinstanian record-keeping styles.
 book4_title: "The Coordinator (age-29.6)"
 book4_arc: >
-  As the colony expands, Zahara's role shifts from simple archiving to active logistics coordination. She manages the scheduling for the various lab deployments, ensuring that the scientists and engineers have the resources they need. Her calm, organized demeanor becomes a stabilizing force during periods of high colony stress.
+  As the colony expands, Zahara's role shifts from simple archiving to active logistics coordination. She manages the scheduling for the various lab deployments, ensuring that the scientists and engineers have the resources they need. During the Samaya Gallery rescue her calm, organized demeanor becomes a stabilizing force, keeping records, rotations, and Council briefings coherent through the CME blackout.
 book5_title: "The Elder of Utopis (age-36.6)"
 book5_arc: >
   Zahara is now one of the administrative management figures on Utopis. She mentors the next generation of clerks and historians, ensuring that the foundational stories of the colony—like Celectra's revelation in the gym—are preserved accurately for those born long after the events occurred.

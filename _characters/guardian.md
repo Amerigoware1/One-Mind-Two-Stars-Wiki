@@ -38,10 +38,10 @@ book3_arc: >
   Guardian is mentioned as being part of the Northern Territory cluster during integration. Their protective nature extends to monitoring the ethical boundaries of the Communion Interface, ensuring no Galinstanian is ever again subjected to non-consensual access.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  During the Resonant Echo signal crisis, Guardian helps maintain safety perimeters, their protective instincts making them invaluable for keeping young Galinstanians and human children away from unstable resonance zones.
+  During the Samaya Gallery rescue, Guardian helps maintain safety perimeters over the sealed pocket, their protective instincts making them invaluable for keeping young Galinstanians and human children away from the breach work and unstable resonance zones.
 book5_title: "The Protector"
 book5_arc: >
-  By Book 5, Guardian has become a quiet sentinel of New Eden's cross-species community. Their bond with Hiro has matured—Hiro is now a young adult, and Guardian watches with quiet pride as he becomes protective of others. When the Resonant Echo rescue unfolds, Guardian helps secure the perimeter, ensuring that no one else will ever be trapped as Chime was. Their arc culminates in a moment of profound peace: Chime, fully healed, pulses a private thank-you to their parent—for hiding, for surviving, for being there when the hiding ended.
+  By Book 5, Guardian has become a quiet sentinel of New Eden's cross-species community. Their bond with Hiro has matured—Hiro is now a young adult, and Guardian watches with quiet pride as he becomes protective of others. When the Four Rivers fractures open, seven years after the Samaya Gallery rescue, Guardian helps secure the perimeter, ensuring that no one else will ever be trapped as Chime was. Their arc culminates in a moment of profound peace: Chime, fully healed, pulses a private thank-you to their parent—for hiding, for surviving, for being there when the hiding ended.
 book6_title: "Polar Opposites & The Steady Anchor"
 book6_arc: >
   As the adult twins take separate polar paths, Guardian's protective instincts are tested by the physical separation of their bonded human, Hiro, who supports the polar expeditions from the surface. Guardian becomes a vital, grounding presence for the colony's children left behind, teaching them that love and protection remain constant even when their guardians are far away.

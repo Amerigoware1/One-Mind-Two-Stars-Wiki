@@ -47,7 +47,7 @@ book3_arc: >
   Professional Growth: By the end of Book 3, Lira has become the colony's informal expert on child development in cross-species contexts. She documents how children raised alongside Galinstanians process identity, empathy, and communication differently—work that will prove essential in later years.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  At thirty-seven, Lira is co-director of the Samaya Gallery alongside her sister, Maya. When the seven-year-old twins, Jenni and Xara, begin decoding the acoustic signal at the Gallery, Lira's psychological expertise is crucial. She ensures the educational programs and gallery environment remain developmentally appropriate and emotionally safe for the children as they navigate the intense acoustic phenomena.
+  At thirty-seven, Lira is co-director of the Samaya Gallery alongside her sister, Maya. When the seven-year-old twins, Jenni and Xara, hear tap-code tapping from four Galinstanians trapped beneath the Gallery, Lira's psychological expertise is crucial. She ensures the environment remains developmentally appropriate and emotionally safe for the children as the rescue takes over their family's gallery.
   She observes how the younger generation navigates acoustic communication, trusting what she helped build. Throughout the book, Lira offers occasional observations to Zoë and Celectra about the twins' development and the psychological implications of the new acoustic methods. Her voice is quiet but always heard, quietly proud of how far the twins have come.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >

@@ -26,7 +26,7 @@ death_date:
 death_place:
 book4_title: "The Resonant Echo"
 book4_arc: >
-  Ripple, still a youngling, is deeply attuned to the acoustic shifts at the Samaya Gallery when the seven-year-old twins decode the signal. Their harmonic sensitivity acts as a living barometer for the twins' discoveries, helping confirm the geometric alignment of the resonance anchors. Ripple's presence in the gallery provides a stabilizing, warm frequency that keeps the delicate acoustic experiments from collapsing under the weight of human anxiety.
+  Ripple, still a youngling, is the first to confirm that the tapping Jenni hears beneath the Samaya Gallery slab is deliberate, checking via low-profile pulse and chime against the adults' building-settling explanation. Ripple translates the trapped four's clearer message, relays their condition through the rescue, and helps confirm the geometric alignment of the resonance anchors. Their presence in the gallery provides a stabilizing, warm frequency that keeps the delicate acoustic work from collapsing under the weight of human anxiety.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
   When the fourteen-year-old twins uncover harmonic fractures beneath the river settlements, Ripple experiences the distress of the frayed bismuth network firsthand. They guide the twins to the source of the instability, their own pulses syncing with the twins' observations. During the rescue, Ripple's unique harmonic identity emerges—not as a full song yet, but as a localized stabilization field that helps soothe the fractured network, proving their role as a bridge in their own right.

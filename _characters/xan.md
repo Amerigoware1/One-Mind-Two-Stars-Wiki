@@ -38,7 +38,7 @@ book3_arc: >
   His demonstration proves that Celectra is not the only path, that communication can emerge from creativity, and that the future will involve multiple methods. Xan's relationship with Chime deepens into genuine friendship, and he becomes a respected innovator in his own right.
 book4_title: "The Resonant Echo (age-20.8)"
 book4_arc: >
-  At eighteen, Xan's acoustic intuition becomes crucial when the seven-year-old twins decode the acoustic signal at the Samaya Gallery. He provides the acoustic baseline that validates their findings, proving that the disturbances are real and systemic. His work with the bismuth instruments offers a non-EM alternative to the Council, shifting the paradigm of how humans can interact with the planet.
+  At twenty, Xan's tap-code lessons are what let his seven-year-old cousins recognize the tapping beneath the Samaya Gallery as language rather than settling. He joins Jaxon testing paste rheology, seals, and extraction rigging for the calcite barrier, and his bismuth instruments offer a non-EM alternative for listening through rock and dust. His work shifts the paradigm from monitoring Galinstanians to answering them.
 book5_title: "The Four Rivers Resonance (age-27.8)"
 book5_arc: >
   At twenty-four, Xan mentors the fourteen-year-old twins during the Four Rivers crisis. His acoustic methods become foundational to the newly formed Resonance Stewardship Program. He teaches the next generation of listeners that harmony can be engineered, improvised, or played, and that the future of Ares belongs to many voices, not just one.

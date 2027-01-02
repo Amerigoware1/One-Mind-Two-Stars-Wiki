@@ -28,7 +28,7 @@ occupation: "Senior Community Health Nurse"
 specialization: "Emergency Care, Community Health, and Pediatric Nursing"
 book4_title: "Toddler Years (age-3.4)"
 book4_arc: >
-  At just over three years old, Jia is the energetic toddler of the Chentel family. Born in 2251, she is constantly underfoot, full of questions, and unafraid to interrupt her parents' serious technical discussions with demands for snacks or attention. She navigates the northern cluster rescue era mostly through the lens of a happy, busy childhood surrounded by extended family.
+  At just over three years old, Jia is the energetic toddler of the Chentel family. Born in 2251, she is constantly underfoot, full of questions, and unafraid to interrupt her parents' serious technical discussions with demands for snacks or attention. She navigates the Samaya Gallery rescue era mostly through the lens of a happy, busy childhood surrounded by adults who keep disappearing into Council sessions and perimeter briefings.
 book5_title: "The Middle Child (age-10.4)"
 book5_arc: >
   At ten years old, Jia is highly observant and fiercely independent. She loves exploring the colony and often tags along with her older sister Tara. While her parents are busy with the Resonance Stewardship Program, Jia finds her own ways to get into mild mischief, occasionally crossing paths with the Galinstanians through the colony's open communication channels.

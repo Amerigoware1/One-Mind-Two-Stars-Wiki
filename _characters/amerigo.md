@@ -41,7 +41,7 @@ book3_arc: >
   With Dr. Troy's retirement, Amerigo becomes Chief Scientist and a councilman, marking the beginning of his political and scientific leadership. As Chief Scientist, Amerigo leads the development of the Communion Interface — technology meant to replicate Celectra's natural EM abilities. He pushes the team hard, driven by the need to protect Celectra as her natural range declines during pregnancy. His stance on using Kret's research is pragmatic but morally grounded: "Science doesn't have morality. Scientists do." His relationship with Jaxon becomes more complex as Jaxon becomes both his subordinate and Celectra's partner.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  Amerigo supports the acoustic research as the 7-year-old twins decode the signal at Samaya Gallery. He recognizes the potential of Xan's glockenspiel system and integrates it into the colony's early resonance monitoring.
+  Amerigo briefs the Council alongside Celectra when four Galinstanians are found trapped beneath the Samaya Gallery, lending his authority to patient, non-destructive engineering against the Yamoto faction's monitoring push. He supports the acoustic research his granddaughters started with their ears, recognizes the potential of Xan's tap-code and bismuth systems, and helps integrate them into the colony's resonance monitoring.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
   As the 14-year-old twins uncover harmonic fractures beneath the river settlements, Amerigo guides the scientific response. He helps identify the geometric patterns linking the disturbances, working alongside Celectra and the Listener Corps.

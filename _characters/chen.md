@@ -50,7 +50,7 @@ book3_arc: >
   Her findings create urgent pressure to develop technological alternatives to Celectra's biological bridge function.
 book4_title: "Preparing for Transition"
 book4_arc: >
-  At 75.9, Dr. Chen continues to serve as Chief Physician while consulting on the Communion Interface project. She works with Chen Wei, Ananya Patel, and Jaxon Bowers to validate the technological bridge's safety protocols. During the northern cluster rescue, she provides remote medical oversight for field teams exposed to anomalous resonance fields. Her decades of radiation-medicine expertise prove invaluable as the colony navigates new physiological risks.
+  At 75.9, Dr. Chen continues to serve as Chief Physician while consulting on the Communion Interface project. She works with Chen Wei, Ananya, and Jaxon to validate the technological bridge's safety protocols. During the Samaya Gallery rescue, she provides remote medical oversight for the teams working over the sealed pocket and prepares triage for the four trapped Galinstanians' nutritional strain and zircon-dust exposure.
 book5_title: "Legacy & Mentorship"
 book5_arc: >
   At 82.9, Dr. Chen has transitioned into a mentorship role, training the next generation of colony physicians in radiation medicine and xenophysiology. She helps formalize the Resonance Health Protocols that govern human–Galinstanian interaction. When the twins uncover the trapped Galinstanian cluster, Dr. Chen provides historical context and medical guidance for the rescue effort. Her arc culminates in her becoming a living archive of colony medicine—the physician who diagnosed the beginning of Celectra's story and helped ensure its sustainable future.

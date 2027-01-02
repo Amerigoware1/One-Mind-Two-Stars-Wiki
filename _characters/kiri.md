@@ -44,7 +44,7 @@ book3_arc: >
   Kiri's words are gentle but clear: "You are becoming something new. These help you bridge the transition." She sees Celectra's transformation not as loss but as growth, and her gift is designed to carry Celectra through it.
 book4_title: "The Resonant Echo (~151)"
 book4_arc: >
-  At ~151, Kiri observes the 7-year-old Bowers twins decoding the acoustic signal at the Samaya Gallery. Her sharp, precise presence helps filter out the "noise" of the colony's excitement, allowing the twins to focus. She acts as a quiet guardian of the acoustic space, ensuring the delicate resonance patterns aren't disrupted by human anxiety. Her ancient memory of the bismuth network provides a crucial baseline for the twins' early acoustic experiments.
+  At ~151, Kiri observes the 7-year-old Bowers twins hearing tap-code tapping from four Galinstanians trapped beneath the Samaya Gallery. Her sharp, precise presence helps filter out the "noise" of the colony's excitement, allowing the twins to focus. She acts as a quiet guardian of the acoustic space, ensuring the delicate resonance patterns aren't disrupted by human anxiety. Her ancient memory of the bismuth network provides a crucial baseline for the twins' early acoustic experiments.
 book5_title: "The Four Rivers Resonance (~158)"
 book5_arc: >
   During the 14-year-old twins' discovery of harmonic fractures beneath the river settlements, Kiri's deep understanding of the network's original, undisturbed state provides invaluable context. She helps the colony understand what "healthy" resonance looks like compared to the frayed network. Her precise transmissions cut through the chaos of the crisis, guiding the rescue teams to the safest paths through the unstable bismuth fields.

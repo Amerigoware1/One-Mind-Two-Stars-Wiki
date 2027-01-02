@@ -32,7 +32,7 @@ book3_arc: >
 book4_title: "The Resonant Echo"
 book4_arc: >
   At seven years old, Jenni has known Ripple for five years. She remembers none of Ripple's arrival, but she knows the story—the collapse, the migrating cluster, the moment she and Xara reached for Ripple and Ripple reached back.
-  Jenni's sensitivity allows her to detect emotional-harmonic shifts before adults notice them. During the Resonant Echo acoustic signal decoding at the Samaya Gallery, she plays a small but meaningful role, providing stabilizing emotional pulses during moments of instability alongside her sister and Ripple.
+    Passing the Samaya Gallery, Jenni hears faint tapping beneath the lower gallery slab and presses her ear to it, catching a repeating tap-code rhythm the adults first dismiss as building settling. Ripple confirms the source is deliberate. Jenni's sensitivity lets her track the trapped Galinstanians' emotional-harmonic state through the rock, and her steady rhythmic sessions with Xara and Kael help the four keep orientation and morale while the adults engineer a way through the calcite barrier.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
   At fourteen, Jenni becomes a junior member of the Resonance Stewardship Program. When the twins uncover harmonic fractures beneath the river settlements, she specializes in emotional-harmonic stabilization. She works closely with Ripple and Xara to soothe the distressed network, learning to trust her instincts while developing the discipline needed for planetary stewardship.

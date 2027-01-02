@@ -50,7 +50,7 @@ book4_arc: >
 book5_title: "The Twins’ Instructor (age-37)"
 book5_arc: >
     At thirty-seven, Aulii is a senior instructor in the Resonance Stewardship Program. She prepares the twins (age-14) for field work, teaching them defensive tactics, situational awareness, and how to move safely in unstable environments such as caves and resonance chambers.
-    During the Resonant Echo rescue preparation, Aulii ensures the twins are physically equipped for the mission, even though they are officially “observers.” She teaches them how to fall, how to brace, and how to trust their bodies under stress. Her training proves crucial when the twins navigate the gallery rescue site.
+    During the Four Rivers fieldwork preparation, Aulii ensures the twins are physically equipped for the mission, even though they are officially “observers.” She teaches them how to fall, how to brace, and how to trust their bodies under stress. Her training proves crucial when the twins navigate the fractured river settlements.
     After the rescue, Aulii helps integrate acoustic movement patterns—learned from Kael—into the standard martial arts curriculum. Her arc culminates in becoming a bridge between generations; trained by Sensei Kisa, she now trains the twins, ensuring that discipline, respect, and adaptability remain core values of New Eden’s physical culture.
 book6_title: "The Student of Stone (age-44)"
 book6_arc: >

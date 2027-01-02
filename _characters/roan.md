@@ -46,13 +46,11 @@ book3_arc: >
   Her relationship with Celectra has matured into mutual respect. Roan no longer sees her as an exception to be managed, but as a colleague whose unique perspective strengthens colony security.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  At 60, Roan coordinates security during the Resonant Echo investigation and the Samaya Gallery opening. She works with Amerigo Carisco and Alex Cruiz on subsurface construction security, ensuring that infrastructure projects don't destabilize Galinstanian networks. When resonance anchors are discovered, she helps calibrate human security systems to avoid destructive interference in the bismuth network.
-  During the northern disturbance, Roan leads the emergency response team, integrating Galinstanian assistance into rescue operations. Her earlier advocacy for joint protocols proves invaluable—human and Galinstanian responders work together seamlessly, a testament to years of relationship-building.
-  She supports the Resonance Stewardship Program's youth curriculum, recognizing that teaching children to "listen" to Ares requires security oversight that protects without controlling.
+  At 60, Roan coordinates perimeter security during the Samaya Gallery rescue, pressing the Council on keeping the public, the twins, and the trapped four safe while Jaxon's team etches through the calcite barrier. She works with Amerigo Carisco and Alex Cruiz on subsurface construction security, ensuring the breach work doesn't destabilize Galinstanian networks or the crater floor. During the CME blackout she integrates Galinstanian assistance into emergency response, a testament to years of relationship-building.
 book5_title: "Legacy of Protection"
 book5_arc: >
   At 67, Roan has transitioned into an advisory role, mentoring the next generation of security personnel. The protocols she helped shape—cross-species cooperation, evidence-based investigation, community-based security—are now standard practice across New Eden.
-  When the twins lead the Resonant Echo rescue and subsequent Council testimony, Roan observes with quiet pride. She recognizes in their work the same values she has always championed: protection of the vulnerable, accountability for harm, and the courage to adapt when circumstances demand it.
+  When the twins lead the Four Rivers stabilization and subsequent Council testimony, Roan observes with quiet pride. She recognizes in their work the same values she has always championed: protection of the vulnerable, accountability for harm, and the courage to adapt when circumstances demand it.
   Her arc culminates not in dramatic transformation, but in the steady accumulation of wisdom: security isn't about control—it's about creating conditions where people (human or otherwise) can live without fear. Her legacy is a colony where safety and compassion are not opposites, but partners.
 book6_title: "Polar Opposites & The Security Perimeter"
 book6_arc: >

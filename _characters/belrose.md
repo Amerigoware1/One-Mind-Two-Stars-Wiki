@@ -62,7 +62,7 @@ book3_arc: >
     authentic or manufactured, and whether that distinction matters
 book4_title: "cultural transmission"
 book4_arc: >
-  As the colony matures, Belrose confronts the challenge of cultural transmission—
+  As the colony matures and four Galinstanians are found trapped beneath the Samaya Gallery she helped inspire, Belrose confronts the challenge of cultural transmission—
   how do you pass on values and practices to children who never experienced Earth?
   - Designs the "First Generation" oral history project, pairing colony elders with 
     children born on New Eden to share stories of Earth and the journey

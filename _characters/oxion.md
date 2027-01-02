@@ -26,11 +26,11 @@ death_date:
 death_place:
 book4_title: "Unborn"
 book4_arc: >
-  Oxion is not yet born during the main events of Book 4. He is born on July 31, 2255, in the epilogue, seven months after the Resonant Echo signal crisis is resolved. His birth symbolizes hope and stability for the colony—the first child of the post-crisis era.
+  Oxion is not yet born during the main events of Book 4. He is born on July 31, 2255, months after the four trapped Galinstanians are freed from beneath the Samaya Gallery. His birth symbolizes hope and stability for the colony—the first child of the post-rescue era.
 book5_title: "The Next Generation (age-6.4)"
 book5_arc: >
-  At six years old, Oxion is being raised within the new educational frameworks established after the Resonant Echo rescue. The Resonance Stewardship Program's youth curriculum emphasizes acoustic and EM integration, and Oxion is an enthusiastic participant.
-  During the Book 5 timeline, Oxion is left in his grandparents' care while his parents and cousins are involved in the Resonant Echo rescue mission. He begins early education in acoustic integration, showing natural aptitude for recognizing Galinstanian signatures and rhythmic patterns.
+  At six years old, Oxion is being raised within the new educational frameworks established after the Four Rivers stabilization. The Resonance Stewardship Program's youth curriculum emphasizes acoustic and EM integration, and Oxion is an enthusiastic participant.
+  During the Book 5 timeline, Oxion is left in his grandparents' care while his parents and cousins are involved in the Four Rivers fieldwork. He begins early education in acoustic integration, showing natural aptitude for recognizing Galinstanian signatures and rhythmic patterns.
   By the Epilogue, Oxion is ten years old and framed as part of the next cohort of bridge-builders. He attends the evening resonance gathering with Xan (now 30), Kael (17), Resonant Echo, and the Northern Cluster cohort. He is learning tap code and basic interface use—not because he has to, but because he wants to.
   His arc represents what Celectra's work made possible: a child who grows up knowing that human–Galinstanian connection is not extraordinary, but ordinary. Not a bridge to be built, but ground to stand on.
 book6_title: "The Deep-Crust Relay & The Odin Horizon (age-13.4)"

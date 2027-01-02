@@ -44,7 +44,7 @@ book3_arc: >
   When debates arise about using Dr. Kret's confiscated research, Stan offers a Galinstanian perspective: knowledge gained through harm carries the harm within it. His counsel helps shape the ethical framework for the Interface.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  At ~371, Stan helps contextualize the acoustic signal at the Samaya Gallery. When the seven-year-old twins decode the signal, Stan's ancient memory of the bismuth network provides a crucial baseline for their early acoustic experiments. He acts as a quiet guardian of the acoustic space, ensuring the delicate resonance patterns aren't disrupted by human anxiety, proving that the oldest voices still have much to teach the youngest.
+  At ~371, Stan helps contextualize the tap-code tapping from the sealed pocket beneath the Samaya Gallery. When the seven-year-old twins decode the signal, Stan's ancient memory of the bismuth network provides a crucial baseline for their early acoustic experiments. He acts as a quiet guardian of the acoustic space, ensuring the delicate resonance patterns aren't disrupted by human anxiety, proving that the oldest voices still have much to teach the youngest.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
   At ~378, during the fourteen-year-old twins' discovery of harmonic fractures beneath the river settlements, Stan's deep understanding of the network's original, undisturbed state provides invaluable context. He guides Ripple through their first encounter with large-scale resonance instability, providing the steady presence of an elder. When the Great Resonance stabilizes the network, Stan pulses with quiet satisfaction: the work of generations continues.

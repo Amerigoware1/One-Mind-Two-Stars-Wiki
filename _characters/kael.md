@@ -38,10 +38,10 @@ book3_arc: >
   Kael is not yet born. He will be born on December 10, 2247, just after the events of Book 3 conclude.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  At seven, Kael is a quiet, rhythm-obsessed child. He spends hours drumming on pots and pans, unknowingly creating a steady, subsonic heartbeat that comforts the colony during the tense acoustic investigations at the Samaya Gallery. He is too young to understand the stakes, but his innate sense of tempo makes him a quiet, grounding presence in the Carisco-Bowers household.
+  At seven, Kael is a quiet, rhythm-obsessed child whose steady drumming near the Samaya Gallery is part of why the four trapped Galinstanians could keep rhythm, orientation, and signal continuity in the sealed pocket—they already knew tap code, and his pulses helped sustain them. Jenni makes the connection explicit, and Kael's drumming becomes part of the rhythmic acoustic sessions that help the four coordinate and ease their physical strain during the rescue.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
-  At fourteen, Kael's drumming becomes his defining trait. During the Four Rivers crisis, he unknowingly provides a lifeline to the trapped Resonant Echo collective. His daily, obsessive practice—broadcasting a steady, hopeful rhythm into the deep crust—becomes the "Hope Beacon" that sustains the trapped beings for months. He later demonstrates the power of acoustic intention at the Council testimony, helping reinstate acoustic methods as a recognized protocol.
+  At fourteen, Kael's drumming becomes his defining trait. During the Four Rivers crisis, he unknowingly provides a lifeline to the Galinstanians caught in the fractured network. His daily, obsessive practice—broadcasting a steady, hopeful rhythm into the deep crust—becomes the "Hope Beacon" that sustains the trapped beings for months. He later demonstrates the power of acoustic intention at the Council testimony, helping reinstate acoustic methods as a recognized protocol.
 book6_title: "Polar Opposites & The Downbeat"
 book6_arc: >
   At twenty-one, Kael guides Xara through a harmonic anomaly at the Southern Pole via long-range acoustic relay, teaching her to "feel the downbeat" when her data fails. Their profound connection deepens into a life partnership, and they conceive their son, Jasper, organically—a perfect synthesis of Xara's geometry and Kael's rhythm.

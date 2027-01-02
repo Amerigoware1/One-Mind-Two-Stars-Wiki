@@ -39,7 +39,7 @@ book3_arc: >
   Harbor and the Northern Territory cluster are mentioned as being in a period of integration and healing. With their bonded humans now adolescents focused on school and growing up, direct contact is less frequent. Harbor remains a steady presence in the background of New Eden life, occasionally consulted for their patience and grounding energy.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  When the seven-year-old Bowers twins decode the acoustic signal at the Samaya Gallery, Harbor's steady resonance provides a vital grounding anchor for the younger Galinstanians and humans involved. While they do not take a central role in the crisis resolution, their calm presence helps maintain stability in the colony as the new acoustic methods are tested.
+  When the seven-year-old Bowers twins hear tap-code tapping from four Galinstanians trapped beneath the Samaya Gallery, Harbor's steady resonance provides a vital grounding anchor for the younger Galinstanians and humans involved. While they do not take a central role in the crisis resolution, their calm presence helps maintain stability in the colony as the new acoustic methods are tested.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
   During the Four Rivers crisis, when the fourteen-year-old twins uncover harmonic fractures beneath the river settlements, Harbor helps maintain safety perimeters and calms the colony. Their steady resonance provides a grounding anchor for younger Galinstanians like Ripple. Later, Harbor helps integrate the newly rescued Resonant Echo collective, offering the same patient safety that Sofia once named in them. When the twins lead the rescue, Harbor pulses with quiet satisfaction: the steady ones are needed most when everything else shakes.

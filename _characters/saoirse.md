@@ -27,8 +27,7 @@ death_date:
 death_place:
 book4_title: "The First Note (unborn)"
 book4_arc: >
-  Saoirse is not yet born during the main events of Book 4. She is born on February 22, 2255, alongside her sisters Kalea and Indigo, shortly after those events. Her first cry is said by her parents to have perfectly harmonized with the acoustic resonance of the Samaya Gallery, marking her as a child of the new era.
-  [Production note: No individual portrait in Book 4. Saoirse is represented in the Keahi-Calder family group portrait placeholder, portrait-book4-family.webp.]
+  Saoirse is not yet born during the main events of Book 4. She is born on February 22, 2255, alongside her sisters Kalea and Indigo, while the rescue of the four Galinstanians trapped beneath her parents' gallery is still unfolding. Her first cry is said by her parents to have perfectly harmonized with the acoustic resonance of the Samaya Gallery, marking her as a child of the new era.
 book5_title: "The Gallery Rat (age-6.9)"
 book5_arc: >
   At seven, Saoirse, the eldest of the triplets by a few minutes, is a whirlwind of energy. She practically grows up inside the Samaya Gallery, treating the exhibits as her personal playground. She inherits Sam's fascination with sound, often trying to integrate her own loud, enthusiastic music into her mother Maya's quiet visual exhibits. Her parents constantly have to remind her not to touch the art.

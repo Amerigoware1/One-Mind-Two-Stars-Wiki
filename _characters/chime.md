@@ -39,13 +39,11 @@ book3_arc: >
   Their testimony helps shape the Interface's consent protocols. Chime works alongside the twins' mother, Celectra, to ensure that no Galinstanian will ever again be subjected to non-consensual communion.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  During the Resonant Echo signal crisis, Chime's sensitivity to resonance anomalies proves invaluable. Having learned to distinguish between natural fluctuations and harmful interference during their captivity, Chime helps Ripple and the twins identify the disturbance patterns.
-  During the expedition, Chime bonds with the Bowers twins, recognizing in them the same open curiosity that Celectra first brought to Galinstanian relations. This bond becomes foundational—Chime learns to trust humans again through two children who ask nothing but connection.
-  Chime's arc in this book is about transforming trauma into expertise—the hypervigilance born of suffering becomes a gift to the community.
+  When four Galinstanians are found trapped in a sealed pocket beneath the Samaya Gallery, Chime's sensitivity to resonance anomalies proves invaluable. Having learned to distinguish between natural fluctuations and harmful interference during their own captivity, Chime helps Ripple and the twins identify the disturbance patterns and understand the trapped four's signaling. Chime bonds with the Bowers twins, recognizing in them the same open curiosity that Celectra first brought to Galinstanian relations. Chime's arc in this book is about transforming trauma into expertise—the hypervigilance born of suffering becomes a gift to the community.
 book5_title: "The Resonant Echo Rescue"
 book5_arc: >
-  When the twins discover the trapped Four (later-named Resonant Echo), Chime becomes their primary signal expert. Having been trapped themselves, Chime understands the psychology of confinement—the hope that flickers, the despair that threatens to extinguish it.
-  Chime guides the twins in interpreting the tapping patterns, recognizing the desperation beneath the code. After the rescue, Chime helps Resonant Echo transition to freedom, offering the hard-won wisdom of one who has been on both sides of the wall.
+  Seven years after the Samaya Gallery rescue, Chime—who helped the twins reach the trapped four—becomes a primary signal expert again when harmonic fractures open beneath the Four Rivers settlements. Having been trapped themselves, Chime understands the psychology of confinement and recognizes the same distress patterns in the frayed network.
+  Chime guides the twins in interpreting the tapping patterns, recognizing the desperation beneath the code. Chime helps the freed four, now integrated into the community, offer their own hard-won wisdom to the settlements above the fractures.
 book6_title: "The Resonance Anchor"
 book6_arc: >
   As the Bowers twins enter adulthood, Chime's bond with them deepens into a permanent, symbiotic resonance anchor. Chime takes on a mentorship role for younger Galinstanians like Ripple, teaching them how to navigate human interaction without losing their connection to the collective bismuth network. Chime's ability to distinguish between natural resonance and harmful interference makes them an invaluable consultant for the colony's expanding infrastructure.

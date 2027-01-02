@@ -41,7 +41,7 @@ book3_arc: >
   Chen works on the urgent project to develop technology that can replace Celectra's deteriorating biological bridge. He helps build and test prototype telepathic field amplifiers and translators, using his precision mindset to fine-tune sensitive equipment. He monitors Celectra's field degradation patterns to inform technical requirements, working alongside Dr. Yuki Chen and other medical/technical staff. He is aware of the timeline pressure—Celectra's field is deteriorating faster than expected. Late in the book, his close collaboration with Ananya Patel becomes courtship; by the closing chapters, Ananya is pregnant with their first child, Tara.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  Chime's sensitivity to resonance anomalies proves invaluable as the 7-year-old twins decode the acoustic signal at Samaya Gallery. Chime helps them distinguish between natural fluctuations and harmful interference.
+  At twenty-nine, Chen Wei is one of the interface and network leads in the technical briefing when four Galinstanians are found trapped beneath the Samaya Gallery. He helps test why standard ANI channels missed their attenuated signals—an acoustic blind spot the twins' ears caught—and builds the tap-code relay discipline that lets the colony talk to the pocket without overwhelming it.
 book5_title: "The Four Rivers Resonance"
 book5_arc: >
   During the expedition, Chime bonds with the 14-year-old Bowers twins, recognizing in them the same open curiosity that Celectra first brought to Galinstanian relations. This bond becomes foundational—Chime learns to trust humans again.

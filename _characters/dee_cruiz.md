@@ -41,7 +41,7 @@ book3_arc: >
   During the high-stakes development of the Communion Interface and Celectra's pregnancy, Dee’s role as a caretaker expands. She steps in to manage household logistics and provides unwavering emotional support to Alex, the Carisco family, and a nervous Jaxon. Her home becomes a sanctuary, a place of rest and quiet normalcy amidst the colony's rapid scientific and social changes.
 book4_title: "The Resonant Echo"
 book4_arc: >
-  As resonance anomalies unsettle the settlements, Dee maintains her focus on community morale. Her home continues to be a haven for Alex, and she plays a key role in keeping the extended families grounded.
+  As four Galinstanians are found trapped beneath the Samaya Gallery, Dee maintains her focus on community morale. Her home continues to be a haven for Alex, and she plays a key role in keeping the extended families grounded.
 book5_title: "Stewardship and the Next Generation"
 book5_arc: >
   Dee transitions into a respected elder of the colony. She mentors younger community members in the art of building connections, supporting the next generation of leaders in the Resonance Stewardship Program.

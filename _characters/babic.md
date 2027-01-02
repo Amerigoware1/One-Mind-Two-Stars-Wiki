@@ -59,20 +59,7 @@ book3_arc: >
     forces her to confront the risks of her work
 book4_title: ""
 book4_arc: >
-  Babić's role expands as the colony's spatial relationship with Galinstanians 
-  matures from coexistence to collaboration.
-  - Leads the "Deep Survey" initiative, exploring previously inaccessible 
-    subsurface regions to identify new resources and potential habitats
-  - The Babić Projection is adopted as the standard for all colony planning, 
-    both human and interspecies
-  - Navigates a conflict between human mining interests and Galinstanian 
-    territorial claims, using her maps to demonstrate the value of areas 
-    neither species had previously considered significant
-  - Begins experiencing vision problems from decades of close work with 
-    displays; adapts her methods but hides the extent of her impairment
-  - Key moment: a near-disaster during a survey mission requires her to 
-    make split-second spatial judgments despite her failing eyesight; she 
-    succeeds but knows she can't continue indefinitely
+  At seventy-two, Babić aligns with Yamoto and Thälmann in Council, pressing for expanded broadcast-monitoring authority and tight information discipline as the Samaya Gallery entrapment unfolds. Her spatial mapping of the subsurface pocket and the Gallery's build window is indispensable to the rescue even as she argues the crisis proves the colony needs stronger coordination control. She is beginning to experience vision problems from decades of close work with displays, and hides the extent of her impairment.
 book5_title: ""
 book5_arc: >
   Babić transitions from active cartography to strategic planning and 
