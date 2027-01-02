@@ -26,7 +26,7 @@ death_date:
 death_place:
 book4_title: "Unborn"
 book4_arc: >
-  Oxion is not yet born during the main events of Book 4. He is born on July 31, 2255, in the epilogue, seven months after the Four Rivers Resonance crisis is resolved. His birth symbolizes hope and stability for the colony—the first child of the post-crisis era.
+  Oxion is not yet born during the main events of Book 4. He is born on July 31, 2255, in the epilogue, seven months after the Resonant Echo signal crisis is resolved. His birth symbolizes hope and stability for the colony—the first child of the post-crisis era.
 book5_title: "The Next Generation (age-6.4)"
 book5_arc: >
   At six years old, Oxion is being raised within the new educational frameworks established after the Resonant Echo rescue. The Resonance Stewardship Program's youth curriculum emphasizes acoustic and EM integration, and Oxion is an enthusiastic participant.

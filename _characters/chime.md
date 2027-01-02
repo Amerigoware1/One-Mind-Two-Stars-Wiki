@@ -37,9 +37,9 @@ book3_title: "The Communion Interface"
 book3_arc: >
   As the Communion Interface project develops, Chime serves as a cautionary voice about the ethics of technology that touches consciousness. Having been violated by Kret's experiments, Chime understands intimately what it means to have one's interiority invaded without consent.
   Their testimony helps shape the Interface's consent protocols. Chime works alongside the twins' mother, Celectra, to ensure that no Galinstanian will ever again be subjected to non-consensual communion.
-book4_title: "The Four Rivers Resonance"
+book4_title: "The Resonant Echo"
 book4_arc: >
-  During the Four Rivers crisis, Chime's sensitivity to resonance anomalies proves invaluable. Having learned to distinguish between natural fluctuations and harmful interference during their captivity, Chime helps Ripple and the twins identify the disturbance patterns.
+  During the Resonant Echo signal crisis, Chime's sensitivity to resonance anomalies proves invaluable. Having learned to distinguish between natural fluctuations and harmful interference during their captivity, Chime helps Ripple and the twins identify the disturbance patterns.
   During the expedition, Chime bonds with the Bowers twins, recognizing in them the same open curiosity that Celectra first brought to Galinstanian relations. This bond becomes foundational—Chime learns to trust humans again through two children who ask nothing but connection.
   Chime's arc in this book is about transforming trauma into expertise—the hypervigilance born of suffering becomes a gift to the community.
 book5_title: "The Resonant Echo Rescue"

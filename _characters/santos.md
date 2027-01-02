@@ -42,13 +42,13 @@ book3_title: "Transition & Legacy"
 book3_arc: >
   At 71, Santos presides over Celectra Carisco's dissertation defense and the unanimous council vote appointing Amerigo Carisco as Chief Scientist. She reflects on the bridge between generations: "The bridge we've built isn't between species anymore. It's between generations."
   She approves the hybrid communication protocols during Celectra's pregnancy, balancing the urgency of technological development with the need for ethical oversight. Her leadership ensures that progress doesn't outpace wisdom. Throughout the book, she maintains colony stability through resource challenges and political tensions, embodying her belief that "we survive together or not at all."
-book4_title: "The Four Rivers Resonance"
+book4_title: "The Resonant Echo"
 book4_arc: >
-  At 79, Santos coordinates the colony's response to the Four Rivers investigation and the Great Resonance. She ensures that emergency protocols are followed while allowing flexibility for innovation. When the twins' discovery leads to the rescue of the Resonant Echo cluster, Santos supports the policy shifts that formalize acoustic methods alongside technological interfaces.
+  At 79, Santos coordinates the colony's response to the Resonant Echo signal investigation and the Great Resonance. She ensures that emergency protocols are followed while allowing flexibility for innovation. When the seven-year-old twins help decode the acoustic signal at the Samaya Gallery, Santos supports the policy shifts that formalize acoustic methods alongside technological interfaces.
   She oversees the establishment of the Resonance Stewardship Program, ensuring that the next generation has the institutional support to continue the work. Her leadership during this period demonstrates that stability isn't stagnation—it's the foundation that allows change to happen safely.
 book5_title: "Institutional Wisdom"
 book5_arc: >
-  At 86, Santos has transitioned into an emeritus advisory role, but her influence remains foundational. The procedural frameworks she helped establish—transparency, collective decision-making, ethical oversight—continue to guide the colony through new challenges.
+  At 86, Santos has transitioned into an emeritus advisory role, but her influence remains foundational. During the Four Rivers crisis, she oversees the colony's response as the twins lead the rescue of the trapped Resonant Echo cluster. The procedural frameworks she helped establish—transparency, collective decision-making, ethical oversight—continue to guide the colony through new challenges.
   When the twins lead the Resonant Echo rescue and subsequent Council testimony, Santos observes with quiet pride. She recognizes in their work the same values she has always championed: accountability, adaptability, and the courage to build systems that outlast any one person.
   Her arc culminates not in dramatic transformation, but in the steady accumulation of wisdom: leadership isn't about control—it's about creating conditions where a community can thrive, even when the leaders themselves are gone. As she wrote in her journal: "Every decision we make plants seeds for forests we may never sit under."
 book6_title: "The Twilight of the Founder"

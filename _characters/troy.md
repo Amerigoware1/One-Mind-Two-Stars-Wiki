@@ -44,7 +44,7 @@ book3_arc: >
 book4_title: "Passing (off-page)"
 book4_arc: >
   Dr. Troy dies on August 23, 2253, two years before the events of Book 4 begin. Her death is quiet and off-page, noted in the colony records and mourned privately by those who knew her. The cause is related to the undisclosed illness that prompted her early retirement—a condition she chose to face with the same dignity she brought to her leadership.
-  Her absence is felt throughout Book 4, particularly in Council chambers and the Science Division. Amerigo Carisco carries her memory forward, often asking himself what she would advise. The ethical frameworks she established guide the response to the Four Rivers Resonance crisis, even though she is no longer present to witness it.
+  Her absence is felt throughout Book 4, particularly in Council chambers and the Science Division. Amerigo Carisco carries her memory forward, often asking himself what she would advise. The ethical frameworks she established guide the response to the Resonant Echo signal crisis, even though she is no longer present to witness it.
 book5_title: "Living Legacy"
 book5_arc: >
   By 2262, Dr. Troy has been gone for nearly a decade, but her influence permeates every aspect of colony science. The "Troy Protocols" remain the gold standard for xenobiological research. Her name is invoked during ethics debates, her questions still asked by those she trained.

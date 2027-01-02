@@ -47,7 +47,7 @@ book3_arc: >
 book4_title: "Mentor and Witness"
 book4_arc: >
   At 71, Terry continues to train new medical staff, emphasizing that technical competence without ethical grounding is dangerous. They serve as a living archive of the colony's early medical history, helping younger practitioners understand the context behind current protocols.
-  During the Four Rivers Resonance crisis, Terry consults on the medical response to Galinstanian distress, ensuring that rescue efforts prioritize both physical safety and psychological wellbeing. Their experience with trauma-informed care proves invaluable when coordinating support for the rescued northern cluster.
+  During the Resonant Echo signal crisis, Terry consults on the medical response to Galinstanian distress, ensuring that rescue efforts prioritize both physical safety and psychological wellbeing. Their experience with trauma-informed care proves invaluable when coordinating support for the distressed northern cluster.
   As they tell a new nurse: "We don't get to be perfect. We just get to choose, again and again, to do better than we did before."
 book5_title: "Legacy of Care"
 book5_arc: >

@@ -44,9 +44,9 @@ book3_arc: >
   By 2246, Roan is a strong advocate for Galinstanian protection and rights. She incorporates their unique abilities into security planning, balancing human security needs with cross-species ethics. She supports the Listener Corps expansion as a security enhancement and works with Dr. Yuki Chen and Chen Wei on monitoring protocols for the Communion Interface testing.
   Roan's security philosophy emphasizes prevention over reaction, community integration, proportional response, and transparency. She establishes notable protocols including revised First Contact Protocols (emphasizing non-harm), Cross-Species Security patrols, and Scientific Ethics Oversight for high-risk research.
   Her relationship with Celectra has matured into mutual respect. Roan no longer sees her as an exception to be managed, but as a colleague whose unique perspective strengthens colony security.
-book4_title: "The Four Rivers Resonance"
+book4_title: "The Resonant Echo"
 book4_arc: >
-  At 60, Roan coordinates security during the Four Rivers investigation and the Samaya Gallery opening. She works with Amerigo Carisco and Alex Cruiz on subsurface construction security, ensuring that infrastructure projects don't destabilize Galinstanian networks. When resonance anchors are discovered, she helps calibrate human security systems to avoid destructive interference in the bismuth network.
+  At 60, Roan coordinates security during the Resonant Echo investigation and the Samaya Gallery opening. She works with Amerigo Carisco and Alex Cruiz on subsurface construction security, ensuring that infrastructure projects don't destabilize Galinstanian networks. When resonance anchors are discovered, she helps calibrate human security systems to avoid destructive interference in the bismuth network.
   During the northern disturbance, Roan leads the emergency response team, integrating Galinstanian assistance into rescue operations. Her earlier advocacy for joint protocols proves invaluable—human and Galinstanian responders work together seamlessly, a testament to years of relationship-building.
   She supports the Resonance Stewardship Program's youth curriculum, recognizing that teaching children to "listen" to Ares requires security oversight that protects without controlling.
 book5_title: "Legacy of Protection"
