@@ -1,6 +1,6 @@
 ---
 layout: character
-title: Dr. Elara Vance
+title: Dr. Elara Bowers-Vance
 portrait: "/assets/images/elara-book6.webp"
 portrait-book3: "/assets/images/elara-book3.webp"
 portrait-book4: "/assets/images/elara-book4.webp"
