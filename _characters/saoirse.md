@@ -27,7 +27,7 @@ death_date:
 death_place:
 book4_title: "The First Note (unborn)"
 book4_arc: >
-  Saoirse is not yet born during the main events of Book 4. She is born on March 18, 2256, in the epilogue, alongside her sisters Kalea and Indigo. Her first cry is said by her parents to have perfectly harmonized with the acoustic resonance of the newly opened Samaya Gallery, marking her as a child of the new era.
+  Saoirse is not yet born during the main events of Book 4. She is born on March 18, 2255, in the epilogue, alongside her sisters Kalea and Indigo. Her first cry is said by her parents to have perfectly harmonized with the acoustic resonance of the newly opened Samaya Gallery, marking her as a child of the new era.
   [Production note: No individual portrait in Book 4. Saoirse is represented in the Keahi-Calder family group portrait placeholder, portrait-book4-family.webp.]
 book5_title: "The Gallery Rat (age-6.9)"
 book5_arc: >
@@ -130,7 +130,7 @@ She also learns to appreciate the value of silence. Raising children with two ve
 ## Relationships
 * **Maya Keahi** — mother; Saoirse admires Maya's visual art, often collaborating with her on mixed-media projects.
 * **Sam Calder** — parent; Saoirse shares Sam's love of sound, audio engineering, and fashion. They frequently bond over music and technical experimentation.
-* **Kalea Lyric Keahi-Calder** — sister; Saoirse is the "loud" triplet, but she is fiercely protective of Kalea and increasingly values the calm perspective her sister brings.
+* **Kalea Melody Keahi-Calder** — sister; Saoirse is the "loud" triplet, but she is fiercely protective of Kalea and increasingly values the calm perspective her sister brings.
 * **Indigo Nova Keahi-Calder** — sister; they share an unspoken understanding, often communicating through rhythms and beats. Their adult professional collaboration combines Indigo's interface engineering with Saoirse's acoustic and sensory design.
 * **The Trio's Children** — Saoirse raises her children collectively with Kalea and Indigo in their shared home.
 * **Celectra Carisco-Bowers and Jaxon Bowers** — foundational figures in the development of human–Galinstanian communication. Saoirse's work builds on the communication technologies and cross-species understanding established by their generation.

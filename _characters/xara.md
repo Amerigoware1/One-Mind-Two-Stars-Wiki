@@ -44,7 +44,7 @@ book3_arc: >
   Xara's story becomes a quiet reminder that progress without compassion is not progress at all.
 book4_title: "Names and Memory"
 book4_arc: >
-  When Celectra and Jaxon name their twins, they choose Xara as one of the names (for their daughter, Xara Zoë Bowers). The moment is deeply emotional: Zoë sees her mother's name carried forward, not as grief, but as hope. Xara's legacy is no longer just a photograph or a memory; it's a child who will grow up in a world her grandmother helped make possible through the values she instilled.
+  When Celectra and Jaxon name their twins, they choose Xara as one of the names (for their daughter, Xara Zoë Carisco-Bowers). The moment is deeply emotional: Zoë sees her mother's name carried forward, not as grief, but as hope. Xara's legacy is no longer just a photograph or a memory; it's a child who will grow up in a world her grandmother helped make possible through the values she instilled.
   The naming also serves as reconciliation: Zoë reclaims her mother's name from the shadow of Douglas Kret's crimes, ensuring that Xara is remembered for her warmth, not her husband's ambition.
 book5_title: "The Bridge She Built"
 book5_arc: >

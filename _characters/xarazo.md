@@ -1,6 +1,6 @@
 ---
 layout: character
-title: Xara Zo Carisco
+title: Xara Zo Carisco-Bowers
 portrait: "/assets/images/xarazo-book6.webp"
 portrait-book3: "/assets/images/xarazo-book3.webp"
 portrait-book4: "/assets/images/xarazo-book4.webp"

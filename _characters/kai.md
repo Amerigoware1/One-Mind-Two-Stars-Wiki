@@ -48,7 +48,7 @@ book5_arc: >
   At thirty-nine, Kai is a trusted pillar of the Resonance Stewardship Program’s physical health. During the Four Rivers rescue preparations, he manages the team's physical conditioning and injury prevention protocols. After the rescue, he leads the physical rehabilitation for the exhausted team members, ensuring they recover safely. He advocates for integrating physical therapy and biomechanics into the standard physical curriculum – ensuring that every New Eden child learns not just discipline, but how to care for their own bodies.
 book6_title: "Polar Opposites & Physical Conditioning"
 book6_arc: >
-  At forty-four, Kai's sports medicine expertise becomes critical as the adult twins take separate polar paths with Chime and Ripple. He designs the extreme-environment physical conditioning and rehabilitation protocols required for the polar expeditions, ensuring the teams can withstand the harshest magnetic storms and physical tolls. At home, he balances his clinic responsibilities with his polyamorous marriage to Kowan and Sofia.
+  At forty-four, Kai's sports medicine expertise becomes critical as the adult twins take separate polar paths with Chime and Ripple. He designs the extreme-environment physical conditioning and rehabilitation protocols required for the polar expeditions, ensuring the teams can withstand the harshest magnetic storms and physical tolls.
 book7_title: "The Wayfarer's Medic & The Odin Horizon"
 book7_arc: >
   The Wayfarer departs into Ares's deep-crust Memory Veins. Kai feels the emotional shift in the colony, but channels his energy into preparing the crew's physical health for the wilderness transits. As the home front buzzes with the off-page prep for the Odin super-Earth initiative, Kai's physical therapy protocols are adapted for the heavy-duty exo-suits being programmed by Andy Vogel. He receives the first major updates about the Odin project, fascinated by the challenge of keeping human muscles and joints healthy under super-Earth gravity.
@@ -104,8 +104,7 @@ His weaknesses include:
 * **Jenni & Xara Carisco-Bowers** — patients and students; Kai runs scenario drills for them and treats their growth-related aches.
 * **Sensei Onishi Kisa** — mentor who taught him that control matters more than power.
 * **Amara Okonkwo & Leila Al-Farsi** — cohort peers; regular training partners and clinic collaborators.
-* **Kowan Elian & Sofia Patel** — spouses; they provide the emotional and logistical support that balances his demanding clinic hours.
-* **Hana (Mochizuki) & Roberto Vasquez** — parents; his father keeps the VTOLs and shuttles running, and his mother leads the exploratory expedition.
+* **Hana (Mochizuki) & Roberto Vasquez** — parents; his father keeps the VTOLs and shuttles running, and his mother leads the exploratory expedition (early books).
 </div>
 
 <div class="card-bg" markdown="1">

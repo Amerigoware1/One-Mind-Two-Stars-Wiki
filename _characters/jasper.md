@@ -1,6 +1,6 @@
 ---
 layout: character
-title: Jasper Aoki-Carisco
+title: Jasper Aoki-Bowers
 portrait: "/assets/images/jasper-book9.webp"
 portrait-book6: "/assets/images/jasper-book6.webp"
 portrait-book7: "/assets/images/jasper-book7.webp"

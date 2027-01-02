@@ -22,7 +22,7 @@ death_date:
 death_place:
 book6_title: "The Toddler Scout (age-1.8)"
 book6_arc: >
-  Sora is born on March 10, 2267. His first appearance is a quiet moment between his mothers: Mei, calibrating the hydro-bays of the newly commissioned Wayfarer, and Samir, running final navigation checks on the mag-lev systems. They are preparing a vessel for a journey they know will change their family forever.
+  Sora is born on March 10, 2267. His first appearance is a quiet moment between his parents: Mei, calibrating the hydro-bays of the newly commissioned Wayfarer, and Samir, running final navigation checks on the mag-lev systems. They are preparing a vessel for a journey they know will change their family forever.
   Mei's pregnancy is a deliberate choice, made with the same transparent honesty she brings to everything. Samir, her queerplatonic partner and the rover's Chief Pilot, is fully present—equally invested in the child they will raise together, though Pedro (Sora's biological father, off-page) has no parental claim by prior agreement.
   By the end of Book 6, Sora is a toddler, already a seed planted for a journey he will grow up to complete. He is conceived as a scout for a world he will help map.
 book7_title: "The First Trek (age-8.8)"

@@ -27,7 +27,7 @@ gender assignment: "Male"
 gender: "Male"
 orientation: "Heterosexual"
 orientation_awareness_age: 14
-status: Deceased
+status: Alive
 death_date: "2299"
 death_place: New Eden
 book1_title: "Chief of Medicine"

@@ -27,7 +27,7 @@ gender assignment: "Male"
 gender:  "Female"
 orientation: "heterosexual"
 orientation_awareness_age: 12
-status: Alive
+status: Deceased
 death_date: July 20, 2281
 death_place: New Eden
 book1_title: "The Early Years"

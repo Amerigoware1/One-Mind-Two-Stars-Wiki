@@ -28,7 +28,7 @@ gender assignment: "Female"
 gender:  "Female"
 orientation: "Bisexual"
 orientation_awareness_age: 14
-status: Alive
+status: Deceased
 death_date: May 18, 2288
 death_place: New Eden
 role: "Councilor, Seat 12"

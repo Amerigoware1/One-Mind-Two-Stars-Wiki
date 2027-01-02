@@ -70,7 +70,7 @@ book9_arc: >
   Her work becomes the foundation for a new discipline: Resonance Archiving. She
   proves that joyful witness—observing and recording the world with curiosity and
   care—is a profound and necessary act.
-  In the final scene, Nia sits beside Jasmine at the premiere, her amber-brown eyes
+  In the final scene, Nia sits beside Jasmine at the premiere, her dark brown eyes
   bright, already planning the next archive. The song of Ares is long, and she has
   only just begun to learn its words.
 ---
@@ -95,7 +95,7 @@ By Book 9, Nia has established Resonance Archiving as a formal Stewardship disci
 <div class="card-bg" markdown="1">
 
 ## Physical Description
-Nia is a vibrant blend of her family's lineages. She has light olive skin (4) with a warm, sun-kissed undertone. Her hair is dark golden blonde (8), thick, and falls in loose, bouncy curls that she often wears in two practical braids or a messy half-up style. Her eyes are dark brown and almond-shaped, carrying the subtle epicanthic fold inherited from her grandmother Aulii, but they sparkle with a mischievous, intensely curious light. She has a slender, agile build, shaped by years of climbing around the rover's interior and exploring surface outcroppings. Like her family, she is almost always barefoot indoors, claiming she can "hear the water moving" through the rover's pipes.
+Nia is a vibrant blend of her family's lineages. She has light olive skin (4) with a warm, sun-kissed undertone. Her hair is dark golden blonde (4), thick, and falls in loose, bouncy curls that she often wears in two practical braids or a messy half-up style. Her eyes are dark brown and almond-shaped, carrying the subtle epicanthic fold inherited from her grandmother Aulii, but they sparkle with a mischievous, intensely curious light. She has a slender, agile build, shaped by years of climbing around the rover's interior and exploring surface outcroppings. Like her family, she is almost always barefoot indoors, claiming she can "hear the water moving" through the rover's pipes.
 </div>
 
 <div class="card-bg" markdown="1">

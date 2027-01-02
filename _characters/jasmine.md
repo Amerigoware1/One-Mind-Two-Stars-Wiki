@@ -1,6 +1,6 @@
 ---
 layout: character
-title: Jasmine Carisco-Vance
+title: Jasmine Bowers-Vance
 portrait: "/assets/images/jasmine-book9.webp"
 portrait-book6: "/assets/images/jasmine-book6.webp"
 portrait-book7: "/assets/images/jasmine-book7.webp"
@@ -76,7 +76,7 @@ book9_arc: >
 <div class="card-bg" markdown="1">
 
 ## Overview
-Jasmine Carisco-Vance is the daughter of Dr. Jenni Jo Carisco-Vance and Dr. Elara Vance, conceived via Elara's groundbreaking Harmonic IVG Protocol at the close of Book 6. She is the first true "resonance baby" — a child whose genetic and harmonic development was stabilized from the first cell division by Ares' ambient resonance fields. Where her mother Jenni feels the world's emotional weight and her co-mother Elara builds the scientific frameworks to understand it, Jasmine naturally embodies the balance of both. She is a living harmonic anchor, possessing an innate bio-harmonic presence that calms chaotic EM fields simply by her proximity. Her arc across the final trilogy is not about learning to use her gift, but about learning to protect her own boundaries while generously sharing her stabilizing presence with a colony — and eventually a planet — that increasingly relies on her.
+Jasmine Bowers-Vance is the daughter of Dr. Jenni Jo Bowers-Vance and Dr. Elara Vance, conceived via Elara's groundbreaking Harmonic IVG Protocol at the close of Book 6. She is the first true "resonance baby" — a child whose genetic and harmonic development was stabilized from the first cell division by Ares' ambient resonance fields. Where her mother Jenni feels the world's emotional weight and her co-mother Elara builds the scientific frameworks to understand it, Jasmine naturally embodies the balance of both. She is a living harmonic anchor, possessing an innate bio-harmonic presence that calms chaotic EM fields simply by her proximity. Her arc across the final trilogy is not about learning to use her gift, but about learning to protect her own boundaries while generously sharing her stabilizing presence with a colony — and eventually a planet — that increasingly relies on her.
 
 * **Career:** Bio-Harmonic Stabilizer / Resonance Psychologist
 * **Education:** Self-paced education under Utara's satellite curriculum. Focus areas:
@@ -113,11 +113,11 @@ Her weaknesses include:
 <div class="card-bg" markdown="1">
 
 ## Relationships
-* **Dr. Jenni Jo Carisco-Vance** — mother ("Mama"); Jenni's boundless warmth and emotional intuition are the foundation of Jasmine's secure, loving upbringing. Jasmine calls her "Mama" and runs to her first for emotional comfort.
+* **Dr. Jenni Jo Bowers-Vance** — mother ("Mama"); Jenni's boundless warmth and emotional intuition are the foundation of Jasmine's secure, loving upbringing. Jasmine calls her "Mama" and runs to her first for emotional comfort.
 * **Dr. Elara Vance** — co-mother ("Mom"); Elara's scientific rigor and protective grounding ensure Jasmine's unique abilities are nurtured safely and ethically. Jasmine calls her "Mom" and goes to her first for structural or scientific questions.
-* **Xara Zo Carisco** — aunt; Xara adores her niece and often collaborates with her, marveling at how Jasmine can "feel the math" in a way that perfectly complements Xara's analytical mapping.
+* **Xara Zo Bowers** — aunt; Xara adores her niece and often collaborates with her, marveling at how Jasmine can "feel the math" in a way that perfectly complements Xara's analytical mapping.
 * **Kael Aoki** — uncle; Kael teaches her to listen to the downbeat of a field, and she teaches him that some fields don't need rhythm — they just need stillness.
-* **Jasper Aoki-Carisco** — cousin and closest peer; their rivalry is legendary. Jasper claims rhythm can fix anything; Jasmine claims presence can. They have been settling it with demonstrations since they were six. Where Jasper hums and weaves acoustic rhythms, Jasmine provides the calm, steady foundation for his music to flourish.
+* **Jasper Aoki-Bowers** — cousin and closest peer; their rivalry is legendary. Jasper claims rhythm can fix anything; Jasmine claims presence can. They have been settling it with demonstrations since they were six. Where Jasper hums and weaves acoustic rhythms, Jasmine provides the calm, steady foundation for his music to flourish.
 * **Sora & Nia** — fellow rover-born children; Jasmine and Nia share a curious, observant kinship, while Sora and Jasper form a more boisterous, physical pairing.
 * **Ripple** — Galinstanian family friend and mentor; Ripple refers to Jasmine affectionately as "Little Stillness" or "The Quiet Heart" and trusts her implicitly, recognizing her as a natural bridge between their species.
 * **Aulii Vongphachanh** — expedition elder; Aulii teaches Jasmine the martial art of internal stillness, the physical discipline that underlies her harmonic anchoring.

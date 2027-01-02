@@ -112,7 +112,7 @@ Indigo's technical expertise makes her particularly suited to maintaining the ho
 * **Maya Keahi** — mother; Indigo appreciates Maya's grounding presence, often using her mother's art as a visual anchor when testing new interfaces.
 * **Sam Calder** — parent; Indigo shares Sam's analytical mind and technical skill, though she applies it in a more formal, scientific direction.
 * **Saoirse Echo Keahi-Calder** — sister and co-parent; Indigo relies on Saoirse's emotional intuition to understand the human element of her technical projects.
-* **Kalea Lyric Keahi-Calder** — sister and co-parent; Indigo is Kalea's biggest fan, often commissioning her sister's art for research spaces and collaborative exhibitions.
+* **Kalea Melody Keahi-Calder** — sister and co-parent; Indigo is Kalea's biggest fan, often commissioning her sister's art for research spaces and collaborative exhibitions.
 * **The Trio's Children** — Indigo raises the children collectively with Saoirse and Kalea, valuing the different strengths each parent brings to their upbringing.
 * **Celectra Carisco** — an important predecessor whose pioneering work helped establish the foundations Indigo now advances.
 * **Jaxon Bowers** — another foundational figure in ANI development; Indigo respects the practical and technical legacy of his generation.
