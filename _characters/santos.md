@@ -44,7 +44,7 @@ book3_arc: >
   She approves the hybrid communication protocols during Celectra's pregnancy, balancing the urgency of technological development with the need for ethical oversight. Her leadership ensures that progress doesn't outpace wisdom. Throughout the book, she maintains colony stability through resource challenges and political tensions, embodying her belief that "we survive together or not at all."
 book4_title: "The Resonant Echo"
 book4_arc: >
-  At 79, Santos coordinates the colony's response to the Resonant Echo signal investigation and the Great Resonance. She ensures that emergency protocols are followed while allowing flexibility for innovation. When the seven-year-old twins help hear tap-code tapping from four Galinstanians trapped beneath the Samaya Gallery, Santos supports the policy shifts that formalize acoustic methods alongside technological interfaces.
+  At 79, Santos coordinates the colony's response to the Samaya Gallery rescue and the harmonic synchronization that follows. She ensures that emergency protocols are followed while allowing flexibility for innovation. When the seven-year-old twins help hear tap-code tapping from four Galinstanians trapped beneath the Samaya Gallery, Santos supports the policy shifts that formalize acoustic methods alongside technological interfaces.
   She oversees the establishment of the Resonance Stewardship Program, ensuring that the next generation has the institutional support to continue the work. Her leadership during this period demonstrates that stability isn't stagnation—it's the foundation that allows change to happen safely.
 book5_title: "Institutional Wisdom"
 book5_arc: >

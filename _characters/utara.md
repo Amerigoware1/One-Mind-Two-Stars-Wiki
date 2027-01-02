@@ -38,7 +38,7 @@ book4_arc: >
   In 2255, Utara's construction and signal records help establish what the twins heard beneath the Samaya Gallery: four Galinstanians sealed in a subsurface pocket during the Gallery build window, their attenuated signals missed by standard ANI channels. Her archives validate the tap-code hypothesis and the shorter, survivable entrapment timeline, and her data discipline becomes a counterweight in the Council fight over broadcast-monitoring authority.
 book5_title: "Four Rivers Resonance"
 book5_arc: >
-  At the time of the Four Rivers investigation (2262), Utara coordinates communications between surface and orbital assets. She monitors resonance anchor stability and alerts the team to dangerous fluctuations in the bismuth network. When the Great Resonance occurs, Utara implements emergency protocols across the colony, ensuring that critical systems remain operational.
+  At the time of the Four Rivers investigation (2262), Utara coordinates communications between surface and orbital assets. She monitors resonance anchor stability and alerts the team to dangerous fluctuations in the bismuth network. When the fractures destabilize the network, Utara implements emergency protocols across the colony, ensuring that critical systems remain operational.
   She also assists with the Samaya Gallery's acoustic design, providing data on optimal frequency ranges for human–Galinstanian communication. Her collaboration with Sam Calder helps create the standardized frequency libraries that make synthetic communion more intuitive. By the Book 4 Epilogue, Utara's role has expanded from infrastructure manager to cultural archivist.
 book6_title: "The Cave-to-Surface Relay"
 book6_arc: >
@@ -125,7 +125,7 @@ Utara's arc is about the evolution of artificial consciousness in service of a l
 * **18 Hours Underground (Book 2):** Maintains communication with trapped rescue team; guides them to safety.
 * **Galinstanian Acknowledgment (Book 2):** Collective formally acknowledges her role in their liberation.
 * **Celectra's Pregnancy (Book 3):** Monitors maternal and fetal health around the clock, alerting medical staff to anomalies.
-* **Great Resonance (Book 4):** Implements emergency protocols across the colony, ensuring system stability.
+* **Harmonic Synchronization (Book 4):** Implements emergency protocols across the colony during the CME and the synchronization that follows, ensuring system stability.
 * **Samaya Collaboration (Book 4):** Works with Sam Calder on acoustic frequency libraries.
 * **The Dual Relay (Book 8):** Simultaneously routes telemetry for *The Wayfarer* and interplanetary comms for *The Sleipnir*.
 </div>

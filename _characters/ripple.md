@@ -110,7 +110,7 @@ Ripple's journey is one of loss, belonging, and harmonic growth. They begin as a
 * **The Reaching (Book 4):** The twins reach for Ripple; Ripple reaches back. The cluster recognizes the bond and entrusts Ripple to the Carisco family.
 * **First Flutter (Book 4):** Ripple senses the initial resonance disturbance beneath the Pison, alerting the twins to the coming crisis.
 * **Hiddekel Instability (Book 5):** Ripple experiences distress from geothermal interference, demonstrating the vulnerability of Galinstanian younglings.
-* **The Great Resonance (Book 5):** Ripple participates in stabilizing the planetary network, their harmonic sensitivity proving essential.
+* **The Four Rivers Stabilization (Book 5):** Ripple participates in stabilizing the planetary network, their harmonic sensitivity proving essential.
 * **Ripple's First Song (Book 6):** Their unique composition travels the restored bismuth network, lighting up distant anchors.
 * **"For Friends" (Book 8):** Ripple's final pulse becomes a signature waveform recognized across the crew of The Wayfarer.
 </div>
