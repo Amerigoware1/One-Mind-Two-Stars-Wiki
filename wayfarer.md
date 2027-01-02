@@ -70,7 +70,7 @@ Piloted by Samir, this segment houses the primary navigation consoles, external 
 The central living space and emotional core of the crawler. This segment contains the crew quarters, the galley, and Mei's UV-lit hydroponics bay and terraforming seed bank. It is home to the Vongphachanh-Reyes family unit (Mei, Aulii, Samir, Sora, and Nia), designed for comfort and psychological well-being during long wilderness transits. A small memorial plaque honoring Babić is mounted near the galley entrance.
 
 **Segment 3: Bio-Harmonic & Lithic Chamber (The Soul)**
-The rear segment is a specialized, strictly controlled environment. It features a mag-lev-suspended resonance chamber where Dr. Elara Vance conducts biological sampling, and where Dr. Jenni Jo Carisco-Vance and Jasmine can safely interface with deep-cave Memory Veins. The suspension here is so precise that even the crawler's engine idle cannot disrupt the ancestral signatures being read.
+The rear segment is a specialized, strictly controlled environment. It features a mag-lev-suspended resonance chamber where Dr. Elara Vance conducts biological sampling, and where Jenni Jo Carisco-Bowers and Jasmine can safely interface with deep-cave Memory Veins. The suspension here is so precise that even the crawler's engine idle cannot disrupt the ancestral signatures being read.
 
 **Segment 4: Logistics & Vanguard (The Tail)**
 Housing the "Butterfly" drone launch bays, Sora's scout gear, and Nia's archival stations. This segment acts as the airlock and staging ground for surface excursions and cave descents.
