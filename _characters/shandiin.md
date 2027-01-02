@@ -37,10 +37,10 @@ book3_arc: >
   At ten, Shandi is a prodigy in the New Eden acrobatics program. She is fearless on the mats, practicing tumbling and balance. She idolizes her older brother Zuri and his friend Spark, often trying to teach the Galinstanian how to do a cartwheel.
 book4_title: "Rising Star (age-18.5)"
 book4_arc: >
-  At eighteen, Shandi is a rising star in the acrobatics guild. She begins instructing younger children in tumbling and flexibility, discovering a passion for teaching. She is the "cool aunt" to the newborn twins, Lumi and Sol, often babysitting for Emma and Zuri.
+  At eighteen, Shandi is a rising star in the acrobatics guild. She begins instructing younger children in tumbling and flexibility, discovering a passion for teaching. She is already the designated "cool aunt" for the next generation.
 book5_title: "Acrobatics Instructor & Aunt (age-25.5)"
 book5_arc: >
-  At twenty-five, Shandi is a lead acrobatics instructor. She is married to Sebastian Vogel, a soft-spoken colonial agriculturalist and botanist. They have a three-year-old child, Andrina. Shandi is the designated "fun aunt" for Aiden, Lumi, and Sol. She teaches them how to balance, tumble, and safely fall—skills she insists are essential for life.
+  At twenty-five, Shandi is a lead acrobatics instructor. She is married to Sebastian Vogel, a soft-spoken colonial agriculturalist and botanist. Shandi is the designated "fun aunt" for three-year-old Aiden, Lumi, and Sol. She teaches them how to balance, tumble, and safely fall—skills she insists are essential for life.
 book6_title: "The Acrobatics Guild & The Growing Boy (age-32.5)"
 book6_arc: >
   At thirty-two, Shandi continues to run the acrobatics guild. She and Sebastian navigate the joys and challenges of parenting a highly energetic child. Andy (now 4) is a constant blur of motion, already showing signs of inheriting Shandi's physical fearlessness. As the colony buzzes with the off-page prep for the Odin super-Earth initiative, Shandi incorporates extreme-environment physical conditioning and balance drills into her advanced classes, ensuring the next generation of explorers and miners are physically prepared for the rigors of super-Earth gravity.

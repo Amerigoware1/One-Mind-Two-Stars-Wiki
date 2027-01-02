@@ -15,11 +15,11 @@ affiliation: New Eden Founders; Agricultural Sciences Division; Council
 birthday: Sept 29, 2085
 birthplace: Earth (pre-Ares migration)
 book1_age: "57.0"
-book2_age: "64.2"
-book3_age: "71.1"
-book4_age: "79.4"
-book5_age: "86.4"
-book6_age: "93.6"
+book2_age: "64.1"
+book3_age: "71.0"
+book4_age: "79.3"
+book5_age: "86.3"
+book6_age: "93.3"
 book7_age: "Deceased"
 book8_age: "Deceased"
 book9_age: "Deceased"

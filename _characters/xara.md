@@ -58,7 +58,7 @@ book7_arc: >
   The Wayfarer departs to explore the deep caves, and The Sleipnir prepares to launch toward Odin. As the next generation (like the Yazzie and Chentel kids) prepares to crew The Sleipnir, they carry forward the ethical frameworks Xara instilled in her daughter. Her belief that "people matter more than data" becomes a guiding star for the interplanetary mission, ensuring that the crew's humanity remains intact in the void.
 book8_title: "Two Ships, One Home"
 book8_arc: >
-  The Sleipnir launches off-page toward Odin. Xara's name is invoked during the pre-departure ethics briefings, a reminder that the greatest risk in exploration is not physical danger, but the loss of compassion. Her legacy lives on in the hearts of those who carry her name—both Xara Zoë Bowers on the surface and the countless lives shaped by the psychological safety she inspired.
+  The Sleipnir launches off-page toward Odin. Xara's name is invoked during the pre-departure ethics briefings, a reminder that the greatest risk in exploration is not physical danger, but the loss of compassion. Her legacy lives on in the hearts of those who carry her name—both Xara Zo Carisco-Bowers on the surface and the countless lives shaped by the psychological safety she inspired.
 book9_title: "Legacy of the Heart"
 book9_arc: >
   Decades after her death, Xara Kret is remembered not for the tragedy of her loss, but for the warmth of her life. She is the quiet heartbeat of the Carisco family, the foundational empathy of New Eden's psychological care, and the ethical compass that guides humanity as it reaches for the stars. Her legacy is secure: she taught her daughter how to heal, and through her, she taught a colony how to care.
@@ -122,7 +122,7 @@ Xara's arc is brief but foundational: a life cut short, yet one that shaped the 
 * **Life (2087-2122):** Thirty-four years of a life documented mostly through the memories of those who loved her.
 * **The Accident (March 20, 2122):** Dies in a shuttle accident, three years before the Utopis departs; her absence shapes everything that follows.
 * **Zoë's Inheritance:** Her values—patience, presence, compassion—become the foundation of Zoë's psychological practice.
-* **The Naming (Book 4):** Xara Zoë Bowers is named in her honor, reclaiming her name from the shadow of Douglas Kret's crimes.
+* **The Naming (Book 4):** Xara Zo Carisco-Bowers is named in her honor, reclaiming her name from the shadow of Douglas Kret's crimes.
 * **The Reflection (Book 5):** Xara Zoë articulates her legacy: "My namesake taught my grandmother that people matter more than data. I'm trying to live by that."
 </div>
 
@@ -151,7 +151,7 @@ Xara's arc is brief but foundational: a life cut short, yet one that shaped the 
 * Xara's photograph is one of the few pre-colony artifacts Zoë brought to Ares; it sits on her desk to this day.
 * The shuttle accident that killed her was caused by a mechanical failure—random, meaningless, and devastating.
 * Zoë named her daughter Celectra partly because the name means "heavenly" in Greek—a quiet tribute to the mother who never saw the stars up close.
-* Xara Zoë Bowers shares not just her grandmother's name, but her warmth and intuitive understanding of people.
+* Xara Zo Carisco-Bowers shares not just her grandmother's name, but her warmth and intuitive understanding of people.
 * The colony's historical archives contain only three brief references to Xara: a marriage record, a birth record, and a death notice.
 * Despite the sparse documentation, her values permeate the Carisco family's approach to psychology, parenting, and cross-species ethics.
 </div>

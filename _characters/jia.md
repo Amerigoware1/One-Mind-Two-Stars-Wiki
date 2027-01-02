@@ -14,9 +14,9 @@ birthplace: New Eden, Ares
 book4_age: "3.4"
 book5_age: "10.4"
 book6_age: "17.3"
-book7_age: "24.3"
-book8_age: "31.3"
-book9_age: "38.3"
+book7_age: "25.9"
+book8_age: "32.9"
+book9_age: "39.9"
 gender assignment: "Female"
 gender: "Female"
 orientation: "Unknown"
@@ -35,15 +35,15 @@ book5_arc: >
 book6_title: "Discovering Healthcare (age-17.3)"
 book6_arc: >
   At seventeen, Jia is coming into her own. She has developed a sharp sense of humor, reminiscent of her mother's grounding wit, and a deep loyalty to her friends and family. While considering her future, she begins volunteering at New Eden's medical center. Initially helping with patient assistance, rehabilitation activities, and community health programs, she discovers that she enjoys working directly with people. Her energy, empathy, and practical approach make healthcare an appealing alternative to following her family's scientific and technical traditions.
-book7_title: "A Nurse's Calling (age-24.3)"
+book7_title: "A Nurse's Calling (age-25.9)"
 book7_arc: >
-  At twenty-four, Jia has completed her nursing education and established herself as a qualified nurse at New Eden's medical center. She enjoys the variety and unpredictability of clinical work, particularly emergency care and general nursing. Her ability to connect quickly with patients and colleagues makes her a valued member of the medical team. She is still developing her professional confidence, learning to balance her natural impatience with the patience required to care for people.
-book8_title: "An Experienced Clinician (age-31.3)"
+  At twenty-five, Jia has completed her nursing education and established herself as a qualified nurse at New Eden's medical center. She enjoys the variety and unpredictability of clinical work, particularly emergency care and general nursing. Her ability to connect quickly with patients and colleagues makes her a valued member of the medical team. She is still developing her professional confidence, learning to balance her natural impatience with the patience required to care for people.
+book8_title: "An Experienced Clinician (age-32.9)"
 book8_arc: >
-  At thirty-one, Jia has become an experienced clinical nurse with a strong background in emergency care and community health. She is comfortable handling unexpected situations, coordinating patient care, and mentoring younger nursing staff. She has also discovered a particular fondness for pediatric nursing, finding that her energetic personality and straightforward humor help put young patients at ease. As the colony buzzes with the off-page prep for the Odin super-Earth initiative, Jia finds herself conducting pre-departure physicals and stress-management workshops for the mining crews, balancing the demands of professional healthcare with the equally important responsibilities of motherhood.
-book9_title: "A Family & A Community (age-38.3)"
+  At thirty-two, Jia has become an experienced clinical nurse with a strong background in emergency care and community health. She is comfortable handling unexpected situations, coordinating patient care, and mentoring younger nursing staff. She has also discovered a particular fondness for pediatric nursing, finding that her energetic personality and straightforward humor help put young patients at ease. As the colony buzzes with the off-page prep for the Odin super-Earth initiative, Jia finds herself conducting pre-departure physicals and stress-management workshops for the mining crews, balancing the demands of professional healthcare with the equally important responsibilities of motherhood.
+book9_title: "A Family & A Community (age-39.9)"
 book9_arc: >
-  At thirty-eight, Jia is a senior community health nurse in New Eden. Although she has taken on greater responsibility for coordinating nursing services, community health initiatives, and emergency preparedness, she remains actively involved in patient care. Her experience with children and families has made pediatric and family health an important part of her work. She is settled and thriving, raising her own children while maintaining close relationships with her siblings and their families. The Odin mission remains the steady background news of her days, a testament to the colony's reach. The three Chentel siblings form a strong core for the extended Chentel and Patel families.
+  At thirty-nine, Jia is a senior community health nurse in New Eden. Although she has taken on greater responsibility for coordinating nursing services, community health initiatives, and emergency preparedness, she remains actively involved in patient care. Her experience with children and families has made pediatric and family health an important part of her work. She is settled and thriving, raising her own children while maintaining close relationships with her siblings and their families. The Odin mission remains the steady background news of her days, a testament to the colony's reach. The three Chentel siblings form a strong core for the extended Chentel and Patel families.
 ---
 
 <div class="article-content">

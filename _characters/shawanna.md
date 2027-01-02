@@ -20,7 +20,7 @@ book3_age: "22.6"
 book4_age: "30.9"
 book5_age: "37.9"
 book6_age: "44.8"
-book7_age: "51.8"
+book7_age: "53.4"
 book8_age: "60.4"
 book9_age: "67.4"
 gender assignment: "Female"
@@ -48,7 +48,7 @@ book5_arc: >
 book6_title: "The Ghost in the Console (age-44.8)"
 book6_arc: >
   At forty-four, Shawanna is assigned to the deep-space observation deck of Utopis-Lab 3. In a quiet, profound moment of generational continuity, she sits in the exact chair and uses the exact console where Jinan "Jenni" Carisco sat when the solar flare struck decades ago. Channeling that legacy, Shawanna begins analyzing the preliminary spectrographic and mineralogical data streams from Oden, establishing the baseline geological models for a world with unknown gravity and tectonic behavior.
-book7_title: "The Oden Baseline (age-51.8)"
+book7_title: "The Oden Baseline (age-53.4)"
 book7_arc: >
   The Wayfarer departs into Ares's deep-crust Memory Veins, but Shawanna's focus is outward. Her deep-space core sample findings from Oden directly dictate the mining expedition's target landing site. By analyzing terrain stability and ore concentrations from the void, she provides the exact coordinates that will ensure the Oden fleet's survival. Her work bridges the gap between the deep crust and the deep void, proving that the rock speaks the same language no matter where you are in the system.
 book8_title: "Two Ships, One Home (age-60.4)"

@@ -121,8 +121,8 @@ Her weaknesses include:
 * **Samir** — adoptive father ("Papa"). Nia idolizes Samir's piloting skills and often sits in the co-pilot seat, "helping" him navigate by calling out resonance shifts she hears.
 * **Aulii Vongphachanh** — grandmother. Aulii is her fiercest protector. Nia is the one who successfully coaxes Aulii into smiling, often by mimicking her grandmother's precise martial stances with exaggerated, playful flair.
 * **Sora Vongphachanh** — older brother. Nia looks up to Sora's physical bravery, though she frequently teases him for being too serious. They share a deep, protective sibling bond.
-* **Jasmine Carisco-Vance** — friend and closest confidante. Where Jasmine anchors the chaos, Nia reflects it. They are inseparable, with Nia often using her mirroring to help Jasmine process the emotional weight she absorbs.
-* **Jasper Aoki-Carisco** — friend. Nia and Jasper often collaborate, with Jasper weaving the acoustic rhythms and Nia mirroring the emotional textures, creating beautiful, impromptu duets in the rover's cargo bay.
+* **Jasmine Bowers-Vance** — friend and closest confidante. Where Jasmine anchors the chaos, Nia reflects it. They are inseparable, with Nia often using her mirroring to help Jasmine process the emotional weight she absorbs.
+* **Jasper Aoki-Bowers** — friend. Nia and Jasper often collaborate, with Jasper weaving the acoustic rhythms and Nia mirroring the emotional textures, creating beautiful, impromptu duets in the rover's cargo bay.
 * **Diomid** — biological father (off-page). A respected hydroponics engineer in New Eden who sends her regular, cheerful audio-messages, which she lovingly archives alongside her expedition logs.
 </div>
 

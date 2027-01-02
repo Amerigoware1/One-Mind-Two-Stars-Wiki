@@ -20,7 +20,7 @@ book3_age: "29.5"
 book4_age: "37.7"
 book5_age: "44.7"
 book6_age: "51.7"
-book7_age: "58.7"
+book7_age: "60.3"
 book8_age: "67.3"
 book9_age: "74.3"
 gender assignment: "Female"
@@ -115,7 +115,7 @@ Her weaknesses include:
 * **Celectra Carisco** — first observes Celectra's burnout in Book 2; becomes trusted mentor and advocate.
 * **Dr. Zoë Carisco** — mentor and supervisor during psychology internship; later colleague and friend.
 * **Jaxon Bowers & Ananya Patel** — supports them as early Listener Corps members.
-* **Jenni Jo & Xara Zo Carisco** — observes their development; offers guidance when needed.
+* **Jenni Jo & Xara Zo Carisco-Bowers** — observes their development; offers guidance when needed.
 * **Stan (Galinstanian)** — respects his wisdom; facilitates human–Galinstanian psychological understanding.
 * **Sam Calder** — Maya's partner; Lira welcomes them into the family with characteristic quiet warmth.
 </div>

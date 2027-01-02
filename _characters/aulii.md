@@ -14,15 +14,15 @@ portrait-book9: "/assets/images/aulii-book9.webp "
 affiliation: New Eden Youth Cohort; Martial Artist; Sundome Dojo; Resonance Stewardship Program (Physical Training & Lithic Translation)
 birthday: February 14, 2224
 birthplace: New Eden, Ares
-book1_age:  "8.9 "
+book1_age: "8.7"
 book2_age:  "15.8 "
 book3_age:  "22.7 "
 book4_age:  "30.9 "
 book5_age:  "37.9 "
 book6_age:  "44.9 "
-book7_age:  "51.9 "
-book8_age:  "58.9 "
-book9_age:  "65.9 "
+book7_age: "53.5"
+book8_age: "60.5"
+book9_age: "67.5"
 gender assignment:  "Female "
 gender:   "Female "
 orientation:  "heterosexual "
@@ -55,13 +55,13 @@ book5_arc: >
 book6_title: "The Student of Stone (age-44)"
 book6_arc: >
     At forty-four, Aulii steps back from daily dojo instruction to pursue a lifelong project hinted at in her youth; learning to read the Galinstanian "Memory Veins." Her decades of sundome (inch-stop) martial arts have given her a profound mastery of physical stillness and internal quiet. While others map the active resonance network, Aulii learns to quiet her own biological "noise" enough to receive the ancient, lithic history written in the bismuth fractals. She becomes the expedition's designated Lithic Resonance Translator.
-book7_title: "The Lithic Translator (age-51)"
+book7_title: "The Lithic Translator (age-53.5)"
 book7_arc: >
     Aulii joins the Global Planetary Survey Team aboard *The Wayfarer*. Her role is critical; when the team encounters isolated, ancient Galinstanian clusters, Aulii is the one who interfaces with the deep-crust Memory Veins to establish trust. She proves to these ancient beings that humanity respects their ancestral archive, not as a resource to be mined, but as a history to be honored. Her daughter Mei, partner Samir, and grandchildren Sora and Nia are vital members of the expedition, making the rover a true multi-generational, chosen-family home.
-book8_title: "The Living Archive (age-58)"
+book8_title: "The Living Archive (age-60.5)"
 book8_arc: >
     Aulii achieves a major breakthrough, successfully translating a complex ancestral resonance-pattern that reveals the location of a hidden, stable harmonic nexus. She becomes the foremost human expert on Galinstanian deep history. Her quiet, grounded presence is the emotional bedrock of the expedition, especially when the wilderness pushes the crew to its limits. She helps draft the preliminary "Lithic Accords," legally protecting the Memory Veins from future exploitation.
-book9_title: "Legacy of Stillness (age-65)"
+book9_title: "Legacy of Stillness (age-67.5)"
 book9_arc: >
     In her mid-sixties, Aulii is a revered elder of the colony. She no longer travels the wilderness, but her translations form the foundation of human-Galinstanian historical understanding. She spends her days at the Sundome Dojo, teaching the next generation that true strength is not about force, but about the profound, receptive stillness required to truly listen to the world.
 ---

@@ -27,7 +27,7 @@ death_date:
 death_place:
 book4_title: "The First Note (unborn)"
 book4_arc: >
-  Saoirse is not yet born during the main events of Book 4. She is born on March 18, 2255, in the epilogue, alongside her sisters Kalea and Indigo. Her first cry is said by her parents to have perfectly harmonized with the acoustic resonance of the newly opened Samaya Gallery, marking her as a child of the new era.
+  Saoirse is not yet born during the main events of Book 4. She is born on February 22, 2255, alongside her sisters Kalea and Indigo, shortly after those events. Her first cry is said by her parents to have perfectly harmonized with the acoustic resonance of the Samaya Gallery, marking her as a child of the new era.
   [Production note: No individual portrait in Book 4. Saoirse is represented in the Keahi-Calder family group portrait placeholder, portrait-book4-family.webp.]
 book5_title: "The Gallery Rat (age-6.9)"
 book5_arc: >

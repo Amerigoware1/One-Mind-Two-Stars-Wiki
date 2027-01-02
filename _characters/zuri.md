@@ -20,9 +20,9 @@ book3_age: "14.7"
 book4_age: "22.9"
 book5_age: "29.9"
 book6_age: "36.9"
-book7_age: "43.9"
-book8_age: "50.9"
-book9_age: "57.9"
+book7_age: "45.5"
+book8_age: "52.5"
+book9_age: "59.5"
 gender assignment: "Male"
 gender: "Male"
 orientation: "Heterosexual"
@@ -50,13 +50,13 @@ book5_arc: >
 book6_title: "The Joy Architect & The Sleipnir Horizon (age-36.9)"
 book6_arc: >
   At thirty-six, Zuri and Spark develop "Resonance Play" protocols to help the colony's youth process the anxiety of the upcoming deep-cave expeditions. As *The Wayfarer* preps to explore the deep caves, Zuri ensures the surface-side families have the emotional tools to handle the silence. Simultaneously, the *Sleipnir* project for *Odin* enters preliminary feasibility. Zuri begins designing the psychological "joy payloads" for the next-gen crew—including his own children, Lumi and Sol—ensuring they carry the emotional resilience of home into the void.
-book7_title: "The Wayfarer's Wake (age-43.9)"
+book7_title: "The Wayfarer's Wake (age-45.5)"
 book7_arc: >
   *The Wayfarer* pushes deeper into the Ares cave systems. Zuri's "Resonance Play" protocols become a vital coping mechanism for the families left behind, using acoustic games and shared play to bridge the silence of the long-distance journey. He proves that joy and movement are just as vital to the colony's survival as data and engineering, keeping the home front vibrant while the explorers map the deep rock.
-book8_title: "Two Ships, One Home (age-50.9)"
+book8_title: "Two Ships, One Home (age-52.5)"
 book8_arc: >
   At fifty, Zuri navigates an era of dual expeditions: *The Wayfarer* deep in the caves and *The Sleipnir* launching off-page toward *Odin*, crewed by the next generation (including his children, Lumi and Sol). The *Sleipnir* launch remains the news the *Wayfarer* crew most eagerly receives, and Zuri's "joy protocols" are part of the psychological payload they carry. He watches his children head into the stars, his lifelong belief that "play is not the opposite of seriousness" validated as the crew uses his acoustic games to maintain psychological cohesion in deep space.
-book9_title: "Legacy of the Spark (age-57.9)"
+book9_title: "Legacy of the Spark (age-59.5)"
 book9_arc: >
   At fifty-seven, Zuri is a revered elder of youth engagement and psychological resilience. The *Wayfarer* and *Sleipnir* journeys are the steady backdrop news of his days. He spends his time mentoring the youngest generation, teaching them that discipline isn't just about restriction, but about finding the freedom to play joyfully in any world. His legacy is secure: he taught a colony born in the stars how to keep their souls bright, whether they are deep in the caves of Ares or sailing the void to *Odin*.
 ---

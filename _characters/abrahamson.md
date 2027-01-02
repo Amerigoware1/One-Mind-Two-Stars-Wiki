@@ -23,7 +23,7 @@ book2_age: "64.7"
 book3_age: "71.6"
 book4_age: "79.8"
 book5_age: "86.8"
-book6_age: "deceased"
+book6_age: "Deceased"
 role: "Councilor, Seat 9"
 book1_title: "The Builder's Covenant"
 book1_arc: >

@@ -16,9 +16,9 @@ book3_age: "Gestating"
 book4_age: "6.1"
 book5_age: "13.1"
 book6_age: "20.0"
-book7_age: "27.0"
-book8_age: "34.0"
-book9_age: "41.0"
+book7_age: "28.6"
+book8_age: "35.6"
+book9_age: "42.6"
 gender assignment: "Female"
 gender: "Female"
 orientation: "Unknown"
@@ -38,15 +38,15 @@ book5_arc: >
 book6_title: "Finding Her Specialty (age-20.0)"
 book6_arc: >
   At twenty, Tara begins establishing herself as an emerging exobiologist. Rather than following her parents directly into communications engineering or the Listener Corps, she chooses to study the biology of the Galinstanians. The 2269 polar expeditions expose her to previously undocumented aspects of their physiology, particularly thermal vulnerability, severed-network dynamics, and the challenges of cold-environment survival. She becomes increasingly interested in making complex scientific discoveries accessible to researchers and expedition planners.
-book7_title: "The Exobiologist (age-27.0)"
+book7_title: "The Exobiologist (age-28.6)"
 book7_arc: >
-  At twenty-seven, Tara is an established xenobiological researcher and the credited author of the post-expedition edition of the Exobiologist's Guide to Galinstanians, published in 2271. Building upon the foundational research of Dr. Cruiz, Amerigo Carisco, Celectra Carisco, and Stan, she synthesizes decades of accumulated observations with the findings of the 2269 polar expeditions. Her work becomes an important reference for the New Eden Colony Council and Utopis Research Division. Tara has developed a reputation for scientific thoroughness, intellectual honesty, and an insistence that unanswered questions remain unanswered rather than being filled with convenient assumptions. As the Wayfarer departs to investigate the deep caves, Tara's biological research expands to include the extremophile-like adaptations of Galinstanians in deep-crust environments. She also begins preliminary biological modeling for the Odin super-Earth environment, analyzing how Galinstanian physiology might adapt to higher gravity.
-book8_title: "Family & Discovery (age-34.0)"
+  At twenty-eight, Tara is an established xenobiological researcher and the credited author of the post-expedition edition of the Exobiologist's Guide to Galinstanians, published in 2271. Building upon the foundational research of Dr. Cruiz, Amerigo Carisco, Celectra Carisco, and Stan, she synthesizes decades of accumulated observations with the findings of the 2269 polar expeditions. Her work becomes an important reference for the New Eden Colony Council and Utopis Research Division. Tara has developed a reputation for scientific thoroughness, intellectual honesty, and an insistence that unanswered questions remain unanswered rather than being filled with convenient assumptions. As the Wayfarer departs to investigate the deep caves, Tara's biological research expands to include the extremophile-like adaptations of Galinstanians in deep-crust environments. She also begins preliminary biological modeling for the Odin super-Earth environment, analyzing how Galinstanian physiology might adapt to higher gravity.
+book8_title: "Family & Discovery (age-35.6)"
 book8_arc: >
-  At thirty-four, Tara balances her growing scientific career with the beginnings of a family of her own. She continues researching Galinstanian physiology and the biological implications of their distributed communication network. Although her professional responsibilities can be demanding, she makes a conscious effort to give her children the same freedom to explore, question, and discover that characterized her own childhood. Her work increasingly focuses on preserving scientific knowledge for future generations of human and Galinstanian researchers. With the Wayfarer deep in the crust and the Odin vessel launching off-page, Tara's research becomes crucial for the Odin mission. She helps design the biological containment and xenobiological safety protocols for the Odin crew, ensuring they can safely interact with unknown super-Earth ecosystems without contamination.
-book9_title: "The Established Scientist (age-41.0)"
+  At thirty-five, Tara balances her growing scientific career with the beginnings of a family of her own. She continues researching Galinstanian physiology and the biological implications of their distributed communication network. Although her professional responsibilities can be demanding, she makes a conscious effort to give her children the same freedom to explore, question, and discover that characterized her own childhood. Her work increasingly focuses on preserving scientific knowledge for future generations of human and Galinstanian researchers. With the Wayfarer deep in the crust and the Odin vessel launching off-page, Tara's research becomes crucial for the Odin mission. She helps design the biological containment and xenobiological safety protocols for the Odin crew, ensuring they can safely interact with unknown super-Earth ecosystems without contamination.
+book9_title: "The Established Scientist (age-42.6)"
 book9_arc: >
-  At forty-one, Tara is an accomplished exobiologist, respected researcher, and mother. Her contributions to the understanding of Galinstanian biology have helped establish a lasting scientific discipline in New Eden. She remains closely connected to her parents, siblings, and the original generation of human-Galinstanian bridge-builders, while mentoring younger researchers who have grown up in an integrated colony. She represents the continuation of scientific discovery beyond the pioneering generation. The Wayfarer and Odin journeys are the steady backdrop news of her days. Her work ensures that as humanity reaches for the stars, they carry the biological wisdom learned from Ares.
+  At forty-two, Tara is an accomplished exobiologist, respected researcher, and mother. Her contributions to the understanding of Galinstanian biology have helped establish a lasting scientific discipline in New Eden. She remains closely connected to her parents, siblings, and the original generation of human-Galinstanian bridge-builders, while mentoring younger researchers who have grown up in an integrated colony. She represents the continuation of scientific discovery beyond the pioneering generation. The Wayfarer and Odin journeys are the steady backdrop news of her days. Her work ensures that as humanity reaches for the stars, they carry the biological wisdom learned from Ares.
 ---
 
 <div class="article-content">

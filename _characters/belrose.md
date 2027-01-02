@@ -12,17 +12,16 @@ portrait-book7: "/assets/images/belrose-book7.webp"
 portrait-book8: "/assets/images/belrose-book8.webp"
 portrait-book9: "/assets/images/belrose-book9.webp"
 affiliation: New Eden Colony Cultural Affairs & Community Relations Division; Council Member
-status: Alive
-birthday: July 22, 2092
-birthplace: Croatia, Earth
+birthday: November 2, 2100
+birthplace: France, Earth
 book1_age: "41.9"
 book2_age: "49.0"
 book3_age: "55.9"
 book4_age: "64.2"
 book5_age: "71.2"
 book6_age: "78.2"
-book7_age: "85.2"
-book8_age: "92.2"
+book7_age: "86.7"
+book8_age: "93.7"
 book9_age: "Deceased"
 gender assignment: "Female"
 gender:  "Female"

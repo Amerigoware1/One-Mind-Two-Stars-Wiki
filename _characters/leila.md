@@ -14,11 +14,11 @@ portrait-book9: "/assets/images/leila-book9.webp"
 affiliation: New Eden Health Services; Resonance Medicine Research; Sundome Dojo (recreational)
 birthday: November 30, 2224
 birthplace: New Eden, Ares
-book1_age: "9.5"
-book2_age: "15.1"
-book3_age: "23.0"
-book4_age: "31.2"
-book5_age: "38.2"
+book1_age: "7.9"
+book2_age: "15.0"
+book3_age: "21.9"
+book4_age: "30.1"
+book5_age: "37.1"
 book6_age: "44.1"
 book7_age: "52.7"
 book8_age: "59.7"
@@ -30,19 +30,19 @@ orientation_awareness_age: 11
 status: Alive
 death_date:
 death_place:
-book1_title: "Growing (age-9)"
+book1_title: "Growing (age-7.9)"
 book1_arc: >
   At nine, Leila is already a student of grappling and throws—her mother practiced judo, and Leila took to it naturally. Even as a child, she has a deceptive sense of timing, able to lure opponents into off-balance positions before executing a clean throw. Sensei Kisa notes that she "fights like a mathematician," always calculating angles and leverage. She is quiet but not shy, preferring to let her technique speak for itself. Already she shows a fascination with how bodies move and heal, often patching up training scrapes with homemade salves.
 book2_title: "The Semifinal (age-15)"
 book2_arc: >
   At fifteen, Leila advances to the semifinal of the Sundome Karate Tournament, where she faces Celectra Carisco. Her deceptive timing and ability to disguise her intentions make the match a mental battle—Celectra struggles to read when a feint will become a real attack. The bout goes the full three minutes, tied at two points each, until Celectra lands a textbook hip throw (a technique Leila herself favors) for the deciding score. Leila accepts the loss with grace, later telling Celectra, "You learn someone else's throw better than they know it themselves." She leaves the tournament determined to add new layers to her already intricate style—and to pursue medicine, seeing the human body as the ultimate system to understand.
-book3_title: "Medical Resident (age-23)"
+book3_title: "Medical Resident (age-21.9)"
 book3_arc: >
   At twenty-three, Leila is deep into her medical residency at New Eden General, specializing in resonance-related trauma and biomechanics. She continues training at Sundome Dojo as a volunteer assistant, teaching break-falling to youth in the Resonance Stewardship Program. Her dual expertise catches the attention of senior researchers, who recruit her to study how resonance fields affect joint stability and fall mechanics. She develops the first protocols for "resonance-safe falling" based on both martial arts principles and clinical data.
-book4_title: "The Resonant Echo (age-31)"
+book4_title: "The Resonant Echo (age-30.1)"
 book4_arc: >
   At thirty-one, Leila is a staff physician at New Eden Health Services and a consultant for the Stewardship Program. When the seven-year-old twins—Jenni and Xara—begin their training, Leila works with them extensively, teaching how to fall safely in resonance chambers where sudden shifts in footing are common. Her medical background allows her to explain the biomechanics of each movement, turning every drill into a lesson in injury prevention. Jenni, who has a natural intuitive body sense, takes to the lessons immediately; Xara, more analytical, learns to trust her proprioception through Leila's structured drills. Off the mat, Leila publishes a paper on resonance-induced equilibrium disturbances, establishing her as a leading researcher.
-book5_title: "The Four Rivers Resonance (age-38)"
+book5_title: "The Four Rivers Resonance (age-37.1)"
 book5_arc: >
   At thirty-eight, Leila is the colony's foremost expert on safe falling techniques—both as a physician and a martial artist. During the Four Rivers rescue preparation, she runs the twins through intensive break-fall drills, ensuring they can navigate collapsing gallery floors and unstable resonance fields without injury. Her training proves critical when both Jenni and Xara take hard falls during the rescue—each time, they roll and rise without serious harm. After the rescue, Leila formalizes a "resonance-safe falling" curriculum, which becomes mandatory for all Stewardship field trainees. Her arc transforms a niche skill into a colony-wide safety standard, merging medical science with martial arts philosophy.
 book6_title: "Polar Opposites & The Physical Foundation"

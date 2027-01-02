@@ -90,7 +90,7 @@ Ripple remembers everything — including the moment the twins reached for them 
 
 ## Relationships
 * **Jenni Jo Carisco** — closest friend, emotional partner in play and exploration; their bond transcends typical human–Galinstanian connection.
-* **Xara Zo Carisco** — intellectual counterpart, pattern collaborator; where Jenni feels, Xara analyzes, and Ripple harmonizes between them.
+* **Xara Zo Carisco-Bowers** — intellectual counterpart, pattern collaborator; where Jenni feels, Xara analyzes, and Ripple harmonizes between them.
 * **Celectra Carisco** — guardian, harmonic anchor; provides stability and guidance as Ripple matures.
 * **Jaxon Bowers** — guardian, steady presence; Ripple trusts his calm, grounded energy.
 * **Stan, Chime, Harbor, Logic** — cluster elders who guide Ripple's development and cultural education.

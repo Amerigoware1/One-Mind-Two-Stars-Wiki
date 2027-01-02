@@ -1,6 +1,6 @@
 ---
 layout: identity
-title: Jasmine Carisco-Vance Identity Sheet
+title: Jasmine Bowers-Vance Identity Sheet
 character: jasmine
 insignia: stillness
 first_book: 6

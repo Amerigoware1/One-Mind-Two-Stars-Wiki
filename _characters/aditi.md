@@ -12,9 +12,9 @@ birthday: July 14, 2258
 birthplace: New Eden, Ares
 book5_age: "3.5"
 book6_age: "10.5"
-book7_age: "17.5"
-book8_age: "24.5"
-book9_age: "31.5"
+book7_age: "19.1"
+book8_age: "26.1"
+book9_age: "33.0"
 gender assignment: "Male"
 gender: "Male"
 orientation: "Unknown"
@@ -30,15 +30,15 @@ book5_arc: >
 book6_title: "Childhood Explorations (age-10.5)"
 book6_arc: >
   At ten years old, Aditi is a curious boy with a quiet, thoughtful nature. He loves listening to stories about the early days of New Eden and the Galinstanians. He often finds quiet corners of the colony to read or tinker, developing a patient, methodical approach to life that reminds his parents of Chen Wei's younger days.
-book7_title: "Discovering His Calling (age-17.5)"
+book7_title: "Discovering His Calling (age-19.1)"
 book7_arc: >
-  At seventeen, Aditi has grown into a steady, reliable young man. He is less outwardly energetic than his sisters but possesses a deep reservoir of calm. Having grown up in a society where human-Galinstanian communication is already established, he becomes increasingly interested in the ethical and philosophical implications of interspecies integration. Inspired partly by his close relationship with Aunt Celectra, Aditi begins exploring cognitive science, comparative philosophy, and interspecies ethics. He initially considers diplomacy but discovers a stronger interest in the rights, responsibilities, and mutual understanding underlying diplomatic relationships.
-book8_title: "The Sleipnir Ethics Mediator (age-24.5)"
+  At nineteen, Aditi has grown into a steady, reliable young man. He is less outwardly energetic than his sisters but possesses a deep reservoir of calm. Having grown up in a society where human-Galinstanian communication is already established, he becomes increasingly interested in the ethical and philosophical implications of interspecies integration. Inspired partly by his close relationship with Aunt Celectra, Aditi begins exploring cognitive science, comparative philosophy, and interspecies ethics. He initially considers diplomacy but discovers a stronger interest in the rights, responsibilities, and mutual understanding underlying diplomatic relationships.
+book8_title: "The Sleipnir Ethics Mediator (age-26.1)"
 book8_arc: >
-  At twenty-four, Aditi has carved out his own professional niche as an emerging specialist in human-Galinstanian ethics and communication. After advanced studies, he is selected as the official Inter-Species Ethics Mediator for *The Sleipnir* mission to *Odin*. Working within the Resonance Research Center, he uses an advanced ANI interface to participate in two-way communication with the Galinstanians, helping establish the ethical standards for memory access, consent, and the rights of sentient individuals on a super-Earth. His relationship with Aunt Celectra becomes particularly valuable as she mentors him in understanding the subtleties of interspecies communication before he leaves the surface.
-book9_title: "A Father & A Bridge Builder (age-31.5)"
+  At twenty-six, Aditi has carved out his own professional niche as an emerging specialist in human-Galinstanian ethics and communication. After advanced studies, he is selected as the official Inter-Species Ethics Mediator for *The Sleipnir* mission to *Odin*. Working within the Resonance Research Center, he uses an advanced ANI interface to participate in two-way communication with the Galinstanians, helping establish the ethical standards for memory access, consent, and the rights of sentient individuals on a super-Earth. His relationship with Aunt Celectra becomes particularly valuable as she mentors him in understanding the subtleties of interspecies communication before he leaves the surface.
+book9_title: "A Father & A Bridge Builder (age-33.0)"
 book9_arc: >
-  At thirty-one, Aditi is a respected senior member of the Resonance Stewardship Program and a vital link between *The Sleipnir* and New Eden. With an increasingly sophisticated, discreet ANI neural interface, he facilitates discussions and resolves conflicts in an environment designed to treat both civilizations as equals. He is particularly valued for his patience, ability to recognize misunderstandings others overlook, and willingness to listen without judgment. Outside his professional responsibilities, Aditi becomes a deeply involved father, bringing the same gentle patience and methodical care to parenting that characterized his childhood. Together with his sisters and their families, he helps ensure that the Chentel legacy of stewardship and quiet strength carries securely into the future, even across the void to *Odin*.
+  At thirty-three, Aditi is a respected senior member of the Resonance Stewardship Program and a vital link between *The Sleipnir* and New Eden. With an increasingly sophisticated, discreet ANI neural interface, he facilitates discussions and resolves conflicts in an environment designed to treat both civilizations as equals. He is particularly valued for his patience, ability to recognize misunderstandings others overlook, and willingness to listen without judgment. Outside his professional responsibilities, Aditi becomes a deeply involved father, bringing the same gentle patience and methodical care to parenting that characterized his childhood. Together with his sisters and their families, he helps ensure that the Chentel legacy of stewardship and quiet strength carries securely into the future, even across the void to *Odin*.
 ---
 
 <div class="article-content">

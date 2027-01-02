@@ -10,7 +10,6 @@ portrait-book5: "/assets/images/babic-book5.webp"
 portrait-book6: "/assets/images/babic-book6.webp"
 portrait-book7: "/assets/images/babic-book7.webp"
 affiliation: New Eden Colony Orbital & System Coordination Division; Senior Council Member
-status: Alive
 birthday: July 22, 2092
 birthplace: Croatia, Earth
 book1_age: "50.2"

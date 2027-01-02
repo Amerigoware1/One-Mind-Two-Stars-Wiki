@@ -10,11 +10,11 @@ portrait-book9: "/assets/images/aiden-book9.webp"
 affiliation: New Eden Youth Cohort; Colony Engineering & Tech Division
 birthday: November 8, 2258
 birthplace: New Eden, Ares
-book5_age: "3.5"
-book6_age: "10.5"
-book7_age: "19.1"
-book8_age: "26.1"
-book9_age: "33.0"
+book5_age: "3.2"
+book6_age: "10.1"
+book7_age: "18.7"
+book8_age: "25.7"
+book9_age: "32.7"
 gender assignment: "Unassigned"
 gender: "Male"
 orientation: "Heterosexual/erosian"

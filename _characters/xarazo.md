@@ -18,9 +18,9 @@ book3_age: "Infant"
 book4_age: "7.2"
 book5_age: "14.2"
 book6_age: "21.1"
-book7_age: "28.1"
-book8_age: "35.1"
-book9_age: "42.1"
+book7_age: "29.7"
+book8_age: "36.7"
+book9_age: "43.7"
 gender assignment: "Female"
 gender: "Female"
 orientation: "Heterosexual"
@@ -40,13 +40,13 @@ book5_arc: >
 book6_title: "Polar Opposites & The Syncopated Map (age-21.1)"
 book6_arc: >
   At twenty-one, Xara travels to the Southern Pole of Ares during the "Polar Opposites" crisis. Separated from her twin, her analytical maps fail to predict a chaotic, fractal harmonic shift. Her partner, Kael, guides her through long-range acoustic relay, teaching her to stop analyzing the data and feel the "syncopated downbeat." By trusting intuition over pure structure, she maps the crisis and saves the colony. Following the crisis, she and Kael conceive their son, Jasper, organically—a testament to her learning to let go of absolute control and trust the natural rhythm of life.
-book7_title: "The Planetary Harmonic Geologist (age-28.1)"
+book7_title: "The Planetary Harmonic Geologist (age-29.7)"
 book7_arc: >
   As the Global Planetary Survey Team departs New Eden aboard The Wayfarer to explore the deep caves, Xara's role becomes critical. She is no longer just mapping the bismuth network under the colony; she is mapping the entire planet's deep-cave resonance highways. She looks for planetary tectonic fault lines, harmonic "dead zones," and the deep structural connections between the four settlements. She provides the "weather forecast" for planetary resonance, telling the team where it is safe to travel and where the subterranean rivers flow. She balances this demanding career with motherhood to toddler Jasper, learning to let him experience the world without forcing his gifts into a rigid framework.
-book8_title: "The Architect of Echoes & The Sleipnir Horizon (age-35.1)"
+book8_title: "The Architect of Echoes & The Sleipnir Horizon (age-36.7)"
 book8_arc: >
   Xara leads a major initiative to integrate acoustic and EM mapping into a unified Stewardship protocol. As the colony prepares to launch The Sleipnir toward Odin, Xara's harmonic models are adapted to help the next-gen crew understand the acoustic risks of interplanetary travel. When Jasper (age 13) quits formal training to play in a youth ensemble, Xara must confront her deepest perfectionism. She learns the hardest lesson of her life: love is not optimization. She supports his choice, and when a colony-wide crisis hits, she trusts his unconventional "composite score" to save the day. She and Kael establish a beautiful, chaotic, and deeply loving domestic rhythm, proving that structure and spontaneity can coexist.
-book9_title: "Legacy of the Pattern Weaver (age-42.1)"
+book9_title: "Legacy of the Pattern Weaver (age-43.7)"
 book9_arc: >
   In her early forties, Xara is a revered elder stateswoman of harmonic geometry on Ares. She has fully stepped out of Jenni's shadow, recognized not just as a twin, but as the architect of the colony's modern resonance frameworks. Jasper (age 20) premieres his first human-Galinstanian composition, and Xara watches from the front row, finally understanding that the most beautiful patterns are the ones you cannot predict. The Wayfarer and Sleipnir journeys are the steady backdrop news of her days, and her work ensures that as humanity reaches for the stars, they carry the harmonic wisdom learned from the deep caves of Ares.
 ---
@@ -56,7 +56,7 @@ book9_arc: >
 <div class="card-bg" markdown="1">
 
 ## Overview
-Dr. Xara Zo Carisco-Aoki (née Carisco) is the younger of Celectra's twin daughters and Ares' foremost Planetary Harmonic Geologist. At seven years old in Book 4, she experiences resonance as structure — patterns, geometry, timing, flow. By twenty-one, her arc shifts from rigid analysis to profound integration.
+Dr. Xara Zo Carisco-Bowers-Aoki (née Carisco) is the younger of Celectra's twin daughters and Ares' foremost Planetary Harmonic Geologist. At seven years old in Book 4, she experiences resonance as structure — patterns, geometry, timing, flow. By twenty-one, her arc shifts from rigid analysis to profound integration.
 
 During the "Polar Opposites" crisis, she learns that structure and feeling are not opposites, but partners. As the romantic partner of Kael Aoki and mother to Jasper, Xara evolves into a leader who builds frameworks not to control the world, but to give its wild, beautiful rhythms a safe place to flourish. She is the "mind" to Jenni's "heart," forming the structural bedrock of the colony's next generation.
 </div>
@@ -89,7 +89,7 @@ Her weaknesses include:
 
 ## Relationships
 * **Kael Aoki** — romantic partner and husband; the "tempo" to her "geometry." Kael pulls her out of her analytical spirals, teaching her to feel the music rather than just map it.
-* **Jasper Aoki-Carisco** — son; a beautiful blend of Xara's analytical mind and Kael's acoustic soul. He is her greatest challenge and her greatest joy.
+* **Jasper Aoki-Bowers** — son; a beautiful blend of Xara's analytical mind and Kael's acoustic soul. He is her greatest challenge and her greatest joy.
 * **Jenni Jo Carisco-Bowers** — twin sister; their dynamic has matured from childhood codependency to profound interdependence. Where Jenni feels, Xara analyzes; together, they are the complete picture.
 * **Dr. Elara Vance** — sister-in-law; they share a brilliant intellectual rapport. Elara analyzes micro-biological patterns, while Xara analyzes macro-harmonic geometry.
 * **Ripple** — intellectual partner and Galinstanian bond; their collaboration remains the backbone of the Stewardship Program's deepest discoveries.

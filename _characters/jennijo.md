@@ -13,12 +13,12 @@ affiliation: Carisco-Bowers Extended Family; Resonance Stewardship Program (Seni
 birthday: November 15, 2247
 birthplace: New Eden, Ares
 book3_age: "Infant"
-book4_age: "7.1"
-book5_age: "14.1"
+book4_age: "7.2"
+book5_age: "14.2"
 book6_age: "21.1"
-book7_age: "28.1"
-book8_age: "35.1"
-book9_age: "43.1"
+book7_age: "29.7"
+book8_age: "36.7"
+book9_age: "43.7"
 gender assignment: "Female"
 gender: "Female"
 orientation: "Homosexual"
@@ -41,15 +41,15 @@ book6_arc: >
   At twenty-one, Jenni travels to the Northern Pole of Ares during the "Polar Opposites" crisis, separated from her twin sister, Xara. While Xara struggles with chaotic data at the Southern Pole, Jenni's "feel first" instincts allow her to sense the emotional-harmonic root of the anomaly at the Northern Pole. She partners with Dr. Elara Vance, a brilliant bio-harmonic engineer who translates Jenni's intuitive feelings into actionable, life-saving science. Together, they stabilize the colony's network. Following the crisis, Jenni and Elara's profound bond deepens into a life partnership, and they conceive their daughter, Jasmine, via Elara's groundbreaking Harmonic IVG Protocol.
 book7_title: "The Resonance Psychologist"
 book7_arc: >
-  Jenni officially earns her PsyD, following directly in the footsteps of her grandmother, Dr. Zoë Carisco. As the Global Planetary Survey Team travels the Ares wilderness aboard The Wayfarer, Jenni's role becomes critical. She studies the psychological toll of living in wildly different harmonic biomes, developing protocols for "Resonance Acclimation" to ensure colonists don't suffer from sensory overload or ANI dissociation. She learns to establish strict emotional boundaries, ensuring she no longer absorbs the ambient stress of the colony at the expense of her own mental health, while raising toddler Jasmine with Elara.
+  Jenni officially earns her PsyD, following directly in the footsteps of her grandmother, Dr. Zoë Carisco. As the Global Planetary Survey Team travels the Ares wilderness aboard The Wayfarer, Jenni's role becomes critical. She studies the psychological toll of living in wildly different harmonic biomes, developing protocols for "Resonance Acclimation" to ensure colonists don't suffer from sensory overload or ANI dissociation. She learns to establish strict emotional boundaries, ensuring she no longer absorbs the ambient stress of the colony at the expense of her own mental health, while raising seven-year-old Jasmine with Elara.
   Through the deep-crust comms relay, the crew receives the first major updates from the surface: the Odin super-Earth initiative is in full prep, with Andy Vogel's exo-suit kinematics dominating the headlines. Jenni reflects on how the colony's outward expansion mirrors their own inward journey into the deep crust.
 book8_title: "The Empathic Architect"
 book8_arc: >
-  Jenni and Elara co-author a new framework for empathic stewardship, officially integrating emotional intelligence and psychological resilience into the colony's hard science protocols. Jasmine (age 7) begins showing advanced harmonic anchoring traits. Jenni transitions from a field psychologist to a senior mentor, teaching Stewardship cadets that empathy is not just a feeling, but a rigorous, measurable metric in planetary survival and diplomatic integration.
+  Jenni and Elara co-author a new framework for empathic stewardship, officially integrating emotional intelligence and psychological resilience into the colony's hard science protocols. Jasmine (age 14) begins showing advanced harmonic anchoring traits. Jenni transitions from a field psychologist to a senior mentor, teaching Stewardship cadets that empathy is not just a feeling, but a rigorous, measurable metric in planetary survival and diplomatic integration.
   The off-page launch of the Odin vessel brings a new wave of data to the rover. Jenni uses this milestone to teach her cadets about the dual nature of their era—while the colony reaches outward to the stars, their family is diving inward to map the soul of Ares.
 book9_title: "Legacy of the Heart"
 book9_arc: >
-  In her early forties, Jenni is a revered elder of emotional resonance and psychology on Ares. Jasmine (age 14) is a confident young steward in her own right. Jenni's life's work culminates in a deep, empathic communion with the Galinstanians, establishing the first formalized psychological care protocols for human-Galinstanian interface trauma. She proves that the "heart" of the colony is just as vital, and just as scientifically rigorous, as its "mind."
+  In her early forties, Jenni is a revered elder of emotional resonance and psychology on Ares. Jasmine (age 21) is a confident young steward in her own right. Jenni's life's work culminates in a deep, empathic communion with the Galinstanians, establishing the first formalized psychological care protocols for human-Galinstanian interface trauma. She proves that the "heart" of the colony is just as vital, and just as scientifically rigorous, as its "mind."
   The Odin mission remains the steady background news of her days, a testament to the colony's reach. Jenni's legacy is secure: she taught humanity how to feel the song of a new world without losing themselves in the music.
 ---
 
@@ -58,7 +58,7 @@ book9_arc: >
 <div class="card-bg" markdown="1">
 
 ## Overview
-Dr. Jenni Jo Carisco-Vance (née Carisco) is the older of Celectra's twin daughters and Ares' foremost Resonance Psychologist. At seven years old in Book 4, she experiences resonance as a feeling—warmth, pressure, brightness, unease—long before she can articulate the underlying patterns. By twenty-one, her arc shifts from raw, unfiltered empathy to profound, deliberate stabilization.
+Jenni Jo Carisco-Bowers is the older of Celectra's twin daughters and Ares' foremost Resonance Psychologist. At seven years old in Book 4, she experiences resonance as a feeling—warmth, pressure, brightness, unease—long before she can articulate the underlying patterns. By twenty-one, her arc shifts from raw, unfiltered empathy to profound, deliberate stabilization.
 Following in the psychological footsteps of her grandmother, Dr. Zoë Carisco, Jenni earns her PsyD to specialize in the mental and emotional fallout of resonance events. As the romantic partner of Dr. Elara Vance and mother to Jasmine, Jenni evolves into a leader who bridges the gap between human emotion, psychological health, and Galinstanian flow. She is the "heart" to Xara's "mind," forming the emotional and psychological bedrock of the colony's next generation.
 </div>
 
@@ -89,9 +89,9 @@ Her weaknesses include:
 
 ## Relationships
 * **Dr. Elara Vance** — romantic partner and wife; the "structure" to her "flow." Elara provides the grounded, analytical container that keeps Jenni's expansive emotions safe, while Jenni brings color, warmth, and spontaneous joy into Elara’s highly structured life.
-* **Jasmine Carisco-Vance** — daughter; conceived via IVG, Jasmine inherited Jenni's expressive warmth and deep empathic connection, balanced by Elara's striking amber eyes and calm observation.
-* **Xara Zo Carisco** — twin sister; their dynamic has matured from childhood codependency to profound interdependence. Where Xara maps the song, Jenni feels it.
-* **Kael Aoki & Jasper Aoki-Carisco** — brother-in-law and nephew; Jenni adores Jasper's dual-channel perception and often plays acoustic games with him, helping him ground his overwhelming sensory input.
+* **Jasmine Bowers-Vance** — daughter; conceived via IVG, Jasmine inherited Jenni's expressive warmth and deep empathic connection, balanced by Elara's striking amber eyes and calm observation.
+* **Xara Zo Carisco-Bowers** — twin sister; their dynamic has matured from childhood codependency to profound interdependence. Where Xara maps the song, Jenni feels it.
+* **Kael Aoki & Jasper Aoki-Bowers** — brother-in-law and nephew; Jenni adores Jasper's dual-channel perception and often plays acoustic games with him, helping him ground his overwhelming sensory input.
 * **Ripple** — closest friend and emotional partner; their bond transcends typical human–Galinstanian connection, serving as the foundation for Jenni's entire stewardship and psychological philosophy.
 * **Dr. Zoë Carisco** — grandmother and professional inspiration; Jenni's pursuit of her PsyD is a direct homage to Zoë, carrying forward the family legacy of psychological healing and wisdom.
 * **Celectra & Jaxon** — parents; Jenni's sensitivity mirrors Celectra's, while her steadiness and physical grounding come from Jaxon.

@@ -14,14 +14,14 @@ affiliation: Carisco Family; Listener Corps (junior); Acoustic Interface Researc
 birthday: March 8, 2234
 birthplace: New Eden, Ares
 book1_age: "Unborn"
-book2_age: "5.0"
-book3_age: "11.0"
-book4_age: "18.4"
-book5_age: "24.6"
-book6_age: "31.6"
-book7_age: "40.2"
-book8_age: "47.2"
-book9_age: "54.2"
+book2_age: "5.7"
+book3_age: "12.6"
+book4_age: "20.8"
+book5_age: "27.8"
+book6_age: "34.8"
+book7_age: "43.4"
+book8_age: "50.4"
+book9_age: "57.4"
 gender assignment: "Male"
 gender: "Male"
 orientation: "Heterosexual"
@@ -32,26 +32,26 @@ death_place:
 book2_title: "Early Curiosity (age-5.0)"
 book2_arc: >
   Xan, age five, begins experimenting with tapping patterns and rhythmic mimicry. He forms a gentle friendship with Chime, who responds to his early attempts at rhythmic "conversation." His role is small but meaningful, hinting at the communicator he will become.
-book3_title: "The Glockenspiel Breakthrough (age-11.0)"
+book3_title: "The Glockenspiel Breakthrough (age-12.6)"
 book3_arc: >
   Xan, now twelve, unveils a fully developed acoustic communication system using a custom bismuth-plated glockenspiel. His rhythmic patterns propagate through the bismuth network, allowing two-way communication with Chime without Celectra's presence.
   His demonstration proves that Celectra is not the only path, that communication can emerge from creativity, and that the future will involve multiple methods. Xan's relationship with Chime deepens into genuine friendship, and he becomes a respected innovator in his own right.
-book4_title: "The Resonant Echo (age-18.4)"
+book4_title: "The Resonant Echo (age-20.8)"
 book4_arc: >
   At eighteen, Xan's acoustic intuition becomes crucial when the seven-year-old twins decode the acoustic signal at the Samaya Gallery. He provides the acoustic baseline that validates their findings, proving that the disturbances are real and systemic. His work with the bismuth instruments offers a non-EM alternative to the Council, shifting the paradigm of how humans can interact with the planet.
-book5_title: "The Four Rivers Resonance (age-24.6)"
+book5_title: "The Four Rivers Resonance (age-27.8)"
 book5_arc: >
   At twenty-four, Xan mentors the fourteen-year-old twins during the Four Rivers crisis. His acoustic methods become foundational to the newly formed Resonance Stewardship Program. He teaches the next generation of listeners that harmony can be engineered, improvised, or played, and that the future of Ares belongs to many voices, not just one.
-book6_title: "The Cave-to-Surface Relay & The Sleipnir Horizon (age-31.6)"
+book6_title: "The Cave-to-Surface Relay & The Sleipnir Horizon (age-34.8)"
 book6_arc: >
   At thirty-one, as The Wayfarer prepares to explore the deep caves of the Memory Veins, Xan designs the acoustic telemetry relays that will bounce signals through the crust, keeping the crew connected to the surface. Simultaneously, the next generation (like the Yazzie and Chentel kids) begins prepping for the Odin super-Earth initiative. Xan composes the "Departure Rhythms" for the crew of The Sleipnir, ensuring they carry the psychological cohesion of home into the void.
-book7_title: "The Wayfarer's Wake & The Sleipnir Prep (age-40.2)"
+book7_title: "The Wayfarer's Wake & The Sleipnir Prep (age-43.4)"
 book7_arc: >
   The Wayfarer pushes deeper into the Ares cave systems. Xan's acoustic relays keep the crew's telemetry stable, his rhythmic patterns acting as a heartbeat for the expedition. As the Sleipnir launch intensifies, he works directly with the young crew, teaching them how to use rhythm and acoustic grounding to maintain their sanity and connection in the deep void of space.
-book8_title: "Two Ships, One Home (age-47.2)"
+book8_title: "Two Ships, One Home (age-50.4)"
 book8_arc: >
   At forty-seven, Xan navigates an era of dual expeditions: The Wayfarer deep in the caves and The Sleipnir launching off-page toward Odin. The Sleipnir launch remains the news the Wayfarer crew most eagerly receives, and Xan's acoustic frameworks are part of the payload they carry. He transitions into a senior advisory role, teaching the next generation of acoustic engineers that true communication isn't just about data, but about connection.
-book9_title: "Legacy of the Rhythm (age-54.2)"
+book9_title: "Legacy of the Rhythm (age-57.4)"
 book9_arc: >
   At fifty-four, Xan is a revered elder of acoustic interface research. The Wayfarer and Sleipnir journeys are the steady backdrop news of his days. He spends his time mentoring the youngest generation, teaching them that communication isn't just about transmitting information, but about sharing a rhythm. His legacy is secure: he proved that the future belongs to many voices, and he taught a colony how to sing together across the stars and the stone.
 ---

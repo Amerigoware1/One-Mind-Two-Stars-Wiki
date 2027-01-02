@@ -61,7 +61,7 @@ book9_arc: >
 <div class="card-bg" markdown="1">
 
 ## Overview
-Kael Aoki is a New Eden-born musician, acoustic rhythm specialist, and Lead Acoustic Seismologist for the Global Planetary Survey Team. Slightly younger than the twins, he is defined by his intense focus on drumming, his evolution from an awkward, distracted youth into a grounded, emotionally intelligent man, and his deep, anchoring partnership with Xara Zo Carisco. His "accidental heroism" in Book 5—unknowingly providing hope to a trapped collective for months—cemented his role as a bridge between acoustic and EM communication. By Book 6, Kael represents the power of intentional connection, proving that consistent, focused practice and deep emotional empathy can change the world.
+Kael Aoki is a New Eden-born musician, acoustic rhythm specialist, and Lead Acoustic Seismologist for the Global Planetary Survey Team. Slightly younger than the twins, he is defined by his intense focus on drumming, his evolution from an awkward, distracted youth into a grounded, emotionally intelligent man, and his deep, anchoring partnership with Xara Zo Carisco-Bowers. His "accidental heroism" in Book 5—unknowingly providing hope to a trapped collective for months—cemented his role as a bridge between acoustic and EM communication. By Book 6, Kael represents the power of intentional connection, proving that consistent, focused practice and deep emotional empathy can change the world.
 </div>
 
 <div class="card-bg" markdown="1">
@@ -89,8 +89,8 @@ His weaknesses include:
 <div class="card-bg" markdown="1">
 
 ## Relationships
-* **Xara Zo Carisco** — romantic partner and wife; the "geometry" to his "rhythm." He grounds her analytical mind, while she gives his intuitive genius structural framework.
-* **Jasper Aoki-Carisco** — his son; a beautiful blend of Xara's analytical mind and Kael's acoustic soul.
+* **Xara Zo Carisco-Bowers** — romantic partner and wife; the "geometry" to his "rhythm." He grounds her analytical mind, while she gives his intuitive genius structural framework.
+* **Jasper Aoki-Bowers** — his son; a beautiful blend of Xara's analytical mind and Kael's acoustic soul.
 * **Jenni Jo & Dr. Elara Vance** — his sister-in-law and her partner. Kael and Elara share a profound, unspoken mutual respect as the "anchors" of the twin dynamic.
 * **Resonant Echo** — the collective he unknowingly sustained; they honor him as "Drummer-of-Hope" and remain a lifelong, deeply respected connection.
 * **Xan Carisco** — older mentor figure; Kael studied the tap code protocols Xan developed, eventually surpassing him in practical acoustic application.

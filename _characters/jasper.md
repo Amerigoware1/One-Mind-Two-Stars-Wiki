@@ -74,7 +74,7 @@ book8_arc: >
   both directions of travel on one page.
 book9_title: "The Weaver of Song (age-21.6)"
 book9_arc: >
-  At twenty, Jasper is no longer a prodigy to be managed. He is a Resonance Composer—a
+  At twenty-one, Jasper is no longer a prodigy to be managed. He is a Resonance Composer—a
   new discipline that did not exist when he was born—working alongside his cousin
   Jasmine, whose anchoring presence makes his weaves possible.
   Together with the Listener Corps and Resonant Echo, he develops the first shared
@@ -94,7 +94,7 @@ book9_arc: >
 <div class="card-bg" markdown="1">
 
 ## Overview
-Jasper Aoki-Carisco is the son of Xara Zo Carisco and Kael Aoki, conceived in the aftermath of the Polar Opposites crisis. He is the first documented child with genuine dual-channel resonance perception: he hears structure and sees rhythm as a single, unified sensation. Where Xara maps the song and Kael keeps its tempo, Jasper weaves the two together. His arc is not a traditional prodigy story; it is a story about a child learning that he is allowed to be unfinished, and a family learning that love is not the same thing as optimization.
+Jasper Aoki-Bowers is the son of Xara Zo Carisco-Bowers and Kael Aoki, conceived in the aftermath of the Polar Opposites crisis. He is the first documented child with genuine dual-channel resonance perception: he hears structure and sees rhythm as a single, unified sensation. Where Xara maps the song and Kael keeps its tempo, Jasper weaves the two together. His arc is not a traditional prodigy story; it is a story about a child learning that he is allowed to be unfinished, and a family learning that love is not the same thing as optimization.
 
 * **Career:** Resonance Composer (founding discipline)
 * **Education:** Self-paced education under Utara's satellite curriculum. Focus areas:
@@ -135,8 +135,8 @@ His weaknesses include:
 * **Xara Zo Bowers-Aoki** — mother. She recognizes her own mind in him and must learn not to build a cage around it. Their quietest moments are the ones where she puts down the holopad and simply listens.
 * **Kael Aoki** — father. His first teacher and, later, his most important protector. Kael teaches him to drum; more importantly, Kael teaches him that a drum is allowed to be a drum and not a planetary rescue device.
 * **Jasmine Bowers-Vance** — cousin and closest peer. She anchors; he weaves. Their rivalry is genuine and their affection is deeper than either will admit. She is the only person who can pull him out of a channel-conflict freeze without asking him to explain what went wrong.
-* **Jenni Jo Bowers-Vance** — aunt. The one who teaches him to trust a feeling before he has a pattern for it.
-* **Dr. Elara Bowers-Vance** — aunt by family. The only adult who can explain the biology of what happens inside his head, and who treats that explanation as a comfort rather than a diagnosis.
+* **Jenni Jo Carisco-Bowers** — aunt. The one who teaches him to trust a feeling before he has a pattern for it.
+* **Dr. Elara Vance** — aunt by family. The only adult who can explain the biology of what happens inside his head, and who treats that explanation as a comfort rather than a diagnosis.
 * **Sora & Nia** — fellow rover-born children; Sora is his closest wilderness cohort, sharing a boisterous, physical pairing that balances Jasper's more internalized sensory processing.
 * **Resonant Echo / Ripple** — the collective that knew his father before he existed. Ripple refers to Xara and Kael's courtship as "the first duet" and to Jasper as its answer.
 </div>
@@ -160,11 +160,11 @@ Jasper grows up inside a legend he did not write. His father is the Drummer of H
 <div class="card-bg" markdown="1">
 
 ## Jasper's Observations
-* "It's not two songs. It's one song with two eyes." — Jasper, age 6, explaining his perception to a confused instructor (Book 7)
-* "Auntie Jenni says I don't have to be right. I keep thinking she means I don't have to try." — Jasper, age 6 (Book 7)
-* "I don't want to fix the field. I want to write something in it." — Jasper, age 13, to Kael (Book 8)
-* "You taught me to keep time, Baba. Nobody taught me I was allowed to stop." — Jasper, age 13 (Book 8)
-* "Mama builds the map. Papa sets the tempo. I'm learning to write the part where they meet." — Jasper, age 20, program note for the premiere (Book 9)
+* "It's not two songs. It's one song with two eyes." — Jasper, age 7, explaining his perception to a confused instructor (Book 7)
+* "Auntie Jenni says I don't have to be right. I keep thinking she means I don't have to try." — Jasper, age 7 (Book 7)
+* "I don't want to fix the field. I want to write something in it." — Jasper, age 14, to Kael (Book 8)
+* "You taught me to keep time, Baba. Nobody taught me I was allowed to stop." — Jasper, age 14 (Book 8)
+* "Mama builds the map. Papa sets the tempo. I'm learning to write the part where they meet." — Jasper, age 21, program note for the premiere (Book 9)
 </div>
 
 <div class="card-bg" markdown="1">

@@ -10,9 +10,9 @@ affiliation: Carisco-Bowers Extended Family; Global Planetary Survey Team (Junio
 birthday: March 10, 2267
 birthplace: New Eden, Ares
 book6_age: "1.8"
-book7_age: "8.8"
-book8_age: "15.8"
-book9_age: "22.8"
+book7_age: "10.4"
+book8_age: "17.4"
+book9_age: "24.4"
 gender assignment: "Male"
 gender: "Male"
 orientation: "Not yet determined"
@@ -25,19 +25,19 @@ book6_arc: >
   Sora is born on March 10, 2267. His first appearance is a quiet moment between his parents: Mei, calibrating the hydro-bays of the newly commissioned Wayfarer, and Samir, running final navigation checks on the mag-lev systems. They are preparing a vessel for a journey they know will change their family forever.
   Mei's pregnancy is a deliberate choice, made with the same transparent honesty she brings to everything. Samir, her queerplatonic partner and the rover's Chief Pilot, is fully present—equally invested in the child they will raise together, though Pedro (Sora's biological father, off-page) has no parental claim by prior agreement.
   By the end of Book 6, Sora is a toddler, already a seed planted for a journey he will grow up to complete. He is conceived as a scout for a world he will help map.
-book7_title: "The First Trek (age-8.8)"
+book7_title: "The First Trek (age-10.4)"
 book7_arc: >
-  At eight, Sora insists on carrying his own pack during the expedition's first major surface excursion. He has already learned to scale the interior cargo nets of The Wayfarer before he can properly read, much to Samir's amusement and Mei's mild exasperation.
+  At ten, Sora insists on carrying his own pack during the expedition's first major surface excursion. He has already learned to scale the interior cargo nets of The Wayfarer before he can properly read, much to Samir's amusement and Mei's mild exasperation.
   Sora earns his first "Butterfly" drone tethering certification under his grandmother Aulii's watchful eye. He is boisterous, physical, and fiercely loyal to his "pack"—Jasper, Nia, and Jasmine. Where Jasper hears the music of the planet, Sora feels the ground beneath his feet.
   His arc in Book 7 is about learning that true strength requires more than motion; Aulii begins teaching him that stillness is not the absence of action, but the loading of the spring.
-book8_title: "The Stillness Breakthrough (age-15.8)"
+book8_title: "The Stillness Breakthrough (age-17.4)"
 book8_arc: >
-  At fifteen, Sora faces his hardest challenge: not a canyon or a climb, but his own restless energy. During a severe harmonic storm in the deep canyons, Jasper experiences a channel-conflict freeze. Sora abandons his own safety protocol to physically ground Jasper, holding him steady until the field passes.
+  At seventeen, Sora faces his hardest challenge: not a canyon or a climb, but his own restless energy. During a severe harmonic storm in the deep canyons, Jasper experiences a channel-conflict freeze. Sora abandons his own safety protocol to physically ground Jasper, holding him steady until the field passes.
   In the aftermath, Aulii sits with him and says, "You saved him because you moved. Next time, you will save him because you knew when not to."
   Under Aulii's guidance, Sora successfully sits in absolute stillness for a full hour near a deep-cave Memory Vein, proving to himself and his grandmother that he can master his own internal noise. It is the hardest thing he has ever done, and the most important.
-book9_title: "The Vanguard (age-22.8)"
+book9_title: "The Vanguard (age-24.4)"
 book9_arc: >
-  At twenty-two, Sora leads the vanguard scout team for a critical planetary synthesis mission. He has seamlessly blended his physical agility with a mature, hard-won harmonic awareness. He is no longer just the boy who climbs fast; he is the scout who knows when to climb, when to wait, and when to hold still.
+  At twenty-four, Sora leads the vanguard scout team for a critical planetary synthesis mission. He has seamlessly blended his physical agility with a mature, hard-won harmonic awareness. He is no longer just the boy who climbs fast; he is the scout who knows when to climb, when to wait, and when to hold still.
   During the final expedition sequence, Sora's team locates a previously unmapped cave system using a combination of Butterfly drone data and his own intuitive reading of the rock. His discovery provides the critical access point Aulii needs to complete her final lithic translation.
   In the closing scenes, Sora stands beside Jasmine and Jasper at the premiere, his calloused hands at his sides, his grandmother's stillness finally settled into his bones.
 ---
@@ -47,7 +47,7 @@ book9_arc: >
 <div class="card-bg" markdown="1">
 
 ## Overview
-Sora Vongphachanh is the firstborn child of Mei Vongphachanh and Samir, and the eldest grandchild of Aulii Vongphachanh. Born in 2267, Sora grows up almost entirely aboard The Wayfarer during the Global Planetary Survey. As Jasper Aoki-Carisco's closest wilderness cohort, Sora provides a boisterous, physical, and grounding counterweight to Jasper's internalized sensory processing. Where Jasper hears the music of the planet, Sora feels the ground beneath his feet. He represents the next generation's physical adaptation to the Ares wilderness: agile, fiercely loyal, and entirely at home in the wild.
+Sora Vongphachanh is the firstborn child of Mei Vongphachanh and Samir, and the eldest grandchild of Aulii Vongphachanh. Born in 2267, Sora grows up almost entirely aboard The Wayfarer during the Global Planetary Survey. As Jasper Aoki-Bowers's closest wilderness cohort, Sora provides a boisterous, physical, and grounding counterweight to Jasper's internalized sensory processing. Where Jasper hears the music of the planet, Sora feels the ground beneath his feet. He represents the next generation's physical adaptation to the Ares wilderness: agile, fiercely loyal, and entirely at home in the wild.
 
 * **Career:** Wilderness Scout / Field Operations Specialist
 * **Education:** Self-paced education under Utara's satellite curriculum, with heavy emphasis on field training. Focus areas:
@@ -88,9 +88,9 @@ His weaknesses include:
 * **Mei Vongphachanh** — biological mother ("Mama"). Sora inherits her warmth and pragmatic nurturing, though he expresses it through action rather than cultivation.
 * **Samir** — adoptive father ("Papa"). Sora idolizes Samir's piloting skills and quiet competence, often sitting in the cockpit for hours just watching him work the controls.
 * **Aulii Vongphachanh** — grandmother. Aulii is his fiercest protector and most demanding teacher. She is patiently teaching him that true strength requires stillness, not just motion.
-* **Jasper Aoki-Carisco** — best friend and age cohort. Their dynamic is legendary: Sora is the physical anchor who pulls Jasper out of channel-conflict freezes, while Jasper helps Sora understand the deeper patterns of the environments they explore.
+* **Jasper Aoki-Bowers** — best friend and age cohort. Their dynamic is legendary: Sora is the physical anchor who pulls Jasper out of channel-conflict freezes, while Jasper helps Sora understand the deeper patterns of the environments they explore.
 * **Nia Vongphachanh** — younger sister. Sora is fiercely protective of Nia, though he frequently teases her. They share a deep, unspoken sibling bond forged in the confined space of the rover.
-* **Jasmine Carisco-Vance** — friend. Sora respects Jasmine's calm, anchoring presence and often defers to her judgment when the environment becomes harmonically unstable.
+* **Jasmine Bowers-Vance** — friend. Sora respects Jasmine's calm, anchoring presence and often defers to her judgment when the environment becomes harmonically unstable.
 * **Pedro** — biological father (off-page). An engineer in New Eden. Sora and Pedro know that Sora carries Pedro's genes, but that is the extent of their relationship.
 </div>
 
@@ -106,16 +106,16 @@ Sora's arc is about learning that true strength is not just about physical endur
 * **The First Trek (Book 7):** At age eight, Sora insists on carrying his own pack during the expedition's first major surface excursion, proving his physical resilience and earning his first "Butterfly" drone tethering certification.
 * **The Anchor (Book 8):** During a severe harmonic storm in the deep canyons, Jasper experiences a channel-conflict freeze. Sora abandons his own safety protocol to physically ground Jasper, holding him steady until the field passes, proving his fierce pack loyalty.
 * **The Stillness Breakthrough (Book 8):** Under Aulii's guidance, Sora successfully sits in absolute stillness for a full hour near a deep-cave Memory Vein, proving to himself and his grandmother that he can master his own internal noise.
-* **The Vanguard (Book 9):** At twenty-two, Sora leads the vanguard scout team for a critical planetary synthesis mission, seamlessly blending his physical agility with a mature, hard-won harmonic awareness.
+* **The Vanguard (Book 9):** At twenty-four, Sora leads the vanguard scout team for a critical planetary synthesis mission, seamlessly blending his physical agility with a mature, hard-won harmonic awareness.
 </div>
 
 <div class="card-bg" markdown="1">
 
 ## Sora's Observations
-* "Jasper hears the song. I just make sure the ground doesn't swallow us while he listens." — Sora, age 8, explaining his role to a Stewardship instructor (Book 7)
-* "Papa flies the ship. Mama grows the food. Grandma reads the stone. Me? I make sure we all get to the stone in one piece." — Sora, age 15 (Book 8)
+* "Jasper hears the song. I just make sure the ground doesn't swallow us while he listens." — Sora, age 10, explaining his role to a Stewardship instructor (Book 7)
+* "Papa flies the ship. Mama grows the food. Grandma reads the stone. Me? I make sure we all get to the stone in one piece." — Sora, age 17 (Book 8)
 * "You don't have to understand the whole pattern, Jaz. You just have to hold my hand until the wobble stops." — Sora, grounding Jasper during a channel-conflict freeze (Book 8)
-* "Stillness isn't doing nothing. It's loading the spring." — Sora, repeating Aulii's lesson back to her, age 22 (Book 9)
+* "Stillness isn't doing nothing. It's loading the spring." — Sora, repeating Aulii's lesson back to her, age 24 (Book 9)
 </div>
 
 <div class="card-bg" markdown="1">

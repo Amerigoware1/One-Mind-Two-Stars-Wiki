@@ -1,6 +1,6 @@
 ---
 layout: identity
-title: Xara Zo Carisco Identity Sheet
+title: Xara Zo Carisco-Bowers Identity Sheet
 character: xarazo
 insignia: bridge
 first_book: 3

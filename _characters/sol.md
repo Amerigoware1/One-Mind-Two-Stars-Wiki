@@ -10,7 +10,7 @@ portrait-book9: "/assets/images/sol-book9.webp"
 affiliation: New Eden Youth Cohort; Wilderness Scout; Physical Acclimation Specialist
 birthday: May 12, 2258
 birthplace: New Eden, Ares
-book5_age: "3.6"
+book5_age: "3.7"
 book6_age: "10.6"
 book7_age: "19.2"
 book8_age: "26.2"

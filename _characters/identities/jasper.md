@@ -1,6 +1,6 @@
 ---
 layout: identity
-title: Jasper Aoki-Carisco Identity Sheet
+title: Jasper Aoki-Bowers Identity Sheet
 character: jasper
 insignia: weave
 first_book: 6

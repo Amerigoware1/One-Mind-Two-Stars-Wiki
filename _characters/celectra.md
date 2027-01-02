@@ -17,10 +17,10 @@ birthplace: Utopis Station, Ares Orbit
 book1_age: "7.0"
 book2_age: "14.1"
 book3_age: "21.0"
-book4_age: "29.2"
-book5_age: "36.2"
+book4_age: "29.3"
+book5_age: "36.3"
 book6_age: "43.2"
-book7_age: "50.2"
+book7_age: "51.8"
 book8_age: "58.8"
 book9_age: "65.8"
 gender assignment: "Female"
@@ -173,8 +173,8 @@ Celectra completed her education at an accelerated pace. Her postgraduate studie
 * **Xan Carisco** — younger brother, acoustic-communication innovator.
 * **Stan, Chime, Harbor, Logic, Ripple, et al.** — Galinstanian friends and collaborators.
 * **Jenni Jo & Xara Zo** — her identical twin daughters.
-* **Jasmine Carisco-Vance** — her granddaughter by Jenni Jo and Elara (IVG), currently aboard the Wayfarer.
-* **Jasper Aoki-Carisco** — her grandson by Xara Zo and Kael, currently aboard the Wayfarer.
+* **Jasmine Bowers-Vance** — her granddaughter by Jenni Jo and Elara (IVG), currently aboard the Wayfarer.
+* **Jasper Aoki-Bowers** — her grandson by Xara Zo and Kael, currently aboard the Wayfarer.
 * **Alex Cruiz** — honorary uncle and physician who developed the CMS-1 protocol, monitors her waveguide skulls, and acts as her lifelong medical guardian.
 </div>
 
